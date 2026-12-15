@@ -1,0 +1,28 @@
+cefr: A1
+title: Greetings and basics
+description: Say hello, introduce yourself, and be polite.
+items:
+  - {term: hola, translations: [hello, hi], pos: interj, example: "Hola, ¿qué tal?", example_translation: "Hi, how's it going?"}
+  - {term: buenos días, translations: [good morning], pos: phrase}
+  - {term: buenas tardes, translations: [good afternoon], pos: phrase}
+  - {term: buenas noches, translations: [good evening, good night], pos: phrase}
+  - {term: adiós, translations: [goodbye, bye], pos: interj}
+  - {term: hasta luego, translations: [see you later], pos: phrase}
+  - {term: por favor, translations: [please], pos: phrase}
+  - {term: gracias, translations: [thank you, thanks], pos: interj, example: "Muchas gracias.", example_translation: "Thank you very much."}
+  - {term: de nada, translations: ["you're welcome"], pos: phrase}
+  - {term: perdón, translations: [sorry, excuse me], pos: interj}
+  - {term: sí, translations: ["yes"], pos: adv, notes: "Without the accent, \"si\" means \"if\"."}
+  - {term: "no", translations: ["no"], pos: adv}
+  - {term: "¿cómo estás?", translations: ["how are you?"], pos: phrase, notes: "Informal. Formal: ¿cómo está usted?"}
+  - {term: bien, translations: [well, fine, good], pos: adv, example: "Estoy bien, gracias.", example_translation: "I'm fine, thanks."}
+  - {term: me llamo, translations: [my name is], pos: phrase, example: "Me llamo Lucía.", example_translation: "My name is Lucía."}
+  - {term: mucho gusto, translations: [nice to meet you], pos: phrase}
+  - {term: yo, translations: [I], pos: pron}
+  - {term: tú, translations: ["you"], pos: pron, notes: "Informal, one person. Without the accent, \"tu\" means \"your\"."}
+  - {term: usted, translations: ["you (formal)"], pos: pron, notes: "Formal, one person. Uses the same verb form as él and ella."}
+  - {term: él, translations: [he], pos: pron}
+  - {term: ella, translations: [she], pos: pron}
+  - {key: cloze-soy, kind: cloze, term: "Yo ___ estudiante.", answer: soy, translations: [I am a student.]}
+  - {key: cloze-estas, kind: cloze, term: "¿Cómo ___ tú?", answer: estás, translations: ["How are you?"]}
+  - {key: cloze-es, kind: cloze, term: "Ella ___ de México.", answer: es, translations: [She is from Mexico.]}

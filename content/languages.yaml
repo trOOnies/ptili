@@ -1,0 +1,11 @@
+# Every language used by a course, as target or as teaching language.
+languages:
+  - code: en
+    english_name: English
+    native_name: English
+  - code: es
+    english_name: Spanish
+    native_name: Español
+  - code: it
+    english_name: Italian
+    native_name: Italiano

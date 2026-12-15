@@ -1,0 +1,26 @@
+cefr: A1
+title: Food and drink
+description: Order at a café and talk about meals.
+items:
+  - {term: il pane, translations: [bread], pos: noun, gender: m}
+  - {term: l'acqua, translations: [water], pos: noun, gender: f, example: "Un bicchiere d'acqua, per favore.", example_translation: "A glass of water, please."}
+  - {term: il vino, translations: [wine], pos: noun, gender: m}
+  - {term: il caffè, translations: [coffee], pos: noun, gender: m, notes: "In Italy, \"un caffè\" is an espresso."}
+  - {term: il latte, translations: [milk], pos: noun, gender: m}
+  - {term: la mela, translations: [apple], pos: noun, gender: f}
+  - {term: il formaggio, translations: [cheese], pos: noun, gender: m}
+  - {term: il pesce, translations: [fish], pos: noun, gender: m}
+  - {term: la carne, translations: [meat], pos: noun, gender: f}
+  - {term: l'uovo, translations: [egg], pos: noun, gender: m, notes: "Irregular plural: le uova."}
+  - {term: la birra, translations: [beer], pos: noun, gender: f}
+  - {term: lo zucchero, translations: [sugar], pos: noun, gender: m, notes: "\"Lo\" is used before z and s + consonant."}
+  - {term: il gelato, translations: [ice cream], pos: noun, gender: m}
+  - {term: la colazione, translations: [breakfast], pos: noun, gender: f}
+  - {term: il pranzo, translations: [lunch], pos: noun, gender: m}
+  - {term: la cena, translations: [dinner], pos: noun, gender: f}
+  - {term: mangiare, translations: [to eat], pos: verb, example: "Mangiamo la pizza stasera.", example_translation: "We're eating pizza tonight."}
+  - {term: bere, translations: [to drink], pos: verb}
+  - {term: ho fame, translations: ["I'm hungry", I am hungry], pos: phrase}
+  - {key: cloze-la-mela, kind: cloze, term: "___ mela è rossa.", answer: la, translations: [The apple is red.]}
+  - {key: cloze-lo-zucchero, kind: cloze, term: "Mi passi ___ zucchero?", answer: lo, translations: ["Can you pass me the sugar?"]}
+  - {key: cloze-il-pane, kind: cloze, term: "___ pane è fresco.", answer: il, translations: [The bread is fresh.]}

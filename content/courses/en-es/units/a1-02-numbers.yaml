@@ -1,0 +1,22 @@
+cefr: A1
+title: Los números
+description: Cuenta de cero a mil y di tu edad.
+items:
+  - {term: zero, translations: [cero], pos: num}
+  - {term: one, translations: [uno], pos: num}
+  - {term: two, translations: [dos], pos: num}
+  - {term: three, translations: [tres], pos: num}
+  - {term: four, translations: [cuatro], pos: num}
+  - {term: five, translations: [cinco], pos: num}
+  - {term: six, translations: [seis], pos: num}
+  - {term: seven, translations: [siete], pos: num}
+  - {term: eight, translations: [ocho], pos: num}
+  - {term: nine, translations: [nueve], pos: num}
+  - {term: ten, translations: [diez], pos: num}
+  - {term: eleven, translations: [once], pos: num}
+  - {term: twelve, translations: [doce], pos: num}
+  - {term: twenty, translations: [veinte], pos: num}
+  - {term: one hundred, alternatives: [a hundred], translations: [cien], pos: num}
+  - {term: one thousand, alternatives: [a thousand], translations: [mil], pos: num}
+  - {term: "how old are you?", translations: ["¿cuántos años tienes?"], pos: phrase, notes: "En inglés la edad se dice con to be: I am twenty."}
+  - {key: cloze-old, kind: cloze, term: "I am twenty years ___.", answer: old, translations: [Tengo veinte años.]}

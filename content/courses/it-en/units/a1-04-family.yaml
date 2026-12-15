@@ -1,0 +1,29 @@
+cefr: A1
+title: Family and people
+description: Talk about the people in your life and what they do.
+items:
+  - {term: la famiglia, translations: [family], pos: noun, gender: f}
+  - {term: la madre, translations: [mother], pos: noun, gender: f}
+  - {term: la mamma, translations: [mum, mom], pos: noun, gender: f}
+  - {term: il padre, translations: [father], pos: noun, gender: m}
+  - {term: il papà, translations: [dad], pos: noun, gender: m}
+  - {term: il fratello, translations: [brother], pos: noun, gender: m}
+  - {term: la sorella, translations: [sister], pos: noun, gender: f}
+  - {term: il figlio, translations: [son], pos: noun, gender: m}
+  - {term: la figlia, translations: [daughter], pos: noun, gender: f}
+  - {term: il marito, translations: [husband], pos: noun, gender: m}
+  - {term: la moglie, translations: [wife], pos: noun, gender: f}
+  - {term: il nonno, translations: [grandfather, grandpa], pos: noun, gender: m}
+  - {term: la nonna, translations: [grandmother, grandma], pos: noun, gender: f}
+  - {term: l'amico, translations: [friend], pos: noun, gender: m, notes: "A female friend is l'amica."}
+  - {term: il ragazzo, translations: [boy, boyfriend], pos: noun, gender: m}
+  - {term: la ragazza, translations: [girl, girlfriend], pos: noun, gender: f}
+  - {term: l'uomo, translations: [man], pos: noun, gender: m, notes: "Irregular plural: gli uomini."}
+  - {term: la donna, translations: [woman], pos: noun, gender: f}
+  - {term: il bambino, translations: [child, little boy, kid], pos: noun, gender: m}
+  - {term: parlare, translations: [to speak, to talk], pos: verb}
+  - {term: abitare, translations: [to live], pos: verb, notes: "To live somewhere: Abito a Torino."}
+  - {term: lavorare, translations: [to work], pos: verb}
+  - {key: cloze-abitiamo, kind: cloze, term: "Noi ___ a Milano.", answer: abitiamo, translations: [We live in Milan.]}
+  - {key: cloze-parli, kind: cloze, term: "Tu ___ inglese?", answer: parli, translations: ["Do you speak English?"]}
+  - {key: cloze-lavorano, kind: cloze, term: "Loro ___ molto.", answer: lavorano, translations: [They work a lot.]}

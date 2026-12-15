@@ -1,0 +1,93 @@
+cefr: A1
+title: Greetings and basics
+description: Say hello, introduce yourself, and be polite.
+items:
+  - term: ciao
+    translations: [hi, bye]
+    pos: interj
+    example: Ciao, come stai?
+    example_translation: Hi, how are you?
+    notes: Informal. Used both when meeting and when leaving.
+  - term: buongiorno
+    translations: [good morning, hello]
+    pos: interj
+    notes: Polite greeting used until the afternoon.
+  - term: buonasera
+    translations: [good evening]
+    pos: interj
+  - term: buonanotte
+    translations: [good night]
+    pos: interj
+  - term: arrivederci
+    translations: [goodbye]
+    pos: interj
+  - term: per favore
+    translations: [please]
+    pos: phrase
+  - term: grazie
+    translations: [thank you, thanks]
+    pos: interj
+    example: Grazie mille!
+    example_translation: Thanks a lot!
+  - term: prego
+    translations: [you're welcome]
+    alternatives: []
+    pos: interj
+    notes: Also means "please, go ahead" when offering something.
+  - term: scusa
+    translations: [sorry, excuse me]
+    pos: interj
+    notes: Informal. The formal version is "scusi".
+  - term: sì
+    translations: ["yes"]
+    pos: adv
+  - term: "no"
+    translations: ["no"]
+    pos: adv
+  - term: come stai?
+    translations: ["how are you?"]
+    pos: phrase
+    notes: Informal. Formal is "come sta?".
+  - term: bene
+    translations: [well, fine, good]
+    pos: adv
+    example: Sto bene, grazie.
+    example_translation: I'm fine, thanks.
+  - term: mi chiamo
+    translations: [my name is]
+    pos: phrase
+    example: Mi chiamo Giulia.
+    example_translation: My name is Giulia.
+  - term: piacere
+    translations: [nice to meet you, pleasure]
+    pos: interj
+  - term: io
+    translations: [I]
+    pos: pron
+  - term: tu
+    translations: ["you"]
+    pos: pron
+    notes: Informal, one person.
+  - term: lui
+    translations: [he]
+    pos: pron
+  - term: lei
+    translations: [she]
+    pos: pron
+    notes: Written "Lei", it is also the formal "you".
+  - key: cloze-io-sono
+    kind: cloze
+    term: Io ___ inglese.
+    answer: sono
+    translations: [I am English.]
+  - key: cloze-tu-hai
+    kind: cloze
+    term: Tu ___ fame?
+    answer: hai
+    translations: ["Are you hungry?"]
+    notes: Italian says "to have hunger" (avere fame).
+  - key: cloze-lei-e
+    kind: cloze
+    term: Lei ___ di Roma.
+    answer: è
+    translations: [She is from Rome.]
