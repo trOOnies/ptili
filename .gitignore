@@ -1,5 +1,6 @@
 # Project
 local/
+info/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -166,3 +167,6 @@ cython_debug/
 
 # VS Code
 .vscode/
+
+# Local database
+data/
