@@ -1,4 +1,4 @@
-.PHONY: install dev run seed check-content migrate test lint format reset
+.PHONY: install dev serve seed check-content migrate test lint format reset
 
 install:  ## Install dependencies (needs uv: https://docs.astral.sh/uv/)
 	uv sync
@@ -6,7 +6,7 @@ install:  ## Install dependencies (needs uv: https://docs.astral.sh/uv/)
 dev:  ## Run the app with auto-reload at http://127.0.0.1:8006
 	uv run uvicorn ptili.main:app --reload --host 127.0.0.1 --port 8006
 
-run:  ## Run the app without auto-reload
+serve:  ## Serve the app without auto-reload
 	uv run uvicorn ptili.main:app --host 127.0.0.1 --port 8006
 
 seed:  ## Create/upgrade the database and load the content files
