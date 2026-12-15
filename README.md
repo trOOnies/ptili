@@ -1,7 +1,115 @@
-# Ptili - Python Tool per Imparare L'Italiano 🇮🇹
+# ptili
 
-Python Tool for learning the Italian language.
+A free, local web app for learning languages. Everything runs on your own computer: no
+account, no cloud, and your progress stays in a single SQLite file.
+
+**Courses:**
+
+| Course | You learn | Taught in |
+|---|---|---|
+| `it-en` | Italian | English |
+| `es-en` | Spanish | English |
+| `en-es` | English | Spanish |
+
+Enroll in as many as you like; each course keeps its own progress.
+
+**What you can do:**
+
+- **Flashcards** with spaced repetition ([FSRS](https://github.com/open-spaced-repetition/py-fsrs)):
+  you see each word again right before you'd forget it.
+- **Type the answer**, with forgiving checks: articles are optional, and a missing accent
+  or a one-letter typo counts as "almost" and shows the correct spelling.
+- **Multiple choice** quizzes.
+- **Weak words**: practise only the words you keep forgetting.
+- **Grammar lessons** for each unit, written in the course's teaching language.
+- Interface in English or Spanish, light and dark themes, works without JavaScript.
+
+## Getting started
+
+You need [uv](https://docs.astral.sh/uv/). It installs the right Python (3.12+) for you.
+
+```sh
+make install   # uv sync
+make seed      # create data/ptili.db and load the courses
+make dev       # http://127.0.0.1:8006
+```
+
+Run `make seed` again whenever the content files change; your progress is kept.
+
+## How it's built
+
+- **Backend:** [FastAPI](https://fastapi.tiangolo.com/) with server-rendered
+  [Jinja2](https://jinja.palletsprojects.com/) templates.
+- **Database:** SQLite through SQLAlchemy 2.0, with Alembic migrations.
+- **Frontend:** plain HTML, one CSS file and a few small ES modules. No build step,
+  no framework, no web fonts, no third-party requests.
+
+```
+ptili/            the app
+  models.py       database tables
+  services/       spaced repetition, grading, study queue, progress, content loader
+  routes/         pages and study sessions
+  templates/      Jinja2 templates
+  static/         CSS and JS
+  locales/        interface strings (en, es)
+content/          the courses, as YAML and Markdown files
+migrations/       Alembic migrations
+tests/
+```
+
+Settings can be changed with environment variables or a `.env` file:
+`PTILI_DATABASE_URL`, `PTILI_SESSION_SIZE` (questions per session, default 20).
+
+## Writing content
+
+Each course lives in `content/courses/<target>-<teaching language>/`:
+
+```
+course.yaml                     # target, base, title, description
+units/a1-01-greetings.yaml      # one file per unit, ordered by file name
+lessons/a1-01-essere-avere.md   # front matter + Markdown
+```
+
+A unit file:
+
+```yaml
+cefr: A1
+title: Greetings and basics
+items:
+  - term: ciao                  # in the language being learned
+    translations: [hi, bye]     # in the teaching language; the first is the main one
+    pos: interj                 # noun, verb, adj, adv, pron, prep, conj, interj, num, art, phrase
+    example: Ciao, come stai?
+    example_translation: Hi, how are you?
+  - key: cloze-io-sono          # fill-in-the-gap sentence
+    kind: cloze
+    term: Io ___ inglese.
+    answer: sono
+    translations: [I am English.]
+```
+
+Each item is identified by its `key` (by default, made from the term). Progress is
+attached to the key, so if you change the spelling of a term you already study, give it
+an explicit `key` with the old value. Quote values that contain `?` or that YAML might
+read as something else (`"yes"`, `"no"`).
+
+A lesson file:
+
+```markdown
+---
+title: Essere and avere
+unit: a1-01-greetings
+summary: The two most important verbs.
+---
+
+Markdown here. Tables are supported; raw HTML is not.
+```
+
+Check your changes with `make check-content`, then load them with `make seed`.
+
+To add a language, add it to `content/languages.yaml` and add its interface name
+(`lang.<code>`) to `ptili/locales/*.json`.
 
 ## License
 
-I chose to link all the code I develop in this repository to a **GPL-3.0** license. You can see its details in the `LICENSE` file, but I find it easier to read its summary [here](https://choosealicense.com/licenses/gpl-3.0/).
+[GPL-3.0](LICENSE).
