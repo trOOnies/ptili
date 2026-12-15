@@ -1,0 +1,62 @@
+import shutil
+from pathlib import Path
+
+import pytest
+from fastapi.testclient import TestClient
+from sqlalchemy import select
+
+from ptili import db
+from ptili.cli import migrate
+from ptili.config import ROOT_DIR
+from ptili.models import Course, Enrollment
+from ptili.services.loader import load_content
+
+CONTENT = ROOT_DIR / "content"
+
+
+@pytest.fixture(scope="session")
+def template_db(tmp_path_factory) -> Path:
+    """A migrated and seeded database, built once and copied for each test."""
+    path = tmp_path_factory.mktemp("db") / "template.db"
+    url = f"sqlite:///{path}"
+    migrate(url)
+    db.configure(url)
+    with db.session_factory()() as session:
+        load_content(session, CONTENT)
+    db.get_engine().dispose()
+    return path
+
+
+@pytest.fixture
+def db_url(template_db, tmp_path) -> str:
+    path = tmp_path / "test.db"
+    shutil.copy(template_db, path)
+    url = f"sqlite:///{path}"
+    db.configure(url)
+    return url
+
+
+@pytest.fixture
+def session(db_url):
+    with db.session_factory()() as s:
+        yield s
+
+
+@pytest.fixture
+def client(db_url):
+    from ptili.main import create_app
+
+    with TestClient(create_app(), headers={"Accept": "text/html"}) as c:
+        yield c
+
+
+@pytest.fixture
+def enroll(session):
+    def _enroll(slug: str, new_per_day: int = 10) -> Enrollment:
+        course = session.scalar(select(Course).where(Course.slug == slug))
+        enrollment = Enrollment(course_id=course.id, new_per_day=new_per_day)
+        session.add(enrollment)
+        session.commit()
+        return enrollment
+
+    return _enroll
