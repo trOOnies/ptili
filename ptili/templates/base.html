@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="{{ locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="{{ 'light dark' if theme == 'system' else theme }}">
+  <title>{% block title %}{% endblock %} · ptili</title>
+  <meta name="description" content="{{ t('app.tagline') }}">
+  <link rel="icon" href="{{ static_url('favicon.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ static_url('css/app.css') }}">
+  {% block head %}{% endblock %}
+  <script type="speculationrules" nonce="{{ nonce }}">
+  {"prefetch": [{"where": {"and": [
+    {"href_matches": "/*"},
+    {"not": {"href_matches": "/c/*/study"}},
+    {"not": {"href_matches": "/c/*/study?*"}},
+    {"not": {"href_matches": "/c/*/study/*"}},
+    {"not": {"href_matches": "/static/*"}}
+  ]}, "eagerness": "moderate"}]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ t('nav.skip') }}</a>
+  <header class="site-header">
+    <nav aria-label="{{ t('nav.label') }}">
+      <a class="brand" href="/">ptili</a>
+      {% set path = request.url.path %}
+      <ul>
+        <li><a href="/" {% if path == '/' %}aria-current="page"{% endif %}>{{ t('nav.dashboard') }}</a></li>
+        <li><a href="/courses" {% if path == '/courses' %}aria-current="page"{% endif %}>{{ t('nav.courses') }}</a></li>
+        <li><a href="/settings" {% if path == '/settings' %}aria-current="page"{% endif %}>{{ t('nav.settings') }}</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1" class="{% block main_class %}{% endblock %}">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <p>{{ t('app.footer') }}</p>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

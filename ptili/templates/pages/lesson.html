@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}{{ lesson.title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+<nav aria-label="{{ t('nav.breadcrumb') }}" class="small"><a href="/c/{{ course.slug }}">{{ course.title }}</a></nav>
+<article class="stack" lang="{{ course.base_lang }}">
+  <div class="page-head">
+    <p><span class="badge">{{ lesson.unit.cefr }}</span> <span class="muted">{{ lesson.unit.title }}</span></p>
+    <h1>{{ lesson.title }}</h1>
+    {% if lesson.summary %}<p class="muted">{{ lesson.summary }}</p>{% endif %}
+  </div>
+  <div class="lesson-body">{{ lesson.body_html | safe }}</div>
+</article>
+
+{% if enrolled %}
+<section class="panel" aria-labelledby="lesson-actions">
+  <h2 id="lesson-actions" class="visually-hidden">{{ t('lesson.actions') }}</h2>
+  <form method="post" action="/c/{{ course.slug }}/lessons/{{ lesson.key }}/complete" class="row">
+    {% if done %}
+      <p><span class="done-mark" aria-hidden="true">✓</span> {{ t('lesson.completed') }}</p>
+      <input type="hidden" name="done" value="false">
+      <button class="button secondary" type="submit">{{ t('lesson.mark_incomplete') }}</button>
+    {% else %}
+      <input type="hidden" name="done" value="true">
+      <button class="button" type="submit">{{ t('lesson.mark_complete') }}</button>
+    {% endif %}
+  </form>
+  <p><a href="/c/{{ course.slug }}/study?mode=flip&amp;unit={{ lesson.unit.key }}">{{ t('lesson.practice_words') }}</a></p>
+</section>
+{% else %}
+<form method="post" action="/courses/{{ course.slug }}/enroll">
+  <button class="button" type="submit">{{ t('catalog.enroll') }}</button>
+</form>
+{% endif %}
+
+<nav class="row pager" aria-label="{{ t('lesson.pager') }}">
+  {% if previous %}<a href="/c/{{ course.slug }}/lessons/{{ previous.key }}">← {{ previous.title }}</a>{% else %}<span></span>{% endif %}
+  {% if next %}<a href="/c/{{ course.slug }}/lessons/{{ next.key }}">{{ next.title }} →</a>{% endif %}
+</nav>
+{% endblock %}

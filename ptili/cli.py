@@ -1,0 +1,97 @@
+"""Command line: ``python -m ptili.cli <command>`` (or ``uv run ptili <command>``)."""
+
+import argparse
+import sys
+from pathlib import Path
+
+from alembic import command
+from alembic.config import Config
+
+from ptili.config import ROOT_DIR, get_settings
+from ptili.db import session_factory
+from ptili.services.loader import ContentError, load_content, parse_all
+
+
+def alembic_config(database_url: str | None = None) -> Config:
+    cfg = Config(str(ROOT_DIR / "alembic.ini"))
+    cfg.set_main_option("script_location", str(ROOT_DIR / "migrations"))
+    cfg.set_main_option("sqlalchemy.url", database_url or get_settings().database_url)
+    return cfg
+
+
+def migrate(database_url: str | None = None) -> None:
+    command.upgrade(alembic_config(database_url), "head")
+
+
+def cmd_check(content_dir: Path) -> int:
+    try:
+        languages, courses = parse_all(content_dir)
+    except ContentError as exc:
+        print(f"✗ {exc}", file=sys.stderr)
+        return 1
+    for course in courses:
+        items = sum(len(u.items) for u in course.units.values())
+        print(
+            f"✓ {course.slug}: {len(course.units)} units, {items} items, "
+            f"{len(course.lessons)} lessons"
+        )
+    return 0
+
+
+def cmd_seed(content_dir: Path) -> int:
+    migrate()
+    try:
+        with session_factory()() as session:
+            report = load_content(session, content_dir)
+    except ContentError as exc:
+        print(f"✗ {exc}", file=sys.stderr)
+        return 1
+    print(
+        f"✓ Loaded {report.courses} courses, {report.units} units, "
+        f"{report.items} items, {report.lessons} lessons."
+    )
+    for removed in report.removed:
+        print(f"  removed {removed}")
+    return 0
+
+
+def cmd_reset(yes: bool) -> int:
+    url = get_settings().database_url
+    if not url.startswith("sqlite:///"):
+        print("reset only supports SQLite databases", file=sys.stderr)
+        return 1
+    path = Path(url.removeprefix("sqlite:///"))
+    if not yes:
+        answer = input(f"Delete {path} and ALL progress? Type 'yes' to confirm: ")
+        if answer.strip().lower() != "yes":
+            print("Cancelled.")
+            return 1
+    for suffix in ("", "-wal", "-shm"):
+        Path(f"{path}{suffix}").unlink(missing_ok=True)
+    print(f"Deleted {path}. Run 'seed' to start again.")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="ptili", description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("migrate", help="create or upgrade the database schema")
+    sub.add_parser("seed", help="migrate, then load the content files into the database")
+    sub.add_parser("check-content", help="validate the content files without touching the DB")
+    reset = sub.add_parser("reset", help="delete the database, including all progress")
+    reset.add_argument("--yes", action="store_true", help="don't ask for confirmation")
+    args = parser.parse_args(argv)
+
+    content_dir = get_settings().content_dir
+    if args.command == "migrate":
+        migrate()
+        return 0
+    if args.command == "seed":
+        return cmd_seed(content_dir)
+    if args.command == "check-content":
+        return cmd_check(content_dir)
+    return cmd_reset(args.yes)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

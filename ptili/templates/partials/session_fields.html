@@ -1,0 +1,6 @@
+<input type="hidden" name="mode" value="{{ params.mode }}">
+<input type="hidden" name="s" value="{{ params.started }}">
+<input type="hidden" name="done" value="{{ params.done }}">
+<input type="hidden" name="ok" value="{{ params.correct }}">
+{% if params.unit %}<input type="hidden" name="unit" value="{{ params.unit }}">{% endif %}
+{% if params.focus %}<input type="hidden" name="focus" value="{{ params.focus }}">{% endif %}

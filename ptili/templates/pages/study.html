@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}{{ t('study.title') }} · {{ course.title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+{% include "partials/study_head.html" %}
+{% set q = question %}
+<section class="panel study-card" aria-labelledby="prompt" data-mode="{{ q.mode }}">
+  {% include "partials/prompt.html" %}
+
+  <form method="post" action="/c/{{ course.slug }}/study" class="stack answer-form" id="answer-form">
+    {% include "partials/session_fields.html" %}
+    <input type="hidden" name="card_id" value="{{ q.card.id }}">
+    <input type="hidden" name="duration_ms" value="">
+
+    {% if q.mode == 'flip' %}
+    <details class="reveal" id="reveal">
+      <summary class="button">{{ t('study.show_answer') }} <span class="key-hint">({{ t('key.space') }})</span></summary>
+      <div class="reveal-body">
+        <p class="answer-text" lang="{{ q.answer_lang }}">{{ q.accepted | join(', ') }}</p>
+        {% include "partials/item_details.html" %}
+        <fieldset class="bare">
+          <legend class="visually-hidden">{{ t('study.how_well') }}</legend>
+          <div class="ratings">
+            {% for value, name in [(1, 'again'), (2, 'hard'), (3, 'good'), (4, 'easy')] %}
+            <button class="button {{ name if name in ('again', 'hard') else ('secondary' if name == 'easy' else '') }}" type="submit" name="rating" value="{{ value }}" data-key="{{ value }}">
+              {{ t('rating.' ~ name) }} <span class="key-hint" aria-hidden="true">{{ value }}</span>
+            </button>
+            {% endfor %}
+          </div>
+        </fieldset>
+      </div>
+    </details>
+
+    {% elif q.mode == 'typed' %}
+    <div class="typed-field">
+      <label for="typed">{{ t('study.your_answer', lang=t('lang.' ~ q.answer_lang)) }}</label>
+      <input type="text" id="typed" name="typed" lang="{{ q.answer_lang }}" required autofocus
+        autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="256">
+      {% set accents = {'it': 'à è é ì ò ù', 'es': 'á é í ó ú ñ ü ¿ ¡'}.get(q.answer_lang) %}
+      {% if accents %}
+      <div class="accent-keys" role="group" aria-label="{{ t('study.accents') }}" hidden data-for="typed">
+        {% for ch in accents.split() %}<button type="button" tabindex="-1" data-insert="{{ ch }}">{{ ch }}</button>{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    <button class="button" type="submit">{{ t('study.check') }}</button>
+
+    {% else %}
+    <fieldset class="choices">
+      <legend>{{ t('study.choose') }}</legend>
+      {% for option in q.options %}
+      <button class="button secondary" type="submit" name="choice" value="{{ option.item_id }}" data-key="{{ loop.index }}" lang="{{ q.answer_lang }}">
+        <span class="key-hint" aria-hidden="true">{{ loop.index }}</span> {{ option.text }}
+      </button>
+      {% endfor %}
+    </fieldset>
+    {% endif %}
+  </form>
+
+  <div class="feedback" id="feedback" hidden tabindex="-1">
+    <p class="verdict" data-field="verdict_label"></p>
+    <p data-field="given-row"><span class="muted">{{ t('study.you_wrote') }}</span> <span data-field="given" lang="{{ q.answer_lang }}"></span></p>
+    <p><span class="muted">{{ t('study.answer') }}</span> <strong data-field="expected" lang="{{ q.answer_lang }}"></strong></p>
+    {% include "partials/item_details.html" %}
+    <a class="button" data-field="next_url" href="#">{{ t('study.next') }} <span class="key-hint">(Enter)</span></a>
+  </div>
+  <p role="status" class="visually-hidden" id="study-status"></p>
+</section>
+<p class="small muted">{{ t('study.shortcuts_' ~ q.mode) }}</p>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ static_url('js/study.js') }}" nonce="{{ nonce }}"></script>
+{% endblock %}

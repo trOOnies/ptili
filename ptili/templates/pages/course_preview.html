@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ course.title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1 lang="{{ course.base_lang }}">{{ course.title }}</h1>
+  <p lang="{{ course.base_lang }}">{{ course.description }}</p>
+</div>
+<section class="panel" aria-labelledby="units-title">
+  <h2 id="units-title">{{ t('course.units') }}</h2>
+  <ul>
+    {% for unit in course.units %}
+    <li lang="{{ course.base_lang }}"><span class="badge">{{ unit.cefr }}</span> {{ unit.title }}</li>
+    {% endfor %}
+  </ul>
+</section>
+<form method="post" action="/courses/{{ course.slug }}/enroll">
+  <button class="button" type="submit">{{ t('catalog.enroll') }}</button>
+</form>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{{ t('nav.courses') }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ t('catalog.title') }}</h1>
+  <p class="muted">{{ t('catalog.subtitle') }}</p>
+</div>
+<ul class="grid">
+  {% for course in courses %}
+  <li class="panel">
+    <h2 lang="{{ course.base_lang }}">{{ course.title }}</h2>
+    <p class="small"><span class="badge">{{ t('catalog.learn', lang=t('lang.' ~ course.target_lang)) }}</span>
+      <span class="badge">{{ t('catalog.taught_in', lang=t('lang.' ~ course.base_lang)) }}</span></p>
+    <p lang="{{ course.base_lang }}">{{ course.description }}</p>
+    {% if course.id in enrolled %}
+      <p><a class="button secondary" href="/c/{{ course.slug }}">{{ t('catalog.continue') }}</a></p>
+    {% else %}
+      <form method="post" action="/courses/{{ course.slug }}/enroll">
+        <button class="button" type="submit">{{ t('catalog.enroll') }}</button>
+      </form>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}

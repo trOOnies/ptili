@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}{{ t('nav.settings') }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ t('settings.title') }}</h1>
+</div>
+{% if saved %}<p class="notice" role="status">{{ t('settings.saved') }}</p>{% endif %}
+
+<form method="post" action="/settings" class="panel" aria-labelledby="general-title">
+  <h2 id="general-title">{{ t('settings.general') }}</h2>
+  <fieldset class="bare stack">
+    <legend>{{ t('settings.ui_locale') }}</legend>
+    {% for value in ['auto'] + locales|list %}
+    <div class="row">
+      <input type="radio" id="locale-{{ value }}" name="ui_locale" value="{{ value }}"
+        {% if (stored_locale or 'auto') == value %}checked{% endif %}>
+      <label for="locale-{{ value }}">{{ t('settings.locale.' ~ value) }}</label>
+    </div>
+    {% endfor %}
+  </fieldset>
+  <fieldset class="bare stack">
+    <legend>{{ t('settings.theme') }}</legend>
+    {% for value in themes %}
+    <div class="row">
+      <input type="radio" id="theme-{{ value }}" name="theme" value="{{ value }}" {% if theme == value %}checked{% endif %}>
+      <label for="theme-{{ value }}">{{ t('settings.theme.' ~ value) }}</label>
+    </div>
+    {% endfor %}
+  </fieldset>
+  <p><button class="button" type="submit">{{ t('settings.save') }}</button></p>
+</form>
+
+<section class="stack" aria-labelledby="courses-title">
+  <h2 id="courses-title">{{ t('settings.courses') }}</h2>
+  {% if not enrollments %}<p class="muted">{{ t('settings.no_courses') }}</p>{% endif %}
+  {% for e in enrollments %}
+  {% set course = e.course %}
+  <div class="panel">
+    <h3 lang="{{ course.base_lang }}">{{ course.title }}</h3>
+    <form method="post" action="/settings/courses/{{ course.slug }}" class="stack">
+      <div class="field">
+        <label for="new-{{ course.slug }}">{{ t('settings.new_per_day') }}</label>
+        <input type="number" id="new-{{ course.slug }}" name="new_per_day" value="{{ e.new_per_day }}"
+          min="0" max="100" required inputmode="numeric" aria-describedby="new-help-{{ course.slug }}">
+        <span id="new-help-{{ course.slug }}" class="small muted">{{ t('settings.new_per_day_help') }}</span>
+      </div>
+      <div class="row">
+        <button class="button secondary" type="submit">{{ t('settings.save') }}</button>
+        <button class="button danger" type="button" commandfor="unenroll-{{ course.slug }}" command="show-modal">{{ t('settings.unenroll') }}</button>
+      </div>
+    </form>
+    <dialog id="unenroll-{{ course.slug }}" closedby="any" aria-labelledby="unenroll-title-{{ course.slug }}">
+      <form method="post" action="/courses/{{ course.slug }}/unenroll" class="stack">
+        <h2 id="unenroll-title-{{ course.slug }}">{{ t('settings.unenroll_title', course=course.title) }}</h2>
+        <p>{{ t('settings.unenroll_body') }}</p>
+        <div class="row">
+          <button class="button danger" type="submit">{{ t('settings.unenroll_confirm') }}</button>
+          <button class="button secondary" type="button" commandfor="unenroll-{{ course.slug }}" command="close" autofocus>{{ t('settings.cancel') }}</button>
+        </div>
+      </form>
+    </dialog>
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ static_url('js/commands.js') }}" nonce="{{ nonce }}"></script>
+{% endblock %}

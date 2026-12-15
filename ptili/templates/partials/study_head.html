@@ -1,0 +1,13 @@
+{# Shared header of study pages: course link, mode, and session progress. #}
+<div class="page-head">
+  <nav aria-label="{{ t('nav.breadcrumb') }}" class="small">
+    <a href="/c/{{ course.slug }}">{{ course.title }}</a>
+    {% if unit %} · <span lang="{{ course.base_lang }}">{{ unit.title }}</span>{% endif %}
+  </nav>
+  <h1 class="visually-hidden">{{ t('study.title') }}</h1>
+  <div class="progress-label">
+    <label for="session-progress">{{ t('mode.' ~ (params.focus or params.mode)) }}</label>
+    <span>{{ t('study.counter', done=params.done, total=session_size) }}</span>
+  </div>
+  <progress id="session-progress" value="{{ params.done }}" max="{{ session_size }}"></progress>
+</div>

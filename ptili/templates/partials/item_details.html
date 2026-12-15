@@ -1,0 +1,6 @@
+{% set item = question.item %}
+{% if item.example %}
+<p class="example"><span lang="{{ course.target_lang }}">{{ item.example }}</span>
+  {% if item.example_translation %}<br><span class="muted" lang="{{ course.base_lang }}">{{ item.example_translation }}</span>{% endif %}</p>
+{% endif %}
+{% if item.notes %}<p class="small muted" lang="{{ course.base_lang }}">{{ item.notes }}</p>{% endif %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ error.status_code }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ t('error.title') }}</h1>
+  <p class="muted">{{ error.detail }}</p>
+</div>
+<p><a class="button" href="/">{{ t('nav.back_home') }}</a></p>
+{% endblock %}

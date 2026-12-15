@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}{{ t('study.title') }} · {{ course.title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+{% include "partials/study_head.html" %}
+<section class="panel study-card" aria-labelledby="done-title">
+  <h2 id="done-title">{{ t('study.finished_title') if finished else t('study.caught_up_title') }}</h2>
+  {% if params.done %}
+  <p>{{ t('study.summary', done=params.done, correct=params.correct) }}</p>
+  {% endif %}
+  <p class="muted">{{ t('study.finished_body') if finished else (t('study.weak_empty') if params.focus else t('study.caught_up_body')) }}</p>
+  <div class="row center">
+    {% if finished %}
+    <a class="button" href="/c/{{ course.slug }}/study?{{ params.query(done=0, ok=0, s=None) }}">{{ t('study.keep_going') }}</a>
+    {% endif %}
+    <a class="button {{ 'secondary' if finished else '' }}" href="/c/{{ course.slug }}">{{ t('study.back_to_course') }}</a>
+  </div>
+</section>
+{% endblock %}

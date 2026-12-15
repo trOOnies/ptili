@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{{ t('study.title') }} · {{ course.title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+{% include "partials/study_head.html" %}
+<section class="panel study-card" aria-labelledby="prompt">
+  {% include "partials/prompt.html" %}
+  <div class="feedback" data-verdict="{{ verdict }}">
+    <p class="verdict" role="status">{{ t('study.verdict.' ~ verdict) }}</p>
+    {% if given %}<p><span class="muted">{{ t('study.you_wrote') }}</span> <span lang="{{ question.answer_lang }}">{{ given }}</span></p>{% endif %}
+    <p><span class="muted">{{ t('study.answer') }}</span> <strong lang="{{ question.answer_lang }}">{{ expected }}</strong></p>
+    {% include "partials/item_details.html" %}
+    <a class="button" href="{{ next_url }}" autofocus>{{ t('study.next') }}</a>
+  </div>
+</section>
+{% endblock %}

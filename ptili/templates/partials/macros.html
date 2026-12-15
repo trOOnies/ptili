@@ -1,0 +1,8 @@
+{% macro progress_bar(id, label, value, max, text) %}
+<div>
+  <div class="progress-label"><label for="{{ id }}">{{ label }}</label><span>{{ text }}</span></div>
+  <progress id="{{ id }}" value="{{ value }}" max="{{ max if max else 1 }}"></progress>
+</div>
+{% endmacro %}
+
+{% macro lang_name(t, code) %}{{ t('lang.' ~ code) }}{% endmacro %}

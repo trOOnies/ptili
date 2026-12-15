@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import progress_bar %}
+{% block title %}{{ course.title }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1 lang="{{ course.base_lang }}">{{ course.title }}</h1>
+  <p class="muted">{{ t('catalog.learn', lang=t('lang.' ~ course.target_lang)) }} · {{ t('catalog.taught_in', lang=t('lang.' ~ course.base_lang)) }}</p>
+</div>
+
+<section class="panel" aria-labelledby="today-title">
+  <h2 id="today-title">{{ t('course.today') }}</h2>
+  {{ progress_bar('course-progress', t('course.progress'), stats.known + stats.lessons_done, stats.items + stats.lessons, stats.percent ~ '%') }}
+  <dl class="stats">
+    <div><dt>{{ t('stats.due') }}</dt><dd>{{ stats.due_now }}</dd></div>
+    <div><dt>{{ t('stats.new') }}</dt><dd>{{ stats.new_today }}</dd></div>
+    <div><dt>{{ t('stats.known') }}</dt><dd>{{ stats.known }}/{{ stats.items }}</dd></div>
+    <div><dt>{{ t('stats.mature') }}</dt><dd>{{ stats.mature }}</dd></div>
+    <div><dt>{{ t('stats.streak') }}</dt><dd>{{ stats.streak }}</dd></div>
+    <div><dt>{{ t('stats.accuracy') }}</dt><dd>{{ stats.accuracy_7d ~ '%' if stats.accuracy_7d is not none else '–' }}</dd></div>
+  </dl>
+  <h3>{{ t('course.study_how') }}</h3>
+  <div class="mode-picker">
+    <a class="button" href="/c/{{ course.slug }}/study?mode=flip">{{ t('mode.flip') }}</a>
+    <a class="button secondary" href="/c/{{ course.slug }}/study?mode=typed">{{ t('mode.typed') }}</a>
+    <a class="button secondary" href="/c/{{ course.slug }}/study?mode=choice">{{ t('mode.choice') }}</a>
+    <a class="button secondary" href="/c/{{ course.slug }}/study?mode=typed&amp;focus=weak">{{ t('mode.weak') }}</a>
+  </div>
+</section>
+
+<section aria-labelledby="units-title" class="stack">
+  <h2 id="units-title">{{ t('course.units') }}</h2>
+  <ol class="units">
+    {% for up in stats.units %}
+    {% set unit = up.unit %}
+    <li class="panel">
+      <h3><span class="badge">{{ unit.cefr }}</span> <span lang="{{ course.base_lang }}">{{ unit.title }}</span></h3>
+      {% if unit.description %}<p class="muted" lang="{{ course.base_lang }}">{{ unit.description }}</p>{% endif %}
+      {{ progress_bar('unit-' ~ unit.key, t('course.unit_progress'), up.known + up.lessons_done, up.items + up.lessons,
+         t('course.unit_counts', known=up.known, items=up.items)) }}
+      {% if unit.lessons %}
+      <ul class="unit-lessons" aria-label="{{ t('course.lessons') }}">
+        {% for lesson in unit.lessons %}
+        <li>
+          <a href="/c/{{ course.slug }}/lessons/{{ lesson.key }}">
+            {% if lesson.id in done_lessons %}<span class="done-mark" aria-hidden="true">✓</span>{% else %}<span class="todo-mark" aria-hidden="true">○</span>{% endif %}
+            <span lang="{{ course.base_lang }}">{{ lesson.title }}</span>
+            {% if lesson.id in done_lessons %}<span class="visually-hidden">({{ t('lesson.completed') }})</span>{% endif %}
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      <div class="row">
+        <a class="button secondary" href="/c/{{ course.slug }}/study?mode=flip&amp;unit={{ unit.key }}">{{ t('course.practice_unit') }}</a>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endblock %}

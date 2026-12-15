@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import progress_bar %}
+{% block title %}{{ t('nav.dashboard') }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ t('dashboard.title') }}</h1>
+  {% if courses %}
+  <p class="muted">
+    {% if streak == 1 %}{{ t('dashboard.streak_one') }}{% elif streak %}{{ t('dashboard.streak', days=streak) }}{% else %}{{ t('dashboard.no_streak') }}{% endif %}
+  </p>
+  {% endif %}
+</div>
+
+{% if not courses %}
+<section class="panel" aria-labelledby="empty-title">
+  <h2 id="empty-title">{{ t('dashboard.empty_title') }}</h2>
+  <p>{{ t('dashboard.empty_body') }}</p>
+  <p><a class="button" href="/courses">{{ t('dashboard.browse') }}</a></p>
+</section>
+{% else %}
+<ul class="grid" aria-label="{{ t('dashboard.your_courses') }}">
+  {% for p in courses %}
+  {% set course = p.enrollment.course %}
+  <li class="panel">
+    <h2><a href="/c/{{ course.slug }}">{{ course.title }}</a></h2>
+    {{ progress_bar('progress-' ~ course.slug, t('course.progress'), p.known + p.lessons_done, p.items + p.lessons, p.percent ~ '%') }}
+    <p class="small muted">
+      {{ t('dashboard.course_stats', known=p.known, items=p.items, lessons=p.lessons_done, total=p.lessons) }}
+    </p>
+    <p>
+      {% if p.to_study %}
+        <strong>{{ t('dashboard.to_study', due=p.due_now, new=p.new_today) }}</strong>
+      {% else %}
+        {{ t('dashboard.all_done') }}
+      {% endif %}
+    </p>
+    <div class="row">
+      <a class="button" href="/c/{{ course.slug }}/study">{{ t('course.study') }}</a>
+      <a class="button secondary" href="/c/{{ course.slug }}">{{ t('dashboard.open') }}</a>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+<p><a href="/courses">{{ t('dashboard.add_course') }}</a></p>
+{% endif %}
+{% endblock %}
