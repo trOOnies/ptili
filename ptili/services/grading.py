@@ -12,7 +12,13 @@ OPTIONAL_LEADING_WORDS: dict[str, tuple[str, ...]] = {
     "en": ("the", "a", "an", "to"),
     "es": ("el", "la", "los", "las", "un", "una", "unos", "unas"),
     "it": ("il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "l'", "un'"),
+    "fr": ("le", "la", "les", "un", "une", "des", "l'"),
+    "de": ("der", "die", "das", "ein", "eine"),
+    "pt": ("o", "a", "os", "as", "um", "uma"),
 }
+
+# Written without spaces: spacing in answers (and their romanizations) is ignored.
+NO_SPACES = frozenset({"zh", "ja"})
 
 _PARENS = re.compile(r"\s*\([^)]*\)")
 _PUNCT = re.compile(r"[^\w\s']", re.UNICODE)
@@ -48,6 +54,8 @@ def normalize(text: str, lang: str) -> str:
         elif text.startswith(word + " ") and len(text) > len(word) + 1:
             text = text[len(word) + 1 :]
             break
+    if lang in NO_SPACES:
+        text = text.replace(" ", "").replace("'", "")
     return text.strip("' ")
 
 

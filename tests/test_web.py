@@ -182,12 +182,59 @@ def test_static_caching(client):
 
 def test_catalog_shows_courses_taught_in_interface_language(client):
     page = client.get("/courses").text
-    assert "/courses/it-en/enroll" in page and "/courses/es-en/enroll" in page
-    assert "/courses/en-es/enroll" not in page
+    for slug in ("it-en", "es-en", "fr-en", "de-en", "pt-en", "zh-en", "ja-en", "ko-en"):
+        assert f'href="/c/{slug}"' in page, slug
+    assert 'href="/c/en-es"' not in page
+    assert "Taught in English" in page and 'href="/settings"' in page
+    order = re.findall(r'class="course-tile-name">([^<]+)<', page)
+    assert order == sorted(order) and order[0] == "Chinese"
     client.post("/settings", data={"username": "tester", "ui_locale": "es", "theme": "system"})
     page = client.get("/courses").text
-    assert "/courses/en-es/enroll" in page
-    assert "/courses/it-en/enroll" not in page
+    assert 'href="/c/en-es"' in page and 'href="/c/it-en"' not in page
+    assert "Enseñado en español" in page
+
+
+def test_catalog_tiles_show_flag_and_language(client):
+    client.post("/courses/zh-en/enroll")
+    page = client.get("/courses").text
+    tile = re.search(r'<a class="course-tile" href="/c/zh-en">(.*?)</a>', page, re.S).group(1)
+    assert "/static/flags/zh.svg?v=" in tile and "Chinese" in tile and "Enrolled" in tile
+    pt = re.search(r'<a class="course-tile" href="/c/pt-en">(.*?)</a>', page, re.S).group(1)
+    assert "Portuguese (Brazil)" in pt and "Enrolled" not in pt
+    assert client.get("/static/flags/zh.svg").headers["content-type"].startswith("image/svg")
+
+
+def test_course_preview_has_flag_and_enroll_button(client):
+    page = client.get("/c/ja-en").text
+    assert "/static/flags/ja.svg" in page and 'action="/courses/ja-en/enroll"' in page
+
+
+def test_exit_asks_for_confirmation(client):
+    page = client.get("/").text
+    button = re.search(r'<div class="exit">\s*<button([^>]*)>', page).group(1)
+    assert 'commandfor="exit-dialog"' in button and 'command="show-modal"' in button
+    dialog = re.search(r'<dialog id="exit-dialog".*?</dialog>', page, re.S).group(0)
+    assert 'action="/exit"' in dialog and "Exit ptili?" in dialog
+
+
+def test_chinese_study_shows_pinyin_and_accepts_it(client, session):
+    client.post("/courses/zh-en/enroll")
+    page = client.get("/c/zh-en/study?mode=typed").text
+    assert 'lang="zh">你好</p>' in page
+    assert '<p class="reading" lang="zh">nǐ hǎo</p>' in page
+    card = session.get(Card, _card_id(page))
+    card.direction = "produce"  # the "type it in Chinese" side
+    session.commit()
+    page = client.get("/c/zh-en/study?mode=typed").text
+    assert '<p class="reading"' not in page  # under the prompt it would give the answer away
+    assert 'data-insert="ǎ"' in page  # tone-mark buttons
+    for typed, verdict in (("你好", "correct"), ("nǐhǎo", "correct"), ("ni hao", "close")):
+        response = client.post(
+            "/c/zh-en/study",
+            data={"card_id": card.id, "mode": "typed", "s": 1, "typed": typed},
+            headers={"Accept": "application/json"},
+        )
+        assert response.json()["verdict"] == verdict, typed
 
 
 def test_interface_language_from_dropdown(client):
@@ -267,7 +314,9 @@ def test_settings_tracks_unsaved_changes(client):
     page = client.get("/settings").text
     assert page.count("data-track-changes") == 2
     assert page.count('type="button" data-undo hidden') == 2
-    assert 'id="unsaved-dialog"' in page
+    assert 'id="unsaved-toast" role="alert" hidden' in page
+    assert "save or undo them first" in page
+    assert 'id="unsaved-dialog"' not in page
 
 
 def test_api_docs(client):

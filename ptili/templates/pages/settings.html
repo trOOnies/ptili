@@ -80,19 +80,8 @@
   {% endfor %}
 </section>
 
-<dialog id="unsaved-dialog" closedby="any" aria-labelledby="unsaved-title" aria-describedby="unsaved-body">
-  <form method="dialog" class="stack">
-    <h2 id="unsaved-title">{{ t('settings.unsaved_title') }}</h2>
-    <p id="unsaved-body">{{ t('settings.unsaved_body') }}</p>
-    <div class="row">
-      <button class="button" value="save">{{ t('settings.save') }}</button>
-      <button class="button secondary" value="undo">{{ t('settings.undo') }}</button>
-      <button class="button secondary" value="" autofocus>{{ t('settings.keep_editing') }}</button>
-    </div>
-  </form>
-</dialog>
+<p class="toast" id="unsaved-toast" role="alert" hidden data-text="{{ t('settings.unsaved_toast') }}"></p>
 {% endblock %}
 {% block scripts %}
-<script type="module" src="{{ static_url('js/commands.js') }}" nonce="{{ nonce }}"></script>
 <script type="module" src="{{ static_url('js/settings.js') }}" nonce="{{ nonce }}"></script>
 {% endblock %}

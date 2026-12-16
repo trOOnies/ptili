@@ -36,7 +36,14 @@
       <label for="typed">{{ t('study.your_answer', lang=t('lang.' ~ q.answer_lang)) }}</label>
       <input type="text" id="typed" name="typed" lang="{{ q.answer_lang }}" required autofocus
         autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="256">
-      {% set accents = {'it': 'à è é ì ò ù', 'es': 'á é í ó ú ñ ü ¿ ¡'}.get(q.answer_lang) %}
+      {% set accents = {
+        'it': 'à è é ì ò ù',
+        'es': 'á é í ó ú ñ ü ¿ ¡',
+        'fr': 'é è ê à â ç ë î ï ô û ù œ',
+        'de': 'ä ö ü ß',
+        'pt': 'á â ã à é ê í ó ô õ ú ç',
+        'zh': 'ā á ǎ à ē é ě è ī í ǐ ì ō ó ǒ ò ū ú ǔ ù ǖ ǘ ǚ ǜ ü',
+      }.get(q.answer_lang) %}
       {% if accents %}
       <div class="accent-keys" role="group" aria-label="{{ t('study.accents') }}" hidden data-for="typed">
         {% for ch in accents.split() %}<button type="button" tabindex="-1" data-insert="{{ ch }}">{{ ch }}</button>{% endfor %}

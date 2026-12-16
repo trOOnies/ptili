@@ -1,0 +1,41 @@
+cefr: A1
+title: Greetings and basics
+description: Say hello, introduce yourself, and be polite.
+items:
+  - term: 안녕하세요
+    reading: annyeonghaseyo
+    alternatives: [annyeonghaseyo]
+    translations: [hello, hi]
+    pos: interj
+    example: 안녕하세요, 저는 민준이에요.
+    example_translation: Hello, I'm Minjun.
+    notes: The everyday polite greeting, at any time of day.
+  - {term: 안녕, reading: annyeong, alternatives: [annyeong], translations: [hi, bye], pos: interj, notes: "Casual: with friends and children."}
+  - {term: 안녕히 가세요, reading: annyeonghi gaseyo, alternatives: [annyeonghi gaseyo], translations: [goodbye (to someone leaving)], pos: phrase, notes: "Literally \"go in peace\"."}
+  - {term: 안녕히 계세요, reading: annyeonghi gyeseyo, alternatives: [annyeonghi gyeseyo], translations: [goodbye (when you leave)], pos: phrase, notes: "Literally \"stay in peace\": said to someone who stays."}
+  - {term: 감사합니다, reading: gamsahamnida, alternatives: [gamsahamnida], translations: [thank you], pos: phrase}
+  - {term: 고마워요, reading: gomawoyo, alternatives: [gomawoyo], translations: [thanks], pos: phrase, notes: "Polite but friendly."}
+  - {term: 천만에요, reading: cheonmaneyo, alternatives: [cheonmaneyo], translations: ["you're welcome"], pos: phrase}
+  - {term: 죄송합니다, reading: joesonghamnida, alternatives: [joesonghamnida], translations: ["I'm sorry", I am sorry], pos: phrase, notes: "Formal. More casual: 미안해요 (mianhaeyo)."}
+  - {term: 미안해요, reading: mianhaeyo, alternatives: [mianhaeyo], translations: [sorry], pos: phrase}
+  - {term: 네, reading: ne, alternatives: [ne], translations: ["yes"], pos: interj}
+  - {term: 아니요, reading: aniyo, alternatives: [aniyo], translations: ["no"], pos: interj}
+  - {term: 주세요, reading: juseyo, alternatives: [juseyo], translations: [please give me, please], pos: verb, notes: "After the thing you want: 물 주세요 (water, please)."}
+  - {term: "잘 지내요?", reading: "jal jinaeyo?", alternatives: [jal jinaeyo], translations: ["how are you?"], pos: phrase, notes: "The same words without the question mean \"I'm fine\"."}
+  - {term: 좋아요, reading: joayo, alternatives: [joayo], translations: [good, okay, I like it], pos: phrase}
+  - term: 제 이름은
+    reading: je ireumeun
+    alternatives: [je ireumeun]
+    translations: [my name is]
+    pos: phrase
+    example: 제 이름은 지수예요.
+    example_translation: My name is Jisoo.
+  - {term: 반갑습니다, reading: bangapseumnida, alternatives: [bangapseumnida], translations: [nice to meet you], pos: phrase}
+  - {term: 저, reading: jeo, alternatives: [jeo], translations: [I (polite), I, me], pos: pron}
+  - {term: 나, reading: na, alternatives: [na], translations: [I (casual), I, me], pos: pron}
+  - {term: 너, reading: neo, alternatives: [neo], translations: [you (casual), "you"], pos: pron, notes: "Only with close friends and children; otherwise use the person's name."}
+  - {term: 그, reading: geu, alternatives: [geu], translations: [he, him], pos: pron}
+  - {term: 그녀, reading: geunyeo, alternatives: [geunyeo], translations: [she, her], pos: pron, notes: "Mostly written; in speech, people use names."}
+  - {key: cloze-ieyo-haksaeng, kind: cloze, term: "저는 학생___.", reading: "jeoneun haksaeng___.", answer: 이에요, alternatives: [ieyo], translations: [I am a student.], notes: "이에요 after a consonant, 예요 after a vowel."}
+  - {key: cloze-neun, kind: cloze, term: "저___ 민준이에요.", reading: "jeo___ minjunieyo.", answer: 는, alternatives: [neun], translations: ["I'm Minjun."]}
+  - {key: cloze-ieyo-mul, kind: cloze, term: "이거 물___?", reading: "igeo mul___?", answer: 이에요, alternatives: [ieyo], translations: ["Is this water?"]}

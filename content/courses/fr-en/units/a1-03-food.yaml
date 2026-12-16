@@ -1,0 +1,26 @@
+cefr: A1
+title: Food and drink
+description: Order at a café and talk about meals.
+items:
+  - {term: le pain, translations: [bread], pos: noun, gender: m}
+  - {term: l'eau, translations: [water], pos: noun, gender: f, example: "Une carafe d'eau, s'il vous plaît.", example_translation: "A jug of water, please."}
+  - {term: le vin, translations: [wine], pos: noun, gender: m}
+  - {term: le café, translations: [coffee, café], pos: noun, gender: m, notes: "Also the place where you drink it."}
+  - {term: le lait, translations: [milk], pos: noun, gender: m}
+  - {term: la pomme, translations: [apple], pos: noun, gender: f}
+  - {term: le fromage, translations: [cheese], pos: noun, gender: m}
+  - {term: le poisson, translations: [fish], pos: noun, gender: m}
+  - {term: la viande, translations: [meat], pos: noun, gender: f}
+  - {term: l'œuf, translations: [egg], pos: noun, gender: m, alternatives: [l'oeuf]}
+  - {term: la bière, translations: [beer], pos: noun, gender: f}
+  - {term: le sucre, translations: [sugar], pos: noun, gender: m}
+  - {term: la glace, translations: [ice cream, ice], pos: noun, gender: f}
+  - {term: le petit-déjeuner, translations: [breakfast], pos: noun, gender: m, alternatives: [le petit déjeuner]}
+  - {term: le déjeuner, translations: [lunch], pos: noun, gender: m}
+  - {term: le dîner, translations: [dinner], pos: noun, gender: m}
+  - {term: manger, translations: [to eat], pos: verb, example: "On mange une crêpe ?", example_translation: "Shall we eat a crêpe?"}
+  - {term: boire, translations: [to drink], pos: verb}
+  - {term: j'ai faim, translations: ["I'm hungry", I am hungry], pos: phrase}
+  - {key: cloze-la-pomme, kind: cloze, term: "___ pomme est rouge.", answer: la, translations: [The apple is red.]}
+  - {key: cloze-le-sucre, kind: cloze, term: "Tu me passes ___ sucre ?", answer: le, translations: ["Can you pass me the sugar?"]}
+  - {key: cloze-le-pain, kind: cloze, term: "___ pain est frais.", answer: le, translations: [The bread is fresh.]}

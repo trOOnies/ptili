@@ -1,0 +1,29 @@
+cefr: A1
+title: Numbers
+description: Count from zero to a thousand and say your age.
+items:
+  - {term: ゼロ, reading: zero, alternatives: [zero, れい, rei], translations: [zero], pos: num}
+  - {term: 一, reading: いち (ichi), alternatives: [いち, ichi], translations: [one], pos: num}
+  - {term: 二, reading: に (ni), alternatives: [に, ni], translations: [two], pos: num}
+  - {term: 三, reading: さん (san), alternatives: [さん, san], translations: [three], pos: num}
+  - {term: 四, reading: よん / し (yon / shi), alternatives: [よん, し, yon, shi], translations: [four], pos: num, notes: "し also sounds like \"death\", so よん is more common."}
+  - {term: 五, reading: ご (go), alternatives: [ご, go], translations: [five], pos: num}
+  - {term: 六, reading: ろく (roku), alternatives: [ろく, roku], translations: [six], pos: num}
+  - {term: 七, reading: なな / しち (nana / shichi), alternatives: [なな, しち, nana, shichi], translations: [seven], pos: num}
+  - {term: 八, reading: はち (hachi), alternatives: [はち, hachi], translations: [eight], pos: num}
+  - {term: 九, reading: きゅう / く (kyū / ku), alternatives: [きゅう, く, kyuu, kyu, ku], translations: [nine], pos: num}
+  - {term: 十, reading: じゅう (jū), alternatives: [じゅう, juu, ju], translations: [ten], pos: num}
+  - {term: 十一, reading: じゅういち (jūichi), alternatives: [じゅういち, juuichi, juichi], translations: [eleven], pos: num, notes: "Literally \"ten one\"."}
+  - {term: 十二, reading: じゅうに (jūni), alternatives: [じゅうに, juuni, juni], translations: [twelve], pos: num}
+  - {term: 二十, reading: にじゅう (nijū), alternatives: [にじゅう, nijuu, niju], translations: [twenty], pos: num, notes: "Literally \"two ten\"."}
+  - {term: 百, reading: ひゃく (hyaku), alternatives: [ひゃく, hyaku], translations: [one hundred, a hundred, hundred], pos: num}
+  - {term: 千, reading: せん (sen), alternatives: [せん, sen], translations: [one thousand, a thousand, thousand], pos: num}
+  - {term: 何歳ですか, reading: なんさいですか (nansai desu ka), alternatives: [なんさいですか, nansai desu ka], translations: ["how old are you?"], pos: phrase}
+  - key: cloze-sai
+    kind: cloze
+    term: 私は二十五___です。
+    reading: わたしはにじゅうご___です。(watashi wa nijūgo ___ desu.)
+    answer: 歳
+    alternatives: [さい, sai]
+    translations: [I am twenty-five years old.]
+    notes: Twenty years old has its own word - はたち (hatachi).

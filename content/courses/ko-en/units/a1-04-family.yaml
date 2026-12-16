@@ -1,0 +1,28 @@
+cefr: A1
+title: Family and people
+description: Talk about the people in your life and what they do.
+items:
+  - {term: 가족, reading: gajok, alternatives: [gajok], translations: [family], pos: noun}
+  - {term: 어머니, reading: eomeoni, alternatives: [eomeoni], translations: [mother], pos: noun}
+  - {term: 엄마, reading: eomma, alternatives: [eomma], translations: [mom, mum], pos: noun}
+  - {term: 아버지, reading: abeoji, alternatives: [abeoji], translations: [father], pos: noun}
+  - {term: 아빠, reading: appa, alternatives: [appa], translations: [dad], pos: noun}
+  - {term: 형, reading: hyeong, alternatives: [hyeong], translations: [older brother (of a man), older brother], pos: noun, notes: "What a man calls his older brother."}
+  - {term: 오빠, reading: oppa, alternatives: [oppa], translations: [older brother (of a woman), older brother], pos: noun, notes: "What a woman calls her older brother."}
+  - {term: 누나, reading: nuna, alternatives: [nuna], translations: [older sister (of a man), older sister], pos: noun}
+  - {term: 언니, reading: eonni, alternatives: [eonni], translations: [older sister (of a woman), older sister], pos: noun}
+  - {term: 동생, reading: dongsaeng, alternatives: [dongsaeng], translations: [younger sibling, younger brother, younger sister], pos: noun}
+  - {term: 아들, reading: adeul, alternatives: [adeul], translations: [son], pos: noun}
+  - {term: 딸, reading: ttal, alternatives: [ttal], translations: [daughter], pos: noun}
+  - {term: 남편, reading: nampyeon, alternatives: [nampyeon], translations: [husband], pos: noun}
+  - {term: 아내, reading: anae, alternatives: [anae], translations: [wife], pos: noun}
+  - {term: 친구, reading: chingu, alternatives: [chingu], translations: [friend], pos: noun}
+  - {term: 남자, reading: namja, alternatives: [namja], translations: [man], pos: noun}
+  - {term: 여자, reading: yeoja, alternatives: [yeoja], translations: [woman], pos: noun}
+  - {term: 아이, reading: ai, alternatives: [ai], translations: [child, kid], pos: noun}
+  - {term: 말하다, reading: malhada, alternatives: [malhada], translations: [to speak, to talk], pos: verb}
+  - {term: 살다, reading: salda, alternatives: [salda], translations: [to live], pos: verb, notes: "I live in Seoul: 서울에 살아요 (seoure sarayo)."}
+  - {term: 일하다, reading: ilhada, alternatives: [ilhada], translations: [to work], pos: verb}
+  - {key: cloze-sarayo, kind: cloze, term: "저는 서울에 ___.", reading: "jeoneun seoure ___.", answer: 살아요, alternatives: [sarayo], translations: [I live in Seoul.]}
+  - {key: cloze-ilhaeyo, kind: cloze, term: "형은 은행에서 ___.", reading: "hyeongeun eunhaengeseo ___.", answer: 일해요, alternatives: [ilhaeyo], translations: [My older brother works at a bank.]}
+  - {key: cloze-eun, kind: cloze, term: "우리 가족___ 네 명이에요.", reading: "uri gajok___ ne myeongieyo.", answer: 은, alternatives: [eun], translations: [There are four people in my family.]}

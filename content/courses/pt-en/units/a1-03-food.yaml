@@ -1,0 +1,26 @@
+cefr: A1
+title: Food and drink
+description: Order at a café and talk about meals.
+items:
+  - {term: o pão, translations: [bread], pos: noun, gender: m}
+  - {term: a água, translations: [water], pos: noun, gender: f, example: "Um copo de água, por favor.", example_translation: "A glass of water, please."}
+  - {term: o vinho, translations: [wine], pos: noun, gender: m}
+  - {term: o café, translations: [coffee], pos: noun, gender: m}
+  - {term: o leite, translations: [milk], pos: noun, gender: m}
+  - {term: a maçã, translations: [apple], pos: noun, gender: f}
+  - {term: o queijo, translations: [cheese], pos: noun, gender: m}
+  - {term: o peixe, translations: [fish], pos: noun, gender: m}
+  - {term: a carne, translations: [meat], pos: noun, gender: f}
+  - {term: o ovo, translations: [egg], pos: noun, gender: m}
+  - {term: a cerveja, translations: [beer], pos: noun, gender: f}
+  - {term: o açúcar, translations: [sugar], pos: noun, gender: m}
+  - {term: o sorvete, translations: [ice cream], pos: noun, gender: m}
+  - {term: o café da manhã, translations: [breakfast], pos: noun, gender: m, notes: "Literally \"the morning coffee\"."}
+  - {term: o almoço, translations: [lunch], pos: noun, gender: m}
+  - {term: o jantar, translations: [dinner], pos: noun, gender: m}
+  - {term: comer, translations: [to eat], pos: verb, example: "Vamos comer pizza hoje?", example_translation: "Shall we eat pizza today?"}
+  - {term: beber, translations: [to drink], pos: verb}
+  - {term: estou com fome, translations: ["I'm hungry", I am hungry], pos: phrase, alternatives: [eu estou com fome]}
+  - {key: cloze-a-maca, kind: cloze, term: "___ maçã é vermelha.", answer: a, translations: [The apple is red.]}
+  - {key: cloze-o-acucar, kind: cloze, term: "Você me passa ___ açúcar?", answer: o, translations: ["Can you pass me the sugar?"]}
+  - {key: cloze-o-pao, kind: cloze, term: "___ pão está fresco.", answer: o, translations: [The bread is fresh.]}

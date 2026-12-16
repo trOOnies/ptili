@@ -1,11 +1,16 @@
 {% extends "base.html" %}
+{% from "partials/macros.html" import flag %}
 {% block title %}{{ course.title }}{% endblock %}
 {% block main_class %}narrow{% endblock %}
 {% block content %}
 <div class="page-head">
-  <h1 lang="{{ course.base_lang }}">{{ course.title }}</h1>
+  <h1 class="title-with-flag">{{ flag(course.target_lang, 'flag large') }} <span lang="{{ course.base_lang }}">{{ course.title }}</span></h1>
+  <p class="muted">{{ t('catalog.learn', lang=t('lang.' ~ course.target_lang)) }} · {{ t('catalog.taught_in', lang=t('lang.' ~ course.base_lang)) }}</p>
   <p lang="{{ course.base_lang }}">{{ course.description }}</p>
 </div>
+<form method="post" action="/courses/{{ course.slug }}/enroll">
+  <button class="button" type="submit">{{ t('catalog.enroll') }}</button>
+</form>
 <section class="panel" aria-labelledby="units-title">
   <h2 id="units-title">{{ t('course.units') }}</h2>
   <ul>
@@ -14,7 +19,4 @@
     {% endfor %}
   </ul>
 </section>
-<form method="post" action="/courses/{{ course.slug }}/enroll">
-  <button class="button" type="submit">{{ t('catalog.enroll') }}</button>
-</form>
 {% endblock %}

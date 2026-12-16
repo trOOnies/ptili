@@ -105,9 +105,12 @@ class Item(Base):
     kind: Mapped[str] = mapped_column(String(8), default="word")
     # Target-language text. For a cloze, the gap is written as "___".
     term: Mapped[str] = mapped_column(String(256))
+    # Pronunciation guide shown with the term (pinyin, kana/romaji...); may be empty.
+    reading: Mapped[str] = mapped_column(String(256), default="")
     # Translations into the base language; the first one is shown as the main answer.
     translations: Mapped[list[str]] = mapped_column(JSON)
-    # Extra accepted target-language spellings (term is always accepted).
+    # Extra accepted target-language spellings: of the term, or of a cloze's answer
+    # (romanizations, for scripts that need another keyboard).
     alternatives: Mapped[list[str]] = mapped_column(JSON, default=list)
     pos: Mapped[str] = mapped_column(String(16), default="")
     gender: Mapped[str] = mapped_column(String(4), default="")

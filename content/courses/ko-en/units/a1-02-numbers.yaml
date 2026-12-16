@@ -1,0 +1,32 @@
+cefr: A1
+title: Numbers
+description: Count from zero to a thousand and say your age.
+items:
+  - {term: 영, reading: yeong, alternatives: [yeong, 공, gong], translations: [zero], pos: num, notes: "In phone numbers, zero is 공 (gong)."}
+  - {term: 일, reading: il, alternatives: [il], translations: [one], pos: num}
+  - {term: 이, reading: i, alternatives: [i], translations: [two], pos: num}
+  - {term: 삼, reading: sam, alternatives: [sam], translations: [three], pos: num}
+  - {term: 사, reading: sa, alternatives: [sa], translations: [four], pos: num}
+  - {term: 오, reading: o, alternatives: [o], translations: [five], pos: num}
+  - {term: 육, reading: yuk, alternatives: [yuk], translations: [six], pos: num}
+  - {term: 칠, reading: chil, alternatives: [chil], translations: [seven], pos: num}
+  - {term: 팔, reading: pal, alternatives: [pal], translations: [eight], pos: num, notes: "Also means \"arm\"."}
+  - {term: 구, reading: gu, alternatives: [gu], translations: [nine], pos: num}
+  - {term: 십, reading: sip, alternatives: [sip], translations: [ten], pos: num}
+  - {term: 십일, reading: sibil, alternatives: [sibil], translations: [eleven], pos: num, notes: "Literally \"ten one\"."}
+  - {term: 십이, reading: sibi, alternatives: [sibi], translations: [twelve], pos: num}
+  - {term: 이십, reading: isip, alternatives: [isip], translations: [twenty], pos: num, notes: "Literally \"two ten\"."}
+  - {term: 백, reading: baek, alternatives: [baek], translations: [one hundred, a hundred, hundred], pos: num}
+  - {term: 천, reading: cheon, alternatives: [cheon], translations: [one thousand, a thousand, thousand], pos: num}
+  - {term: 하나, reading: hana, alternatives: [hana], translations: [one (native number), one], pos: num, notes: "Native Korean numbers count things and ages."}
+  - {term: 둘, reading: dul, alternatives: [dul], translations: [two (native number), two], pos: num}
+  - {term: 셋, reading: set, alternatives: [set], translations: [three (native number), three], pos: num}
+  - {term: "몇 살이에요?", reading: "myeot sarieyo?", alternatives: [myeot sarieyo], translations: ["how old are you?"], pos: phrase}
+  - key: cloze-sal
+    kind: cloze
+    term: 저는 스물다섯 ___이에요.
+    reading: jeoneun seumuldaseot ___ieyo.
+    answer: 살
+    alternatives: [sal]
+    translations: [I am twenty-five years old.]
+    notes: Ages use native numbers and 살 (sal).

@@ -7,7 +7,13 @@ account, no cloud, and your progress stays in a single SQLite file.
 
 | Course | You learn | Taught in |
 |---|---|---|
+| `zh-en` | Chinese (Mandarin, with pinyin) | English |
+| `fr-en` | French | English |
+| `de-en` | German | English |
 | `it-en` | Italian | English |
+| `ja-en` | Japanese (with kana and romaji) | English |
+| `ko-en` | Korean (with romanization) | English |
+| `pt-en` | Portuguese (Brazil) | English |
 | `es-en` | Spanish | English |
 | `en-es` | English | Spanish |
 
@@ -19,12 +25,13 @@ the courses taught in your interface language.
 - **Flashcards** with spaced repetition ([FSRS](https://github.com/open-spaced-repetition/py-fsrs)):
   you see each word again right before you'd forget it.
 - **Type the answer**, with forgiving checks: articles are optional, and a missing accent
-  or a one-letter typo counts as "almost" and shows the correct spelling.
+  or a one-letter typo counts as "almost" and shows the correct spelling. For Chinese,
+  Japanese and Korean you can type the romanization instead of the native script.
 - **Multiple choice** quizzes.
 - **Weak words**: practise only the words you keep forgetting.
 - **Grammar lessons** for each unit, written in the course's teaching language.
 - Interface in English or Spanish, light and dark themes, works without JavaScript.
-- **Exit** (top right) stops the app; your progress is saved.
+- **Exit** (top right) stops the app after asking; your progress is saved.
 
 ## Getting started
 
@@ -89,12 +96,17 @@ items:
     term: Io ___ inglese.
     answer: sono
     translations: [I am English.]
+  - term: 你好                   # in a script learners can't sound out yet
+    reading: nǐ hǎo             # shown with the term (pinyin, kana/romaji, romanization)
+    alternatives: [nǐ hǎo]      # other accepted answers when typing it
+    translations: [hello]
 ```
 
-Each item is identified by its `key` (by default, made from the term). Progress is
+Each item is identified by its `key` (by default, made from the term, or from the
+`reading` when the term has no Latin letters). Progress is
 attached to the key, so if you change the spelling of a term you already study, give it
-an explicit `key` with the old value. Quote values that contain `?` or that YAML might
-read as something else (`"yes"`, `"no"`).
+an explicit `key` with the old value. Quote values that contain `?` or a comma inside `[...]`,
+or that YAML might read as something else (`"yes"`, `"no"`, `"null"`).
 
 A lesson file:
 
@@ -110,8 +122,8 @@ Markdown here. Tables are supported; raw HTML is not.
 
 Check your changes with `make check-content`, then load them with `make seed`.
 
-To add a language, add it to `content/languages.yaml` and add its interface name
-(`lang.<code>`) to `ptili/locales/*.json`.
+To add a language, add it to `content/languages.yaml`, add its interface name
+(`lang.<code>`) to `ptili/locales/*.json`, and add its flag as `ptili/static/flags/<code>.svg`.
 
 ## License
 

@@ -5,6 +5,10 @@
   {% if q.is_new %}<span class="badge">{{ t('study.new') }}</span>{% endif %}
 </p>
 <p class="prompt" id="prompt" lang="{{ q.prompt_lang }}">{{ q.prompt }}</p>
+{# The reading of a target-language prompt (pinyin...); never on the answer side. #}
+{% if q.item.reading and q.prompt_lang == course.target_lang %}
+<p class="reading" lang="{{ q.prompt_lang }}">{{ q.item.reading }}</p>
+{% endif %}
 {% if q.hint %}
   {% if q.item.kind == 'cloze' %}<p class="hint" lang="{{ course.base_lang }}">{{ q.hint }}</p>
   {% else %}<p class="hint">{{ t('pos.' ~ q.hint) }}</p>{% endif %}

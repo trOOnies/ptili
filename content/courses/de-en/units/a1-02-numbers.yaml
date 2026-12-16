@@ -1,0 +1,26 @@
+cefr: A1
+title: Numbers
+description: Count from zero to a thousand and say your age.
+items:
+  - {term: "null", translations: [zero], pos: num}
+  - {term: eins, translations: [one], pos: num}
+  - {term: zwei, translations: [two], pos: num}
+  - {term: drei, translations: [three], pos: num}
+  - {term: vier, translations: [four], pos: num}
+  - {term: fünf, translations: [five], pos: num}
+  - {term: sechs, translations: [six], pos: num}
+  - {term: sieben, translations: [seven], pos: num}
+  - {term: acht, translations: [eight], pos: num}
+  - {term: neun, translations: [nine], pos: num}
+  - {term: zehn, translations: [ten], pos: num}
+  - {term: elf, translations: [eleven], pos: num}
+  - {term: zwölf, translations: [twelve], pos: num}
+  - {term: zwanzig, translations: [twenty], pos: num, notes: "21 is einundzwanzig: \"one-and-twenty\"."}
+  - {term: hundert, translations: [one hundred, a hundred, hundred], pos: num}
+  - {term: tausend, translations: [one thousand, a thousand, thousand], pos: num}
+  - {term: "wie alt bist du?", translations: ["how old are you?"], pos: phrase}
+  - key: cloze-jahre
+    kind: cloze
+    term: Ich bin zwanzig ___ alt.
+    answer: Jahre
+    translations: [I am twenty years old.]

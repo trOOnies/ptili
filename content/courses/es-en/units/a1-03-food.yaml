@@ -23,4 +23,4 @@ items:
   - {term: tengo hambre, translations: ["I'm hungry", I am hungry], pos: phrase, notes: "Literally \"I have hunger\"."}
   - {key: cloze-la-manzana, kind: cloze, term: "___ manzana es roja.", answer: la, translations: [The apple is red.]}
   - {key: cloze-el-queso, kind: cloze, term: "___ queso es de España.", answer: el, translations: [The cheese is from Spain.]}
-  - {key: cloze-un-cafe, kind: cloze, term: "Quiero ___ café, por favor.", answer: un, translations: [I want a coffee, please.]}
+  - {key: cloze-un-cafe, kind: cloze, term: "Quiero ___ café, por favor.", answer: un, translations: ["I want a coffee, please."]}

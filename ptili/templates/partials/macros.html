@@ -29,3 +29,9 @@
 <button class="button secondary" type="button" data-undo hidden>{{ t('settings.undo') }}</button>
 <span class="small unsaved-note" role="status" data-text="{{ t('settings.unsaved') }}"></span>
 {% endmacro %}
+
+{# A language's flag (decorative: the language name is always next to it). #}
+{% macro flag(code, class='flag') %}<img class="{{ class }}" src="{{ static_url('flags/' ~ code ~ '.svg') }}" alt="" width="48" height="32">{% endmacro %}
+
+{# A language name as a title: "italiano" -> "Italiano" (keeps "(Brasil)" as is). #}
+{% macro lang_title(t, code) %}{% set name = t('lang.' ~ code) %}{{ name[:1]|upper }}{{ name[1:] }}{% endmacro %}

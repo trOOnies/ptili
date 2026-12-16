@@ -1,0 +1,26 @@
+cefr: A1
+title: Food and drink
+description: Order at a café and talk about meals.
+items:
+  - {term: das Brot, translations: [bread], pos: noun, gender: n}
+  - {term: das Wasser, translations: [water], pos: noun, gender: n, example: "Ein Glas Wasser, bitte.", example_translation: "A glass of water, please."}
+  - {term: der Wein, translations: [wine], pos: noun, gender: m}
+  - {term: der Kaffee, translations: [coffee], pos: noun, gender: m}
+  - {term: die Milch, translations: [milk], pos: noun, gender: f}
+  - {term: der Apfel, translations: [apple], pos: noun, gender: m, notes: "Plural: die Äpfel."}
+  - {term: der Käse, translations: [cheese], pos: noun, gender: m}
+  - {term: der Fisch, translations: [fish], pos: noun, gender: m}
+  - {term: das Fleisch, translations: [meat], pos: noun, gender: n}
+  - {term: das Ei, translations: [egg], pos: noun, gender: n}
+  - {term: das Bier, translations: [beer], pos: noun, gender: n}
+  - {term: der Zucker, translations: [sugar], pos: noun, gender: m}
+  - {term: das Eis, translations: [ice cream, ice], pos: noun, gender: n}
+  - {term: das Frühstück, translations: [breakfast], pos: noun, gender: n}
+  - {term: das Mittagessen, translations: [lunch], pos: noun, gender: n}
+  - {term: das Abendessen, translations: [dinner], pos: noun, gender: n}
+  - {term: essen, translations: [to eat], pos: verb, example: "Wir essen heute Pizza.", example_translation: "We're eating pizza today."}
+  - {term: trinken, translations: [to drink], pos: verb}
+  - {term: ich habe Hunger, translations: ["I'm hungry", I am hungry], pos: phrase}
+  - {key: cloze-der-apfel, kind: cloze, term: "___ Apfel ist rot.", answer: der, translations: [The apple is red.]}
+  - {key: cloze-das-brot, kind: cloze, term: "___ Brot ist frisch.", answer: das, translations: [The bread is fresh.]}
+  - {key: cloze-die-milch, kind: cloze, term: "___ Milch ist kalt.", answer: die, translations: [The milk is cold.]}

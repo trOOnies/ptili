@@ -1,0 +1,35 @@
+cefr: A1
+title: Greetings and basics
+description: Say hello, introduce yourself, and be polite.
+items:
+  - term: こんにちは
+    reading: konnichiwa
+    alternatives: [konnichiwa]
+    translations: [hello, good afternoon]
+    pos: interj
+    notes: The last は is read "wa", not "ha".
+  - {term: おはようございます, reading: ohayō gozaimasu, alternatives: [ohayou gozaimasu, ohayō gozaimasu], translations: [good morning], pos: phrase, notes: "With friends, just おはよう (ohayō)."}
+  - {term: こんばんは, reading: konbanwa, alternatives: [konbanwa], translations: [good evening], pos: interj}
+  - {term: おやすみなさい, reading: oyasuminasai, alternatives: [oyasuminasai], translations: [good night], pos: phrase}
+  - {term: さようなら, reading: sayōnara, alternatives: [sayounara, sayonara, sayōnara], translations: [goodbye], pos: interj, notes: "Sounds final: friends say じゃあね (jā ne), \"see you\"."}
+  - term: ありがとう
+    reading: arigatō
+    alternatives: [arigatou, arigato, arigatō]
+    translations: [thank you, thanks]
+    pos: interj
+    notes: Polite form - ありがとうございます (arigatō gozaimasu).
+  - {term: どういたしまして, reading: dō itashimashite, alternatives: [dou itashimashite, do itashimashite], translations: ["you're welcome"], pos: phrase}
+  - {term: すみません, reading: sumimasen, alternatives: [sumimasen], translations: [excuse me, sorry], pos: phrase, notes: "Also used to call a waiter, or to say thanks for trouble taken."}
+  - {term: はい, reading: hai, alternatives: [hai], translations: ["yes"], pos: interj}
+  - {term: いいえ, reading: iie, alternatives: [iie], translations: ["no"], pos: interj}
+  - {term: お願いします, reading: おねがいします (onegaishimasu), alternatives: [おねがいします, onegaishimasu], translations: [please], pos: phrase, notes: "When asking for something: 水をお願いします (water, please)."}
+  - {term: お元気ですか, reading: おげんきですか (ogenki desu ka), alternatives: [おげんきですか, ogenki desu ka], translations: ["how are you?"], pos: phrase}
+  - {term: 元気です, reading: げんきです (genki desu), alternatives: [げんきです, genki desu], translations: ["I'm fine", I am fine, "I'm well"], pos: phrase}
+  - {term: はじめまして, reading: hajimemashite, alternatives: [hajimemashite], translations: [nice to meet you], pos: phrase, notes: "Said only the first time you meet someone."}
+  - {term: 私, reading: わたし (watashi), alternatives: [わたし, watashi], translations: [I, me], pos: pron}
+  - {term: あなた, reading: anata, alternatives: [anata], translations: ["you"], pos: pron, notes: "Often avoided: Japanese prefers the person's name + さん (san)."}
+  - {term: 彼, reading: かれ (kare), alternatives: [かれ, kare], translations: [he, him, boyfriend], pos: pron}
+  - {term: 彼女, reading: かのじょ (kanojo), alternatives: [かのじょ, kanojo], translations: [she, her, girlfriend], pos: pron}
+  - {key: cloze-wa, kind: cloze, term: "私___学生です。", reading: "わたし___がくせいです。(watashi ___ gakusei desu.)", answer: は, alternatives: [wa], translations: [I am a student.], notes: "The topic particle は is read \"wa\"."}
+  - {key: cloze-desu, kind: cloze, term: "私はアナ___。", reading: "わたしはアナ___。(watashi wa Ana ___.)", answer: です, alternatives: [desu], translations: [I am Ana.]}
+  - {key: cloze-desu-ka, kind: cloze, term: "これは水___か。", reading: "これはみず___か。(kore wa mizu ___ ka.)", answer: です, alternatives: [desu], translations: ["Is this water?"]}

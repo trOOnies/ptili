@@ -5,20 +5,23 @@ select?.addEventListener("change", () => {
   if (select.value) radio.checked = true;
 });
 
-// Unsaved changes: while a form ([data-track-changes]) has changes, everything else on the
-// page is inert until they are saved or undone. Clicking something blocked opens a dialog
-// that offers both; leaving the page another way (back button, reload) asks the browser.
+// Unsaved changes: while a form ([data-track-changes]) has changes, only its fields, Save
+// and Undo work. Anything else (links, other forms, Exit...) is cancelled and a toast at
+// the bottom asks to save or undo first; trying again while it shows makes it buzz and
+// restarts its timer. Leaving the page another way (back button, reload) asks the browser.
 const forms = [...document.querySelectorAll("form[data-track-changes]")];
-const dialog = document.getElementById("unsaved-dialog");
-const INTERACTIVE = "a[href], button, input, select, textarea, label, summary, [tabindex]";
+const toast = document.getElementById("unsaved-toast");
+const TOAST_MS = 5000;
+const INTERACTIVE = "a[href], button, input, select, textarea, label, summary, [contenteditable]";
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 let dirtyForm = null;
-let blocked = []; // elements made inert, to restore later
-let attempted = null; // the blocked link or button the user clicked
 let submitting = false;
+let hideTimer = 0;
+let lastNudge = -Infinity;
 
-// The value a control had when the page loaded (data-saved overrides it, see the
-// username field: after a rejected change it shows the rejected value).
+// Whether a control differs from the value it had when the page loaded (data-saved
+// overrides that: after a rejected change the username field shows the rejected value).
 function changed(control) {
   if (control instanceof HTMLInputElement) {
     if (control.type === "checkbox" || control.type === "radio") {
@@ -42,29 +45,6 @@ function changed(control) {
 
 const isDirty = (form) => [...form.elements].some(changed);
 
-function block(form) {
-  // Every sibling of the form and of its ancestors, except the dialog.
-  for (let node = form; node.parentElement && node !== document.body; node = node.parentElement) {
-    for (const sibling of node.parentElement.children) {
-      if (sibling === node || sibling === dialog || sibling.inert) continue;
-      if (sibling instanceof HTMLScriptElement) continue;
-      sibling.inert = true;
-      blocked.push(sibling);
-    }
-  }
-  // Inside the form, only the fields, Save and Undo stay usable (not "Leave course").
-  for (const button of form.querySelectorAll("button, a[href]")) {
-    if (button.matches("[type=submit], button:not([type]), [data-undo]")) continue;
-    button.inert = true;
-    blocked.push(button);
-  }
-}
-
-function unblock() {
-  for (const element of blocked) element.inert = false;
-  blocked = [];
-}
-
 function showState(form, dirty) {
   form.toggleAttribute("data-dirty", dirty);
   const undo = form.querySelector("[data-undo]");
@@ -74,16 +54,13 @@ function showState(form, dirty) {
 }
 
 function update() {
-  // Only one form can have changes at a time: the others are inert while it does.
+  // Only one form can have changes at a time: the others can't be edited meanwhile.
   const dirty = dirtyForm && isDirty(dirtyForm) ? dirtyForm : forms.find(isDirty) ?? null;
   if (dirty === dirtyForm) return;
   if (dirtyForm) showState(dirtyForm, false);
-  unblock();
   dirtyForm = dirty;
-  if (dirty) {
-    showState(dirty, true);
-    block(dirty);
-  }
+  if (dirty) showState(dirty, true);
+  else hideToast();
 }
 
 function undo(form) {
@@ -97,6 +74,91 @@ function undo(form) {
   update();
 }
 
+// ---- the toast
+
+function hideToast() {
+  clearTimeout(hideTimer);
+  if (!toast || toast.hidden) return;
+  toast.hidden = true;
+  toast.textContent = "";
+}
+
+function buzz() {
+  const keyframes = reducedMotion.matches
+    ? [{ outlineColor: "transparent" }, { outlineColor: "var(--close)" }, { outlineColor: "transparent" }]
+    : [0, -10, 10, -8, 8, -4, 4, 0].map((x) => ({ translate: `${x}px 0` }));
+  toast.animate(keyframes, { duration: 450, easing: "ease-in-out" });
+}
+
+function nudge() {
+  // One attempt can fire several events (mousedown and click): count it once.
+  const now = performance.now();
+  if (now - lastNudge < 300) return;
+  lastNudge = now;
+  if (!toast) return;
+  if (toast.hidden) {
+    toast.hidden = false;
+  } else {
+    buzz();
+  }
+  // Setting the text again makes screen readers announce it again.
+  toast.textContent = "";
+  requestAnimationFrame(() => {
+    toast.textContent = toast.dataset.text;
+  });
+  clearTimeout(hideTimer);
+  hideTimer = setTimeout(hideToast, TOAST_MS);
+  dirtyForm.scrollIntoView({ block: "nearest", behavior: reducedMotion.matches ? "auto" : "smooth" });
+}
+
+// ---- blocking everything but the form with changes
+
+// Inside that form: its fields, Save and Undo (not "Leave course").
+function allowed(element) {
+  if (!dirtyForm.contains(element)) return false;
+  const action = element.closest("button, a[href]");
+  return !action || action.matches("[type=submit], button:not([type]), [data-undo]");
+}
+
+function blocked(event) {
+  if (!dirtyForm || !(event.target instanceof Element)) return false;
+  const element = event.target.closest(INTERACTIVE);
+  return element !== null && !allowed(element);
+}
+
+function stop(event) {
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  nudge();
+}
+
+const PASSIVE_KEYS = ["Tab", "Shift", "Control", "Alt", "Meta", "Escape"];
+
+document.addEventListener("click", (event) => blocked(event) && stop(event), true);
+// Keeps blocked dropdowns from opening.
+document.addEventListener(
+  "mousedown",
+  (event) => blocked(event) && event.target.closest("select") && stop(event),
+  true,
+);
+document.addEventListener(
+  "keydown",
+  (event) => {
+    if (!blocked(event) || PASSIVE_KEYS.includes(event.key)) return;
+    const field = event.target.closest("input, select, textarea, [contenteditable]");
+    if (field || event.key === "Enter" || event.key === " ") stop(event);
+  },
+  true,
+);
+document.addEventListener("beforeinput", (event) => blocked(event) && stop(event), true);
+document.addEventListener(
+  "submit",
+  (event) => {
+    if (dirtyForm && event.target !== dirtyForm) stop(event);
+  },
+  true,
+);
+
 for (const form of forms) {
   form.addEventListener("input", update);
   form.addEventListener("change", update);
@@ -109,46 +171,6 @@ for (const form of forms) {
     submitting = true;
   });
 }
-
-// Clicks on inert elements reach the nearest usable ancestor (often <body>), so look for
-// a blocked control under the pointer.
-function blockedControlAt(x, y) {
-  for (const root of blocked) {
-    for (const element of [root, ...root.querySelectorAll(INTERACTIVE)]) {
-      if (!element.matches(INTERACTIVE)) continue;
-      const box = element.getBoundingClientRect();
-      if (x >= box.left && x <= box.right && y >= box.top && y <= box.bottom) return element;
-    }
-  }
-  return null;
-}
-
-document.addEventListener("click", (event) => {
-  if (!dirtyForm || dialog.open) return;
-  const control = blockedControlAt(event.clientX, event.clientY);
-  if (!control) return;
-  event.preventDefault();
-  attempted = control.closest("a[href], button");
-  dialog.showModal();
-});
-
-// Handled on submit, which carries the button pressed, not on "close": that event comes
-// later, possibly after the dialog was opened again.
-dialog?.querySelector("form").addEventListener("submit", (event) => {
-  const choice = event.submitter?.value;
-  const form = dirtyForm;
-  const target = attempted;
-  attempted = null;
-  if (!form || !choice) return; // "Keep editing": the dialog just closes
-  event.preventDefault();
-  dialog.close();
-  if (choice === "save") {
-    form.requestSubmit();
-  } else {
-    undo(form);
-    target?.click(); // carry on with what the user tried to do
-  }
-});
 
 window.addEventListener("beforeunload", (event) => {
   if (dirtyForm && !submitting) event.preventDefault();

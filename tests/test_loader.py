@@ -12,14 +12,21 @@ from ptili.services.loader import ContentError, load_content, parse_all
 
 def test_real_content_is_valid():
     _, courses = parse_all(ROOT_DIR / "content")
-    assert {c.slug for c in courses} == {"en-es", "es-en", "it-en"}
+    taught_in_english = {"it-en", "es-en", "fr-en", "de-en", "pt-en", "zh-en", "ja-en", "ko-en"}
+    assert {c.slug for c in courses} == taught_in_english | {"en-es"}
+
+
+def test_every_language_has_a_flag():
+    languages, _ = parse_all(ROOT_DIR / "content")
+    for lang in languages.languages:
+        assert (ROOT_DIR / "ptili/static/flags" / f"{lang.code}.svg").is_file(), lang.code
 
 
 def test_seeded_courses(session):
     courses = {c.slug: c for c in session.scalars(select(Course))}
     assert courses["it-en"].target_lang == "it"
     assert courses["en-es"].base_lang == "es"
-    assert session.scalar(select(func.count()).select_from(Lesson)) == 9
+    assert session.scalar(select(func.count()).select_from(Lesson)) == 27
 
 
 def test_lesson_markdown_is_rendered_without_raw_html(session):
@@ -166,4 +173,20 @@ def test_content_errors(content_copy, change, message):
     if not (content_copy / "courses").exists():
         (content_copy / "courses").mkdir()
     with pytest.raises(ContentError, match=re.escape(message)):
+        parse_all(content_copy)
+
+
+def test_keys_of_other_scripts_come_from_the_reading(session):
+    zh = session.scalar(select(Course).where(Course.slug == "zh-en"))
+    item = session.scalar(select(Item).where(Item.course_id == zh.id, Item.key == "ni-hao"))
+    assert item.term == "你好" and item.reading == "nǐ hǎo"
+
+
+def test_item_without_a_usable_key_is_rejected(content_copy):
+    path = content_copy / "courses/it-en/units/a1-99-bad.yaml"
+    path.write_text(
+        "cefr: A1\ntitle: Bad\nitems:\n  - {term: 你好, translations: [hello]}\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(ContentError, match="set 'key' explicitly"):
         parse_all(content_copy)

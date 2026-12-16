@@ -1,0 +1,25 @@
+cefr: A1
+title: Food and drink
+description: Order at a café and talk about meals.
+items:
+  - {term: 面包, reading: miànbāo, alternatives: [miànbāo], translations: [bread], pos: noun}
+  - {term: 水, reading: shuǐ, alternatives: [shuǐ], translations: [water], pos: noun, example: "请给我一杯水。", example_translation: "A glass of water, please."}
+  - {term: 茶, reading: chá, alternatives: [chá], translations: [tea], pos: noun}
+  - {term: 咖啡, reading: kāfēi, alternatives: [kāfēi], translations: [coffee], pos: noun}
+  - {term: 牛奶, reading: niúnǎi, alternatives: [niúnǎi], translations: [milk], pos: noun, notes: "Literally \"cow milk\"."}
+  - {term: 苹果, reading: píngguǒ, alternatives: [píngguǒ], translations: [apple], pos: noun}
+  - {term: 米饭, reading: mǐfàn, alternatives: [mǐfàn], translations: [rice, cooked rice], pos: noun}
+  - {term: 鱼, reading: yú, alternatives: [yú], translations: [fish], pos: noun}
+  - {term: 肉, reading: ròu, alternatives: [ròu], translations: [meat], pos: noun}
+  - {term: 鸡蛋, reading: jīdàn, alternatives: [jīdàn], translations: [egg], pos: noun, notes: "Literally \"chicken egg\"."}
+  - {term: 啤酒, reading: píjiǔ, alternatives: [píjiǔ], translations: [beer], pos: noun}
+  - {term: 面条, reading: miàntiáo, alternatives: [miàntiáo], translations: [noodles], pos: noun}
+  - {term: 早饭, reading: zǎofàn, alternatives: [zǎofàn], translations: [breakfast], pos: noun}
+  - {term: 午饭, reading: wǔfàn, alternatives: [wǔfàn], translations: [lunch], pos: noun}
+  - {term: 晚饭, reading: wǎnfàn, alternatives: [wǎnfàn], translations: [dinner], pos: noun}
+  - {term: 吃, reading: chī, alternatives: [chī], translations: [to eat], pos: verb, example: "你吃饭了吗？", example_translation: "Have you eaten? (a common greeting)"}
+  - {term: 喝, reading: hē, alternatives: [hē], translations: [to drink], pos: verb}
+  - {term: 我饿了, reading: wǒ è le, alternatives: [wǒ è le], translations: ["I'm hungry", I am hungry], pos: phrase}
+  - {key: cloze-he, kind: cloze, term: "我想___茶。", reading: "Wǒ xiǎng ___ chá.", answer: 喝, alternatives: [hē], translations: ["I'd like to drink tea."]}
+  - {key: cloze-chi, kind: cloze, term: "我们___米饭。", reading: "Wǒmen ___ mǐfàn.", answer: 吃, alternatives: [chī], translations: [We eat rice.]}
+  - {key: cloze-ge, kind: cloze, term: "我要一___苹果。", reading: "Wǒ yào yí ___ píngguǒ.", answer: 个, alternatives: [gè, ge], translations: [I want an apple.], notes: "个 is the most common measure word."}

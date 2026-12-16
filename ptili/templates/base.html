@@ -34,8 +34,8 @@
         <li><a href="/docs" target="_blank" rel="noopener">{{ t('nav.api') }}<span class="visually-hidden"> {{ t('nav.new_tab') }}</span></a></li>
       </ul>
       {% endblock %}
-      <form method="post" action="/exit" class="exit">
-        <button class="button secondary" type="submit" title="{{ t('nav.exit') }}">
+      <div class="exit">
+        <button class="button secondary" type="button" commandfor="exit-dialog" command="show-modal" title="{{ t('nav.exit') }}">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 21V3h14v18M2 21h3M19 21h3"/>
             <path d="M5 3l8 2.5v16.5l-8-1z"/>
@@ -43,7 +43,7 @@
           </svg>
           <span class="visually-hidden">{{ t('nav.exit') }}</span>
         </button>
-      </form>
+      </div>
     </nav>
   </header>
   <main id="main" tabindex="-1" class="{% block main_class %}{% endblock %}">
@@ -53,6 +53,17 @@
     <p>&copy; 2026 Ptili by trOOnies</p>
     <p>Made with Claude Code</p>
   </footer>
+  <dialog id="exit-dialog" closedby="any" aria-labelledby="exit-dialog-title" aria-describedby="exit-dialog-body">
+    <form method="post" action="/exit" class="stack">
+      <h2 id="exit-dialog-title">{{ t('exit.confirm_title') }}</h2>
+      <p id="exit-dialog-body">{{ t('exit.confirm_body') }}</p>
+      <div class="row">
+        <button class="button danger" type="submit">{{ t('exit.confirm') }}</button>
+        <button class="button secondary" type="button" commandfor="exit-dialog" command="close" autofocus>{{ t('settings.cancel') }}</button>
+      </div>
+    </form>
+  </dialog>
+  <script type="module" src="{{ static_url('js/commands.js') }}" nonce="{{ nonce }}"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

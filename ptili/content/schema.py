@@ -49,6 +49,9 @@ class ItemFile(_Strict):
     key: str | None = Field(default=None, pattern=KEY_RE)
     kind: Literal["word", "phrase", "cloze"] = "word"
     term: str
+    # How to read the term when its script isn't phonetic for learners: pinyin, kana and
+    # romaji, romanized Korean. Shown with the term; not graded (use alternatives for that).
+    reading: str = ""
     translations: list[str] = Field(min_length=1)
     alternatives: list[str] = []
     pos: str = ""
@@ -75,14 +78,19 @@ class ItemFile(_Strict):
                 raise ValueError("a cloze item needs an 'answer'")
         elif self.answer:
             raise ValueError("'answer' is only used by cloze items")
+        if not self.resolved_key:
+            raise ValueError(f"can't make a key from {self.term!r}; set 'key' explicitly")
         return self
 
     @property
     def resolved_key(self) -> str:
         if self.key:
             return self.key
-        base = self.answer if self.kind == "cloze" else self.term
-        return ("cloze-" if self.kind == "cloze" else "") + slugify(base)
+        if self.kind == "cloze":
+            slug = slugify(self.answer)
+            return f"cloze-{slug}" if slug else ""
+        # Terms in other scripts (你好) have no ASCII letters: use their reading (nǐ hǎo).
+        return slugify(self.term) or slugify(self.reading)
 
 
 class UnitFile(_Strict):

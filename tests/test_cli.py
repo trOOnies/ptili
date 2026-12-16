@@ -50,9 +50,9 @@ def test_migrate_creates_schema(db_path):
 
 def test_seed_loads_content_and_is_repeatable(db_path, capsys):
     assert main(["seed"]) == 0
-    assert "✓ Loaded 3 courses" in capsys.readouterr().out
+    assert "✓ Loaded 9 courses" in capsys.readouterr().out
     with db.session_factory()() as session:
-        assert session.scalar(select(func.count()).select_from(Course)) == 3
+        assert session.scalar(select(func.count()).select_from(Course)) == 9
     assert main(["seed"]) == 0
 
 

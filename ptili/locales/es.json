@@ -15,6 +15,12 @@
   "lang.en": "inglés",
   "lang.es": "español",
   "lang.it": "italiano",
+  "lang.fr": "francés",
+  "lang.de": "alemán",
+  "lang.pt": "portugués (Brasil)",
+  "lang.zh": "chino",
+  "lang.ja": "japonés",
+  "lang.ko": "coreano",
 
   "dashboard.title": "Tus idiomas",
   "dashboard.title_named": "Los idiomas de {name}",
@@ -38,6 +44,8 @@
   "catalog.enroll": "Inscribirme",
   "catalog.continue": "Continuar",
   "catalog.none": "Todavía no hay cursos en este idioma.",
+  "catalog.change": "Cambiar",
+  "catalog.enrolled": "Inscripto",
 
   "course.today": "Hoy",
   "course.progress": "Progreso del curso",
@@ -147,12 +155,13 @@
   "settings.cancel": "Cancelar",
   "settings.undo": "Deshacer cambios",
   "settings.unsaved": "Tienes cambios sin guardar.",
-  "settings.unsaved_title": "Primero guarda tus cambios",
-  "settings.unsaved_body": "Tienes cambios sin guardar. Guárdalos o deshazlos antes de hacer cualquier otra cosa.",
-  "settings.keep_editing": "Seguir editando",
+  "settings.unsaved_toast": "Tienes cambios sin guardar: guárdalos o deshazlos primero.",
 
   "exit.title": "ptili se cerró",
   "exit.body": "Tu progreso está guardado. Ya puedes cerrar esta pestaña.",
+  "exit.confirm_title": "¿Salir de ptili?",
+  "exit.confirm_body": "Esto detiene ptili en esta computadora. Tu progreso está guardado: abre ptili de nuevo cuando quieras seguir estudiando.",
+  "exit.confirm": "Salir",
 
   "error.title": "Algo salió mal",
   "error.course_not_found": "Ese curso no existe.",

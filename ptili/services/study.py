@@ -81,7 +81,7 @@ def build_question(
             prompt=item.term,
             prompt_lang=target,
             answer_lang=target,
-            accepted=[item.answer],
+            accepted=[item.answer, *item.alternatives],
             hint=item.translations[0],
             is_new=is_new,
         )

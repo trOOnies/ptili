@@ -1,0 +1,50 @@
+cefr: A1
+title: Greetings and basics
+description: Say hello, introduce yourself, and be polite.
+items:
+  - term: hallo
+    translations: [hello, hi]
+    pos: interj
+    example: Hallo, wie geht's?
+    example_translation: Hi, how are you?
+  - {term: guten Morgen, translations: [good morning], pos: phrase}
+  - term: guten Tag
+    translations: [hello, good day, good afternoon]
+    pos: phrase
+    notes: Polite greeting used during the day.
+  - {term: guten Abend, translations: [good evening], pos: phrase}
+  - {term: gute Nacht, translations: [good night], pos: phrase}
+  - {term: tschüss, translations: [bye], pos: interj, alternatives: [tschüs], notes: "Informal."}
+  - {term: auf Wiedersehen, translations: [goodbye], pos: phrase}
+  - term: bitte
+    translations: [please, "you're welcome"]
+    pos: adv
+    notes: Also the answer to "danke".
+  - term: danke
+    translations: [thank you, thanks]
+    pos: interj
+    example: Danke schön!
+    example_translation: Thank you very much!
+  - {term: Entschuldigung, translations: [sorry, excuse me], pos: noun}
+  - {term: ja, translations: ["yes"], pos: adv}
+  - {term: nein, translations: ["no"], pos: adv}
+  - term: wie geht's?
+    translations: ["how are you?", "how's it going?"]
+    alternatives: ["wie geht es dir?"]
+    pos: phrase
+    notes: Informal. Formal is "Wie geht es Ihnen?".
+  - {term: gut, translations: [good, well, fine], pos: adj}
+  - term: ich heiße
+    translations: [my name is, I am called]
+    alternatives: [ich heisse]
+    pos: phrase
+    example: Ich heiße Lena.
+    example_translation: My name is Lena.
+  - {term: freut mich, translations: [nice to meet you, pleased to meet you], pos: phrase}
+  - {term: ich, translations: [I], pos: pron}
+  - {term: du, translations: ["you"], pos: pron, notes: "Informal, one person."}
+  - {term: er, translations: [he, it], pos: pron}
+  - {term: sie, translations: [she, they, it], pos: pron, notes: "Written \"Sie\", it is the formal \"you\"."}
+  - {key: cloze-ich-bin, kind: cloze, term: "Ich ___ müde.", answer: bin, translations: [I am tired.]}
+  - {key: cloze-du-hast, kind: cloze, term: "___ du Hunger?", answer: hast, translations: ["Are you hungry?"], notes: "German says \"to have hunger\" (Hunger haben)."}
+  - {key: cloze-sie-ist, kind: cloze, term: "Sie ___ aus Berlin.", answer: ist, translations: [She is from Berlin.]}

@@ -15,6 +15,12 @@
   "lang.en": "English",
   "lang.es": "Spanish",
   "lang.it": "Italian",
+  "lang.fr": "French",
+  "lang.de": "German",
+  "lang.pt": "Portuguese (Brazil)",
+  "lang.zh": "Chinese",
+  "lang.ja": "Japanese",
+  "lang.ko": "Korean",
 
   "dashboard.title": "Your languages",
   "dashboard.title_named": "{name}'s languages",
@@ -38,6 +44,8 @@
   "catalog.enroll": "Enroll",
   "catalog.continue": "Continue",
   "catalog.none": "There are no courses taught in this language yet.",
+  "catalog.change": "Change",
+  "catalog.enrolled": "Enrolled",
 
   "course.today": "Today",
   "course.progress": "Course progress",
@@ -147,12 +155,13 @@
   "settings.cancel": "Cancel",
   "settings.undo": "Undo changes",
   "settings.unsaved": "You have unsaved changes.",
-  "settings.unsaved_title": "Save your changes first",
-  "settings.unsaved_body": "You have unsaved changes. Save them or undo them before doing anything else.",
-  "settings.keep_editing": "Keep editing",
+  "settings.unsaved_toast": "You have unsaved changes: save or undo them first.",
 
   "exit.title": "ptili has stopped",
   "exit.body": "Your progress is saved. You can close this tab.",
+  "exit.confirm_title": "Exit ptili?",
+  "exit.confirm_body": "This stops ptili on this computer. Your progress is saved: open ptili again whenever you want to keep studying.",
+  "exit.confirm": "Exit",
 
   "error.title": "Something went wrong",
   "error.course_not_found": "That course doesn't exist.",

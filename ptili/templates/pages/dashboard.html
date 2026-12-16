@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import progress_bar %}
+{% from "partials/macros.html" import flag, progress_bar %}
 {% block title %}{{ t('nav.dashboard') }}{% endblock %}
 {% block content %}
 <div class="page-head">
@@ -22,7 +22,7 @@
   {% for p in courses %}
   {% set course = p.enrollment.course %}
   <li class="panel">
-    <h2><a href="/c/{{ course.slug }}">{{ course.title }}</a></h2>
+    <h2 class="title-with-flag">{{ flag(course.target_lang, 'flag small') }} <a href="/c/{{ course.slug }}" lang="{{ course.base_lang }}">{{ course.title }}</a></h2>
     {{ progress_bar('progress-' ~ course.slug, t('course.progress'), p.known + p.lessons_done, p.items + p.lessons, p.percent ~ '%') }}
     <p class="small muted">
       {{ t('dashboard.course_stats', known=p.known, items=p.items, lessons=p.lessons_done, total=p.lessons) }}

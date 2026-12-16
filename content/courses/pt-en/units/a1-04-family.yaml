@@ -1,0 +1,27 @@
+cefr: A1
+title: Family and people
+description: Talk about the people in your life and what they do.
+items:
+  - {term: a família, translations: [family], pos: noun, gender: f}
+  - {term: a mãe, translations: [mother, mum, mom], pos: noun, gender: f}
+  - {term: o pai, translations: [father, dad], pos: noun, gender: m, notes: "Plural \"os pais\" means \"parents\"."}
+  - {term: o irmão, translations: [brother], pos: noun, gender: m}
+  - {term: a irmã, translations: [sister], pos: noun, gender: f}
+  - {term: o filho, translations: [son], pos: noun, gender: m}
+  - {term: a filha, translations: [daughter], pos: noun, gender: f}
+  - {term: o marido, translations: [husband], pos: noun, gender: m}
+  - {term: a esposa, translations: [wife], pos: noun, gender: f}
+  - {term: o avô, translations: [grandfather, grandpa], pos: noun, gender: m}
+  - {term: a avó, translations: [grandmother, grandma], pos: noun, gender: f, notes: "Avô (closed o) and avó (open o) differ only in the accent."}
+  - {term: o amigo, translations: [friend], pos: noun, gender: m, notes: "A female friend is a amiga."}
+  - {term: o menino, translations: [boy], pos: noun, gender: m}
+  - {term: a menina, translations: [girl], pos: noun, gender: f}
+  - {term: o homem, translations: [man], pos: noun, gender: m}
+  - {term: a mulher, translations: [woman, wife], pos: noun, gender: f}
+  - {term: a criança, translations: [child, kid], pos: noun, gender: f, notes: "Always feminine, for boys and girls."}
+  - {term: falar, translations: [to speak, to talk], pos: verb}
+  - {term: morar, translations: [to live], pos: verb, notes: "To live somewhere: Eu moro em Salvador."}
+  - {term: trabalhar, translations: [to work], pos: verb}
+  - {key: cloze-moramos, kind: cloze, term: "Nós ___ em São Paulo.", answer: moramos, translations: [We live in São Paulo.]}
+  - {key: cloze-fala, kind: cloze, term: "Você ___ inglês?", answer: fala, translations: ["Do you speak English?"]}
+  - {key: cloze-trabalham, kind: cloze, term: "Eles ___ muito.", answer: trabalham, translations: [They work a lot.]}

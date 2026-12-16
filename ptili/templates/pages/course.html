@@ -1,9 +1,9 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import progress_bar %}
+{% from "partials/macros.html" import flag, progress_bar %}
 {% block title %}{{ course.title }}{% endblock %}
 {% block content %}
 <div class="page-head">
-  <h1 lang="{{ course.base_lang }}">{{ course.title }}</h1>
+  <h1 class="title-with-flag">{{ flag(course.target_lang) }} <span lang="{{ course.base_lang }}">{{ course.title }}</span></h1>
   <p class="muted">{{ t('catalog.learn', lang=t('lang.' ~ course.target_lang)) }} · {{ t('catalog.taught_in', lang=t('lang.' ~ course.base_lang)) }}</p>
 </div>
 

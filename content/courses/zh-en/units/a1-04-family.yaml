@@ -1,0 +1,27 @@
+cefr: A1
+title: Family and people
+description: Talk about the people in your life and what they do.
+items:
+  - {term: 家, reading: jiā, alternatives: [jiā], translations: [family, home], pos: noun}
+  - {term: 妈妈, reading: māma, alternatives: [māma], translations: [mum, mom, mother], pos: noun}
+  - {term: 爸爸, reading: bàba, alternatives: [bàba], translations: [dad, father], pos: noun}
+  - {term: 哥哥, reading: gēge, alternatives: [gēge], translations: [older brother, big brother], pos: noun}
+  - {term: 弟弟, reading: dìdi, alternatives: [dìdi], translations: [younger brother, little brother], pos: noun}
+  - {term: 姐姐, reading: jiějie, alternatives: [jiějie], translations: [older sister, big sister], pos: noun}
+  - {term: 妹妹, reading: mèimei, alternatives: [mèimei], translations: [younger sister, little sister], pos: noun}
+  - {term: 儿子, reading: érzi, alternatives: [érzi], translations: [son], pos: noun}
+  - {term: 女儿, reading: nǚ'ér, alternatives: [nǚ'ér], translations: [daughter], pos: noun}
+  - {term: 丈夫, reading: zhàngfu, alternatives: [zhàngfu], translations: [husband], pos: noun}
+  - {term: 妻子, reading: qīzi, alternatives: [qīzi], translations: [wife], pos: noun}
+  - {term: 爷爷, reading: yéye, alternatives: [yéye], translations: [grandfather, grandpa], pos: noun, notes: "Your father's father."}
+  - {term: 奶奶, reading: nǎinai, alternatives: [nǎinai], translations: [grandmother, grandma], pos: noun, notes: "Your father's mother."}
+  - {term: 朋友, reading: péngyou, alternatives: [péngyou], translations: [friend], pos: noun}
+  - {term: 男人, reading: nánrén, alternatives: [nánrén], translations: [man], pos: noun}
+  - {term: 女人, reading: nǚrén, alternatives: [nǚrén], translations: [woman], pos: noun}
+  - {term: 孩子, reading: háizi, alternatives: [háizi], translations: [child, kid], pos: noun}
+  - {term: 说, reading: shuō, alternatives: [shuō], translations: [to speak, to say], pos: verb}
+  - {term: 住, reading: zhù, alternatives: [zhù], translations: [to live], pos: verb, notes: "To live somewhere: 我住在上海 (I live in Shanghai)."}
+  - {term: 工作, reading: gōngzuò, alternatives: [gōngzuò], translations: [to work, job, work], pos: verb}
+  - {key: cloze-zhu, kind: cloze, term: "我们___在上海。", reading: "Wǒmen ___ zài Shànghǎi.", answer: 住, alternatives: [zhù], translations: [We live in Shanghai.]}
+  - {key: cloze-shuo, kind: cloze, term: "你___英语吗？", reading: "Nǐ ___ Yīngyǔ ma?", answer: 说, alternatives: [shuō], translations: ["Do you speak English?"]}
+  - {key: cloze-gongzuo, kind: cloze, term: "他在银行___。", reading: "Tā zài yínháng ___.", answer: 工作, alternatives: [gōngzuò], translations: [He works at a bank.]}

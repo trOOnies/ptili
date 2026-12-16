@@ -1,0 +1,23 @@
+cefr: A1
+title: Numbers
+description: Count from zero to a thousand and say your age.
+items:
+  - {term: 零, reading: líng, alternatives: [líng], translations: [zero], pos: num}
+  - {term: 一, reading: yī, alternatives: [yī], translations: [one], pos: num}
+  - {term: 二, reading: èr, alternatives: [èr], translations: [two], pos: num, notes: "For \"two of something\", use 两 (liǎng)."}
+  - {term: 三, reading: sān, alternatives: [sān], translations: [three], pos: num}
+  - {term: 四, reading: sì, alternatives: [sì], translations: [four], pos: num}
+  - {term: 五, reading: wǔ, alternatives: [wǔ], translations: [five], pos: num}
+  - {term: 六, reading: liù, alternatives: [liù], translations: [six], pos: num}
+  - {term: 七, reading: qī, alternatives: [qī], translations: [seven], pos: num}
+  - {term: 八, reading: bā, alternatives: [bā], translations: [eight], pos: num}
+  - {term: 九, reading: jiǔ, alternatives: [jiǔ], translations: [nine], pos: num}
+  - {key: shi-ten, term: 十, reading: shí, alternatives: [shí], translations: [ten], pos: num}
+  - {term: 十一, reading: shíyī, alternatives: [shíyī], translations: [eleven], pos: num, notes: "Literally \"ten one\"."}
+  - {term: 十二, reading: shí'èr, alternatives: [shí'èr], translations: [twelve], pos: num}
+  - {term: 二十, reading: èrshí, alternatives: [èrshí], translations: [twenty], pos: num, notes: "Literally \"two ten\"."}
+  - {term: 一百, reading: yìbǎi, alternatives: [yìbǎi, yībǎi], translations: [one hundred, a hundred, hundred], pos: num}
+  - {term: 一千, reading: yìqiān, alternatives: [yìqiān, yīqiān], translations: [one thousand, a thousand, thousand], pos: num}
+  - {term: 两, reading: liǎng, alternatives: [liǎng], translations: [two (of something)], pos: num, notes: "两个人: two people."}
+  - {term: 你多大？, reading: "nǐ duō dà?", alternatives: [nǐ duō dà], translations: ["how old are you?"], pos: phrase, notes: "Literally \"you how big?\"."}
+  - {key: cloze-sui, kind: cloze, term: "我二十___。", reading: "Wǒ èrshí ___.", answer: 岁, alternatives: [suì], translations: [I am twenty years old.]}

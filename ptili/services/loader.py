@@ -216,6 +216,7 @@ def load_content(session: Session, content_root: Path) -> LoadReport:
             for attr in (
                 "kind",
                 "term",
+                "reading",
                 "translations",
                 "alternatives",
                 "pos",

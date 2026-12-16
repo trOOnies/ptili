@@ -1,0 +1,61 @@
+cefr: A1
+title: Greetings and basics
+description: Say hello, introduce yourself, and be polite.
+items:
+  - term: bonjour
+    translations: [hello, good morning]
+    pos: interj
+    example: Bonjour, madame !
+    example_translation: Hello, madam!
+    notes: The everyday greeting, used until the evening.
+  - {term: bonsoir, translations: [good evening], pos: interj}
+  - {term: bonne nuit, translations: [good night], pos: phrase}
+  - term: salut
+    translations: [hi, bye]
+    pos: interj
+    notes: Informal. Used both when meeting and when leaving.
+  - {term: au revoir, translations: [goodbye], pos: phrase}
+  - term: s'il vous plaît
+    translations: [please]
+    alternatives: [s'il te plaît]
+    pos: phrase
+    notes: Formal. With friends, say "s'il te plaît".
+  - term: merci
+    translations: [thank you, thanks]
+    pos: interj
+    example: Merci beaucoup !
+    example_translation: Thank you very much!
+  - {term: de rien, translations: ["you're welcome"], pos: phrase}
+  - term: excusez-moi
+    translations: [excuse me, sorry]
+    alternatives: [excuse-moi]
+    pos: phrase
+    notes: Formal. Informal is "excuse-moi".
+  - {term: pardon, translations: [sorry, pardon], pos: interj}
+  - {term: oui, translations: ["yes"], pos: adv}
+  - {term: non, translations: ["no"], pos: adv}
+  - term: comment ça va ?
+    translations: ["how are you?", "how's it going?"]
+    alternatives: ["ça va ?"]
+    pos: phrase
+  - term: ça va bien
+    translations: ["I'm fine", I am fine, "I'm well"]
+    pos: phrase
+  - term: je m'appelle
+    translations: [my name is]
+    pos: phrase
+    example: Je m'appelle Claire.
+    example_translation: My name is Claire.
+  - term: enchanté
+    translations: [nice to meet you]
+    alternatives: [enchantée]
+    pos: adj
+    notes: A woman writes "enchantée"; it sounds the same.
+  - {term: je, translations: [I], pos: pron, notes: "Becomes j' before a vowel: j'ai."}
+  - {term: tu, translations: ["you"], pos: pron, notes: "Informal, one person."}
+  - {term: il, translations: [he, it], pos: pron}
+  - {term: elle, translations: [she, it], pos: pron}
+  - {term: vous, translations: ["you"], pos: pron, notes: "Formal \"you\", and \"you\" for several people."}
+  - {key: cloze-je-suis, kind: cloze, term: "Je ___ anglais.", answer: suis, translations: [I am English.]}
+  - {key: cloze-tu-as, kind: cloze, term: "Tu ___ faim ?", answer: as, translations: ["Are you hungry?"], notes: "French says \"to have hunger\" (avoir faim)."}
+  - {key: cloze-elle-est, kind: cloze, term: "Elle ___ de Paris.", answer: est, translations: [She is from Paris.]}

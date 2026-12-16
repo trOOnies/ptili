@@ -1,0 +1,26 @@
+cefr: A1
+title: Food and drink
+description: Order at a café and talk about meals.
+items:
+  - {term: 빵, reading: ppang, alternatives: [ppang], translations: [bread], pos: noun}
+  - {term: 물, reading: mul, alternatives: [mul], translations: [water], pos: noun, example: "물 주세요.", example_translation: "Water, please."}
+  - {term: 차, reading: cha, alternatives: [cha], translations: [tea], pos: noun, notes: "Also means \"car\"."}
+  - {term: 커피, reading: keopi, alternatives: [keopi], translations: [coffee], pos: noun}
+  - {term: 우유, reading: uyu, alternatives: [uyu], translations: [milk], pos: noun}
+  - {term: 사과, reading: sagwa, alternatives: [sagwa], translations: [apple], pos: noun, notes: "Also means \"apology\"."}
+  - {term: 밥, reading: bap, alternatives: [bap], translations: [rice, meal], pos: noun, notes: "Cooked rice, and by extension any meal: 밥 먹었어요? (have you eaten?)."}
+  - {term: 생선, reading: saengseon, alternatives: [saengseon], translations: [fish], pos: noun, notes: "Fish as food; a live fish is 물고기 (mulgogi)."}
+  - {term: 고기, reading: gogi, alternatives: [gogi], translations: [meat], pos: noun}
+  - {term: 계란, reading: gyeran, alternatives: [gyeran, 달걀, dalgyal], translations: [egg], pos: noun}
+  - {term: 맥주, reading: maekju, alternatives: [maekju], translations: [beer], pos: noun}
+  - {term: 설탕, reading: seoltang, alternatives: [seoltang], translations: [sugar], pos: noun}
+  - {term: 아이스크림, reading: aiseukeurim, alternatives: [aiseukeurim], translations: [ice cream], pos: noun}
+  - {term: 아침, reading: achim, alternatives: [achim], translations: [breakfast, morning], pos: noun}
+  - {term: 점심, reading: jeomsim, alternatives: [jeomsim], translations: [lunch], pos: noun}
+  - {term: 저녁, reading: jeonyeok, alternatives: [jeonyeok], translations: [dinner, evening], pos: noun}
+  - {term: 먹다, reading: meokda, alternatives: [meokda], translations: [to eat], pos: verb, example: "저는 밥을 먹어요.", example_translation: "I eat rice."}
+  - {term: 마시다, reading: masida, alternatives: [masida], translations: [to drink], pos: verb}
+  - {term: 배고파요, reading: baegopayo, alternatives: [baegopayo], translations: ["I'm hungry", I am hungry], pos: phrase}
+  - {key: cloze-juseyo, kind: cloze, term: "물 ___.", reading: "mul ___.", answer: 주세요, alternatives: [juseyo], translations: ["Water, please."]}
+  - {key: cloze-meogeoyo, kind: cloze, term: "저는 사과를 ___.", reading: "jeoneun sagwareul ___.", answer: 먹어요, alternatives: [meogeoyo], translations: [I eat an apple.]}
+  - {key: cloze-reul, kind: cloze, term: "커피___ 마셔요.", reading: "keopi___ masyeoyo.", answer: 를, alternatives: [reul], translations: [I drink coffee.], notes: "을 after a consonant, 를 after a vowel."}

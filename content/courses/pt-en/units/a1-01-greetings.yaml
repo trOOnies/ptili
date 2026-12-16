@@ -1,0 +1,45 @@
+cefr: A1
+title: Greetings and basics
+description: Say hello, introduce yourself, and be polite.
+items:
+  - term: oi
+    translations: [hi, hello]
+    pos: interj
+    example: Oi, tudo bem?
+    example_translation: Hi, how are you?
+    notes: The everyday greeting in Brazil.
+  - {term: olá, translations: [hello], pos: interj, notes: "A bit more formal than \"oi\"."}
+  - {term: bom dia, translations: [good morning], pos: phrase}
+  - {term: boa tarde, translations: [good afternoon], pos: phrase}
+  - {term: boa noite, translations: [good evening, good night], pos: phrase}
+  - {term: tchau, translations: [bye], pos: interj}
+  - {term: por favor, translations: [please], pos: phrase}
+  - term: obrigado
+    translations: [thank you, thanks]
+    alternatives: [obrigada]
+    pos: interj
+    notes: Men say "obrigado", women say "obrigada".
+  - {term: de nada, translations: ["you're welcome"], pos: phrase}
+  - {term: desculpa, translations: [sorry], pos: interj, alternatives: [desculpe]}
+  - {term: com licença, translations: [excuse me], pos: phrase, notes: "To get past someone or get their attention."}
+  - {term: sim, translations: ["yes"], pos: adv}
+  - {term: não, translations: ["no", not], pos: adv}
+  - term: tudo bem?
+    translations: ["how are you?", "how's it going?"]
+    pos: phrase
+    notes: Literally "all good?". The answer is often just "tudo bem!".
+  - {term: bem, translations: [well, fine], pos: adv}
+  - term: meu nome é
+    translations: [my name is]
+    alternatives: [eu me chamo]
+    pos: phrase
+    example: Meu nome é Ana.
+    example_translation: My name is Ana.
+  - {term: prazer, translations: [nice to meet you, pleasure], pos: noun}
+  - {term: eu, translations: [I], pos: pron}
+  - {term: você, translations: ["you"], pos: pron, notes: "The usual \"you\" in Brazil. Plural: vocês."}
+  - {term: ele, translations: [he], pos: pron}
+  - {term: ela, translations: [she], pos: pron}
+  - {key: cloze-eu-sou, kind: cloze, term: "Eu ___ inglês.", answer: sou, translations: [I am English.]}
+  - {key: cloze-voce-tem, kind: cloze, term: "Você ___ fome?", answer: tem, translations: ["Are you hungry?"], notes: "Portuguese says \"to have hunger\" (ter fome)."}
+  - {key: cloze-ela-e, kind: cloze, term: "Ela ___ do Rio.", answer: é, translations: [She is from Rio.]}

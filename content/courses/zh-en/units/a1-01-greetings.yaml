@@ -1,0 +1,40 @@
+cefr: A1
+title: Greetings and basics
+description: Say hello, introduce yourself, and be polite.
+items:
+  - term: 你好
+    reading: nǐ hǎo
+    alternatives: [nǐ hǎo]
+    translations: [hello, hi]
+    pos: interj
+    example: 你好，我叫王丽。
+    example_translation: Hello, my name is Wang Li.
+    notes: Literally "you good".
+  - {term: 您好, reading: nín hǎo, alternatives: [nín hǎo], translations: [hello], pos: interj, notes: "Polite: for older people and strangers."}
+  - {term: 早上好, reading: zǎoshang hǎo, alternatives: [zǎoshang hǎo], translations: [good morning], pos: phrase}
+  - {term: 晚上好, reading: wǎnshang hǎo, alternatives: [wǎnshang hǎo], translations: [good evening], pos: phrase}
+  - {term: 晚安, reading: wǎn'ān, alternatives: [wǎn'ān], translations: [good night], pos: phrase}
+  - {term: 再见, reading: zàijiàn, alternatives: [zàijiàn], translations: [goodbye, bye], pos: interj, notes: "Literally \"see you again\"."}
+  - {term: 请, reading: qǐng, alternatives: [qǐng], translations: [please], pos: verb}
+  - {term: 谢谢, reading: xièxie, alternatives: [xièxie], translations: [thank you, thanks], pos: verb}
+  - {term: 不客气, reading: bú kèqi, alternatives: [bú kèqi, bù kèqi], translations: ["you're welcome"], pos: phrase}
+  - {term: 对不起, reading: duìbuqǐ, alternatives: [duìbuqǐ], translations: [sorry], pos: phrase}
+  - {key: shi-to-be, term: 是, reading: shì, alternatives: [shì], translations: [to be, "yes"], pos: verb, notes: "Links two nouns: 我是学生 (I am a student). Also a short \"yes\"."}
+  - {term: 不, reading: bù, alternatives: [bù], translations: ["no", not], pos: adv, notes: "Becomes bú before a fourth tone: bú shì."}
+  - {term: 你好吗？, reading: "nǐ hǎo ma?", alternatives: [nǐ hǎo ma], translations: ["how are you?"], pos: phrase}
+  - {term: 很好, reading: hěn hǎo, alternatives: [hěn hǎo], translations: [very good, fine, very well], pos: phrase}
+  - term: 我叫
+    reading: wǒ jiào
+    alternatives: [wǒ jiào]
+    translations: [my name is, I am called]
+    pos: phrase
+    example: 我叫大卫。
+    example_translation: My name is David.
+  - {term: 认识你很高兴, reading: rènshi nǐ hěn gāoxìng, alternatives: [rènshi nǐ hěn gāoxìng], translations: [nice to meet you], pos: phrase}
+  - {term: 我, reading: wǒ, alternatives: [wǒ], translations: [I, me], pos: pron}
+  - {term: 你, reading: nǐ, alternatives: [nǐ], translations: ["you"], pos: pron}
+  - {key: ta-he, term: 他, reading: tā, alternatives: [tā], translations: [he, him], pos: pron}
+  - {key: ta-she, term: 她, reading: tā, alternatives: [tā], translations: [she, her], pos: pron, notes: "Sounds exactly like 他 (he); only the writing differs."}
+  - {key: cloze-wo-shi, kind: cloze, term: "我___英国人。", reading: "Wǒ ___ Yīngguó rén.", answer: 是, alternatives: [shì], translations: [I am British.]}
+  - {key: cloze-ta-shi, kind: cloze, term: "她___北京人。", reading: "Tā ___ Běijīng rén.", answer: 是, alternatives: [shì], translations: [She is from Beijing.]}
+  - {key: cloze-mingzi, kind: cloze, term: "你叫什么___？", reading: "Nǐ jiào shénme ___?", answer: 名字, alternatives: [míngzi], translations: ["What's your name?"]}

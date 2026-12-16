@@ -63,3 +63,17 @@ def test_wrong_and_empty_answers():
 def test_no_accepted_answers_is_an_error():
     with pytest.raises(ValueError):
         grade_typed("x", [], "en")
+
+
+def test_chinese_and_japanese_ignore_spacing():
+    assert normalize("nǐ hǎo", "zh") == normalize("nǐhǎo", "zh")
+    assert grade_typed("kon'nichiwa", ["konnichiwa"], "ja").verdict == Verdict.CORRECT
+    assert grade_typed("ni hao", ["nǐ hǎo"], "zh").verdict == Verdict.CLOSE
+
+
+@pytest.mark.parametrize(
+    ("answer", "accepted", "lang"),
+    [("pomme", ["la pomme"], "fr"), ("Apfel", ["der Apfel"], "de"), ("maçã", ["a maçã"], "pt")],
+)
+def test_articles_are_optional_in_new_languages(answer, accepted, lang):
+    assert grade_typed(answer, accepted, lang).verdict == Verdict.CORRECT

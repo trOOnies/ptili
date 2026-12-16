@@ -1,0 +1,27 @@
+cefr: A1
+title: Family and people
+description: Talk about the people in your life and what they do.
+items:
+  - {term: la famille, translations: [family], pos: noun, gender: f}
+  - {term: la mère, translations: [mother], pos: noun, gender: f}
+  - {term: la maman, translations: [mum, mom], pos: noun, gender: f}
+  - {term: le père, translations: [father], pos: noun, gender: m}
+  - {term: le papa, translations: [dad], pos: noun, gender: m}
+  - {term: le frère, translations: [brother], pos: noun, gender: m}
+  - {term: la sœur, translations: [sister], pos: noun, gender: f, alternatives: [la soeur]}
+  - {term: le fils, translations: [son], pos: noun, gender: m, notes: "The s is pronounced: \"fiss\"."}
+  - {term: la fille, translations: [daughter, girl], pos: noun, gender: f}
+  - {term: le mari, translations: [husband], pos: noun, gender: m}
+  - {term: la femme, translations: [woman, wife], pos: noun, gender: f}
+  - {term: le grand-père, translations: [grandfather, grandpa], pos: noun, gender: m}
+  - {term: la grand-mère, translations: [grandmother, grandma], pos: noun, gender: f}
+  - {term: l'ami, translations: [friend], pos: noun, gender: m, notes: "A female friend is l'amie."}
+  - {term: le garçon, translations: [boy], pos: noun, gender: m}
+  - {term: l'homme, translations: [man], pos: noun, gender: m}
+  - {term: l'enfant, translations: [child, kid], pos: noun, gender: mf}
+  - {term: parler, translations: [to speak, to talk], pos: verb}
+  - {term: habiter, translations: [to live], pos: verb, notes: "To live somewhere: J'habite à Lyon."}
+  - {term: travailler, translations: [to work], pos: verb}
+  - {key: cloze-habitons, kind: cloze, term: "Nous ___ à Lyon.", answer: habitons, translations: [We live in Lyon.]}
+  - {key: cloze-parles, kind: cloze, term: "Tu ___ anglais ?", answer: parles, translations: ["Do you speak English?"]}
+  - {key: cloze-travaillent, kind: cloze, term: "Ils ___ beaucoup.", answer: travaillent, translations: [They work a lot.]}

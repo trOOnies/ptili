@@ -1,0 +1,27 @@
+cefr: A1
+title: Food and drink
+description: Order at a café and talk about meals.
+items:
+  - {term: パン, reading: pan, alternatives: [pan], translations: [bread], pos: noun}
+  - {term: 水, reading: みず (mizu), alternatives: [みず, mizu], translations: [water], pos: noun, example: "水をください。", example_translation: "Water, please."}
+  - {term: お茶, reading: おちゃ (ocha), alternatives: [おちゃ, ocha], translations: [tea, green tea], pos: noun}
+  - {term: コーヒー, reading: kōhī, alternatives: [koohii, kōhī], translations: [coffee], pos: noun}
+  - {term: 牛乳, reading: ぎゅうにゅう (gyūnyū), alternatives: [ぎゅうにゅう, gyuunyuu, gyunyu], translations: [milk], pos: noun}
+  - {term: りんご, reading: ringo, alternatives: [ringo], translations: [apple], pos: noun}
+  - {term: ご飯, reading: ごはん (gohan), alternatives: [ごはん, gohan], translations: [rice, meal], pos: noun, notes: "Cooked rice, and by extension any meal."}
+  - {term: 魚, reading: さかな (sakana), alternatives: [さかな, sakana], translations: [fish], pos: noun}
+  - {term: 肉, reading: にく (niku), alternatives: [にく, niku], translations: [meat], pos: noun}
+  - {term: 卵, reading: たまご (tamago), alternatives: [たまご, tamago], translations: [egg], pos: noun}
+  - {term: ビール, reading: bīru, alternatives: [biiru, biru, bīru], translations: [beer], pos: noun}
+  - {term: 砂糖, reading: さとう (satō), alternatives: [さとう, satou, sato], translations: [sugar], pos: noun}
+  - {term: アイスクリーム, reading: aisukurīmu, alternatives: [aisukuriimu, aisukurīmu], translations: [ice cream], pos: noun}
+  - {term: 朝ご飯, reading: あさごはん (asagohan), alternatives: [あさごはん, asagohan], translations: [breakfast], pos: noun, notes: "Literally \"morning rice\"."}
+  - {term: 昼ご飯, reading: ひるごはん (hirugohan), alternatives: [ひるごはん, hirugohan], translations: [lunch], pos: noun}
+  - {term: 晩ご飯, reading: ばんごはん (bangohan), alternatives: [ばんごはん, bangohan], translations: [dinner], pos: noun}
+  - {term: 食べる, reading: たべる (taberu), alternatives: [たべる, taberu], translations: [to eat], pos: verb, example: "パンを食べます。", example_translation: "I eat bread."}
+  - {term: 飲む, reading: のむ (nomu), alternatives: [のむ, nomu], translations: [to drink], pos: verb}
+  - {term: いただきます, reading: itadakimasu, alternatives: [itadakimasu], translations: ["let's eat", thank you for the food], pos: phrase, notes: "Said before every meal."}
+  - {term: お腹がすいた, reading: おなかがすいた (onaka ga suita), alternatives: [おなかがすいた, onaka ga suita], translations: ["I'm hungry", I am hungry], pos: phrase, notes: "Literally \"my stomach has become empty\"."}
+  - {key: cloze-wo-pan, kind: cloze, term: "パン___食べます。", reading: "パン___たべます。(pan ___ tabemasu.)", answer: を, alternatives: [o, wo], translations: [I eat bread.], notes: "を marks the object, and is read \"o\"."}
+  - {key: cloze-wo-mizu, kind: cloze, term: "水___ください。", reading: "みず___ください。(mizu ___ kudasai.)", answer: を, alternatives: [o, wo], translations: ["Water, please."]}
+  - {key: cloze-nomi, kind: cloze, term: "お茶を___ます。", reading: "おちゃを___ます。(ocha o ___masu.)", answer: 飲み, alternatives: [のみ, nomi], translations: [I drink tea.]}

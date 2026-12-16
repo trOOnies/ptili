@@ -1,0 +1,27 @@
+cefr: A1
+title: Family and people
+description: Talk about the people in your life and what they do.
+items:
+  - {term: 家族, reading: かぞく (kazoku), alternatives: [かぞく, kazoku], translations: [family], pos: noun}
+  - {term: 母, reading: はは (haha), alternatives: [はは, haha], translations: [mother, my mother], pos: noun, notes: "Your own mother, when talking to others."}
+  - {term: お母さん, reading: おかあさん (okāsan), alternatives: [おかあさん, okaasan, okāsan], translations: [mother, mom, mum], pos: noun, notes: "Someone else's mother, or yours when you talk to her."}
+  - {term: 父, reading: ちち (chichi), alternatives: [ちち, chichi], translations: [father, my father], pos: noun}
+  - {term: お父さん, reading: おとうさん (otōsan), alternatives: [おとうさん, otousan, otōsan], translations: [father, dad], pos: noun}
+  - {term: 兄, reading: あに (ani), alternatives: [あに, ani], translations: [older brother, big brother], pos: noun}
+  - {term: 姉, reading: あね (ane), alternatives: [あね, ane], translations: [older sister, big sister], pos: noun}
+  - {term: 弟, reading: おとうと (otōto), alternatives: [おとうと, otouto, otōto], translations: [younger brother, little brother], pos: noun}
+  - {term: 妹, reading: いもうと (imōto), alternatives: [いもうと, imouto, imōto], translations: [younger sister, little sister], pos: noun}
+  - {term: 息子, reading: むすこ (musuko), alternatives: [むすこ, musuko], translations: [son], pos: noun}
+  - {term: 娘, reading: むすめ (musume), alternatives: [むすめ, musume], translations: [daughter], pos: noun}
+  - {term: 夫, reading: おっと (otto), alternatives: [おっと, otto], translations: [husband], pos: noun}
+  - {term: 妻, reading: つま (tsuma), alternatives: [つま, tsuma], translations: [wife], pos: noun}
+  - {term: 友達, reading: ともだち (tomodachi), alternatives: [ともだち, tomodachi], translations: [friend], pos: noun}
+  - {term: 男の人, reading: おとこのひと (otoko no hito), alternatives: [おとこのひと, otoko no hito], translations: [man], pos: noun}
+  - {term: 女の人, reading: おんなのひと (onna no hito), alternatives: [おんなのひと, onna no hito], translations: [woman], pos: noun}
+  - {term: 子供, reading: こども (kodomo), alternatives: [子ども, こども, kodomo], translations: [child, kid], pos: noun}
+  - {term: 話す, reading: はなす (hanasu), alternatives: [はなす, hanasu], translations: [to speak, to talk], pos: verb}
+  - {term: 住む, reading: すむ (sumu), alternatives: [すむ, sumu], translations: [to live], pos: verb, notes: "I live in Tokyo: 東京に住んでいます (Tōkyō ni sunde imasu)."}
+  - {term: 働く, reading: はたらく (hataraku), alternatives: [はたらく, hataraku], translations: [to work], pos: verb}
+  - {key: cloze-hanashi, kind: cloze, term: "英語を___ますか。", reading: "えいごを___ますか。(eigo o ___masu ka.)", answer: 話し, alternatives: [はなし, hanashi], translations: ["Do you speak English?"]}
+  - {key: cloze-hataraki, kind: cloze, term: "父は銀行で___ます。", reading: "ちちはぎんこうで___ます。(chichi wa ginkō de ___masu.)", answer: 働き, alternatives: [はたらき, hataraki], translations: [My father works at a bank.]}
+  - {key: cloze-no, kind: cloze, term: "私___家族は四人です。", reading: "わたし___かぞくはよにんです。(watashi ___ kazoku wa yonin desu.)", answer: の, alternatives: ["no"], translations: [There are four people in my family.], notes: "の links two nouns, like \"'s\": 私の家族 (my family)."}

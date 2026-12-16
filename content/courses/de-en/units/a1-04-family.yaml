@@ -1,0 +1,27 @@
+cefr: A1
+title: Family and people
+description: Talk about the people in your life and what they do.
+items:
+  - {term: die Familie, translations: [family], pos: noun, gender: f}
+  - {term: die Mutter, translations: [mother], pos: noun, gender: f}
+  - {term: die Mama, translations: [mum, mom], pos: noun, gender: f}
+  - {term: der Vater, translations: [father], pos: noun, gender: m}
+  - {term: der Papa, translations: [dad], pos: noun, gender: m}
+  - {term: der Bruder, translations: [brother], pos: noun, gender: m}
+  - {term: die Schwester, translations: [sister], pos: noun, gender: f}
+  - {term: der Sohn, translations: [son], pos: noun, gender: m}
+  - {term: die Tochter, translations: [daughter], pos: noun, gender: f}
+  - {term: der Mann, translations: [man, husband], pos: noun, gender: m}
+  - {term: die Frau, translations: [woman, wife], pos: noun, gender: f, notes: "Also \"Mrs\" or \"Ms\": Frau Schmidt."}
+  - {term: der Großvater, translations: [grandfather], pos: noun, gender: m, alternatives: [der Grossvater]}
+  - {term: die Großmutter, translations: [grandmother], pos: noun, gender: f, alternatives: [die Grossmutter]}
+  - {term: der Freund, translations: [friend, boyfriend], pos: noun, gender: m, notes: "A female friend is die Freundin."}
+  - {term: der Junge, translations: [boy], pos: noun, gender: m}
+  - {term: das Mädchen, translations: [girl], pos: noun, gender: n, notes: "Neuter, because words in -chen always are."}
+  - {term: das Kind, translations: [child, kid], pos: noun, gender: n}
+  - {term: sprechen, translations: [to speak, to talk], pos: verb, notes: "Irregular: du sprichst, er spricht."}
+  - {term: wohnen, translations: [to live], pos: verb, notes: "To live somewhere: Ich wohne in Hamburg."}
+  - {term: arbeiten, translations: [to work], pos: verb}
+  - {key: cloze-wohnen, kind: cloze, term: "Wir ___ in München.", answer: wohnen, translations: [We live in Munich.]}
+  - {key: cloze-spricht, kind: cloze, term: "Er ___ Deutsch.", answer: spricht, translations: [He speaks German.]}
+  - {key: cloze-arbeiten, kind: cloze, term: "Sie ___ viel.", answer: arbeiten, translations: [They work a lot.]}

@@ -1,0 +1,30 @@
+cefr: A1
+title: Numbers
+description: Count from zero to a thousand and say your age.
+items:
+  - {term: zéro, translations: [zero], pos: num}
+  - {term: un, translations: [one], pos: num, notes: "Also the article \"a\" (masculine): un café."}
+  - {term: deux, translations: [two], pos: num}
+  - {term: trois, translations: [three], pos: num}
+  - {term: quatre, translations: [four], pos: num}
+  - {term: cinq, translations: [five], pos: num}
+  - {term: six, translations: [six], pos: num}
+  - {term: sept, translations: [seven], pos: num}
+  - {term: huit, translations: [eight], pos: num}
+  - {term: neuf, translations: [nine], pos: num, notes: "Also means \"new\"."}
+  - {term: dix, translations: [ten], pos: num}
+  - {term: onze, translations: [eleven], pos: num}
+  - {term: douze, translations: [twelve], pos: num}
+  - {term: vingt, translations: [twenty], pos: num}
+  - {term: cent, translations: [one hundred, a hundred, hundred], pos: num}
+  - {term: mille, translations: [one thousand, a thousand, thousand], pos: num, notes: "Never plural: deux mille."}
+  - term: quel âge as-tu ?
+    translations: ["how old are you?"]
+    alternatives: ["tu as quel âge ?"]
+    pos: phrase
+    notes: Literally "what age do you have?".
+  - key: cloze-ans
+    kind: cloze
+    term: J'ai vingt ___.
+    answer: ans
+    translations: [I am twenty years old.]

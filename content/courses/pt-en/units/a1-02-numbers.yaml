@@ -1,0 +1,26 @@
+cefr: A1
+title: Numbers
+description: Count from zero to a thousand and say your age.
+items:
+  - {term: zero, translations: [zero], pos: num}
+  - {term: um, translations: [one], pos: num, notes: "Feminine: uma (uma maçã)."}
+  - {term: dois, translations: [two], pos: num, notes: "Feminine: duas."}
+  - {term: três, translations: [three], pos: num}
+  - {term: quatro, translations: [four], pos: num}
+  - {term: cinco, translations: [five], pos: num}
+  - {term: seis, translations: [six], pos: num, notes: "In phone numbers, Brazilians often say \"meia\" for six."}
+  - {term: sete, translations: [seven], pos: num}
+  - {term: oito, translations: [eight], pos: num}
+  - {term: nove, translations: [nine], pos: num}
+  - {term: dez, translations: [ten], pos: num}
+  - {term: onze, translations: [eleven], pos: num}
+  - {term: doze, translations: [twelve], pos: num}
+  - {term: vinte, translations: [twenty], pos: num}
+  - {term: cem, translations: [one hundred, a hundred, hundred], pos: num, notes: "101 and up use \"cento\": cento e um."}
+  - {term: mil, translations: [one thousand, a thousand, thousand], pos: num}
+  - {term: "quantos anos você tem?", translations: ["how old are you?"], pos: phrase, notes: "Literally \"how many years do you have?\"."}
+  - key: cloze-anos
+    kind: cloze
+    term: Eu tenho vinte ___.
+    answer: anos
+    translations: [I am twenty years old.]
