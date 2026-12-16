@@ -10,6 +10,7 @@
   "nav.back_home": "Volver al inicio",
   "nav.api": "API",
   "nav.new_tab": "(se abre en una pestaña nueva)",
+  "nav.exit": "Salir",
 
   "lang.en": "inglés",
   "lang.es": "español",
@@ -139,6 +140,9 @@
   "settings.unenroll_body": "El curso desaparece de tu inicio. Tu progreso se guarda: inscríbete de nuevo cuando quieras para seguir donde lo dejaste.",
   "settings.unenroll_confirm": "Dejar el curso",
   "settings.cancel": "Cancelar",
+
+  "exit.title": "ptili se cerró",
+  "exit.body": "Tu progreso está guardado. Ya puedes cerrar esta pestaña.",
 
   "error.title": "Algo salió mal",
   "error.course_not_found": "Ese curso no existe.",

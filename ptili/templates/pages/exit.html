@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="{{ locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="{{ 'light dark' if theme == 'system' else theme }}">
+  <title>{{ t('exit.title') }} · ptili</title>
+  {# Self-contained: the server stops right after sending this page, so no other requests. #}
+  <style>
+    body { font-family: system-ui, sans-serif; display: grid; place-items: center; min-block-size: 100dvh; margin: 0; padding: 1rem; box-sizing: border-box; text-align: center; }
+    h1 { color: light-dark(oklch(42% 0.11 128), oklch(80% 0.14 128)); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>{{ t('exit.title') }}</h1>
+    <p>{{ t('exit.body') }}</p>
+  </main>
+</body>
+</html>

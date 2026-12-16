@@ -10,6 +10,7 @@
   "nav.back_home": "Back to the dashboard",
   "nav.api": "API",
   "nav.new_tab": "(opens in a new tab)",
+  "nav.exit": "Exit",
 
   "lang.en": "English",
   "lang.es": "Spanish",
@@ -139,6 +140,9 @@
   "settings.unenroll_body": "The course disappears from your dashboard. Your progress is kept: enroll again any time to pick up where you left off.",
   "settings.unenroll_confirm": "Leave course",
   "settings.cancel": "Cancel",
+
+  "exit.title": "ptili has stopped",
+  "exit.body": "Your progress is saved. You can close this tab.",
 
   "error.title": "Something went wrong",
   "error.course_not_found": "That course doesn't exist.",

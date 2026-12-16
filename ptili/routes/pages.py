@@ -1,8 +1,11 @@
-"""Dashboard, course catalog, course and lesson pages, settings."""
+"""Dashboard, course catalog, course and lesson pages, settings, exit."""
 
+import multiprocessing
+import os
+import signal
 from typing import Annotated
 
-from fastapi import APIRouter, Form, HTTPException
+from fastapi import APIRouter, BackgroundTasks, Form, HTTPException
 from fastapi.responses import RedirectResponse
 from sqlalchemy import select
 
@@ -187,3 +190,20 @@ def save_course_settings(ctx: CtxDep, slug: str, new_per_day: Annotated[int, For
     enrollment.new_per_day = new_per_day
     ctx.session.commit()
     return redirect("/settings?saved=1")
+
+
+def shutdown_server() -> None:
+    """Stop the uvicorn server this app runs in.
+
+    With ``--reload`` the app runs in a child process of the reloader, so the reloader is
+    the one to stop; otherwise uvicorn handles SIGINT in this process.
+    """
+    parent = multiprocessing.parent_process()
+    os.kill(parent.pid if parent is not None else os.getpid(), signal.SIGINT)
+
+
+@router.post("/exit")
+def exit_app(ctx: CtxDep, background: BackgroundTasks):
+    # Runs after the goodbye page has been sent.
+    background.add_task(shutdown_server)
+    return ctx.render("pages/exit.html")

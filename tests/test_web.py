@@ -222,3 +222,13 @@ def test_api_docs(client):
     assert response.text.count(f'<script nonce="{nonce}"') == 2
     assert "/openapi.json" in response.text
     assert "/courses/{slug}/enroll" in client.get("/openapi.json").json()["paths"]
+
+
+def test_exit_stops_the_server(client, monkeypatch):
+    calls = []
+    monkeypatch.setattr("ptili.routes.pages.shutdown_server", lambda: calls.append(True))
+    assert 'action="/exit"' in client.get("/").text
+    response = client.post("/exit")
+    assert response.status_code == 200
+    assert "ptili has stopped" in response.text
+    assert calls == [True]

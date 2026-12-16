@@ -24,6 +24,7 @@ the courses taught in your interface language.
 - **Weak words**: practise only the words you keep forgetting.
 - **Grammar lessons** for each unit, written in the course's teaching language.
 - Interface in English or Spanish, light and dark themes, works without JavaScript.
+- **Exit** (top right) stops the app; your progress is saved.
 
 ## Getting started
 

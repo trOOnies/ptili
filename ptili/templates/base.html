@@ -32,6 +32,16 @@
         <li><a href="/settings" {% if path == '/settings' %}aria-current="page"{% endif %}>{{ t('nav.settings') }}</a></li>
         <li><a href="/docs" target="_blank" rel="noopener">{{ t('nav.api') }}<span class="visually-hidden"> {{ t('nav.new_tab') }}</span></a></li>
       </ul>
+      <form method="post" action="/exit" class="exit">
+        <button class="button secondary" type="submit" title="{{ t('nav.exit') }}">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 21V3h14v18M2 21h3M19 21h3"/>
+            <path d="M5 3l8 2.5v16.5l-8-1z"/>
+            <circle cx="10.5" cy="13" r="0.75" fill="currentColor"/>
+          </svg>
+          <span class="visually-hidden">{{ t('nav.exit') }}</span>
+        </button>
+      </form>
     </nav>
   </header>
   <main id="main" tabindex="-1" class="{% block main_class %}{% endblock %}">
