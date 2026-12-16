@@ -5,6 +5,7 @@
   <h1>{{ t('catalog.title') }}</h1>
   <p class="muted">{{ t('catalog.subtitle') }}</p>
 </div>
+{% if not courses %}<p class="muted">{{ t('catalog.none') }}</p>{% endif %}
 <ul class="grid">
   {% for course in courses %}
   <li class="panel">

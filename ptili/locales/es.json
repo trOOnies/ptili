@@ -33,6 +33,7 @@
   "catalog.taught_in": "Enseñado en {lang}",
   "catalog.enroll": "Inscribirme",
   "catalog.continue": "Continuar",
+  "catalog.none": "Todavía no hay cursos en este idioma.",
 
   "course.today": "Hoy",
   "course.progress": "Progreso del curso",

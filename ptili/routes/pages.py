@@ -43,7 +43,10 @@ def dashboard(ctx: CtxDep):
 
 @router.get("/courses")
 def catalog(ctx: CtxDep):
-    courses = ctx.session.scalars(select(Course).order_by(Course.title)).all()
+    # Only the courses taught in the interface language.
+    courses = ctx.session.scalars(
+        select(Course).where(Course.base_lang == ctx.locale).order_by(Course.title)
+    ).all()
     enrolled = {e.course_id for e in ctx.session.scalars(select(Enrollment)) if e.active}
     return ctx.render("pages/catalog.html", courses=courses, enrolled=enrolled)
 

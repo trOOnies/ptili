@@ -177,3 +177,13 @@ def test_static_caching(client):
     assert "immutable" in versioned.headers["cache-control"]
     plain = client.get("/static/js/accent-keys.js")
     assert plain.headers["cache-control"] == "no-cache"
+
+
+def test_catalog_shows_courses_taught_in_interface_language(client):
+    page = client.get("/courses").text
+    assert "/courses/it-en/enroll" in page and "/courses/es-en/enroll" in page
+    assert "/courses/en-es/enroll" not in page
+    client.post("/settings", data={"ui_locale": "es", "theme": "system"})
+    page = client.get("/courses").text
+    assert "/courses/en-es/enroll" in page
+    assert "/courses/it-en/enroll" not in page

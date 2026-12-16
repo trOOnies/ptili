@@ -33,6 +33,7 @@
   "catalog.taught_in": "Taught in {lang}",
   "catalog.enroll": "Enroll",
   "catalog.continue": "Continue",
+  "catalog.none": "There are no courses taught in this language yet.",
 
   "course.today": "Today",
   "course.progress": "Course progress",

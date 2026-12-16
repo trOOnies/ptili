@@ -11,7 +11,8 @@ account, no cloud, and your progress stays in a single SQLite file.
 | `es-en` | Spanish | English |
 | `en-es` | English | Spanish |
 
-Enroll in as many as you like; each course keeps its own progress.
+Enroll in as many as you like; each course keeps its own progress. The Courses tab lists
+the courses taught in your interface language.
 
 **What you can do:**
 
