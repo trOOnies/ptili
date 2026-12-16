@@ -9,7 +9,7 @@ from datetime import UTC, datetime
 from typing import Annotated
 from urllib.parse import urlencode
 
-from fastapi import APIRouter, Form, HTTPException, Query, Request
+from fastapi import APIRouter, Depends, Form, HTTPException, Query, Request
 from fastapi.responses import JSONResponse, RedirectResponse
 from sqlalchemy import select
 
@@ -25,9 +25,9 @@ from ptili.services.study import (
     get_card,
     submit_answer,
 )
-from ptili.web import Ctx, CtxDep, get_course, get_enrollment
+from ptili.web import Ctx, CtxDep, get_course, get_enrollment, require_username
 
-router = APIRouter()
+router = APIRouter(dependencies=[Depends(require_username)])
 
 
 @dataclass

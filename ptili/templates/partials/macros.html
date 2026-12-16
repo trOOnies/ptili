@@ -6,3 +6,26 @@
 {% endmacro %}
 
 {% macro lang_name(t, code) %}{{ t('lang.' ~ code) }}{% endmacro %}
+
+{# The username field, shared by the welcome and settings pages. ``saved`` is the stored
+   username, when it differs from the value shown (after a rejected change). #}
+{% macro username_input(t, value, field, error=False, saved=None, autofocus=False) %}
+<div class="field">
+  <label for="username">{{ t('username.label') }}</label>
+  <input type="text" id="username" name="username" value="{{ value }}" required
+    minlength="2" maxlength="{{ field.max_length }}" pattern="{{ field.pattern }}"
+    autocomplete="username" autocapitalize="none" spellcheck="false"
+    {% if saved is not none %}data-saved="{{ saved }}"{% endif %}
+    {% if autofocus %}autofocus{% endif %}
+    {% if error %}aria-invalid="true"{% endif %}
+    aria-describedby="username-help{% if error %} username-error{% endif %}">
+  <span id="username-help" class="small muted">{{ t('username.help') }}</span>
+  {% if error %}<span id="username-error" class="small field-error">{{ t('username.invalid') }}</span>{% endif %}
+</div>
+{% endmacro %}
+
+{# Undo button and status note for a settings form with change tracking (settings.js). #}
+{% macro unsaved_controls(t) %}
+<button class="button secondary" type="button" data-undo hidden>{{ t('settings.undo') }}</button>
+<span class="small unsaved-note" role="status" data-text="{{ t('settings.unsaved') }}"></span>
+{% endmacro %}

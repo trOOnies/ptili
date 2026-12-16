@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "partials/macros.html" import unsaved_controls, username_input %}
 {% block title %}{{ t('nav.settings') }}{% endblock %}
 {% block main_class %}narrow{% endblock %}
 {% block content %}
@@ -7,14 +8,9 @@
 </div>
 {% if saved %}<p class="notice" role="status">{{ t('settings.saved') }}</p>{% endif %}
 
-<form method="post" action="/settings" class="panel" aria-labelledby="general-title">
+<form method="post" action="/settings" class="panel" aria-labelledby="general-title" data-track-changes>
   <h2 id="general-title">{{ t('settings.general') }}</h2>
-  <div class="field">
-    <label for="name">{{ t('settings.name') }}</label>
-    <input type="text" id="name" name="name" value="{{ name }}" maxlength="{{ name_max_length }}"
-      autocomplete="given-name" aria-describedby="name-help">
-    <span id="name-help" class="small muted">{{ t('settings.name_help') }}</span>
-  </div>
+  {{ username_input(t, username, username_field, error=username_error, saved=saved_username) }}
   {% set current = stored_locale or 'auto' %}
   <fieldset class="bare stack">
     <legend>{{ t('settings.ui_locale') }}</legend>
@@ -44,7 +40,10 @@
     </div>
     {% endfor %}
   </fieldset>
-  <p><button class="button" type="submit">{{ t('settings.save') }}</button></p>
+  <div class="row">
+    <button class="button" type="submit">{{ t('settings.save') }}</button>
+    {{ unsaved_controls(t) }}
+  </div>
 </form>
 
 <section class="stack" aria-labelledby="courses-title">
@@ -54,7 +53,7 @@
   {% set course = e.course %}
   <div class="panel">
     <h3 lang="{{ course.base_lang }}">{{ course.title }}</h3>
-    <form method="post" action="/settings/courses/{{ course.slug }}" class="stack">
+    <form method="post" action="/settings/courses/{{ course.slug }}" class="stack" data-track-changes>
       <div class="field">
         <label for="new-{{ course.slug }}">{{ t('settings.new_per_day') }}</label>
         <input type="number" id="new-{{ course.slug }}" name="new_per_day" value="{{ e.new_per_day }}"
@@ -63,6 +62,7 @@
       </div>
       <div class="row">
         <button class="button secondary" type="submit">{{ t('settings.save') }}</button>
+        {{ unsaved_controls(t) }}
         <button class="button danger" type="button" commandfor="unenroll-{{ course.slug }}" command="show-modal">{{ t('settings.unenroll') }}</button>
       </div>
     </form>
@@ -79,6 +79,18 @@
   </div>
   {% endfor %}
 </section>
+
+<dialog id="unsaved-dialog" closedby="any" aria-labelledby="unsaved-title" aria-describedby="unsaved-body">
+  <form method="dialog" class="stack">
+    <h2 id="unsaved-title">{{ t('settings.unsaved_title') }}</h2>
+    <p id="unsaved-body">{{ t('settings.unsaved_body') }}</p>
+    <div class="row">
+      <button class="button" value="save">{{ t('settings.save') }}</button>
+      <button class="button secondary" value="undo">{{ t('settings.undo') }}</button>
+      <button class="button secondary" value="" autofocus>{{ t('settings.keep_editing') }}</button>
+    </div>
+  </form>
+</dialog>
 {% endblock %}
 {% block scripts %}
 <script type="module" src="{{ static_url('js/commands.js') }}" nonce="{{ nonce }}"></script>

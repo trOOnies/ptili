@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import username_input %}
+{% block title %}{{ t('welcome.title') }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block nav %}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ t('welcome.title') }}</h1>
+  <p class="muted">{{ t('welcome.body') }}</p>
+</div>
+<form method="post" action="/welcome" class="panel stack" aria-labelledby="welcome-form-title">
+  <h2 id="welcome-form-title">{{ t('welcome.form_title') }}</h2>
+  {{ username_input(t, username, username_field, error=username_error, autofocus=True) }}
+  <p><button class="button" type="submit">{{ t('welcome.start') }}</button></p>
+</form>
+{% endblock %}

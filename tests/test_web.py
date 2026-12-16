@@ -1,5 +1,6 @@
 import re
 
+import pytest
 from sqlalchemy import select
 
 from ptili.models import Card, Enrollment, LessonProgress
@@ -147,11 +148,11 @@ def test_lesson_completion(client, session):
 
 
 def test_settings_change_interface_language_and_theme(client):
-    client.post("/settings", data={"ui_locale": "es", "theme": "dark"})
+    client.post("/settings", data={"username": "tester", "ui_locale": "es", "theme": "dark"})
     page = client.get("/").text
     assert '<html lang="es">' in page
     assert '<meta name="color-scheme" content="dark">' in page
-    assert "Tus idiomas" in page
+    assert "Los idiomas de tester" in page
 
 
 def test_browser_language_is_used_by_default(client):
@@ -183,7 +184,7 @@ def test_catalog_shows_courses_taught_in_interface_language(client):
     page = client.get("/courses").text
     assert "/courses/it-en/enroll" in page and "/courses/es-en/enroll" in page
     assert "/courses/en-es/enroll" not in page
-    client.post("/settings", data={"ui_locale": "es", "theme": "system"})
+    client.post("/settings", data={"username": "tester", "ui_locale": "es", "theme": "system"})
     page = client.get("/courses").text
     assert "/courses/en-es/enroll" in page
     assert "/courses/it-en/enroll" not in page
@@ -191,26 +192,82 @@ def test_catalog_shows_courses_taught_in_interface_language(client):
 
 def test_interface_language_from_dropdown(client):
     client.post(
-        "/settings", data={"ui_locale": "other", "ui_locale_other": "es", "theme": "system"}
+        "/settings",
+        data={
+            "username": "tester",
+            "ui_locale": "other",
+            "ui_locale_other": "es",
+            "theme": "system",
+        },
     )
     assert '<html lang="es">' in client.get("/").text
     page = client.get("/settings").text
     assert re.search(r'value="other" checked', page)
     assert re.search(r'<option value="es" lang="es" selected', page)
-    response = client.post("/settings", data={"ui_locale": "other", "theme": "system"})
-    assert response.status_code == 422
-
-
-def test_name_setting(client):
-    client.post("/settings", data={"ui_locale": "en", "theme": "system", "name": "  Ana "})
-    assert 'value="Ana"' in client.get("/settings").text
-    assert "Ana&#39;s languages" in client.get("/").text
-    client.post("/settings", data={"ui_locale": "en", "theme": "system", "name": ""})
-    assert "Your languages" in client.get("/").text
     response = client.post(
-        "/settings", data={"ui_locale": "en", "theme": "system", "name": "x" * 65}
+        "/settings", data={"username": "tester", "ui_locale": "other", "theme": "system"}
     )
     assert response.status_code == 422
+
+
+def test_username_setting(client):
+    page = client.get("/settings").text
+    assert 'name="username" value="tester"' in page
+    assert "tester&#39;s languages" in client.get("/").text
+    client.post("/settings", data={"ui_locale": "en", "theme": "system", "username": " José_1 "})
+    assert 'value="José_1"' in client.get("/settings").text
+    assert "José_1&#39;s languages" in client.get("/").text
+
+
+@pytest.mark.parametrize("username", ["", "a", "1abc", "_abc", "has space", "x" * 33, "a<b"])
+def test_invalid_username_is_not_saved(client, username):
+    response = client.post(
+        "/settings", data={"ui_locale": "es", "theme": "dark", "username": username}
+    )
+    assert response.status_code == 422
+    assert "doesn&#39;t follow the rules" in response.text
+    assert 'data-saved="tester"' in response.text
+    page = client.get("/settings").text
+    assert 'value="tester"' in page and '<html lang="en">' in page
+
+
+def test_first_run_asks_for_a_username(new_client):
+    for url in ("/", "/courses", "/settings", "/c/it-en", "/c/it-en/study"):
+        response = new_client.get(url, follow_redirects=False)
+        assert response.status_code == 303, url
+        assert response.headers["location"] == "/welcome"
+    blocked = new_client.post("/courses/it-en/enroll", follow_redirects=False)
+    assert blocked.headers["location"] == "/welcome"
+
+    page = new_client.get("/welcome").text
+    assert 'action="/welcome"' in page and 'name="username"' in page
+    assert 'href="/courses"' not in page  # no navigation until there is a username
+    assert 'action="/exit"' in page
+
+    rejected = new_client.post("/welcome", data={"username": "no spaces"})
+    assert rejected.status_code == 422
+    assert 'value="no spaces"' in rejected.text and 'aria-invalid="true"' in rejected.text
+
+    response = new_client.post("/welcome", data={"username": "Ana"}, follow_redirects=False)
+    assert response.status_code == 303 and response.headers["location"] == "/"
+    assert "Ana&#39;s languages" in new_client.get("/").text
+    # Once set, the welcome page is skipped and can't change the username.
+    assert new_client.get("/welcome", follow_redirects=False).headers["location"] == "/"
+    new_client.post("/welcome", data={"username": "Other"})
+    assert "Ana&#39;s languages" in new_client.get("/").text
+
+
+def test_welcome_page_in_spanish(new_client):
+    page = new_client.get("/welcome", headers={"Accept-Language": "es"}).text
+    assert "Te damos la bienvenida a ptili" in page
+
+
+def test_settings_tracks_unsaved_changes(client):
+    client.post("/courses/it-en/enroll")
+    page = client.get("/settings").text
+    assert page.count("data-track-changes") == 2
+    assert page.count('type="button" data-undo hidden') == 2
+    assert 'id="unsaved-dialog"' in page
 
 
 def test_api_docs(client):

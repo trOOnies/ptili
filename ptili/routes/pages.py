@@ -1,22 +1,36 @@
-"""Dashboard, course catalog, course and lesson pages, settings, exit."""
+"""Welcome, dashboard, course catalog, course and lesson pages, settings, exit."""
 
 import multiprocessing
 import os
 import signal
 from typing import Annotated
 
-from fastapi import APIRouter, BackgroundTasks, Form, HTTPException
+from fastapi import APIRouter, BackgroundTasks, Depends, Form, HTTPException
 from fastapi.responses import RedirectResponse
 from sqlalchemy import select
 
 from ptili.i18n import DEFAULT_LOCALE, LOCALES
 from ptili.models import Course, Enrollment, Lesson, LessonProgress, utcnow
 from ptili.services import progress
-from ptili.web import THEMES, CtxDep, get_course, get_enrollment, get_setting, set_setting
+from ptili.web import (
+    THEMES,
+    USERNAME_KEY,
+    USERNAME_MAX_LENGTH,
+    USERNAME_PATTERN,
+    CtxDep,
+    clean_username,
+    get_course,
+    get_enrollment,
+    get_setting,
+    require_username,
+    set_setting,
+)
 
-router = APIRouter()
+# Pages that need a username; the welcome page and exit work without one.
+router = APIRouter(dependencies=[Depends(require_username)])
+setup_router = APIRouter()
 
-NAME_MAX_LENGTH = 64
+USERNAME_FIELD = {"max_length": USERNAME_MAX_LENGTH, "pattern": USERNAME_PATTERN}
 
 
 def redirect(url: str) -> RedirectResponse:
@@ -34,6 +48,31 @@ def _active_enrollments(ctx) -> list[Enrollment]:  # noqa: ANN001
     )
 
 
+@setup_router.get("/welcome")
+def welcome(ctx: CtxDep):
+    if get_setting(ctx.session, USERNAME_KEY) is not None:
+        return redirect("/")
+    return ctx.render("pages/welcome.html", username="", username_field=USERNAME_FIELD)
+
+
+@setup_router.post("/welcome")
+def save_welcome(ctx: CtxDep, username: Annotated[str, Form()] = ""):
+    if get_setting(ctx.session, USERNAME_KEY) is not None:
+        return redirect("/")
+    clean = clean_username(username)
+    if clean is None:
+        return ctx.render(
+            "pages/welcome.html",
+            status_code=422,
+            username=username[:USERNAME_MAX_LENGTH],
+            username_field=USERNAME_FIELD,
+            username_error=True,
+        )
+    set_setting(ctx.session, USERNAME_KEY, clean)
+    ctx.session.commit()
+    return redirect("/")
+
+
 @router.get("/")
 def dashboard(ctx: CtxDep):
     now = utcnow()
@@ -42,7 +81,7 @@ def dashboard(ctx: CtxDep):
     return ctx.render(
         "pages/dashboard.html",
         courses=courses,
-        name=get_setting(ctx.session, "name"),
+        name=get_setting(ctx.session, USERNAME_KEY),
         streak=progress.streak(ctx.session, [e.id for e in enrollments], now),
     )
 
@@ -146,19 +185,28 @@ def complete_lesson(ctx: CtxDep, slug: str, key: str, done: Annotated[bool, Form
     return redirect(f"/c/{slug}/lessons/{key}")
 
 
-@router.get("/settings")
-def settings_page(ctx: CtxDep, saved: bool = False):
+def _settings(ctx, *, saved: bool = False, username: str | None = None, status_code: int = 200):  # noqa: ANN001, ANN202
+    """The settings page; ``username`` is a rejected value to show with an error."""
+    stored = get_setting(ctx.session, USERNAME_KEY) or ""
     return ctx.render(
         "pages/settings.html",
+        status_code=status_code,
         enrollments=_active_enrollments(ctx),
         other_locales=[code for code in LOCALES if code != DEFAULT_LOCALE],
         default_locale=DEFAULT_LOCALE,
         themes=THEMES,
         stored_locale=get_setting(ctx.session, "ui_locale"),
-        name=get_setting(ctx.session, "name") or "",
-        name_max_length=NAME_MAX_LENGTH,
+        username=stored if username is None else username,
+        saved_username=stored,
+        username_field=USERNAME_FIELD,
+        username_error=username is not None,
         saved=saved,
     )
+
+
+@router.get("/settings")
+def settings_page(ctx: CtxDep, saved: bool = False):
+    return _settings(ctx, saved=saved)
 
 
 @router.post("/settings")
@@ -166,7 +214,7 @@ def save_settings(
     ctx: CtxDep,
     ui_locale: Annotated[str, Form()],
     theme: Annotated[str, Form()],
-    name: Annotated[str, Form(max_length=NAME_MAX_LENGTH)] = "",
+    username: Annotated[str, Form()] = "",
     ui_locale_other: Annotated[str, Form()] = "",
 ):
     # "other" means the language picked in the dropdown.
@@ -174,9 +222,12 @@ def save_settings(
         ui_locale = ui_locale_other
     if ui_locale not in (*LOCALES, "auto") or theme not in THEMES:
         raise HTTPException(422, ctx.t("error.invalid_setting"))
+    clean = clean_username(username)
+    if clean is None:
+        return _settings(ctx, username=username[:USERNAME_MAX_LENGTH], status_code=422)
     set_setting(ctx.session, "ui_locale", None if ui_locale == "auto" else ui_locale)
     set_setting(ctx.session, "theme", None if theme == "system" else theme)
-    set_setting(ctx.session, "name", name.strip() or None)
+    set_setting(ctx.session, USERNAME_KEY, clean)
     ctx.session.commit()
     return redirect("/settings?saved=1")
 
@@ -202,7 +253,7 @@ def shutdown_server() -> None:
     os.kill(parent.pid if parent is not None else os.getpid(), signal.SIGINT)
 
 
-@router.post("/exit")
+@setup_router.post("/exit")
 def exit_app(ctx: CtxDep, background: BackgroundTasks):
     # Runs after the goodbye page has been sent.
     background.add_task(shutdown_server)

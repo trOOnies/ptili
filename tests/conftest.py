@@ -10,6 +10,7 @@ from ptili.cli import migrate
 from ptili.config import ROOT_DIR
 from ptili.models import Course, Enrollment
 from ptili.services.loader import load_content
+from ptili.web import USERNAME_KEY, set_setting
 
 CONTENT = ROOT_DIR / "content"
 
@@ -23,6 +24,8 @@ def template_db(tmp_path_factory) -> Path:
     db.configure(url)
     with db.session_factory()() as session:
         load_content(session, CONTENT)
+        set_setting(session, USERNAME_KEY, "tester")
+        session.commit()
     db.get_engine().dispose()
     return path
 
@@ -48,6 +51,14 @@ def client(db_url):
 
     with TestClient(create_app(), headers={"Accept": "text/html"}) as c:
         yield c
+
+
+@pytest.fixture
+def new_client(client, session):
+    """A client for an app that has no username yet (before the welcome page)."""
+    set_setting(session, USERNAME_KEY, None)
+    session.commit()
+    return client
 
 
 @pytest.fixture

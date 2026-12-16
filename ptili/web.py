@@ -1,6 +1,8 @@
 """Shared web helpers: templates, per-request context and rendering."""
 
 import hashlib
+import re
+import unicodedata
 from dataclasses import dataclass
 from functools import cache
 from typing import Annotated
@@ -17,6 +19,13 @@ from ptili.i18n import LOCALES, negotiate, translate
 from ptili.models import Course, Enrollment, Language, Setting
 
 THEMES = ("system", "light", "dark")
+
+USERNAME_KEY = "username"
+USERNAME_MAX_LENGTH = 32
+# A letter, then letters, digits, "." "-" or "_" (any script: "José" and "Ана" are fine).
+USERNAME_RE = re.compile(r"[^\W\d_][\w.\-]{1,31}")
+# The same rule for the HTML pattern attribute (a JavaScript regex with the v flag).
+USERNAME_PATTERN = r"\p{L}[\p{L}\p{N}_.\-]{1,31}"
 
 templates = Jinja2Templates(directory=PACKAGE_DIR / "templates")
 
@@ -45,6 +54,21 @@ def set_setting(session: Session, key: str, value: str | None) -> None:
         session.add(Setting(key=key, value=value))
     else:
         row.value = value
+
+
+def clean_username(value: str) -> str | None:
+    """The username to store, or None if ``value`` doesn't follow the rules."""
+    value = unicodedata.normalize("NFC", value.strip())
+    return value if USERNAME_RE.fullmatch(value) else None
+
+
+class SetupRequired(Exception):
+    """Raised before the app has a username: the welcome page asks for one."""
+
+
+def require_username(session: Annotated[Session, Depends(get_session)]) -> None:
+    if get_setting(session, USERNAME_KEY) is None:
+        raise SetupRequired
 
 
 @dataclass

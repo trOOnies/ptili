@@ -6,14 +6,14 @@ from urllib.parse import urlsplit
 from fastapi import FastAPI, Request
 from fastapi.exceptions import HTTPException
 from fastapi.openapi.docs import get_swagger_ui_html
-from fastapi.responses import HTMLResponse, PlainTextResponse, Response
+from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from ptili.config import PACKAGE_DIR
 from ptili.db import session_factory
 from ptili.routes import pages, study
-from ptili.web import get_ctx, static_url
+from ptili.web import SetupRequired, get_ctx, static_url
 
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
 DOCS_URL = "/docs"
@@ -89,6 +89,10 @@ def create_app() -> FastAPI:
             ctx = get_ctx(request, session)
             return ctx.render("pages/error.html", status_code=exc.status_code, error=exc)
 
+    @app.exception_handler(SetupRequired)
+    async def setup_required(request: Request, exc: SetupRequired) -> Response:
+        return RedirectResponse("/welcome", status_code=303)
+
     @app.get(DOCS_URL, include_in_schema=False)
     async def api_docs(request: Request) -> HTMLResponse:
         """Swagger UI for the app's routes (its JS and CSS come from a CDN)."""
@@ -101,6 +105,7 @@ def create_app() -> FastAPI:
         return HTMLResponse(page.body.decode().replace("<script", f'<script nonce="{nonce}"'))
 
     app.mount("/static", CachedStaticFiles(directory=PACKAGE_DIR / "static"), name="static")
+    app.include_router(pages.setup_router)
     app.include_router(pages.router)
     app.include_router(study.router)
     return app

@@ -462,3 +462,15 @@
   ::view-transition-old(*),
   ::view-transition-new(*) { animation: none !important; }
 }
+
+/* ---------------------------------------------------- unsaved changes (settings.js) */
+@layer components {
+  .field-error { color: var(--bad); font-weight: 600; }
+  .unsaved-note { color: var(--close); font-weight: 600; }
+  form[data-dirty].panel, .panel:has(> form[data-dirty]) {
+    outline: 2px solid var(--close);
+    outline-offset: 2px;
+  }
+  /* Blocked until the changes are saved or undone. */
+  main [inert], .site-header[inert], .site-footer[inert] { opacity: 0.5; }
+}
