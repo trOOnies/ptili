@@ -1,4 +1,4 @@
-.PHONY: install dev serve seed check-content migrate test lint format reset
+.PHONY: install dev serve seed check-content migrate test coverage lint format reset
 
 install:  ## Install dependencies (needs uv: https://docs.astral.sh/uv/)
 	uv sync
@@ -20,6 +20,9 @@ migrate:  ## Upgrade the database schema
 
 test:
 	uv run pytest
+
+coverage:  ## Run the tests and report coverage (HTML report in htmlcov/)
+	uv run pytest --cov --cov-report=term --cov-report=html
 
 lint:
 	uv run ruff check .

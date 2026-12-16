@@ -78,7 +78,10 @@ def _split_front_matter(text: str, path: Path) -> tuple[object, str]:
         _, front, body = text.split("---\n", 2)
     except ValueError as exc:
         raise ContentError(f"{path}: unterminated front matter") from exc
-    return yaml.safe_load(front), body
+    try:
+        return yaml.safe_load(front), body
+    except yaml.YAMLError as exc:
+        raise ContentError(f"{path}: invalid YAML in front matter: {exc}") from exc
 
 
 def parse_languages(content_root: Path) -> LanguagesFile:

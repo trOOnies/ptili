@@ -58,3 +58,8 @@ def test_wrong_and_empty_answers():
     grade = grade_typed("   ", ["il pane"], "it")
     assert grade.verdict == Verdict.WRONG
     assert grade.rating == Rating.AGAIN
+
+
+def test_no_accepted_answers_is_an_error():
+    with pytest.raises(ValueError):
+        grade_typed("x", [], "en")

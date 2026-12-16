@@ -232,3 +232,63 @@ def test_exit_stops_the_server(client, monkeypatch):
     assert response.status_code == 200
     assert "ptili has stopped" in response.text
     assert calls == [True]
+
+
+def test_study_edge_cases(client):
+    client.post("/courses/it-en/enroll")
+    unit_page = client.get("/c/it-en/study?unit=a1-01-greetings")
+    assert unit_page.status_code == 200 and 'name="unit" value="a1-01-greetings"' in unit_page.text
+    assert client.get("/c/it-en/study?unit=a1-99-nope").status_code == 404
+    assert 'name="mode" value="flip"' in client.get("/c/it-en/study?mode=bogus").text
+    assert "Session complete" in client.get("/c/it-en/study?done=20&ok=20").text
+    assert "No weak words" in client.get("/c/it-en/study?focus=weak").text
+
+
+def test_invalid_answers_are_rejected(client):
+    client.post("/courses/it-en/enroll")
+    page = client.get("/c/it-en/study").text
+    base = {"card_id": _card_id(page), "s": _session_start(page)}
+    assert client.post("/c/it-en/study", data={**base, "mode": "flip"}).status_code == 422
+    assert client.post("/c/it-en/study", data={**base, "mode": "choice"}).status_code == 422
+    unknown = {**base, "card_id": 99999, "mode": "flip", "rating": 3}
+    assert client.post("/c/it-en/study", data=unknown).status_code == 422
+
+
+def test_choice_answer_without_js_shows_feedback_page(client, session):
+    client.post("/courses/it-en/enroll")
+    page = client.get("/c/it-en/study?mode=choice").text
+    card = session.get(Card, _card_id(page))
+    options = {int(v) for v in re.findall(r'name="choice" value="(\d+)"', page)}
+    wrong = min(options - {card.item_id})
+    response = client.post(
+        "/c/it-en/study",
+        data={"card_id": card.id, "mode": "choice", "s": _session_start(page), "choice": wrong},
+        follow_redirects=False,
+    )
+    assert response.status_code == 303
+    feedback = client.get(response.headers["location"])
+    assert feedback.status_code == 200
+    assert "Not quite." in feedback.text
+    assert "ok=0" in feedback.text and "done=1" in feedback.text
+
+
+def test_review_page_is_private_to_the_enrollment(client):
+    client.post("/courses/it-en/enroll")
+    client.post("/courses/es-en/enroll")
+    page = client.get("/c/it-en/study?mode=typed").text
+    response = client.post(
+        "/c/it-en/study",
+        data={"card_id": _card_id(page), "mode": "typed", "s": _session_start(page), "typed": "x"},
+        follow_redirects=False,
+    )
+    location = response.headers["location"]
+    assert client.get(location).status_code == 200
+    assert client.get(location.replace("/c/it-en/", "/c/es-en/")).status_code == 404
+    assert client.get("/c/it-en/study/review/99999").status_code == 404
+
+
+def test_not_enrolled_and_unknown_pages(client):
+    assert client.get("/c/it-en/lessons/no-such-lesson").status_code == 404
+    complete = client.post("/c/it-en/lessons/a1-01-essere-avere/complete", data={"done": "true"})
+    assert complete.status_code == 409
+    assert client.post("/settings/courses/it-en", data={"new_per_day": "5"}).status_code == 409

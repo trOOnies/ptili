@@ -1,3 +1,4 @@
+import re
 import shutil
 
 import pytest
@@ -82,4 +83,87 @@ def test_cloze_needs_a_gap(content_copy):
         encoding="utf-8",
     )
     with pytest.raises(ContentError, match="gap"):
+        parse_all(content_copy)
+
+
+IT = "courses/it-en"
+LESSON = f"{IT}/lessons/a1-01-essere-avere.md"
+GREETINGS = f"{IT}/units/a1-01-greetings.yaml"
+
+
+def _write(root, rel, text):
+    path = root / rel
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+
+def _remove(root, rel):
+    path = root / rel
+    if path.is_dir():
+        shutil.rmtree(path)
+    else:
+        path.unlink()
+
+
+def _unit(term="ciao"):
+    return f"cefr: A1\ntitle: T\nitems:\n  - {{term: {term}, translations: [x]}}\n"
+
+
+@pytest.mark.parametrize(
+    ("change", "message"),
+    [
+        (lambda r: _write(r, GREETINGS, "items: ["), "invalid YAML"),
+        (lambda r: (r / IT).rename(r / "courses/IT_EN"), "invalid course folder name"),
+        (
+            lambda r: _write(r, f"{IT}/course.yaml", "target: xx\nbase: en\ntitle: T\n"),
+            "unknown language 'xx'",
+        ),
+        (lambda r: _remove(r, f"{IT}/units"), "course has no units"),
+        (lambda r: _write(r, f"{IT}/units/Bad Name.yaml", _unit()), "lowercase key"),
+        (lambda r: _write(r, f"{IT}/units/a1-99-dup.yaml", _unit()), "used in units"),
+        (lambda r: _write(r, f"{IT}/lessons/Bad.md", "---\n"), "lowercase key"),
+        (lambda r: _write(r, LESSON, "# no front matter\n"), "must start with a '---'"),
+        (lambda r: _write(r, LESSON, "---\ntitle: x\n"), "unterminated front matter"),
+        (lambda r: _write(r, LESSON, "---\ntitle: [x\n---\nbody\n"), "invalid YAML"),
+        (lambda r: _write(r, LESSON, "---\ntitle: x\nunit: a1-99-nope\n---\n"), "unknown unit"),
+        (lambda r: _write(r, LESSON, "---\ntitle: x\nunit: Bad Key\n---\n"), "pattern"),
+        (lambda r: _remove(r, "courses"), "no courses found"),
+        (
+            lambda r: _write(
+                r, GREETINGS, "cefr: A1\ntitle: T\nitems:\n  - {term: a, translations: [' ']}\n"
+            ),
+            "must not be blank",
+        ),
+        (
+            lambda r: _write(
+                r,
+                GREETINGS,
+                "cefr: A1\ntitle: T\nitems:\n  - {term: a, answer: b, translations: [x]}\n",
+            ),
+            "only used by cloze",
+        ),
+        (
+            lambda r: _write(
+                r,
+                GREETINGS,
+                "cefr: A1\ntitle: T\nitems:\n  - {kind: cloze, term: a ___ c, translations: [x]}\n",
+            ),
+            "needs an 'answer'",
+        ),
+        (
+            lambda r: _write(
+                r,
+                GREETINGS,
+                "cefr: A1\ntitle: T\nitems:\n"
+                "  - {term: ciao, translations: [x]}\n  - {term: Ciao, translations: [y]}\n",
+            ),
+            "duplicate item key",
+        ),
+    ],
+)
+def test_content_errors(content_copy, change, message):
+    change(content_copy)
+    if not (content_copy / "courses").exists():
+        (content_copy / "courses").mkdir()
+    with pytest.raises(ContentError, match=re.escape(message)):
         parse_all(content_copy)

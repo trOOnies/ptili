@@ -1,10 +1,12 @@
 import random
-from datetime import timedelta
+from datetime import datetime, timedelta
 
+import pytest
 from sqlalchemy import func, select
+from sqlalchemy.exc import StatementError
 
 from ptili.models import Card, ReviewLog, utcnow
-from ptili.services import progress, queue
+from ptili.services import progress, queue, srs
 from ptili.services.grading import Verdict
 from ptili.services.srs import Rating, State
 from ptili.services.study import Mode, build_question, submit_answer
@@ -151,3 +153,24 @@ def test_progress_is_separate_per_course(session, enroll):
         )
         == 0
     )
+
+
+def test_srs_lapses_and_maturity(session, enroll):
+    enrollment = enroll("it-en")
+    card = queue.next_card(session, enrollment, utcnow())
+    now = utcnow()
+    srs.review(card, Rating.EASY, now)
+    assert card.state == State.REVIEW and card.lapses == 0
+    assert not srs.is_mature(card)
+    card.stability = srs.MATURE_STABILITY_DAYS
+    assert srs.is_mature(card)
+    srs.review(card, Rating.AGAIN, card.due)
+    assert card.lapses == 1 and card.state == State.RELEARNING
+    assert not srs.is_mature(card)
+
+
+def test_naive_datetimes_are_refused(session, enroll):
+    enrollment = enroll("it-en")
+    enrollment.enrolled_at = datetime(2026, 1, 1)
+    with pytest.raises(StatementError, match="naive datetime"):
+        session.commit()
