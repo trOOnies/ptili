@@ -401,6 +401,13 @@
     max-inline-size: 20rem;
   }
   .field input:user-invalid { border-color: var(--bad); }
+  .locale-select {
+    min-block-size: 2.5rem;
+    padding: 0.25rem 0.75rem;
+    border: 1px solid var(--muted);
+    border-radius: 0.5rem;
+    background: var(--bg);
+  }
   .notice {
     padding: 0.75rem 1rem;
     border-radius: var(--radius);

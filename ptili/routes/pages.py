@@ -6,7 +6,7 @@ from fastapi import APIRouter, Form, HTTPException
 from fastapi.responses import RedirectResponse
 from sqlalchemy import select
 
-from ptili.i18n import LOCALES
+from ptili.i18n import DEFAULT_LOCALE, LOCALES
 from ptili.models import Course, Enrollment, Lesson, LessonProgress, utcnow
 from ptili.services import progress
 from ptili.web import THEMES, CtxDep, get_course, get_enrollment, get_setting, set_setting
@@ -148,7 +148,8 @@ def settings_page(ctx: CtxDep, saved: bool = False):
     return ctx.render(
         "pages/settings.html",
         enrollments=_active_enrollments(ctx),
-        locales=LOCALES,
+        other_locales=[code for code in LOCALES if code != DEFAULT_LOCALE],
+        default_locale=DEFAULT_LOCALE,
         themes=THEMES,
         stored_locale=get_setting(ctx.session, "ui_locale"),
         name=get_setting(ctx.session, "name") or "",
@@ -163,7 +164,11 @@ def save_settings(
     ui_locale: Annotated[str, Form()],
     theme: Annotated[str, Form()],
     name: Annotated[str, Form(max_length=NAME_MAX_LENGTH)] = "",
+    ui_locale_other: Annotated[str, Form()] = "",
 ):
+    # "other" means the language picked in the dropdown.
+    if ui_locale == "other":
+        ui_locale = ui_locale_other
     if ui_locale not in (*LOCALES, "auto") or theme not in THEMES:
         raise HTTPException(422, ctx.t("error.invalid_setting"))
     set_setting(ctx.session, "ui_locale", None if ui_locale == "auto" else ui_locale)

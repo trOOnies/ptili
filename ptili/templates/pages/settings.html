@@ -15,15 +15,25 @@
       autocomplete="given-name" aria-describedby="name-help">
     <span id="name-help" class="small muted">{{ t('settings.name_help') }}</span>
   </div>
+  {% set current = stored_locale or 'auto' %}
   <fieldset class="bare stack">
     <legend>{{ t('settings.ui_locale') }}</legend>
-    {% for value in ['auto'] + locales|list %}
+    {% for value in ['auto', default_locale] %}
     <div class="row">
-      <input type="radio" id="locale-{{ value }}" name="ui_locale" value="{{ value }}"
-        {% if (stored_locale or 'auto') == value %}checked{% endif %}>
+      <input type="radio" id="locale-{{ value }}" name="ui_locale" value="{{ value }}" {% if current == value %}checked{% endif %}>
       <label for="locale-{{ value }}">{{ t('settings.locale.' ~ value) }}</label>
     </div>
     {% endfor %}
+    <div class="row">
+      <input type="radio" id="locale-other" name="ui_locale" value="other" {% if current in other_locales %}checked{% endif %}
+        aria-label="{{ t('settings.locale.other') }}">
+      <select id="locale-other-select" name="ui_locale_other" class="locale-select" aria-label="{{ t('settings.locale.other') }}">
+        <option value="" disabled {% if current not in other_locales %}selected{% endif %}>{{ t('settings.locale.select') }}</option>
+        {% for value in other_locales %}
+        <option value="{{ value }}" lang="{{ value }}" {% if current == value %}selected{% endif %}>{{ t('settings.locale.' ~ value) }}</option>
+        {% endfor %}
+      </select>
+    </div>
   </fieldset>
   <fieldset class="bare stack">
     <legend>{{ t('settings.theme') }}</legend>
@@ -72,4 +82,5 @@
 {% endblock %}
 {% block scripts %}
 <script type="module" src="{{ static_url('js/commands.js') }}" nonce="{{ nonce }}"></script>
+<script type="module" src="{{ static_url('js/settings.js') }}" nonce="{{ nonce }}"></script>
 {% endblock %}

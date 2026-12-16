@@ -189,6 +189,18 @@ def test_catalog_shows_courses_taught_in_interface_language(client):
     assert "/courses/it-en/enroll" not in page
 
 
+def test_interface_language_from_dropdown(client):
+    client.post(
+        "/settings", data={"ui_locale": "other", "ui_locale_other": "es", "theme": "system"}
+    )
+    assert '<html lang="es">' in client.get("/").text
+    page = client.get("/settings").text
+    assert re.search(r'value="other" checked', page)
+    assert re.search(r'<option value="es" lang="es" selected', page)
+    response = client.post("/settings", data={"ui_locale": "other", "theme": "system"})
+    assert response.status_code == 422
+
+
 def test_name_setting(client):
     client.post("/settings", data={"ui_locale": "en", "theme": "system", "name": "  Ana "})
     assert 'value="Ana"' in client.get("/settings").text

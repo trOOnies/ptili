@@ -121,6 +121,8 @@
   "settings.locale.auto": "El mismo que mi navegador",
   "settings.locale.en": "English",
   "settings.locale.es": "Español",
+  "settings.locale.other": "Otro idioma",
+  "settings.locale.select": "Elegir idioma…",
   "settings.theme": "Tema",
   "settings.theme.system": "El mismo que mi sistema",
   "settings.theme.light": "Claro",
