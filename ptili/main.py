@@ -5,16 +5,18 @@ from urllib.parse import urlsplit
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import HTTPException
-from fastapi.responses import PlainTextResponse, Response
+from fastapi.openapi.docs import get_swagger_ui_html
+from fastapi.responses import HTMLResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from ptili.config import PACKAGE_DIR
 from ptili.db import session_factory
 from ptili.routes import pages, study
-from ptili.web import get_ctx
+from ptili.web import get_ctx, static_url
 
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
+DOCS_URL = "/docs"
 
 
 def _is_cross_site(request: Request) -> bool:
@@ -53,7 +55,8 @@ class CachedStaticFiles(StaticFiles):
 
 
 def create_app() -> FastAPI:
-    app = FastAPI(title="ptili", docs_url=None, redoc_url=None, openapi_url=None)
+    # The API page is served by api_docs below, so it can use the CSP nonce.
+    app = FastAPI(title="ptili", docs_url=None, redoc_url=None)
 
     @app.middleware("http")
     async def security(request: Request, call_next) -> Response:  # noqa: ANN001
@@ -62,11 +65,14 @@ def create_app() -> FastAPI:
         nonce = secrets.token_urlsafe(16)
         request.state.csp_nonce = nonce
         response = await call_next(request)
-        response.headers["Content-Security-Policy"] = (
+        csp = (
             f"script-src 'nonce-{nonce}' 'strict-dynamic'; "
-            "object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'; "
-            "require-trusted-types-for 'script'"
+            "object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
         )
+        # Swagger UI writes HTML into the page without Trusted Types.
+        if request.url.path != DOCS_URL:
+            csp += "; require-trusted-types-for 'script'"
+        response.headers["Content-Security-Policy"] = csp
         response.headers["X-Frame-Options"] = "DENY"
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Referrer-Policy"] = "same-origin"
@@ -82,6 +88,17 @@ def create_app() -> FastAPI:
         with session_factory()() as session:
             ctx = get_ctx(request, session)
             return ctx.render("pages/error.html", status_code=exc.status_code, error=exc)
+
+    @app.get(DOCS_URL, include_in_schema=False)
+    async def api_docs(request: Request) -> HTMLResponse:
+        """Swagger UI for the app's routes (its JS and CSS come from a CDN)."""
+        page = get_swagger_ui_html(
+            openapi_url=app.openapi_url,
+            title="ptili API",
+            swagger_favicon_url=static_url("favicon.svg"),
+        )
+        nonce = request.state.csp_nonce
+        return HTMLResponse(page.body.decode().replace("<script", f'<script nonce="{nonce}"'))
 
     app.mount("/static", CachedStaticFiles(directory=PACKAGE_DIR / "static"), name="static")
     app.include_router(pages.router)

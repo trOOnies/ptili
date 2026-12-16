@@ -43,7 +43,8 @@ Run `make seed` again whenever the content files change; your progress is kept.
   [Jinja2](https://jinja.palletsprojects.com/) templates.
 - **Database:** SQLite through SQLAlchemy 2.0, with Alembic migrations.
 - **Frontend:** plain HTML, one CSS file and a few small ES modules. No build step,
-  no framework, no web fonts, no third-party requests.
+  no framework, no web fonts, no third-party requests. The one exception is the API tab
+  (`/docs`), whose Swagger UI page loads its script and styles from the jsDelivr CDN.
 
 ```
 ptili/            the app

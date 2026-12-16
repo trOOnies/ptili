@@ -8,6 +8,8 @@
   "nav.settings": "Settings",
   "nav.breadcrumb": "Breadcrumb",
   "nav.back_home": "Back to the dashboard",
+  "nav.api": "API",
+  "nav.new_tab": "(opens in a new tab)",
 
   "lang.en": "English",
   "lang.es": "Spanish",

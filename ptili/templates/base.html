@@ -15,7 +15,8 @@
     {"not": {"href_matches": "/c/*/study"}},
     {"not": {"href_matches": "/c/*/study?*"}},
     {"not": {"href_matches": "/c/*/study/*"}},
-    {"not": {"href_matches": "/static/*"}}
+    {"not": {"href_matches": "/static/*"}},
+    {"not": {"href_matches": "/docs"}}
   ]}, "eagerness": "moderate"}]}
   </script>
 </head>
@@ -29,6 +30,7 @@
         <li><a href="/" {% if path == '/' %}aria-current="page"{% endif %}>{{ t('nav.dashboard') }}</a></li>
         <li><a href="/courses" {% if path == '/courses' %}aria-current="page"{% endif %}>{{ t('nav.courses') }}</a></li>
         <li><a href="/settings" {% if path == '/settings' %}aria-current="page"{% endif %}>{{ t('nav.settings') }}</a></li>
+        <li><a href="/docs" target="_blank" rel="noopener">{{ t('nav.api') }}<span class="visually-hidden"> {{ t('nav.new_tab') }}</span></a></li>
       </ul>
     </nav>
   </header>

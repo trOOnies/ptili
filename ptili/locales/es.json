@@ -8,6 +8,8 @@
   "nav.settings": "Ajustes",
   "nav.breadcrumb": "Ruta de navegación",
   "nav.back_home": "Volver al inicio",
+  "nav.api": "API",
+  "nav.new_tab": "(se abre en una pestaña nueva)",
 
   "lang.en": "inglés",
   "lang.es": "español",

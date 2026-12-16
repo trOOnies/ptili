@@ -211,3 +211,14 @@ def test_name_setting(client):
         "/settings", data={"ui_locale": "en", "theme": "system", "name": "x" * 65}
     )
     assert response.status_code == 422
+
+
+def test_api_docs(client):
+    page = client.get("/")
+    assert 'href="/docs" target="_blank"' in page.text
+    response = client.get("/docs")
+    assert response.status_code == 200
+    nonce = re.search(r"'nonce-([^']+)'", response.headers["content-security-policy"]).group(1)
+    assert response.text.count(f'<script nonce="{nonce}"') == 2
+    assert "/openapi.json" in response.text
+    assert "/courses/{slug}/enroll" in client.get("/openapi.json").json()["paths"]
