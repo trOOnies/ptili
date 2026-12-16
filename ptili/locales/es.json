@@ -14,6 +14,7 @@
   "lang.it": "italiano",
 
   "dashboard.title": "Tus idiomas",
+  "dashboard.title_named": "Los idiomas de {name}",
   "dashboard.streak": "Racha de {days} días. ¡Sigue así!",
   "dashboard.streak_one": "Racha de 1 día. ¡Sigue así!",
   "dashboard.no_streak": "Estudia hoy para empezar una racha.",
@@ -114,6 +115,8 @@
   "settings.title": "Ajustes",
   "settings.saved": "Ajustes guardados.",
   "settings.general": "General",
+  "settings.name": "Nombre",
+  "settings.name_help": "Opcional. Se muestra en tu inicio.",
   "settings.ui_locale": "Idioma de la interfaz",
   "settings.locale.auto": "El mismo que mi navegador",
   "settings.locale.en": "English",

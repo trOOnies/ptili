@@ -9,6 +9,12 @@
 
 <form method="post" action="/settings" class="panel" aria-labelledby="general-title">
   <h2 id="general-title">{{ t('settings.general') }}</h2>
+  <div class="field">
+    <label for="name">{{ t('settings.name') }}</label>
+    <input type="text" id="name" name="name" value="{{ name }}" maxlength="{{ name_max_length }}"
+      autocomplete="given-name" aria-describedby="name-help">
+    <span id="name-help" class="small muted">{{ t('settings.name_help') }}</span>
+  </div>
   <fieldset class="bare stack">
     <legend>{{ t('settings.ui_locale') }}</legend>
     {% for value in ['auto'] + locales|list %}

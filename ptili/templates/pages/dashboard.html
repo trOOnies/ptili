@@ -3,7 +3,7 @@
 {% block title %}{{ t('nav.dashboard') }}{% endblock %}
 {% block content %}
 <div class="page-head">
-  <h1>{{ t('dashboard.title') }}</h1>
+  <h1>{{ t('dashboard.title_named', name=name) if name else t('dashboard.title') }}</h1>
   {% if courses %}
   <p class="muted">
     {% if streak == 1 %}{{ t('dashboard.streak_one') }}{% elif streak %}{{ t('dashboard.streak', days=streak) }}{% else %}{{ t('dashboard.no_streak') }}{% endif %}

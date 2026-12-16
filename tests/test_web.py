@@ -187,3 +187,15 @@ def test_catalog_shows_courses_taught_in_interface_language(client):
     page = client.get("/courses").text
     assert "/courses/en-es/enroll" in page
     assert "/courses/it-en/enroll" not in page
+
+
+def test_name_setting(client):
+    client.post("/settings", data={"ui_locale": "en", "theme": "system", "name": "  Ana "})
+    assert 'value="Ana"' in client.get("/settings").text
+    assert "Ana&#39;s languages" in client.get("/").text
+    client.post("/settings", data={"ui_locale": "en", "theme": "system", "name": ""})
+    assert "Your languages" in client.get("/").text
+    response = client.post(
+        "/settings", data={"ui_locale": "en", "theme": "system", "name": "x" * 65}
+    )
+    assert response.status_code == 422

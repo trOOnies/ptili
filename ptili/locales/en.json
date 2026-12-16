@@ -14,6 +14,7 @@
   "lang.it": "Italian",
 
   "dashboard.title": "Your languages",
+  "dashboard.title_named": "{name}'s languages",
   "dashboard.streak": "{days}-day streak. Keep it going!",
   "dashboard.streak_one": "1-day streak. Keep it going!",
   "dashboard.no_streak": "Study today to start a streak.",
@@ -114,6 +115,8 @@
   "settings.title": "Settings",
   "settings.saved": "Settings saved.",
   "settings.general": "General",
+  "settings.name": "Name",
+  "settings.name_help": "Optional. Shown on your dashboard.",
   "settings.ui_locale": "Interface language",
   "settings.locale.auto": "Same as my browser",
   "settings.locale.en": "English",

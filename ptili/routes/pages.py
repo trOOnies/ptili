@@ -13,6 +13,8 @@ from ptili.web import THEMES, CtxDep, get_course, get_enrollment, get_setting, s
 
 router = APIRouter()
 
+NAME_MAX_LENGTH = 64
+
 
 def redirect(url: str) -> RedirectResponse:
     return RedirectResponse(url, status_code=303)
@@ -37,6 +39,7 @@ def dashboard(ctx: CtxDep):
     return ctx.render(
         "pages/dashboard.html",
         courses=courses,
+        name=get_setting(ctx.session, "name"),
         streak=progress.streak(ctx.session, [e.id for e in enrollments], now),
     )
 
@@ -148,6 +151,8 @@ def settings_page(ctx: CtxDep, saved: bool = False):
         locales=LOCALES,
         themes=THEMES,
         stored_locale=get_setting(ctx.session, "ui_locale"),
+        name=get_setting(ctx.session, "name") or "",
+        name_max_length=NAME_MAX_LENGTH,
         saved=saved,
     )
 
@@ -157,11 +162,13 @@ def save_settings(
     ctx: CtxDep,
     ui_locale: Annotated[str, Form()],
     theme: Annotated[str, Form()],
+    name: Annotated[str, Form(max_length=NAME_MAX_LENGTH)] = "",
 ):
     if ui_locale not in (*LOCALES, "auto") or theme not in THEMES:
         raise HTTPException(422, ctx.t("error.invalid_setting"))
     set_setting(ctx.session, "ui_locale", None if ui_locale == "auto" else ui_locale)
     set_setting(ctx.session, "theme", None if theme == "system" else theme)
+    set_setting(ctx.session, "name", name.strip() or None)
     ctx.session.commit()
     return redirect("/settings?saved=1")
 
