@@ -1,0 +1,29 @@
+cefr: A1
+title: Colours and descriptions
+description: Describe things and people with colours and everyday adjectives.
+items:
+  - {term: il colore, translations: [colour, color], pos: noun, gender: m, example: "Di che colore è?", example_translation: "What colour is it?"}
+  - {term: rosso, translations: [red], pos: adj, notes: "Feminine: rossa. Plural: rossi, rosse."}
+  - {term: blu, translations: [blue, dark blue], pos: adj, notes: "Never changes: il mare blu, le macchine blu."}
+  - {term: azzurro, translations: [light blue, sky blue], pos: adj, notes: "The colour of the sky, and of Italy's national teams."}
+  - {term: verde, translations: [green], pos: adj, notes: "Same form for masculine and feminine. Plural: verdi."}
+  - {term: giallo, translations: [yellow], pos: adj}
+  - {term: nero, translations: [black], pos: adj}
+  - {term: bianco, translations: [white], pos: adj, notes: "Plural: bianchi, bianche (an h keeps the hard sound)."}
+  - {term: grigio, translations: [grey, gray], pos: adj}
+  - {term: marrone, translations: [brown], pos: adj}
+  - {term: arancione, translations: [orange], pos: adj, notes: "The fruit is l'arancia."}
+  - {term: rosa, translations: [pink], pos: adj, notes: "Never changes. As a noun, la rosa is a rose."}
+  - {term: grande, translations: [big, large, great], pos: adj}
+  - {term: piccolo, translations: [small, little], pos: adj}
+  - {term: bello, translations: [beautiful, nice, handsome], pos: adj, example: "Che bella giornata!", example_translation: "What a beautiful day!"}
+  - {term: brutto, translations: [ugly, bad], pos: adj, notes: "Brutto tempo: bad weather."}
+  - {term: nuovo, translations: [new], pos: adj}
+  - {term: vecchio, translations: [old], pos: adj, notes: "For people, anziano is more polite."}
+  - {term: buono, translations: [good], pos: adj, notes: "Good as in tasty or kind. Bene is the adverb: sto bene."}
+  - {term: caldo, translations: [hot, warm], pos: adj, notes: "Fa caldo: it's hot (weather). Ho caldo: I'm hot."}
+  - {term: freddo, translations: [cold], pos: adj}
+  - {term: molto, translations: [very, a lot], pos: adv, example: "La casa è molto grande.", example_translation: "The house is very big."}
+  - {key: cloze-rossa, kind: cloze, term: "La macchina è ___.", answer: rossa, translations: [The car is red.], notes: "La macchina is feminine, so rosso becomes rossa."}
+  - {key: cloze-gialli, kind: cloze, term: "I fiori sono ___.", answer: gialli, translations: [The flowers are yellow.]}
+  - {key: cloze-nuova, kind: cloze, term: "Ho una bicicletta ___.", answer: nuova, translations: [I have a new bike.], notes: "Most adjectives come after the noun."}

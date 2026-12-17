@@ -1,0 +1,31 @@
+cefr: A1
+title: Home and town
+description: Talk about where you live and find your way around town.
+items:
+  - {term: la maison, translations: [house, home], pos: noun, gender: f, notes: "À la maison: at home."}
+  - {term: l'appartement, translations: [apartment, flat], pos: noun, gender: m}
+  - {term: la chambre, translations: [bedroom, room], pos: noun, gender: f, notes: "A bedroom, or a hotel room. Any room is une pièce."}
+  - {term: la cuisine, translations: [kitchen, cooking, cuisine], pos: noun, gender: f}
+  - {term: la salle de bains, translations: [bathroom], pos: noun, gender: f, alternatives: [la salle de bain], notes: "The toilet is les toilettes (always plural)."}
+  - {term: la porte, translations: [door], pos: noun, gender: f}
+  - {term: la fenêtre, translations: [window], pos: noun, gender: f}
+  - {term: le lit, translations: [bed], pos: noun, gender: m}
+  - {term: la table, translations: [table], pos: noun, gender: f}
+  - {term: la chaise, translations: [chair], pos: noun, gender: f}
+  - {term: la ville, translations: [city, town], pos: noun, gender: f, notes: "En ville: in town, downtown."}
+  - {term: la rue, translations: [street], pos: noun, gender: f}
+  - {term: la place, translations: [square, town square, seat], pos: noun, gender: f}
+  - {term: le magasin, translations: [shop, store], pos: noun, gender: m}
+  - {term: le supermarché, translations: [supermarket], pos: noun, gender: m}
+  - {term: l'école, translations: [school], pos: noun, gender: f}
+  - {term: l'hôpital, translations: [hospital], pos: noun, gender: m}
+  - {term: la gare, translations: [train station, station], pos: noun, gender: f}
+  - {term: la banque, translations: [bank], pos: noun, gender: f}
+  - {term: "où est ?", translations: [where is], pos: phrase, example: "Pardon, où est la gare ?", example_translation: "Excuse me, where is the station?"}
+  - {term: il y a, translations: [there is, there are], pos: phrase, notes: "One form for both: il y a un café, il y a deux cafés."}
+  - {term: à droite, translations: [on the right, to the right, right], pos: phrase}
+  - {term: à gauche, translations: [on the left, to the left, left], pos: phrase}
+  - {term: près, translations: [near, nearby, close], pos: adv, notes: "Near something: près de. Près de la gare."}
+  - {key: cloze-il-y-a, kind: cloze, term: "Près d'ici, il y ___ un café.", answer: a, translations: [There's a café near here.]}
+  - {key: cloze-ou-est, kind: cloze, term: "___ est la banque ?", answer: où, translations: ["Where is the bank?"], notes: "Où (where) has an accent; ou (or) doesn't."}
+  - {key: cloze-a-la-maison, kind: cloze, term: "Ce soir, je reste ___ la maison.", answer: à, translations: [I'm staying at home tonight.]}

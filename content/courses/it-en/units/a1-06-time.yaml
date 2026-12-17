@@ -1,0 +1,30 @@
+cefr: A1
+title: Days and time
+description: Name the days of the week, tell the time and make plans.
+items:
+  - {term: lunedì, translations: [Monday], pos: noun, gender: m, notes: "Days of the week are not capitalised in Italian."}
+  - {term: martedì, translations: [Tuesday], pos: noun, gender: m}
+  - {term: mercoledì, translations: [Wednesday], pos: noun, gender: m}
+  - {term: giovedì, translations: [Thursday], pos: noun, gender: m}
+  - {term: venerdì, translations: [Friday], pos: noun, gender: m}
+  - {term: sabato, translations: [Saturday], pos: noun, gender: m}
+  - {term: domenica, translations: [Sunday], pos: noun, gender: f, notes: "The only feminine day: la domenica."}
+  - {term: il giorno, translations: [day], pos: noun, gender: m}
+  - {term: la settimana, translations: [week], pos: noun, gender: f}
+  - {term: il mese, translations: [month], pos: noun, gender: m}
+  - {term: l'anno, translations: [year], pos: noun, gender: m}
+  - {term: l'ora, translations: [hour, time], pos: noun, gender: f, notes: "Time on the clock. Time in general is il tempo."}
+  - {term: oggi, translations: [today], pos: adv}
+  - {term: domani, translations: [tomorrow], pos: adv, example: "A domani!", example_translation: "See you tomorrow!"}
+  - {term: ieri, translations: [yesterday], pos: adv}
+  - {term: adesso, translations: [now], alternatives: [ora], pos: adv, notes: "Ora means the same."}
+  - {term: la mattina, translations: [morning], pos: noun, gender: f}
+  - {term: il pomeriggio, translations: [afternoon], pos: noun, gender: m}
+  - {term: la sera, translations: [evening], pos: noun, gender: f}
+  - {term: la notte, translations: [night], pos: noun, gender: f}
+  - {term: "che ore sono?", translations: ["what time is it?"], pos: phrase, notes: "Literally \"what hours are they?\"."}
+  - {term: sono le tre, translations: ["it's three o'clock", it is three o'clock], pos: phrase}
+  - {term: e mezza, translations: [half past, thirty], pos: phrase, example: "Sono le quattro e mezza.", example_translation: "It's half past four."}
+  - {key: cloze-sono-le-due, kind: cloze, term: "___ le due.", answer: sono, translations: ["It's two o'clock."]}
+  - {key: cloze-e-l-una, kind: cloze, term: "È ___ una.", answer: l', translations: ["It's one o'clock."], notes: "One o'clock is singular: è l'una."}
+  - {key: cloze-il-sabato, kind: cloze, term: "___ sabato vado al mare.", answer: il, translations: [On Saturdays I go to the seaside.], notes: "With the article, a day means \"every\": il sabato, on Saturdays."}

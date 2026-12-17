@@ -1,0 +1,31 @@
+cefr: A1
+title: Home and town
+description: Talk about where you live and find your way around town.
+items:
+  - {term: a casa, translations: [house, home], pos: noun, gender: f, notes: "Em casa: at home. Para casa: home (going there)."}
+  - {term: o apartamento, translations: [apartment, flat], pos: noun, gender: m}
+  - {term: o quarto, translations: [bedroom, room], pos: noun, gender: m, notes: "Also \"quarter\" and \"fourth\"."}
+  - {term: a cozinha, translations: [kitchen, cooking, cuisine], pos: noun, gender: f}
+  - {term: o banheiro, translations: [bathroom, toilet], pos: noun, gender: m, notes: "In Portugal it's a casa de banho."}
+  - {term: a porta, translations: [door], pos: noun, gender: f}
+  - {term: a janela, translations: [window], pos: noun, gender: f}
+  - {term: a cama, translations: [bed], pos: noun, gender: f}
+  - {term: a mesa, translations: [table], pos: noun, gender: f}
+  - {term: a cadeira, translations: [chair], pos: noun, gender: f}
+  - {term: a cidade, translations: [city, town], pos: noun, gender: f}
+  - {term: a rua, translations: [street], pos: noun, gender: f}
+  - {term: a praça, translations: [square, town square], pos: noun, gender: f}
+  - {term: a loja, translations: [shop, store], pos: noun, gender: f}
+  - {term: o supermercado, translations: [supermarket], pos: noun, gender: m}
+  - {term: a escola, translations: [school], pos: noun, gender: f}
+  - {term: o hospital, translations: [hospital], pos: noun, gender: m}
+  - {term: a estação, translations: [station, train station], pos: noun, gender: f}
+  - {term: o banco, translations: [bank, bench], pos: noun, gender: m}
+  - {term: "onde fica?", translations: ["where is it?", where is], pos: phrase, example: "Com licença, onde fica a estação?", example_translation: "Excuse me, where is the station?", notes: "For places, Brazilians prefer onde fica to onde está."}
+  - {term: tem, translations: [there is, there are], pos: verb, notes: "In everyday Brazilian Portuguese, tem (has) means \"there is\": Tem um café aqui. Formal writing uses há."}
+  - {term: à direita, translations: [on the right, to the right, right], pos: phrase}
+  - {term: à esquerda, translations: [on the left, to the left, left], pos: phrase}
+  - {term: perto, translations: [near, nearby, close], pos: adv, notes: "Near something: perto de. Perto da estação."}
+  - {key: cloze-tem, kind: cloze, term: "Aqui perto ___ uma padaria.", answer: tem, translations: [There's a bakery near here.]}
+  - {key: cloze-onde-fica, kind: cloze, term: "Onde ___ o banco?", answer: fica, translations: ["Where is the bank?"]}
+  - {key: cloze-em-casa, kind: cloze, term: "Hoje à noite eu fico ___ casa.", answer: em, translations: [I'm staying at home tonight.]}

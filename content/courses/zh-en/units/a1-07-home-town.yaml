@@ -1,0 +1,31 @@
+cefr: A1
+title: Home and town
+description: Talk about where you live and find your way around town.
+items:
+  - {term: 房子, reading: fángzi, alternatives: [fángzi], translations: [house], pos: noun, notes: "Home, where you live, is 家 (jiā): 我在家 (I'm at home)."}
+  - {term: 公寓, reading: gōngyù, alternatives: [gōngyù], translations: [apartment, flat], pos: noun}
+  - {term: 房间, reading: fángjiān, alternatives: [fángjiān], translations: [room], pos: noun}
+  - {term: 卧室, reading: wòshì, alternatives: [wòshì], translations: [bedroom], pos: noun}
+  - {term: 厨房, reading: chúfáng, alternatives: [chúfáng], translations: [kitchen], pos: noun}
+  - {term: 洗手间, reading: xǐshǒujiān, alternatives: [xǐshǒujiān, 厕所, cèsuǒ], translations: [bathroom, toilet, restroom], pos: noun, notes: "Literally \"wash-hands room\". 厕所 (cèsuǒ) is more direct."}
+  - {term: 门, reading: mén, alternatives: [mén], translations: [door], pos: noun}
+  - {term: 窗户, reading: chuānghu, alternatives: [chuānghu], translations: [window], pos: noun}
+  - {term: 床, reading: chuáng, alternatives: [chuáng], translations: [bed], pos: noun}
+  - {term: 桌子, reading: zhuōzi, alternatives: [zhuōzi], translations: [table, desk], pos: noun}
+  - {term: 椅子, reading: yǐzi, alternatives: [yǐzi], translations: [chair], pos: noun}
+  - {term: 城市, reading: chéngshì, alternatives: [chéngshì], translations: [city], pos: noun}
+  - {term: 路, reading: lù, alternatives: [lù], translations: [road, street], pos: noun, notes: "Part of many street names: 南京路 (Nanjing Road)."}
+  - {term: 商店, reading: shāngdiàn, alternatives: [shāngdiàn], translations: [shop, store], pos: noun}
+  - {term: 超市, reading: chāoshì, alternatives: [chāoshì], translations: [supermarket], pos: noun}
+  - {term: 学校, reading: xuéxiào, alternatives: [xuéxiào], translations: [school], pos: noun}
+  - {term: 医院, reading: yīyuàn, alternatives: [yīyuàn], translations: [hospital], pos: noun}
+  - {term: 火车站, reading: huǒchēzhàn, alternatives: [huǒchēzhàn], translations: [train station, station], pos: noun, notes: "火车 (train, literally \"fire vehicle\") + 站 (stop)."}
+  - {term: 银行, reading: yínháng, alternatives: [yínháng], translations: [bank], pos: noun}
+  - {term: 在哪儿？, reading: "zài nǎr?", alternatives: [zài nǎr, 在哪里, zài nǎlǐ], translations: ["where is it?", where is], pos: phrase, example: "请问，火车站在哪儿？", example_translation: "Excuse me, where is the train station?", notes: "在哪儿 is northern; 在哪里 is used everywhere."}
+  - {term: 有, reading: yǒu, alternatives: [yǒu], translations: [there is, to have], pos: verb, notes: "Means both \"to have\" and \"there is\". Negative: 没有 (méiyǒu)."}
+  - {term: 右边, reading: yòubian, alternatives: [yòubian], translations: [right, on the right, right side], pos: noun}
+  - {term: 左边, reading: zuǒbian, alternatives: [zuǒbian], translations: [left, on the left, left side], pos: noun}
+  - {term: 附近, reading: fùjìn, alternatives: [fùjìn], translations: [nearby, near, close by], pos: noun, notes: "Goes after the place: 学校附近 (near the school)."}
+  - {key: cloze-you, kind: cloze, term: "这儿附近___银行吗？", reading: "Zhèr fùjìn ___ yínháng ma?", answer: 有, alternatives: [yǒu], translations: ["Is there a bank near here?"]}
+  - {key: cloze-zai, kind: cloze, term: "超市___哪儿？", reading: "Chāoshì ___ nǎr?", answer: 在, alternatives: [zài], translations: ["Where is the supermarket?"], notes: "在 (to be at) gives a location. Don't use 是 here."}
+  - {key: cloze-you-bian, kind: cloze, term: "医院在学校___边。", reading: "Yīyuàn zài xuéxiào ___bian.", answer: 右, alternatives: [yòu], translations: [The hospital is to the right of the school.]}

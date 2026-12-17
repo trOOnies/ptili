@@ -1,0 +1,29 @@
+cefr: A1
+title: Colours and descriptions
+description: Describe things and people with colours and everyday adjectives.
+items:
+  - {term: die Farbe, translations: [colour, color], pos: noun, gender: f, example: "Welche Farbe hat das Auto?", example_translation: "What colour is the car?"}
+  - {term: rot, translations: [red], pos: adj}
+  - {term: blau, translations: [blue], pos: adj, notes: "Blau sein (to be blue) means to be drunk, not sad."}
+  - {term: grün, translations: [green], pos: adj}
+  - {term: gelb, translations: [yellow], pos: adj}
+  - {term: schwarz, translations: [black], pos: adj}
+  - {term: weiß, translations: [white], pos: adj, alternatives: [weiss]}
+  - {term: grau, translations: [grey, gray], pos: adj}
+  - {term: braun, translations: [brown], pos: adj}
+  - {term: orange, translations: [orange], pos: adj}
+  - {term: rosa, translations: [pink], pos: adj, notes: "Usually doesn't take endings in everyday speech."}
+  - {term: groß, translations: [big, tall, large], pos: adj, alternatives: [gross]}
+  - {term: klein, translations: [small, little, short], pos: adj}
+  - {term: schön, translations: [beautiful, nice, lovely], pos: adj, example: "Schönes Wochenende!", example_translation: "Have a nice weekend!"}
+  - {term: hässlich, translations: [ugly], pos: adj}
+  - {term: neu, translations: [new], pos: adj}
+  - {term: alt, translations: [old], pos: adj, notes: "Also for age: Wie alt bist du?"}
+  - {term: schlecht, translations: [bad], pos: adj, notes: "Mir ist schlecht: I feel sick."}
+  - {term: heiß, translations: [hot], pos: adj, alternatives: [heiss], notes: "Es ist heiß: it's hot (weather). Mir ist heiß: I'm hot."}
+  - {term: warm, translations: [warm], pos: adj}
+  - {term: kalt, translations: [cold], pos: adj}
+  - {term: sehr, translations: [very], pos: adv, example: "Das Haus ist sehr groß.", example_translation: "The house is very big."}
+  - {key: cloze-rot, kind: cloze, term: "Das Auto ist ___.", answer: rot, translations: [The car is red.], notes: "After sein, the adjective takes no ending."}
+  - {key: cloze-roter, kind: cloze, term: "Das ist ein ___ Apfel.", answer: roter, translations: ["That's a red apple."], notes: "Before a noun, the adjective takes an ending: ein roter Apfel (m)."}
+  - {key: cloze-neue, kind: cloze, term: "Die ___ Wohnung ist schön.", answer: neue, translations: [The new apartment is nice.]}

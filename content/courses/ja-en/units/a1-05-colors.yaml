@@ -1,0 +1,28 @@
+cefr: A1
+title: Colours and descriptions
+description: Describe things and people with colours and everyday adjectives.
+items:
+  - {term: 色, reading: いろ (iro), alternatives: [いろ, iro], translations: [colour, color], pos: noun, example: "何色が好きですか。", example_translation: "What colour do you like?"}
+  - {term: 赤い, reading: あかい (akai), alternatives: [あかい, akai], translations: [red], pos: adj, notes: "The noun is 赤 (aka)."}
+  - {term: 青い, reading: あおい (aoi), alternatives: [あおい, aoi], translations: [blue], pos: adj, notes: "Traditionally also covers some greens: a green traffic light is 青信号 (aoshingō)."}
+  - {term: 緑, reading: みどり (midori), alternatives: [みどり, midori], translations: [green], pos: noun, notes: "A noun, so it takes の before another noun: 緑のかばん (a green bag)."}
+  - {term: 黄色い, reading: きいろい (kiiroi), alternatives: [きいろい, kiiroi], translations: [yellow], pos: adj}
+  - {term: 黒い, reading: くろい (kuroi), alternatives: [くろい, kuroi], translations: [black], pos: adj}
+  - {term: 白い, reading: しろい (shiroi), alternatives: [しろい, shiroi], translations: [white], pos: adj}
+  - {term: 灰色, reading: はいいろ (haiiro), alternatives: [はいいろ, haiiro, グレー, gurē, guree], translations: [grey, gray], pos: noun, notes: "Literally \"ash colour\". グレー (gurē) is common too."}
+  - {term: 茶色, reading: ちゃいろ (chairo), alternatives: [ちゃいろ, chairo], translations: [brown], pos: noun, notes: "Literally \"tea colour\"."}
+  - {term: オレンジ, reading: orenji, alternatives: [orenji], translations: [orange], pos: noun}
+  - {term: ピンク, reading: pinku, alternatives: [pinku], translations: [pink], pos: noun}
+  - {term: 大きい, reading: おおきい (ōkii), alternatives: [おおきい, ookii, ōkii, okii], translations: [big, large], pos: adj}
+  - {term: 小さい, reading: ちいさい (chiisai), alternatives: [ちいさい, chiisai], translations: [small, little], pos: adj}
+  - {term: きれい, reading: kirei, alternatives: [kirei, 綺麗], translations: [pretty, beautiful, clean], pos: adj, notes: "Ends in い but is a な-adjective: きれいな花 (a pretty flower)."}
+  - {term: 新しい, reading: あたらしい (atarashii), alternatives: [あたらしい, atarashii], translations: [new], pos: adj}
+  - {term: 古い, reading: ふるい (furui), alternatives: [ふるい, furui], translations: [old], pos: adj, notes: "For things, not people. An older person is 年上 (toshiue) or お年寄り (otoshiyori)."}
+  - {term: いい, reading: ii, alternatives: [ii, よい, yoi], translations: [good], pos: adj, notes: "Its other forms come from よい: よくない (not good)."}
+  - {term: 悪い, reading: わるい (warui), alternatives: [わるい, warui], translations: [bad], pos: adj}
+  - {term: 暑い, reading: あつい (atsui), alternatives: [あつい, atsui], translations: [hot], pos: adj, notes: "Hot weather. Hot to the touch is 熱い, also read あつい."}
+  - {term: 寒い, reading: さむい (samui), alternatives: [さむい, samui], translations: [cold], pos: adj, notes: "Cold weather. Cold to the touch is 冷たい (tsumetai)."}
+  - {term: とても, reading: totemo, alternatives: [totemo], translations: [very], pos: adv, example: "この家はとても大きいです。", example_translation: "This house is very big."}
+  - {key: cloze-akai, kind: cloze, term: "このりんごは___です。", reading: "このりんごは___です。(kono ringo wa ___ desu.)", answer: 赤い, alternatives: [あかい, akai], translations: [This apple is red.]}
+  - {key: cloze-na, kind: cloze, term: "きれい___花ですね。", reading: "きれい___はなですね。(kirei ___ hana desu ne.)", answer: な, alternatives: [na], translations: ["What a pretty flower!"], notes: "な-adjectives take な before a noun."}
+  - {key: cloze-midori-no, kind: cloze, term: "緑___かばんです。", reading: "みどり___かばんです。(midori ___ kaban desu.)", answer: の, alternatives: ["no"], translations: ["It's a green bag."], notes: "Colour nouns like 緑 take の before a noun."}

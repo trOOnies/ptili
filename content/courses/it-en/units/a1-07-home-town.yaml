@@ -1,0 +1,31 @@
+cefr: A1
+title: Home and town
+description: Talk about where you live and find your way around town.
+items:
+  - {term: la casa, translations: [house, home], pos: noun, gender: f, notes: "A casa: at home, or home (going there)."}
+  - {term: l'appartamento, translations: [apartment, flat], pos: noun, gender: m}
+  - {term: la camera, translations: [room, bedroom], pos: noun, gender: f, notes: "Camera da letto: bedroom."}
+  - {term: la cucina, translations: [kitchen, cooking, cuisine], pos: noun, gender: f}
+  - {term: il bagno, translations: [bathroom, toilet, bath], pos: noun, gender: m}
+  - {term: la porta, translations: [door], pos: noun, gender: f}
+  - {term: la finestra, translations: [window], pos: noun, gender: f}
+  - {term: il letto, translations: [bed], pos: noun, gender: m}
+  - {term: il tavolo, translations: [table], pos: noun, gender: m}
+  - {term: la sedia, translations: [chair], pos: noun, gender: f}
+  - {term: la città, translations: [city, town], pos: noun, gender: f, notes: "Doesn't change in the plural: le città."}
+  - {term: la strada, translations: [street, road], pos: noun, gender: f}
+  - {term: la piazza, translations: [square, town square], pos: noun, gender: f}
+  - {term: il negozio, translations: [shop, store], pos: noun, gender: m}
+  - {term: il supermercato, translations: [supermarket], pos: noun, gender: m}
+  - {term: la scuola, translations: [school], pos: noun, gender: f}
+  - {term: l'ospedale, translations: [hospital], pos: noun, gender: m}
+  - {term: la stazione, translations: [station, train station], pos: noun, gender: f}
+  - {term: la banca, translations: [bank], pos: noun, gender: f}
+  - {term: dov'è, translations: [where is], pos: phrase, example: "Scusi, dov'è la stazione?", example_translation: "Excuse me, where is the station?"}
+  - {term: c'è, translations: [there is], pos: phrase, notes: "Plural: ci sono (there are)."}
+  - {term: a destra, translations: [on the right, to the right, right], pos: phrase}
+  - {term: a sinistra, translations: [on the left, to the left, left], pos: phrase}
+  - {term: vicino, translations: [near, nearby, close], pos: adv, notes: "Near something: vicino a. Vicino alla stazione."}
+  - {key: cloze-c-e, kind: cloze, term: "Qui vicino ___ un bar.", answer: c'è, translations: [There's a café near here.], notes: "In Italy, a bar is a café."}
+  - {key: cloze-ci-sono, kind: cloze, term: "In cucina ci ___ due sedie.", answer: sono, translations: [There are two chairs in the kitchen.]}
+  - {key: cloze-a-casa, kind: cloze, term: "Stasera resto ___ casa.", answer: a, translations: [I'm staying at home tonight.]}

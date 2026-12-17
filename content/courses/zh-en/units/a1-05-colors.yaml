@@ -1,0 +1,29 @@
+cefr: A1
+title: Colours and descriptions
+description: Describe things and people with colours and everyday adjectives.
+items:
+  - {term: 颜色, reading: yánsè, alternatives: [yánsè], translations: [colour, color], pos: noun, example: "你喜欢什么颜色？", example_translation: "What colour do you like?"}
+  - {term: 红色, reading: hóngsè, alternatives: [hóngsè], translations: [red], pos: adj, notes: "色 means colour. Before a noun, 红 alone is enough: 红酒 (red wine)."}
+  - {term: 蓝色, reading: lánsè, alternatives: [lánsè], translations: [blue], pos: adj}
+  - {term: 绿色, reading: lǜsè, alternatives: [lǜsè, lvsè], translations: [green], pos: adj, notes: "ü is often typed as v."}
+  - {term: 黄色, reading: huángsè, alternatives: [huángsè], translations: [yellow], pos: adj}
+  - {term: 黑色, reading: hēisè, alternatives: [hēisè], translations: [black], pos: adj}
+  - {term: 白色, reading: báisè, alternatives: [báisè], translations: [white], pos: adj}
+  - {term: 灰色, reading: huīsè, alternatives: [huīsè], translations: [grey, gray], pos: adj}
+  - {term: 棕色, reading: zōngsè, alternatives: [zōngsè, 咖啡色, kāfēisè], translations: [brown], pos: adj, notes: "咖啡色 (kāfēisè, \"coffee colour\") is just as common."}
+  - {term: 橙色, reading: chéngsè, alternatives: [chéngsè], translations: [orange], pos: adj, notes: "The fruit is 橙子 (chéngzi)."}
+  - {term: 粉色, reading: fěnsè, alternatives: [fěnsè, 粉红色, fěnhóngsè], translations: [pink], pos: adj}
+  - {term: 大, reading: dà, alternatives: [dà], translations: [big, large], pos: adj, notes: "Also for age: 你多大？ How old are you?"}
+  - {term: 小, reading: xiǎo, alternatives: [xiǎo], translations: [small, little], pos: adj}
+  - {term: 漂亮, reading: piàoliang, alternatives: [piàoliang], translations: [beautiful, pretty], pos: adj}
+  - {term: 新, reading: xīn, alternatives: [xīn], translations: [new], pos: adj}
+  - {key: jiu-old, term: 旧, reading: jiù, alternatives: [jiù], translations: [old, used], pos: adj, notes: "For things. For people, use 老 (lǎo)."}
+  - {term: 老, reading: lǎo, alternatives: [lǎo], translations: [old], pos: adj, notes: "For people: 老人 (an old person). Also friendly before a surname: 老王."}
+  - {term: 好, reading: hǎo, alternatives: [hǎo], translations: [good, well], pos: adj}
+  - {term: 坏, reading: huài, alternatives: [huài], translations: [bad, broken], pos: adj}
+  - {term: 热, reading: rè, alternatives: [rè], translations: [hot], pos: adj, example: "今天很热。", example_translation: "It's hot today."}
+  - {term: 冷, reading: lěng, alternatives: [lěng], translations: [cold], pos: adj}
+  - {term: 很, reading: hěn, alternatives: [hěn], translations: [very], pos: adv, notes: "Before an adjective it is often just a link: 她很高 is simply \"she is tall\"."}
+  - {key: cloze-hen, kind: cloze, term: "这个苹果___红。", reading: "Zhège píngguǒ ___ hóng.", answer: 很, alternatives: [hěn], translations: [This apple is red.], notes: "Adjectives don't take 是: not 苹果是红."}
+  - {key: cloze-bai, kind: cloze, term: "我的车是___色的。", reading: "Wǒ de chē shì ___sè de.", answer: 白, alternatives: [bái], translations: [My car is white.]}
+  - {key: cloze-xin, kind: cloze, term: "这是一本___书。", reading: "Zhè shì yì běn ___ shū.", answer: 新, alternatives: [xīn], translations: [This is a new book.], notes: "One-syllable adjectives go straight before the noun."}

@@ -1,0 +1,28 @@
+cefr: A1
+title: Colours and descriptions
+description: Describe things and people with colours and everyday adjectives.
+items:
+  - {term: 색깔, reading: saekkkal, alternatives: [saekkkal, saekkal, 색, saek], translations: [colour, color], pos: noun, example: "무슨 색깔을 좋아해요?", example_translation: "What colour do you like?"}
+  - {term: 빨간색, reading: ppalgansaek, alternatives: [ppalgansaek], translations: [red], pos: noun, notes: "색 means colour. Before a noun, 빨간 alone: 빨간 사과 (a red apple)."}
+  - {term: 파란색, reading: paransaek, alternatives: [paransaek], translations: [blue], pos: noun}
+  - {term: 초록색, reading: choroksaek, alternatives: [choroksaek], translations: [green], pos: noun}
+  - {term: 노란색, reading: noransaek, alternatives: [noransaek], translations: [yellow], pos: noun}
+  - {term: 검은색, reading: geomeunsaek, alternatives: [geomeunsaek, 검정색, geomjeongsaek], translations: [black], pos: noun}
+  - {term: 흰색, reading: huinsaek, alternatives: [huinsaek, 하얀색, hayansaek], translations: [white], pos: noun}
+  - {term: 회색, reading: hoesaek, alternatives: [hoesaek], translations: [grey, gray], pos: noun}
+  - {term: 갈색, reading: galsaek, alternatives: [galsaek], translations: [brown], pos: noun}
+  - {term: 주황색, reading: juhwangsaek, alternatives: [juhwangsaek], translations: [orange], pos: noun}
+  - {term: 분홍색, reading: bunhongsaek, alternatives: [bunhongsaek, 핑크색, pingkeusaek], translations: [pink], pos: noun}
+  - {term: 크다, reading: keuda, alternatives: [keuda], translations: [to be big, big], pos: adj, notes: "Polite form: 커요 (keoyo). Before a noun: 큰 (keun)."}
+  - {term: 작다, reading: jakda, alternatives: [jakda], translations: [to be small, small], pos: adj, notes: "Polite form: 작아요 (jagayo). Before a noun: 작은 (jageun)."}
+  - {term: 예쁘다, reading: yeppeuda, alternatives: [yeppeuda], translations: [to be pretty, pretty], pos: adj, notes: "Polite form: 예뻐요 (yeppeoyo)."}
+  - {term: 새, reading: sae, alternatives: [sae], translations: [new], pos: adj, notes: "Only goes before a noun: 새 차 (a new car)."}
+  - {term: 오래되다, reading: oraedoeda, alternatives: [oraedoeda], translations: [to be old, old], pos: adj, notes: "For things. Before a noun: 오래된 (oraedoen). For people's age, use 나이가 많다."}
+  - {term: 좋다, reading: jota, alternatives: [jota], translations: [to be good, good], pos: adj, notes: "Polite form: 좋아요 (joayo)."}
+  - {term: 나쁘다, reading: nappeuda, alternatives: [nappeuda], translations: [to be bad, bad], pos: adj, notes: "Polite form: 나빠요 (nappayo)."}
+  - {term: 덥다, reading: deopda, alternatives: [deopda], translations: [to be hot, hot], pos: adj, notes: "For the weather. Polite form: 더워요 (deowoyo)."}
+  - {term: 춥다, reading: chupda, alternatives: [chupda], translations: [to be cold, cold], pos: adj, notes: "For the weather. Polite form: 추워요 (chuwoyo)."}
+  - {term: 아주, reading: aju, alternatives: [aju], translations: [very], pos: adv, notes: "정말 (jeongmal, really) is just as common in speech."}
+  - {key: cloze-keoyo, kind: cloze, term: "이 집은 아주 ___.", reading: "i jibeun aju ___.", answer: 커요, alternatives: [keoyo], translations: [This house is very big.], notes: "Korean adjectives are verbs: 크다 → 커요."}
+  - {key: cloze-sae, kind: cloze, term: "___ 차를 샀어요.", reading: "___ chareul sasseoyo.", answer: 새, alternatives: [sae], translations: [I bought a new car.]}
+  - {key: cloze-chuwoyo, kind: cloze, term: "오늘은 ___.", reading: "oneureun ___.", answer: 추워요, alternatives: [chuwoyo], translations: ["It's cold today."]}

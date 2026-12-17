@@ -1,0 +1,30 @@
+cefr: A1
+title: Days and time
+description: Name the days of the week, tell the time and make plans.
+items:
+  - {term: 星期一, reading: xīngqīyī, alternatives: [xīngqīyī], translations: [Monday], pos: noun, notes: "Literally \"week one\". The days are numbered from Monday."}
+  - {term: 星期二, reading: xīngqī'èr, alternatives: [xīngqī'èr], translations: [Tuesday], pos: noun}
+  - {term: 星期三, reading: xīngqīsān, alternatives: [xīngqīsān], translations: [Wednesday], pos: noun}
+  - {term: 星期四, reading: xīngqīsì, alternatives: [xīngqīsì], translations: [Thursday], pos: noun}
+  - {term: 星期五, reading: xīngqīwǔ, alternatives: [xīngqīwǔ], translations: [Friday], pos: noun}
+  - {term: 星期六, reading: xīngqīliù, alternatives: [xīngqīliù], translations: [Saturday], pos: noun}
+  - {term: 星期天, reading: xīngqītiān, alternatives: [xīngqītiān, 星期日, xīngqīrì], translations: [Sunday], pos: noun, notes: "The only day without a number. 星期日 is more formal."}
+  - {term: 天, reading: tiān, alternatives: [tiān], translations: [day, sky], pos: noun, notes: "Counted without a measure word: 三天 (three days)."}
+  - {term: 星期, reading: xīngqī, alternatives: [xīngqī], translations: [week], pos: noun, notes: "Also 周 (zhōu), common in writing."}
+  - {term: 月, reading: yuè, alternatives: [yuè], translations: [month, moon], pos: noun, notes: "Months are numbered: 一月 is January, 十二月 is December."}
+  - {term: 年, reading: nián, alternatives: [nián], translations: [year], pos: noun}
+  - {term: 小时, reading: xiǎoshí, alternatives: [xiǎoshí], translations: [hour], pos: noun, notes: "An hour of time: 两个小时 (two hours)."}
+  - {term: 点, reading: diǎn, alternatives: [diǎn], translations: ["o'clock"], pos: noun, notes: "The hour on the clock: 八点 (eight o'clock)."}
+  - {term: 今天, reading: jīntiān, alternatives: [jīntiān], translations: [today], pos: noun}
+  - {term: 明天, reading: míngtiān, alternatives: [míngtiān], translations: [tomorrow], pos: noun, example: "明天见！", example_translation: "See you tomorrow!"}
+  - {term: 昨天, reading: zuótiān, alternatives: [zuótiān], translations: [yesterday], pos: noun}
+  - {term: 现在, reading: xiànzài, alternatives: [xiànzài], translations: [now], pos: noun}
+  - {term: 上午, reading: shàngwǔ, alternatives: [shàngwǔ], translations: [morning], pos: noun, notes: "Late morning, before noon. Early morning is 早上 (zǎoshang)."}
+  - {term: 下午, reading: xiàwǔ, alternatives: [xiàwǔ], translations: [afternoon], pos: noun}
+  - {term: 晚上, reading: wǎnshang, alternatives: [wǎnshang], translations: [evening, night], pos: noun}
+  - {term: 现在几点？, reading: "xiànzài jǐ diǎn?", alternatives: [xiànzài jǐ diǎn], translations: ["what time is it?"], pos: phrase, notes: "Literally \"now how many o'clock?\"."}
+  - {term: 三点, reading: sān diǎn, alternatives: [sān diǎn], translations: [three o'clock], pos: phrase}
+  - {term: 半, reading: bàn, alternatives: [bàn], translations: [half, half past], pos: num, example: "三点半", example_translation: "half past three"}
+  - {key: cloze-dian, kind: cloze, term: "现在两___。", reading: "Xiànzài liǎng ___.", answer: 点, alternatives: [diǎn], translations: ["It's two o'clock."], notes: "Two o'clock uses 两, not 二."}
+  - {key: cloze-ji, kind: cloze, term: "今天星期___？", reading: "Jīntiān xīngqī ___?", answer: 几, alternatives: [jǐ], translations: ["What day is it today?"], notes: "几 (how many) asks for a number."}
+  - {key: cloze-ban, kind: cloze, term: "我七点___起床。", reading: "Wǒ qī diǎn ___ qǐchuáng.", answer: 半, alternatives: [bàn], translations: [I get up at half past seven.], notes: "The time goes before the verb."}

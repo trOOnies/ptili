@@ -1,0 +1,30 @@
+cefr: A1
+title: Los días y la hora
+description: Nombra los días de la semana, di la hora y haz planes.
+items:
+  - {term: Monday, translations: [lunes], pos: noun, notes: "Los días de la semana siempre se escriben con mayúscula en inglés."}
+  - {term: Tuesday, translations: [martes], pos: noun}
+  - {term: Wednesday, translations: [miércoles], pos: noun, notes: "Se pronuncia \"uénsdei\": la primera d no suena."}
+  - {term: Thursday, translations: [jueves], pos: noun}
+  - {term: Friday, translations: [viernes], pos: noun}
+  - {term: Saturday, translations: [sábado], pos: noun}
+  - {term: Sunday, translations: [domingo], pos: noun}
+  - {term: day, translations: [el día], pos: noun}
+  - {term: week, translations: [la semana], pos: noun}
+  - {term: month, translations: [el mes], pos: noun}
+  - {term: year, translations: [el año], pos: noun}
+  - {term: hour, translations: [la hora], pos: noun, notes: "La h no suena: an hour. Para preguntar la hora se usa time."}
+  - {term: today, translations: [hoy], pos: adv}
+  - {term: tomorrow, translations: [mañana], pos: adv, example: "See you tomorrow!", example_translation: "¡Hasta mañana!"}
+  - {term: yesterday, translations: [ayer], pos: adv}
+  - {term: now, translations: [ahora], pos: adv}
+  - {term: morning, translations: [la mañana], pos: noun}
+  - {term: afternoon, translations: [la tarde], pos: noun}
+  - {term: evening, translations: [la tarde, la noche (temprano)], pos: noun, notes: "Desde que oscurece hasta la hora de dormir."}
+  - {term: night, translations: [la noche], pos: noun}
+  - {term: "what time is it?", translations: ["¿qué hora es?"], pos: phrase}
+  - {term: "it's three o'clock", alternatives: ["it is three o'clock"], translations: [son las tres], pos: phrase, notes: "O'clock solo se usa con la hora en punto."}
+  - {term: half past, translations: [y media], pos: phrase, example: "It's half past four.", example_translation: "Son las cuatro y media."}
+  - {key: cloze-on-monday, kind: cloze, term: "I go to the gym ___ Monday.", answer: "on", translations: [Voy al gimnasio el lunes.], notes: "Con los días se usa on: on Monday, on Sundays."}
+  - {key: cloze-at-eight, kind: cloze, term: "The train leaves ___ eight o'clock.", answer: at, translations: [El tren sale a las ocho.], notes: "Con la hora se usa at."}
+  - {key: cloze-in-the-morning, kind: cloze, term: "I drink coffee ___ the morning.", answer: in, translations: [Tomo café por la mañana.], notes: "In the morning, in the afternoon, in the evening, pero at night."}

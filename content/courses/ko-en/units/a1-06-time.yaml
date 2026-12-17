@@ -1,0 +1,30 @@
+cefr: A1
+title: Days and time
+description: Name the days of the week, tell the time and make plans.
+items:
+  - {term: 월요일, reading: woryoil, alternatives: [woryoil], translations: [Monday], pos: noun, notes: "Moon day."}
+  - {term: 화요일, reading: hwayoil, alternatives: [hwayoil], translations: [Tuesday], pos: noun, notes: "Fire day."}
+  - {term: 수요일, reading: suyoil, alternatives: [suyoil], translations: [Wednesday], pos: noun, notes: "Water day."}
+  - {term: 목요일, reading: mogyoil, alternatives: [mogyoil], translations: [Thursday], pos: noun, notes: "Wood day."}
+  - {term: 금요일, reading: geumyoil, alternatives: [geumyoil], translations: [Friday], pos: noun, notes: "Metal (gold) day."}
+  - {term: 토요일, reading: toyoil, alternatives: [toyoil], translations: [Saturday], pos: noun, notes: "Earth day."}
+  - {term: 일요일, reading: iryoil, alternatives: [iryoil], translations: [Sunday], pos: noun, notes: "Sun day."}
+  - {term: 날, reading: nal, alternatives: [nal], translations: [day], pos: noun}
+  - {term: 주, reading: ju, alternatives: [ju], translations: [week], pos: noun, notes: "This week: 이번 주 (ibeon ju). Next week: 다음 주 (daeum ju)."}
+  - {term: 주말, reading: jumal, alternatives: [jumal], translations: [weekend], pos: noun}
+  - {term: 달, reading: dal, alternatives: [dal], translations: [month, moon], pos: noun, notes: "Month names use 월 (wol): 일월 (irwol) is January."}
+  - {term: 해, reading: hae, alternatives: [hae], translations: [year, sun], pos: noun, notes: "With a number, years use 년 (nyeon): 2026년."}
+  - {term: 시간, reading: sigan, alternatives: [sigan], translations: [time, hour, hours], pos: noun, notes: "Two hours: 두 시간 (du sigan)."}
+  - {term: 오늘, reading: oneul, alternatives: [oneul], translations: [today], pos: noun}
+  - {term: 내일, reading: naeil, alternatives: [naeil], translations: [tomorrow], pos: noun, example: "내일 봐요!", example_translation: "See you tomorrow!"}
+  - {term: 어제, reading: eoje, alternatives: [eoje], translations: [yesterday], pos: noun}
+  - {term: 지금, reading: jigeum, alternatives: [jigeum], translations: [now], pos: noun}
+  - {term: 오전, reading: ojeon, alternatives: [ojeon], translations: [morning, a.m.], pos: noun, notes: "The morning as a time of day is 아침 (achim), which also means breakfast."}
+  - {term: 오후, reading: ohu, alternatives: [ohu], translations: [afternoon, p.m.], pos: noun}
+  - {term: 밤, reading: bam, alternatives: [bam], translations: [night], pos: noun, notes: "Evening is 저녁 (jeonyeok), which also means dinner."}
+  - {term: "몇 시예요?", reading: "myeot siyeyo?", alternatives: [myeot siyeyo, 몇 시에요], translations: ["what time is it?"], pos: phrase}
+  - {term: 세 시, reading: se si, alternatives: [세시, se si, sesi], translations: [three o'clock], pos: phrase, notes: "Hours use native numbers: 한 시, 두 시, 세 시."}
+  - {term: 반, reading: ban, alternatives: [ban], translations: [half, half past], pos: noun, example: "세 시 반", example_translation: "half past three"}
+  - {key: cloze-si, kind: cloze, term: "지금 두 ___예요.", reading: "jigeum du ___yeyo.", answer: 시, alternatives: [si], translations: ["It's two o'clock now."]}
+  - {key: cloze-yoil, kind: cloze, term: "오늘은 무슨 ___이에요?", reading: "oneureun museun ___ieyo?", answer: 요일, alternatives: [yoil], translations: ["What day is it today?"]}
+  - {key: cloze-e-time, kind: cloze, term: "일곱 시___ 일어나요.", reading: "ilgop si___ ireonayo.", answer: 에, alternatives: [e], translations: [I get up at seven.], notes: "에 marks a point in time, as well as a place."}

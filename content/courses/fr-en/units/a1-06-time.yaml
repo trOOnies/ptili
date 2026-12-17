@@ -1,0 +1,30 @@
+cefr: A1
+title: Days and time
+description: Name the days of the week, tell the time and make plans.
+items:
+  - {term: lundi, translations: [Monday], pos: noun, gender: m, notes: "Days of the week are not capitalised in French."}
+  - {term: mardi, translations: [Tuesday], pos: noun, gender: m}
+  - {term: mercredi, translations: [Wednesday], pos: noun, gender: m}
+  - {term: jeudi, translations: [Thursday], pos: noun, gender: m}
+  - {term: vendredi, translations: [Friday], pos: noun, gender: m}
+  - {term: samedi, translations: [Saturday], pos: noun, gender: m}
+  - {term: dimanche, translations: [Sunday], pos: noun, gender: m}
+  - {term: le jour, translations: [day], pos: noun, gender: m}
+  - {term: la semaine, translations: [week], pos: noun, gender: f}
+  - {term: le mois, translations: [month], pos: noun, gender: m}
+  - {term: l'an, translations: [year], pos: noun, gender: m, alternatives: [l'année], notes: "L'an for counting (vingt ans), l'année for the length of time (toute l'année)."}
+  - {term: l'heure, translations: [hour, time, o'clock], pos: noun, gender: f}
+  - {term: aujourd'hui, translations: [today], pos: adv}
+  - {term: demain, translations: [tomorrow], pos: adv, example: "À demain !", example_translation: "See you tomorrow!"}
+  - {term: hier, translations: [yesterday], pos: adv}
+  - {term: maintenant, translations: [now], pos: adv}
+  - {term: le matin, translations: [morning], pos: noun, gender: m}
+  - {term: l'après-midi, translations: [afternoon], pos: noun, gender: m}
+  - {term: le soir, translations: [evening], pos: noun, gender: m}
+  - {term: la nuit, translations: [night], pos: noun, gender: f}
+  - {term: "quelle heure est-il ?", translations: ["what time is it?"], pos: phrase}
+  - {term: il est trois heures, translations: ["it's three o'clock", it is three o'clock], pos: phrase}
+  - {term: et demie, translations: [half past, thirty], pos: phrase, example: "Il est quatre heures et demie.", example_translation: "It's half past four."}
+  - {key: cloze-heures, kind: cloze, term: "Il est deux ___.", answer: heures, translations: ["It's two o'clock."], notes: "French always says heure(s), even when English drops o'clock."}
+  - {key: cloze-heure, kind: cloze, term: "Il est une ___.", answer: heure, translations: ["It's one o'clock."], notes: "Singular for one o'clock."}
+  - {key: cloze-le-samedi, kind: cloze, term: "___ samedi, je vais à la plage.", answer: le, translations: [On Saturdays I go to the beach.], notes: "With le, a day means \"every\": le samedi, on Saturdays."}

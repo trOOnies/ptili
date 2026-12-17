@@ -1,0 +1,29 @@
+cefr: A1
+title: Colours and descriptions
+description: Describe things and people with colours and everyday adjectives.
+items:
+  - {term: a cor, translations: [colour, color], pos: noun, gender: f, example: "De que cor é?", example_translation: "What colour is it?"}
+  - {term: vermelho, translations: [red], pos: adj, notes: "Feminine: vermelha. Plural: vermelhos, vermelhas."}
+  - {term: azul, translations: [blue], pos: adj, notes: "Same form for masculine and feminine. Plural: azuis."}
+  - {term: verde, translations: [green], pos: adj, notes: "Same form for masculine and feminine. Plural: verdes."}
+  - {term: amarelo, translations: [yellow], pos: adj}
+  - {term: preto, translations: [black], pos: adj, notes: "Negro also exists, but preto is the everyday word for the colour."}
+  - {term: branco, translations: [white], pos: adj}
+  - {term: cinza, translations: [grey, gray], pos: adj, notes: "Doesn't change: os carros cinza."}
+  - {term: marrom, translations: [brown], pos: adj, notes: "Plural: marrons."}
+  - {term: laranja, translations: [orange], pos: adj, notes: "Doesn't change: as camisas laranja. Also the fruit (a laranja)."}
+  - {term: rosa, translations: [pink], pos: adj, notes: "Doesn't change. As a noun, a rosa is a rose."}
+  - {term: grande, translations: [big, large], pos: adj}
+  - {term: pequeno, translations: [small, little], pos: adj}
+  - {term: bonito, translations: [pretty, nice, beautiful, handsome], pos: adj, alternatives: [lindo], notes: "Lindo is even stronger: gorgeous, lovely."}
+  - {term: feio, translations: [ugly], pos: adj}
+  - {term: novo, translations: [new, young], pos: adj}
+  - {term: velho, translations: [old], pos: adj, notes: "For people, idoso is more polite."}
+  - {term: bom, translations: [good], pos: adj, notes: "Feminine: boa. Bem is the adverb: tudo bem."}
+  - {term: ruim, translations: [bad], pos: adj, notes: "Mau also exists, but ruim is the everyday word in Brazil."}
+  - {term: quente, translations: [hot, warm], pos: adj, notes: "Está quente: it's hot (weather)."}
+  - {term: frio, translations: [cold], pos: adj}
+  - {term: muito, translations: [very, a lot], pos: adv, example: "A casa é muito grande.", example_translation: "The house is very big."}
+  - {key: cloze-vermelha, kind: cloze, term: "A camisa é ___.", answer: vermelha, translations: [The shirt is red.], notes: "A camisa is feminine, so vermelho becomes vermelha."}
+  - {key: cloze-amarelas, kind: cloze, term: "As flores são ___.", answer: amarelas, translations: [The flowers are yellow.]}
+  - {key: cloze-nova, kind: cloze, term: "Eu tenho uma bicicleta ___.", answer: nova, translations: [I have a new bike.], notes: "Most adjectives come after the noun."}

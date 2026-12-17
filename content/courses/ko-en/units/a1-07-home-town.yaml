@@ -1,0 +1,31 @@
+cefr: A1
+title: Home and town
+description: Talk about where you live and find your way around town.
+items:
+  - {term: 집, reading: jip, alternatives: [jip], translations: [house, home], pos: noun}
+  - {term: 아파트, reading: apateu, alternatives: [apateu], translations: [apartment, flat], pos: noun, notes: "Most people in Korean cities live in tall apartment blocks."}
+  - {term: 방, reading: bang, alternatives: [bang], translations: [room], pos: noun, notes: "Also in place names: 노래방 (noraebang), a karaoke room."}
+  - {term: 침실, reading: chimsil, alternatives: [chimsil], translations: [bedroom], pos: noun}
+  - {term: 부엌, reading: bueok, alternatives: [bueok, 주방, jubang], translations: [kitchen], pos: noun}
+  - {term: 화장실, reading: hwajangsil, alternatives: [hwajangsil], translations: [bathroom, toilet, restroom], pos: noun}
+  - {term: 문, reading: mun, alternatives: [mun], translations: [door], pos: noun}
+  - {term: 창문, reading: changmun, alternatives: [changmun], translations: [window], pos: noun}
+  - {term: 침대, reading: chimdae, alternatives: [chimdae], translations: [bed], pos: noun}
+  - {term: 식탁, reading: siktak, alternatives: [siktak, 테이블, teibeul], translations: [table, dining table], pos: noun}
+  - {term: 의자, reading: uija, alternatives: [uija], translations: [chair], pos: noun}
+  - {term: 도시, reading: dosi, alternatives: [dosi], translations: [city], pos: noun}
+  - {term: 길, reading: gil, alternatives: [gil], translations: [road, street, way], pos: noun}
+  - {term: 가게, reading: gage, alternatives: [gage], translations: [shop, store], pos: noun}
+  - {term: 마트, reading: mateu, alternatives: [mateu, 슈퍼마켓, syupeomaket], translations: [supermarket], pos: noun}
+  - {term: 학교, reading: hakgyo, alternatives: [hakgyo], translations: [school], pos: noun}
+  - {term: 병원, reading: byeongwon, alternatives: [byeongwon], translations: [hospital], pos: noun}
+  - {term: 역, reading: yeok, alternatives: [yeok], translations: [station, train station], pos: noun, notes: "A subway station is 지하철역 (jihacheollyeok)."}
+  - {term: 은행, reading: eunhaeng, alternatives: [eunhaeng], translations: [bank], pos: noun}
+  - {term: "어디예요?", reading: "eodiyeyo?", alternatives: [eodiyeyo, 어디에요], translations: ["where is it?", where is], pos: phrase, example: "실례지만, 역이 어디예요?", example_translation: "Excuse me, where is the station?"}
+  - {term: 있어요, reading: isseoyo, alternatives: [isseoyo], translations: [there is, to have, to be (somewhere)], pos: verb, notes: "The opposite is 없어요 (eopseoyo): there isn't, I don't have."}
+  - {term: 오른쪽, reading: oreunjjok, alternatives: [oreunjjok], translations: [right, right side], pos: noun}
+  - {term: 왼쪽, reading: oenjjok, alternatives: [oenjjok], translations: [left, left side], pos: noun}
+  - {term: 근처, reading: geuncheo, alternatives: [geuncheo], translations: [nearby, near, vicinity], pos: noun, notes: "Near the station: 역 근처 (yeok geuncheo)."}
+  - {key: cloze-eodi, kind: cloze, term: "화장실이 ___예요?", reading: "hwajangsiri ___yeyo?", answer: 어디, alternatives: [eodi], translations: ["Where is the bathroom?"]}
+  - {key: cloze-isseoyo, kind: cloze, term: "이 근처에 은행이 ___?", reading: "i geuncheoe eunhaengi ___?", answer: 있어요, alternatives: [isseoyo], translations: ["Is there a bank near here?"]}
+  - {key: cloze-jibe, kind: cloze, term: "저는 지금 ___에 있어요.", reading: "jeoneun jigeum ___e isseoyo.", answer: 집, alternatives: [jip], translations: ["I'm at home now."]}

@@ -1,0 +1,29 @@
+cefr: A1
+title: Days and time
+description: Name the days of the week, tell the time and make plans.
+items:
+  - {term: 月曜日, reading: げつようび (getsuyōbi), alternatives: [げつようび, getsuyoubi, getsuyōbi, getsuyobi], translations: [Monday], pos: noun, notes: "Moon day."}
+  - {term: 火曜日, reading: かようび (kayōbi), alternatives: [かようび, kayoubi, kayōbi, kayobi], translations: [Tuesday], pos: noun, notes: "Fire day."}
+  - {term: 水曜日, reading: すいようび (suiyōbi), alternatives: [すいようび, suiyoubi, suiyōbi, suiyobi], translations: [Wednesday], pos: noun, notes: "Water day."}
+  - {term: 木曜日, reading: もくようび (mokuyōbi), alternatives: [もくようび, mokuyoubi, mokuyōbi, mokuyobi], translations: [Thursday], pos: noun, notes: "Wood day."}
+  - {term: 金曜日, reading: きんようび (kin'yōbi), alternatives: [きんようび, kinyoubi, kin'yōbi, kinyobi], translations: [Friday], pos: noun, notes: "Gold (metal) day."}
+  - {term: 土曜日, reading: どようび (doyōbi), alternatives: [どようび, doyoubi, doyōbi, doyobi], translations: [Saturday], pos: noun, notes: "Earth day."}
+  - {term: 日曜日, reading: にちようび (nichiyōbi), alternatives: [にちようび, nichiyoubi, nichiyōbi, nichiyobi], translations: [Sunday], pos: noun, notes: "Sun day."}
+  - {term: 週, reading: しゅう (shū), alternatives: [しゅう, shuu, shū, shu], translations: [week], pos: noun, notes: "This week: 今週 (konshū). Next week: 来週 (raishū)."}
+  - {term: 週末, reading: しゅうまつ (shūmatsu), alternatives: [しゅうまつ, shuumatsu, shūmatsu, shumatsu], translations: [weekend], pos: noun}
+  - {term: 月, reading: つき (tsuki), alternatives: [つき, tsuki], translations: [month, moon], pos: noun, notes: "Month names use がつ (gatsu): 一月 (ichigatsu) is January."}
+  - {term: 年, reading: とし (toshi), alternatives: [とし, toshi], translations: [year], pos: noun, notes: "After a number it is read ねん (nen): 二〇二六年."}
+  - {term: 時間, reading: じかん (jikan), alternatives: [じかん, jikan], translations: [time, hour, hours], pos: noun, notes: "Two hours: 二時間 (nijikan)."}
+  - {term: 今日, reading: きょう (kyō), alternatives: [きょう, kyou, kyō, kyo], translations: [today], pos: noun}
+  - {term: 明日, reading: あした (ashita), alternatives: [あした, ashita], translations: [tomorrow], pos: noun, example: "また明日。", example_translation: "See you tomorrow."}
+  - {term: 昨日, reading: きのう (kinō), alternatives: [きのう, kinou, kinō, kino], translations: [yesterday], pos: noun}
+  - {term: 今, reading: いま (ima), alternatives: [いま, ima], translations: [now], pos: noun}
+  - {term: 朝, reading: あさ (asa), alternatives: [あさ, asa], translations: [morning], pos: noun}
+  - {term: 午後, reading: ごご (gogo), alternatives: [ごご, gogo], translations: [afternoon, p.m.], pos: noun, notes: "Before noon, a.m., is 午前 (gozen)."}
+  - {term: 夜, reading: よる (yoru), alternatives: [よる, yoru], translations: [night, evening], pos: noun}
+  - {term: 今何時ですか, reading: いまなんじですか (ima nanji desu ka), alternatives: [いまなんじですか, ima nanji desu ka], translations: ["what time is it?"], pos: phrase}
+  - {term: 三時, reading: さんじ (sanji), alternatives: [さんじ, sanji], translations: [three o'clock], pos: noun}
+  - {term: 半, reading: はん (han), alternatives: [はん, han], translations: [half, half past], pos: noun, example: "三時半", example_translation: "half past three"}
+  - {key: cloze-ji, kind: cloze, term: "今、二___です。", reading: "いま、に___です。(ima, ni ___ desu.)", answer: 時, alternatives: [じ, ji], translations: ["It's two o'clock."]}
+  - {key: cloze-ni-time, kind: cloze, term: "七時___起きます。", reading: "しちじ___おきます。(shichiji ___ okimasu.)", answer: に, alternatives: [ni], translations: [I get up at seven.], notes: "に marks a point in time: at seven, on Monday."}
+  - {key: cloze-nan-youbi, kind: cloze, term: "今日は___曜日ですか。", reading: "きょうは___ようびですか。(kyō wa ___yōbi desu ka.)", answer: 何, alternatives: [なん, nan], translations: ["What day is it today?"]}

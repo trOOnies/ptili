@@ -1,0 +1,32 @@
+cefr: A1
+title: Home and town
+description: Talk about where you live and find your way around town.
+items:
+  - {term: das Haus, translations: [house], pos: noun, gender: n, notes: "Zu Hause: at home. Nach Hause: home (going there)."}
+  - {term: die Wohnung, translations: [apartment, flat], pos: noun, gender: f}
+  - {term: das Zimmer, translations: [room], pos: noun, gender: n}
+  - {term: das Schlafzimmer, translations: [bedroom], pos: noun, gender: n, notes: "Schlaf (sleep) + Zimmer (room)."}
+  - {term: die Küche, translations: [kitchen, cooking, cuisine], pos: noun, gender: f}
+  - {term: das Bad, translations: [bathroom, bath], pos: noun, gender: n, notes: "The toilet is die Toilette or das WC."}
+  - {term: die Tür, translations: [door], pos: noun, gender: f}
+  - {term: das Fenster, translations: [window], pos: noun, gender: n}
+  - {term: das Bett, translations: [bed], pos: noun, gender: n}
+  - {term: der Tisch, translations: [table], pos: noun, gender: m}
+  - {term: der Stuhl, translations: [chair], pos: noun, gender: m}
+  - {term: die Stadt, translations: [city, town], pos: noun, gender: f}
+  - {term: die Straße, translations: [street, road], pos: noun, gender: f, alternatives: [die Strasse]}
+  - {term: der Platz, translations: [square, place, seat], pos: noun, gender: m}
+  - {term: das Geschäft, translations: [shop, store, business], pos: noun, gender: n, alternatives: [der Laden]}
+  - {term: der Supermarkt, translations: [supermarket], pos: noun, gender: m}
+  - {term: die Schule, translations: [school], pos: noun, gender: f}
+  - {term: das Krankenhaus, translations: [hospital], pos: noun, gender: n, notes: "Literally \"sick house\"."}
+  - {term: der Bahnhof, translations: [train station, station], pos: noun, gender: m}
+  - {term: die Bank, translations: [bank, bench], pos: noun, gender: f}
+  - {term: wo ist, translations: [where is], pos: phrase, example: "Entschuldigung, wo ist der Bahnhof?", example_translation: "Excuse me, where is the station?"}
+  - {term: es gibt, translations: [there is, there are], pos: phrase, notes: "Takes the accusative: Es gibt einen Park."}
+  - {term: rechts, translations: [on the right, to the right, right], pos: adv}
+  - {term: links, translations: [on the left, to the left, left], pos: adv}
+  - {term: in der Nähe, translations: [nearby, near, close by], pos: phrase, notes: "Near something: in der Nähe von. In der Nähe vom Bahnhof."}
+  - {key: cloze-gibt, kind: cloze, term: "Hier ___ es ein Café.", answer: gibt, translations: [There's a café here.]}
+  - {key: cloze-wo-ist, kind: cloze, term: "___ ist die Bank?", answer: wo, translations: ["Where is the bank?"]}
+  - {key: cloze-zu-hause, kind: cloze, term: "Heute Abend bleibe ich ___ Hause.", answer: zu, translations: [I'm staying at home tonight.]}

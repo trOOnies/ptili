@@ -1,0 +1,31 @@
+cefr: A1
+title: Days and time
+description: Name the days of the week, tell the time and make plans.
+items:
+  - {term: der Montag, translations: [Monday], pos: noun, gender: m, notes: "All days are masculine: der Montag, am Montag (on Monday)."}
+  - {term: der Dienstag, translations: [Tuesday], pos: noun, gender: m}
+  - {term: der Mittwoch, translations: [Wednesday], pos: noun, gender: m, notes: "Literally \"mid-week\"."}
+  - {term: der Donnerstag, translations: [Thursday], pos: noun, gender: m}
+  - {term: der Freitag, translations: [Friday], pos: noun, gender: m}
+  - {term: der Samstag, translations: [Saturday], pos: noun, gender: m, notes: "In northern Germany also der Sonnabend."}
+  - {term: der Sonntag, translations: [Sunday], pos: noun, gender: m}
+  - {term: der Tag, translations: [day], pos: noun, gender: m}
+  - {term: die Woche, translations: [week], pos: noun, gender: f}
+  - {term: der Monat, translations: [month], pos: noun, gender: m}
+  - {term: das Jahr, translations: [year], pos: noun, gender: n}
+  - {term: die Stunde, translations: [hour], pos: noun, gender: f, notes: "An hour of time. For the clock, use Uhr."}
+  - {term: die Uhr, translations: [clock, watch, o'clock], pos: noun, gender: f}
+  - {term: heute, translations: [today], pos: adv}
+  - {term: morgen, translations: [tomorrow], pos: adv, example: "Bis morgen!", example_translation: "See you tomorrow!", notes: "Der Morgen (capital M) is the morning."}
+  - {term: gestern, translations: [yesterday], pos: adv}
+  - {term: jetzt, translations: [now], pos: adv}
+  - {term: der Morgen, translations: [morning], pos: noun, gender: m}
+  - {term: der Nachmittag, translations: [afternoon], pos: noun, gender: m}
+  - {term: der Abend, translations: [evening], pos: noun, gender: m}
+  - {term: die Nacht, translations: [night], pos: noun, gender: f}
+  - {term: "wie spät ist es?", translations: ["what time is it?"], pos: phrase, alternatives: ["wie viel Uhr ist es?"], notes: "Literally \"how late is it?\"."}
+  - {term: es ist drei Uhr, translations: ["it's three o'clock", it is three o'clock], pos: phrase}
+  - {term: halb vier, translations: [half past three, "3:30"], pos: phrase, notes: "Careful: halb vier means half-way to four, so 3:30, not 4:30."}
+  - {key: cloze-uhr, kind: cloze, term: "Es ist zwei ___.", answer: Uhr, translations: ["It's two o'clock."]}
+  - {key: cloze-am-montag, kind: cloze, term: "___ Montag gehe ich ins Kino.", answer: am, translations: ["On Monday I'm going to the cinema."], notes: "On + day is am: am Montag, am Wochenende."}
+  - {key: cloze-um, kind: cloze, term: "Der Zug fährt ___ acht Uhr.", answer: um, translations: [The train leaves at eight o'clock.], notes: "At + clock time is um."}

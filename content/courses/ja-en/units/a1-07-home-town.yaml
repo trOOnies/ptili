@@ -1,0 +1,31 @@
+cefr: A1
+title: Home and town
+description: Talk about where you live and find your way around town.
+items:
+  - {term: 家, reading: いえ (ie), alternatives: [いえ, ie, うち, uchi], translations: [house, home], pos: noun, notes: "うち (uchi) is also used, especially for your own home."}
+  - {term: アパート, reading: apāto, alternatives: [apaato, apāto, apato], translations: [apartment, flat], pos: noun, notes: "A larger, sturdier block of flats is a マンション (manshon), not a mansion."}
+  - {term: 部屋, reading: へや (heya), alternatives: [へや, heya], translations: [room], pos: noun}
+  - {term: 台所, reading: だいどころ (daidokoro), alternatives: [だいどころ, daidokoro, キッチン, kicchin], translations: [kitchen], pos: noun}
+  - {term: トイレ, reading: toire, alternatives: [toire], translations: [toilet, bathroom, restroom], pos: noun}
+  - {term: お風呂, reading: おふろ (ofuro), alternatives: [おふろ, ofuro], translations: [bath, bathtub], pos: noun, notes: "In Japanese homes the bath and the toilet are usually separate rooms."}
+  - {term: ドア, reading: doa, alternatives: [doa], translations: [door], pos: noun}
+  - {term: 窓, reading: まど (mado), alternatives: [まど, mado], translations: [window], pos: noun}
+  - {term: ベッド, reading: beddo, alternatives: [beddo], translations: [bed], pos: noun}
+  - {term: テーブル, reading: tēburu, alternatives: [teeburu, tēburu, teburu], translations: [table], pos: noun}
+  - {term: 椅子, reading: いす (isu), alternatives: [いす, isu], translations: [chair], pos: noun}
+  - {term: 町, reading: まち (machi), alternatives: [まち, machi], translations: [town, city], pos: noun}
+  - {term: 道, reading: みち (michi), alternatives: [みち, michi], translations: [road, street, way], pos: noun}
+  - {term: 店, reading: みせ (mise), alternatives: [みせ, mise], translations: [shop, store], pos: noun}
+  - {term: スーパー, reading: sūpā, alternatives: [suupaa, sūpā, supa], translations: [supermarket], pos: noun}
+  - {term: 学校, reading: がっこう (gakkō), alternatives: [がっこう, gakkou, gakkō, gakko], translations: [school], pos: noun}
+  - {term: 病院, reading: びょういん (byōin), alternatives: [びょういん, byouin, byōin, byoin], translations: [hospital], pos: noun, notes: "Don't confuse it with 美容院 (biyōin), a hair salon."}
+  - {term: 駅, reading: えき (eki), alternatives: [えき, eki], translations: [station, train station], pos: noun}
+  - {term: 銀行, reading: ぎんこう (ginkō), alternatives: [ぎんこう, ginkou, ginkō, ginko], translations: [bank], pos: noun}
+  - {term: どこですか, reading: doko desu ka, alternatives: [doko desu ka], translations: ["where is it?", where is], pos: phrase, example: "すみません、駅はどこですか。", example_translation: "Excuse me, where is the station?"}
+  - {term: あります, reading: arimasu, alternatives: [arimasu], translations: [there is, to be, to have], pos: verb, notes: "For things. For people and animals, use います (imasu)."}
+  - {term: 右, reading: みぎ (migi), alternatives: [みぎ, migi], translations: [right], pos: noun, notes: "On the right: 右に (migi ni)."}
+  - {term: 左, reading: ひだり (hidari), alternatives: [ひだり, hidari], translations: [left], pos: noun}
+  - {term: 近く, reading: ちかく (chikaku), alternatives: [ちかく, chikaku], translations: [nearby, near, close by], pos: noun, notes: "Near the station: 駅の近く (eki no chikaku)."}
+  - {key: cloze-doko, kind: cloze, term: "駅は___ですか。", reading: "えきは___ですか。(eki wa ___ desu ka.)", answer: どこ, alternatives: [doko], translations: ["Where is the station?"]}
+  - {key: cloze-arimasu, kind: cloze, term: "近くに銀行が___。", reading: "ちかくにぎんこうが___。(chikaku ni ginkō ga ___.)", answer: あります, alternatives: [arimasu], translations: [There is a bank nearby.]}
+  - {key: cloze-imasu, kind: cloze, term: "家に猫が___。", reading: "いえにねこが___。(ie ni neko ga ___.)", answer: います, alternatives: [imasu], translations: [There's a cat at home.], notes: "A cat is alive, so います, not あります."}

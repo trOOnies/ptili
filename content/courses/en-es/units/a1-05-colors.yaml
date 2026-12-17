@@ -1,0 +1,29 @@
+cefr: A1
+title: Colores y descripciones
+description: Describe cosas y personas con colores y adjetivos cotidianos.
+items:
+  - {term: colour, alternatives: [color], translations: [el color], pos: noun, example: "What colour is it?", example_translation: "¿De qué color es?", notes: "Colour en el Reino Unido, color en Estados Unidos."}
+  - {term: red, translations: [rojo], pos: adj}
+  - {term: blue, translations: [azul], pos: adj}
+  - {term: green, translations: [verde], pos: adj}
+  - {term: yellow, translations: [amarillo], pos: adj}
+  - {term: black, translations: [negro], pos: adj}
+  - {term: white, translations: [blanco], pos: adj}
+  - {term: grey, alternatives: [gray], translations: [gris], pos: adj, notes: "Grey en el Reino Unido, gray en Estados Unidos."}
+  - {term: brown, translations: [marrón, café], pos: adj}
+  - {term: orange, translations: [naranja, anaranjado], pos: adj}
+  - {term: pink, translations: [rosa, rosado], pos: adj}
+  - {term: big, alternatives: [large], translations: [grande], pos: adj}
+  - {term: small, alternatives: [little], translations: [pequeño, chico], pos: adj}
+  - {term: beautiful, alternatives: [pretty], translations: [hermoso, lindo, bonito], pos: adj}
+  - {term: ugly, translations: [feo], pos: adj}
+  - {term: new, translations: [nuevo], pos: adj}
+  - {term: old, translations: [viejo], pos: adj, notes: "También para la edad: How old are you?"}
+  - {term: good, translations: [bueno], pos: adj, notes: "El adverbio es well: She sings well."}
+  - {term: bad, translations: [malo], pos: adj}
+  - {term: hot, translations: [caliente, caluroso], pos: adj, notes: "It's hot: hace calor. I'm hot: tengo calor."}
+  - {term: cold, translations: [frío], pos: adj}
+  - {term: very, translations: [muy], pos: adv, example: "The house is very big.", example_translation: "La casa es muy grande."}
+  - {key: cloze-red-car, kind: cloze, term: "I have a ___ car.", answer: red, translations: [Tengo un auto rojo.], notes: "En inglés el adjetivo va antes del sustantivo."}
+  - {key: cloze-are-yellow, kind: cloze, term: "The flowers ___ yellow.", answer: are, translations: [Las flores son amarillas.], notes: "El adjetivo no cambia en plural: yellow, no yellows."}
+  - {key: cloze-very, kind: cloze, term: "It's a ___ old house.", answer: very, translations: [Es una casa muy vieja.]}

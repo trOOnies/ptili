@@ -1,0 +1,29 @@
+cefr: A1
+title: Days and time
+description: Name the days of the week, tell the time and make plans.
+items:
+  - {term: segunda-feira, translations: [Monday], pos: noun, gender: f, alternatives: [segunda], notes: "Literally \"second day\". In speech, just segunda."}
+  - {term: terça-feira, translations: [Tuesday], pos: noun, gender: f, alternatives: [terça]}
+  - {term: quarta-feira, translations: [Wednesday], pos: noun, gender: f, alternatives: [quarta]}
+  - {term: quinta-feira, translations: [Thursday], pos: noun, gender: f, alternatives: [quinta]}
+  - {term: sexta-feira, translations: [Friday], pos: noun, gender: f, alternatives: [sexta]}
+  - {term: sábado, translations: [Saturday], pos: noun, gender: m}
+  - {term: domingo, translations: [Sunday], pos: noun, gender: m}
+  - {term: o dia, translations: [day], pos: noun, gender: m, notes: "Masculine, even though it ends in -a."}
+  - {term: a semana, translations: [week], pos: noun, gender: f}
+  - {term: o mês, translations: [month], pos: noun, gender: m}
+  - {term: o ano, translations: [year], pos: noun, gender: m}
+  - {term: a hora, translations: [hour, time], pos: noun, gender: f, notes: "Time on the clock. Time in general is o tempo."}
+  - {term: hoje, translations: [today], pos: adv}
+  - {term: amanhã, translations: [tomorrow], pos: adv, example: "Até amanhã!", example_translation: "See you tomorrow!"}
+  - {term: ontem, translations: [yesterday], pos: adv}
+  - {term: agora, translations: [now], pos: adv}
+  - {term: a manhã, translations: [morning], pos: noun, gender: f, notes: "De manhã: in the morning."}
+  - {term: a tarde, translations: [afternoon], pos: noun, gender: f}
+  - {term: a noite, translations: [night, evening], pos: noun, gender: f}
+  - {term: "que horas são?", translations: ["what time is it?"], pos: phrase}
+  - {term: são três horas, translations: ["it's three o'clock", it is three o'clock], pos: phrase}
+  - {term: e meia, translations: [half past, thirty], pos: phrase, example: "São quatro e meia.", example_translation: "It's half past four."}
+  - {key: cloze-sao-duas, kind: cloze, term: "___ duas horas.", answer: são, translations: ["It's two o'clock."]}
+  - {key: cloze-e-uma, kind: cloze, term: "___ uma hora.", answer: é, translations: ["It's one o'clock."], notes: "One o'clock is singular: é uma hora."}
+  - {key: cloze-aos-sabados, kind: cloze, term: "___ sábados eu vou à praia.", answer: aos, translations: [On Saturdays I go to the beach.], notes: "Aos (a + os) with a day means \"every\"."}
