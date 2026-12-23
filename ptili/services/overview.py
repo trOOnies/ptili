@@ -7,7 +7,6 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from ptili.models import Card, ReviewLog
-from ptili.services import queue
 from ptili.services.progress import CourseProgress
 
 HEATMAP_WEEKS = 53
@@ -177,14 +176,17 @@ def overview(session: Session, courses: list[CourseProgress], now: datetime) -> 
         study_seconds += float(spent or 0)
 
     # A card is created when a new word is shown: only count it once it has been answered.
-    start_day = func.date(Card.introduced_at, "localtime")
+    # A word may have two cards, one per direction: it started with the first one.
+    first = (
+        select(func.min(Card.introduced_at).label("at"))
+        .where(Card.enrollment_id.in_(ids), Card.reps > 0)
+        .group_by(Card.item_id)
+        .subquery()
+    )
+    start_day = func.date(first.c.at, "localtime")
     new_by_day = {
         date.fromisoformat(day): count
-        for day, count in session.execute(
-            select(start_day, func.count())
-            .where(Card.enrollment_id.in_(ids), Card.direction == queue.RECOGNIZE, Card.reps > 0)
-            .group_by(start_day)
-        )
+        for day, count in session.execute(select(start_day, func.count()).group_by(start_day))
     }
 
     recent = [d for d in days.values() if (today - d.day).days < ACCURACY_DAYS]

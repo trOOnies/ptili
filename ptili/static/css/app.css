@@ -414,7 +414,7 @@
   .answer-form { inline-size: 100%; align-items: center; }
   .pager { justify-content: space-between; }
   .center { justify-content: center; }
-  fieldset.bare { border: 0; padding: 0; margin: 0; min-inline-size: 0; inline-size: 100%; }
+  fieldset.bare { border: 0; padding: 0; margin: 0; min-inline-size: 0; inline-size: 100%; > legend { padding: 0; } }
 
   /* Forms */
   .field { display: flex; flex-direction: column; gap: 0.25rem; }
@@ -878,7 +878,7 @@
     border: 2px solid var(--border);
     background: var(--bg);
     &:hover { border-color: var(--brand); }
-    &:has(:checked) { border-color: var(--brand); background: var(--brand); color: var(--on-brand); font-weight: 600; }
+    &:has(:checked), &[aria-current] { border-color: var(--brand); background: var(--brand); color: var(--on-brand); font-weight: 600; }
   }
   .swatch {
     inline-size: 2.75rem;
@@ -891,4 +891,22 @@
     .swatch, .character-scene { forced-color-adjust: none; }
     .chip:has(:checked), .swatch:has(:checked) { outline: 3px solid Highlight; }
   }
+}
+
+/* ------------------------------------------------------------- flashcards */
+@layer components {
+  /* Study directions, as links or radio buttons. */
+  .side-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block: 0.4rem;
+    padding: 0;
+    list-style: none;
+    .chip { color: var(--text); text-decoration: none; }
+    .chip:is([aria-current], :has(:checked)) { color: var(--on-brand); }
+  }
+  .side-label { display: inline-flex; align-items: center; gap: 0.4rem; }
+  .side-flag { line-height: 0; }
+  :is(.hint, .feedback p, .choices > legend, .field > label, .typed-field > label) > .flag { display: inline-block; vertical-align: -0.15em; }
 }

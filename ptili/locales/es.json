@@ -233,6 +233,12 @@
   "settings.unsaved": "Tienes cambios sin guardar.",
   "settings.unsaved_toast": "Tienes cambios sin guardar: guárdalos o deshazlos primero.",
 
+  "flashcards.yours": "Tus tarjetas",
+  "side.label": "Dirección",
+  "side.one_way": "Del {front} al {back}",
+  "side.mixed": "Mixto",
+  "side.help": "Mixto: las palabras nuevas empiezan en {target} y, cuando ya las sabes, también aparecen al revés.",
+
   "character.title": "Tu personaje",
   "character.subtitle": "Crea un personaje que se parezca a ti, o a quien quieras ser. Vive en tu inicio.",
   "character.edit": "Editar tu personaje",

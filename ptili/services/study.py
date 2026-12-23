@@ -118,6 +118,7 @@ def build_options(
 ) -> list[Option]:
     """The right answer plus distractors, preferring the same unit and part of speech."""
     correct = _primary(item, direction)
+    accepted = item.translations if direction == queue.RECOGNIZE else item.terms
     pool = session.scalars(
         select(Item).where(Item.course_id == item.course_id, Item.id != item.id)
     ).all()
@@ -132,7 +133,8 @@ def build_options(
         return (-(2 * same_pos + same_unit), rng.random())
 
     options = [Option(item.id, correct)]
-    taken = {correct.casefold()}
+    # Other right answers would be unfair distractors.
+    taken = {text.casefold() for text in (correct, *(accepted if item.kind != "cloze" else ()))}
     for other in sorted(pool, key=closeness):
         text = _primary(other, direction)
         if text.casefold() not in taken:
@@ -162,6 +164,7 @@ def submit_answer(
     typed: str | None = None,
     choice: int | None = None,
     duration_ms: int | None = None,
+    side: queue.Side = queue.Side.MIXED,
 ) -> Feedback:
     """Grade an answer, reschedule the card and log the review."""
     question = build_question(session, enrollment.course, card, mode)
@@ -190,7 +193,8 @@ def submit_answer(
         )
 
     srs.review(card, grade.rating, now, duration_ms)
-    queue.unlock_produce_card(session, card, now)
+    if side == queue.Side.MIXED:
+        queue.unlock_other_side(session, card, now)
     log = ReviewLog(
         card_id=card.id,
         enrollment_id=enrollment.id,

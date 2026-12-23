@@ -27,6 +27,9 @@ from ptili.services.study import (
 )
 from ptili.web import Ctx, CtxDep, get_course, get_enrollment, require_username
 
+# The "unit" of the learner's own cards.
+CUSTOM_UNIT = "custom"
+
 router = APIRouter(dependencies=[Depends(require_username)])
 
 
@@ -40,12 +43,14 @@ class SessionParams:
     started: int  # epoch seconds
     done: int
     correct: int
+    side: queue.Side = queue.Side.MIXED
 
     def query(self, **changes: object) -> str:
         data = {
             "mode": str(self.mode),
             "unit": self.unit,
             "focus": self.focus,
+            "side": str(self.side),
             "s": self.started,
             "done": self.done,
             "ok": self.correct,
@@ -55,10 +60,16 @@ class SessionParams:
 
 
 def _params(
-    mode: str, unit: str | None, focus: str | None, s: int | None, done: int, ok: int
+    mode: str | None,
+    unit: str | None,
+    focus: str | None,
+    side: str,
+    s: int | None,
+    done: int,
+    ok: int,
 ) -> SessionParams:
     try:
-        parsed_mode = Mode(mode)
+        parsed_mode = Mode(mode or (Mode.TYPED if focus == "weak" else Mode.FLIP))
     except ValueError:
         parsed_mode = Mode.FLIP
     return SessionParams(
@@ -68,12 +79,14 @@ def _params(
         started=s if s else int(utcnow().timestamp()),
         done=max(0, done),
         correct=max(0, min(ok, done)),
+        side=queue.Side(side) if side in list(queue.Side) else queue.Side.MIXED,
     )
 
 
 def _scope(ctx: Ctx, course: Course, params: SessionParams) -> tuple[queue.Scope, Unit | None]:
     unit = None
-    if params.unit:
+    custom = params.unit == CUSTOM_UNIT
+    if params.unit and not custom:
         unit = ctx.session.scalar(
             select(Unit).where(Unit.course_id == course.id, Unit.key == params.unit)
         )
@@ -81,6 +94,8 @@ def _scope(ctx: Ctx, course: Course, params: SessionParams) -> tuple[queue.Scope
             raise HTTPException(404, ctx.t("error.unit_not_found"))
     scope = queue.Scope(
         unit_id=unit.id if unit else None,
+        custom=custom,
+        side=params.side,
         focus=params.focus,
         since=datetime.fromtimestamp(params.started, UTC),
     )
@@ -99,18 +114,24 @@ def _active(ctx: Ctx, slug: str):  # noqa: ANN202
 def study(
     ctx: CtxDep,
     slug: str,
-    mode: str = "flip",
+    mode: str | None = None,
     unit: str | None = None,
     focus: str | None = None,
+    side: str = "mixed",
     s: int | None = None,
     done: Annotated[int, Query(ge=0)] = 0,
     ok: Annotated[int, Query(ge=0)] = 0,
 ):
     course, enrollment = _active(ctx, slug)
-    params = _params(mode, unit, focus, s, done, ok)
+    params = _params(mode, unit, focus, side, s, done, ok)
     scope, unit_row = _scope(ctx, course, params)
     session_size = get_settings().session_size
-    common = {"course": course, "params": params, "unit": unit_row, "session_size": session_size}
+    common = {
+        "course": course,
+        "params": params,
+        "unit": unit_row,
+        "session_size": session_size,
+    }
 
     if params.done >= session_size:
         return ctx.render("pages/study_done.html", finished=True, **common)
@@ -152,13 +173,14 @@ def answer(
     ok: Annotated[int, Form(ge=0)] = 0,
     unit: Annotated[str | None, Form()] = None,
     focus: Annotated[str | None, Form()] = None,
+    side: Annotated[str, Form()] = "mixed",
     rating: Annotated[int | None, Form()] = None,
     typed: Annotated[str | None, Form()] = None,
     choice: Annotated[int | None, Form()] = None,
     duration_ms: Annotated[int | None, Form(ge=0)] = None,
 ):
     course, enrollment = _active(ctx, slug)
-    params = _params(mode, unit, focus, s, done, ok)
+    params = _params(mode, unit, focus, side, s, done, ok)
     try:
         card = get_card(ctx.session, enrollment, card_id)
         feedback = submit_answer(
@@ -171,6 +193,7 @@ def answer(
             typed=typed,
             choice=choice,
             duration_ms=min(duration_ms, 3_600_000) if duration_ms else None,
+            side=params.side,
         )
     except StudyError as exc:
         raise HTTPException(422, str(exc)) from exc
@@ -196,6 +219,7 @@ def review_feedback(
     mode: str = "flip",
     unit: str | None = None,
     focus: str | None = None,
+    side: str = "mixed",
     s: int | None = None,
     done: Annotated[int, Query(ge=0)] = 0,
     ok: Annotated[int, Query(ge=0)] = 0,
@@ -205,7 +229,7 @@ def review_feedback(
     log = ctx.session.get(ReviewLog, log_id)
     if log is None or log.enrollment_id != enrollment.id:
         raise HTTPException(404)
-    params = _params(mode, unit, focus, s, done, ok)
+    params = _params(mode, unit, focus, side, s, done, ok)
     card = get_card(ctx.session, enrollment, log.card_id)
     question = build_question(ctx.session, course, card, Mode(log.mode))
     if log.mode == Mode.TYPED:

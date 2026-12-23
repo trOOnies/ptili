@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "partials/macros.html" import flag, progress_bar %}
+{% from "partials/macros.html" import flag, progress_bar, side_picker %}
 {% block title %}{{ course.title }}{% endblock %}
 {% block content %}
 <div class="page-head">
@@ -19,12 +19,15 @@
     <div><dt>{{ t('stats.accuracy') }}</dt><dd>{{ stats.accuracy_7d ~ '%' if stats.accuracy_7d is not none else '–' }}</dd></div>
   </dl>
   <h3>{{ t('course.study_how') }}</h3>
-  <div class="mode-picker">
-    <a class="button" href="/c/{{ course.slug }}/study?mode=flip">{{ t('mode.flip') }}</a>
-    <a class="button secondary" href="/c/{{ course.slug }}/study?mode=typed">{{ t('mode.typed') }}</a>
-    <a class="button secondary" href="/c/{{ course.slug }}/study?mode=choice">{{ t('mode.choice') }}</a>
-    <a class="button secondary" href="/c/{{ course.slug }}/study?mode=typed&amp;focus=weak">{{ t('mode.weak') }}</a>
-  </div>
+  <form method="get" action="/c/{{ course.slug }}/study" class="stack" aria-label="{{ t('course.study_how') }}">
+    {{ side_picker(t, course) }}
+    <div class="mode-picker">
+      <button class="button" type="submit" name="mode" value="flip">{{ t('mode.flip') }}</button>
+      <button class="button secondary" type="submit" name="mode" value="typed">{{ t('mode.typed') }}</button>
+      <button class="button secondary" type="submit" name="mode" value="choice">{{ t('mode.choice') }}</button>
+      <button class="button secondary" type="submit" name="focus" value="weak">{{ t('mode.weak') }}</button>
+    </div>
+  </form>
 </section>
 
 <section aria-labelledby="units-title" class="stack">

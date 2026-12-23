@@ -1,15 +1,17 @@
+{% from "partials/macros.html" import lang_flag %}
 {% set q = question %}
 <p class="prompt-label">
   {% if q.item.kind == 'cloze' %}{{ t('study.prompt.cloze') }}
   {% else %}{{ t('study.prompt.translate', lang=t('lang.' ~ q.answer_lang)) }}{% endif %}
   {% if q.is_new %}<span class="badge">{{ t('study.new') }}</span>{% endif %}
 </p>
+<p class="side-flag">{{ lang_flag(t, q.prompt_lang) }}</p>
 <p class="prompt" id="prompt" lang="{{ q.prompt_lang }}">{{ q.prompt }}</p>
 {# The reading of a target-language prompt (pinyin...); never on the answer side. #}
 {% if q.item.reading and q.prompt_lang == course.target_lang %}
 <p class="reading" lang="{{ q.prompt_lang }}">{{ q.item.reading }}</p>
 {% endif %}
 {% if q.hint %}
-  {% if q.item.kind == 'cloze' %}<p class="hint" lang="{{ course.base_lang }}">{{ q.hint }}</p>
+  {% if q.item.kind == 'cloze' %}<p class="hint">{{ lang_flag(t, course.base_lang) }} <span lang="{{ course.base_lang }}">{{ q.hint }}</span></p>
   {% else %}<p class="hint">{{ t('pos.' ~ q.hint) }}</p>{% endif %}
 {% endif %}

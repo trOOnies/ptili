@@ -1,10 +1,18 @@
-{# Shared header of study pages: course link, mode, and session progress. #}
+{# Shared header of study pages: course link, direction, mode, and session progress. #}
+{% from "partials/macros.html" import side_label %}
 <div class="page-head">
   <nav aria-label="{{ t('nav.breadcrumb') }}" class="small">
     <a href="/c/{{ course.slug }}">{{ course.title }}</a>
-    {% if unit %} · <span lang="{{ course.base_lang }}">{{ unit.title }}</span>{% endif %}
+    {% if unit %} · <span lang="{{ course.base_lang }}">{{ unit.title }}</span>{% elif params.unit == 'custom' %} · {{ t('flashcards.yours') }}{% endif %}
   </nav>
   <h1 class="visually-hidden">{{ t('study.title') }}</h1>
+  <nav aria-label="{{ t('side.label') }}">
+    <ul class="side-options">
+      {% for side in ['mixed', 'term', 'meaning'] %}
+      <li><a class="chip" href="/c/{{ course.slug }}/study?{{ params.query(side=side) }}" {% if side == params.side %}aria-current="true"{% endif %}>{{ side_label(t, side, course) }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
   <div class="progress-label">
     <label for="session-progress">{{ t('mode.' ~ (params.focus or params.mode)) }}</label>
     <span>{{ t('study.counter', done=params.done, total=session_size) }}</span>

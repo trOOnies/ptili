@@ -30,8 +30,31 @@
 <span class="small unsaved-note" role="status" data-text="{{ t('settings.unsaved') }}"></span>
 {% endmacro %}
 
-{# A language's flag (decorative: the language name is always next to it). #}
-{% macro flag(code, class='flag') %}<img class="{{ class }}" src="{{ static_url('flags/' ~ code ~ '.svg') }}" alt="" width="48" height="32">{% endmacro %}
+{# A language's flag. It's decorative next to the language's name; without it, use lang_flag. #}
+{% macro flag(code, class='flag', name='') %}<img class="{{ class }}" src="{{ static_url('flags/' ~ code ~ '.svg') }}" alt="{{ name }}" {% if name %}title="{{ name }}"{% endif %} width="48" height="32">{% endmacro %}
+
+{# The flag that marks the language of a card's side. #}
+{% macro lang_flag(t, code) %}{{ flag(code, 'flag small', t('lang.' ~ code)) }}{% endmacro %}
+
+{# A study direction: 🇮🇹 → 🇬🇧, or both ways. #}
+{% macro side_label(t, side, course) %}
+{% set front, back = (course.base_lang, course.target_lang) if side == 'meaning' else (course.target_lang, course.base_lang) %}
+<span class="side-label">{% if side == 'mixed' %}{{ flag(front, 'flag small') }}<span aria-hidden="true">⇄</span>{{ flag(back, 'flag small') }} {{ t('side.mixed') }}
+{% else %}{{ flag(front, 'flag small') }}<span aria-hidden="true">→</span>{{ flag(back, 'flag small') }}<span class="visually-hidden">{{ t('side.one_way', front=t('lang.' ~ front), back=t('lang.' ~ back)) }}</span>{% endif %}</span>
+{% endmacro %}
+
+{# Radio buttons to choose the direction of a study session. #}
+{% macro side_picker(t, course) %}
+<fieldset class="bare">
+  <legend>{{ t('side.label') }}</legend>
+  <div class="side-options">
+    {% for side in ['mixed', 'term', 'meaning'] %}
+    <label class="chip"><input type="radio" name="side" value="{{ side }}" {% if side == 'mixed' %}checked{% endif %}>{{ side_label(t, side, course) }}</label>
+    {% endfor %}
+  </div>
+  <p class="small muted">{{ t('side.help', target=t('lang.' ~ course.target_lang)) }}</p>
+</fieldset>
+{% endmacro %}
 
 {# A language name as a title: "italiano" -> "Italiano" (keeps "(Brasil)" as is). #}
 {% macro lang_title(t, code) %}{% set name = t('lang.' ~ code) %}{{ name[:1]|upper }}{{ name[1:] }}{% endmacro %}

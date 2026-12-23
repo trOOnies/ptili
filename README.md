@@ -27,6 +27,8 @@ lists the courses taught in your interface language.
 
 - **Flashcards** with spaced repetition ([FSRS](https://github.com/open-spaced-repetition/py-fsrs)):
   you see each word again right before you'd forget it.
+- **Either direction**: any exercise can go from the language you're learning to yours, the
+  other way round, or mixed. Each side of a card shows its language's flag.
 - **Type the answer**, with forgiving checks: articles are optional, and a missing accent
   or a one-letter typo counts as "almost" and shows the correct spelling. For Chinese,
   Japanese and Korean you can type the romanization instead of the native script.

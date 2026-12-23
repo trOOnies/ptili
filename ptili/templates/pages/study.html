@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "partials/macros.html" import flag, lang_flag %}
 {% block title %}{{ t('study.title') }} · {{ course.title }}{% endblock %}
 {% block main_class %}narrow{% endblock %}
 {% block content %}
@@ -16,6 +17,7 @@
     <details class="reveal" id="reveal">
       <summary class="button">{{ t('study.show_answer') }} <span class="key-hint">({{ t('key.space') }})</span></summary>
       <div class="reveal-body">
+        <p class="side-flag">{{ lang_flag(t, q.answer_lang) }}</p>
         <p class="answer-text" lang="{{ q.answer_lang }}">{{ q.accepted | join(', ') }}</p>
         {% include "partials/item_details.html" %}
         <fieldset class="bare">
@@ -33,7 +35,7 @@
 
     {% elif q.mode == 'typed' %}
     <div class="typed-field">
-      <label for="typed">{{ t('study.your_answer', lang=t('lang.' ~ q.answer_lang)) }}</label>
+      <label for="typed">{{ flag(q.answer_lang, 'flag small') }} {{ t('study.your_answer', lang=t('lang.' ~ q.answer_lang)) }}</label>
       <input type="text" id="typed" name="typed" lang="{{ q.answer_lang }}" required autofocus
         autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="256">
       {% set accents = {
@@ -54,7 +56,7 @@
 
     {% else %}
     <fieldset class="choices">
-      <legend>{{ t('study.choose') }}</legend>
+      <legend>{{ lang_flag(t, q.answer_lang) }} {{ t('study.choose') }}</legend>
       {% for option in q.options %}
       <button class="button secondary" type="submit" name="choice" value="{{ option.item_id }}" data-key="{{ loop.index }}" lang="{{ q.answer_lang }}">
         <span class="key-hint" aria-hidden="true">{{ loop.index }}</span> {{ option.text }}
@@ -67,7 +69,7 @@
   <div class="feedback" id="feedback" hidden tabindex="-1">
     <p class="verdict" data-field="verdict_label"></p>
     <p data-field="given-row"><span class="muted">{{ t('study.you_wrote') }}</span> <span data-field="given" lang="{{ q.answer_lang }}"></span></p>
-    <p><span class="muted">{{ t('study.answer') }}</span> <strong data-field="expected" lang="{{ q.answer_lang }}"></strong></p>
+    <p><span class="muted">{{ t('study.answer') }}</span> {{ lang_flag(t, q.answer_lang) }} <strong data-field="expected" lang="{{ q.answer_lang }}"></strong></p>
     {% include "partials/item_details.html" %}
     <a class="button" data-field="next_url" href="#">{{ t('study.next') }} <span class="key-hint">(Enter)</span></a>
   </div>

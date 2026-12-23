@@ -83,26 +83,17 @@ def course_progress(
 
     items = session.scalar(select(func.count()).where(Item.course_id == cid)) or 0
     lessons = session.scalar(select(func.count()).where(Lesson.course_id == cid)) or 0
-    recognize = (Card.enrollment_id == eid) & (Card.direction == queue.RECOGNIZE)
-    seen = session.scalar(select(func.count()).select_from(Card).where(recognize)) or 0
-    known = (
-        session.scalar(
-            select(func.count()).select_from(Card).where(recognize, Card.state == int(State.REVIEW))
-        )
-        or 0
-    )
-    mature = (
-        session.scalar(
-            select(func.count())
-            .select_from(Card)
-            .where(
-                recognize,
-                Card.state == int(State.REVIEW),
-                Card.stability >= MATURE_STABILITY_DAYS,
-            )
-        )
-        or 0
-    )
+    # A word counts as known in the direction the learner knows it best.
+    review = Card.state == int(State.REVIEW)
+    seen, known, mature = session.execute(
+        select(
+            func.count(Card.item_id.distinct()),
+            func.count(Card.item_id.distinct()).filter(review),
+            func.count(Card.item_id.distinct()).filter(
+                review, Card.stability >= MATURE_STABILITY_DAYS
+            ),
+        ).where(Card.enrollment_id == eid)
+    ).one()
     lessons_done = (
         session.scalar(
             select(func.count())
@@ -165,13 +156,9 @@ def unit_progress(session: Session, enrollment: Enrollment) -> list[UnitProgress
         select(Item.unit_id, func.count()).where(Item.course_id == cid).group_by(Item.unit_id)
     )
     known = per_unit(
-        select(Item.unit_id, func.count())
+        select(Item.unit_id, func.count(Item.id.distinct()))
         .join(Card, Card.item_id == Item.id)
-        .where(
-            Card.enrollment_id == eid,
-            Card.direction == queue.RECOGNIZE,
-            Card.state == int(State.REVIEW),
-        )
+        .where(Card.enrollment_id == eid, Card.state == int(State.REVIEW))
         .group_by(Item.unit_id)
     )
     lessons = per_unit(

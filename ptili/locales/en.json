@@ -233,6 +233,12 @@
   "settings.unsaved": "You have unsaved changes.",
   "settings.unsaved_toast": "You have unsaved changes: save or undo them first.",
 
+  "flashcards.yours": "Your cards",
+  "side.label": "Direction",
+  "side.one_way": "From {front} to {back}",
+  "side.mixed": "Mixed",
+  "side.help": "Mixed: new words start in {target}, and come up the other way round too once you know them.",
+
   "character.title": "Your character",
   "character.subtitle": "Make a character that looks like you, or like who you want to be. It lives on your dashboard.",
   "character.edit": "Edit your character",
