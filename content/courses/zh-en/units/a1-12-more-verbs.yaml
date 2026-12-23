@@ -1,0 +1,23 @@
+cefr: A1
+title: More useful verbs
+description: "Help, look for, remember, forget and other everyday actions."
+items:
+  - {term: 用, reading: yòng, alternatives: [yòng], translations: [to use], pos: verb}
+  - {term: 丢, reading: diū, alternatives: [diū], translations: [to lose], pos: verb, notes: "我的手机丢了: I've lost my phone."}
+  - {term: 找, reading: zhǎo, alternatives: [zhǎo], translations: [to look for], pos: verb}
+  - {term: 觉得, reading: juéde, alternatives: [juéde], translations: ["to think (have an opinion)", to feel], pos: verb, notes: "我觉得很好: I think it's good."}
+  - {term: 跑步, reading: pǎobù, alternatives: [pǎobù, 跑, pǎo], translations: [to run], pos: verb}
+  - {term: 洗, reading: xǐ, alternatives: [xǐ], translations: [to wash], pos: verb, notes: "洗手: wash your hands. 洗澡: take a shower."}
+  - {term: 穿衣服, reading: chuān yīfu, alternatives: [chuān yīfu], translations: [to get dressed], pos: verb}
+  - {term: 帮助, reading: bāngzhù, alternatives: [bāngzhù, 帮, bāng, 帮忙, bāngmáng], translations: [to help], pos: verb}
+  - {term: 做饭, reading: zuòfàn, alternatives: [zuòfàn], translations: [to cook], pos: verb}
+  - {term: 记得, reading: jìde, alternatives: [jìde, 记住, jìzhù], translations: [to remember], pos: verb}
+  - {term: 忘记, reading: wàngjì, alternatives: [wàngjì, 忘, wàng, 忘了], translations: [to forget], pos: verb, notes: "我忘了: I forgot."}
+  - {term: 换, reading: huàn, alternatives: [huàn, 改变, gǎibiàn], translations: [to change], pos: verb, notes: "换 is to swap one thing for another."}
+  - {term: 解释, reading: jiěshì, alternatives: [jiěshì], translations: [to explain], pos: verb}
+  - {key: dai-bring, term: 带, reading: dài, alternatives: [dài], translations: [to bring, to take along], pos: verb}
+  - {term: 发, reading: fā, alternatives: [fā], translations: ["to send (a message)", to send], pos: verb, notes: "发短信: send a text. To post something: 寄 (jì)."}
+  - {term: 爱, reading: ài, alternatives: [ài], translations: [to love], pos: verb}
+  - {term: 玩, reading: wán, alternatives: [wán], translations: [to play, to have fun], pos: verb}
+  - {key: cloze-zhao-shouji, kind: cloze, term: "我在___我的手机。", reading: "Wǒ zài ___ wǒ de shǒujī.", answer: 找, alternatives: [zhǎo], translations: ["I'm looking for my phone."]}
+  - {key: cloze-bang-wo, kind: cloze, term: "你能___我吗？", reading: "Nǐ néng ___ wǒ ma?", answer: 帮, alternatives: [bāng, 帮助, bāngzhù], translations: ["Can you help me?"]}

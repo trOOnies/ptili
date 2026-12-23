@@ -1,0 +1,19 @@
+cefr: A1
+title: Asking questions
+description: "Ask who, what, where, when and why, and get to know people."
+items:
+  - {term: 谁, reading: shéi, alternatives: [shéi, shuí], translations: [who], pos: pron, notes: "Question words stay where the answer would go: 他是谁？ (Who is he?)"}
+  - {term: 什么, reading: shénme, alternatives: [shénme], translations: [what], pos: pron}
+  - {term: 哪儿, reading: nǎr, alternatives: [nǎr, 哪里, nǎlǐ], translations: [where], pos: adv, notes: "哪儿 in the north, 哪里 in the south and Taiwan."}
+  - {term: 什么时候, reading: shénme shíhou, alternatives: [shénme shíhou], translations: [when], pos: adv}
+  - {term: 为什么, reading: wèishénme, alternatives: [wèishénme], translations: [why], pos: adv}
+  - {term: 怎么, reading: zěnme, alternatives: [zěnme], translations: [how], pos: adv, notes: "How to do something: 怎么去？ (How do I get there?)"}
+  - {term: 多少, reading: duōshao, alternatives: [duōshao], translations: [how much, how many], pos: adv, notes: "For prices: 多少钱？"}
+  - {term: 几, reading: jǐ, alternatives: [jǐ], translations: ["how many (a small number)", how many], pos: adv, notes: "For numbers up to about ten, with a measure word: 几个人？"}
+  - {term: 哪, reading: nǎ, alternatives: [nǎ, 哪个, nǎge, něige], translations: [which, which one], pos: adj, notes: "Third tone. With a fourth tone, 那 (nà) means \"that\"."}
+  - {term: "你叫什么名字？", reading: nǐ jiào shénme míngzi, alternatives: [nǐ jiào shénme míngzi, 你叫什么, nǐ jiào shénme, 您贵姓], translations: ["what's your name?", "what is your name?"], pos: phrase, notes: "Polite: 您贵姓？ (May I ask your surname?)"}
+  - {term: "你是哪里人？", reading: nǐ shì nǎlǐ rén, alternatives: [nǐ shì nǎlǐ rén, 你是哪国人, nǐ shì nǎ guó rén, 你是哪儿人, nǐ shì nǎr rén], translations: ["where are you from?"], pos: phrase, notes: "To ask for a nationality: 你是哪国人？"}
+  - {term: "你住在哪儿？", reading: nǐ zhù zài nǎr, alternatives: [nǐ zhù zài nǎr, 你住在哪里, nǐ zhù zài nǎlǐ, 你住哪儿], translations: ["where do you live?"], pos: phrase}
+  - {term: "你做什么工作？", reading: nǐ zuò shénme gōngzuò, alternatives: [nǐ zuò shénme gōngzuò, 你是做什么的], translations: ["what do you do (for a living)?", "what do you do?", "what's your job?"], pos: phrase}
+  - {key: cloze-ta-shi-shei, kind: cloze, term: "他是___？", reading: "Tā shì ___?", answer: 谁, alternatives: [shéi, shuí], translations: ["Who is he?"]}
+  - {key: cloze-ji-ge-ren, kind: cloze, term: "你家有___口人？", reading: "Nǐ jiā yǒu ___ kǒu rén?", answer: 几, alternatives: [jǐ], translations: ["How many people are there in your family?"], notes: "A small number, so 几."}

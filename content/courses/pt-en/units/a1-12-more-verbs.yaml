@@ -1,0 +1,26 @@
+cefr: A1
+title: More useful verbs
+description: "Help, look for, remember, forget and other everyday actions."
+items:
+  - {term: perder, translations: [to lose], pos: verb, notes: "Perco, perde."}
+  - {term: procurar, alternatives: [buscar], translations: [to look for], pos: verb, notes: "No preposition: procuro minhas chaves."}
+  - {term: pensar, alternatives: [achar], translations: [to think], pos: verb, notes: "Pensar em: to think about. \"I think that...\" is acho que."}
+  - {term: preferir, translations: [to prefer], pos: verb, notes: "Prefiro, prefere."}
+  - {term: correr, translations: [to run], pos: verb}
+  - {term: lavar, translations: [to wash], pos: verb}
+  - {term: vestir-se, alternatives: [se vestir, vestir], translations: [to get dressed], pos: verb, notes: "In speech: me visto."}
+  - {term: ajudar, translations: [to help], pos: verb}
+  - {term: cozinhar, translations: [to cook], pos: verb}
+  - {term: lembrar, alternatives: [lembrar-se de, lembrar de], translations: [to remember], pos: verb, notes: "Lembro de você: I remember you."}
+  - {term: esquecer, alternatives: [esquecer-se de, esquecer de], translations: [to forget], pos: verb}
+  - {term: mudar, alternatives: [trocar], translations: [to change], pos: verb, notes: "Trocar is to swap one thing for another."}
+  - {term: explicar, translations: [to explain], pos: verb}
+  - {term: trazer, translations: [to bring], pos: verb, notes: "Trago, traz, trazem."}
+  - {term: tentar, translations: ["to try (to do something)"], pos: verb, notes: "To try food or clothes: experimentar."}
+  - {term: sentar, alternatives: [sentar-se, se sentar], translations: [to sit down], pos: verb, notes: "Senta aqui: sit here."}
+  - {term: vender, translations: [to sell], pos: verb}
+  - {term: mostrar, translations: [to show], pos: verb}
+  - {term: enviar, alternatives: [mandar], translations: [to send], pos: verb}
+  - {term: amar, translations: [to love], pos: verb}
+  - {key: cloze-procuro-chaves, kind: cloze, term: "Eu ___ minhas chaves.", answer: procuro, translations: ["I'm looking for my keys."], notes: "No word for \"for\"."}
+  - {key: cloze-ajudar-me, kind: cloze, term: "Você pode me ___?", answer: ajudar, translations: ["Can you help me?"]}

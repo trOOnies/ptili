@@ -1,0 +1,28 @@
+cefr: A1
+title: People and things
+description: "Names, questions, keys, pets and other everyday nouns."
+items:
+  - {term: die Person, alternatives: [der Mensch], translations: [person], pos: noun, gender: f}
+  - {term: die Leute, alternatives: [die Menschen], translations: [people], pos: noun, notes: "Always plural."}
+  - {term: der Name, translations: [name], pos: noun, gender: m}
+  - {term: der Nachname, alternatives: [der Familienname], translations: [surname, last name], pos: noun, gender: m}
+  - {term: das Ding, alternatives: [die Sache], translations: [thing], pos: noun, gender: n}
+  - {term: die Welt, translations: [world], pos: noun, gender: f}
+  - {term: das Land, translations: [country], pos: noun, gender: n, notes: "Also \"the countryside\": auf dem Land."}
+  - {term: die Sprache, translations: [language], pos: noun, gender: f}
+  - {term: die Frage, translations: [question], pos: noun, gender: f, notes: "You \"put\" one: eine Frage stellen."}
+  - {term: die Antwort, translations: [answer], pos: noun, gender: f}
+  - {term: das Wort, translations: [word], pos: noun, gender: n}
+  - {term: das Leben, translations: [life], pos: noun, gender: n}
+  - {term: die Adresse, alternatives: [die Anschrift], translations: [address], pos: noun, gender: f, notes: "With one d in German."}
+  - {term: das Handy, alternatives: [das Telefon, das Smartphone], translations: [mobile phone, phone], pos: noun, gender: n, notes: "A false friend: Handy is a mobile. Any phone: das Telefon."}
+  - {term: das Foto, alternatives: [das Bild], translations: [photo, picture], pos: noun, gender: n}
+  - {term: die Zeitung, translations: [newspaper], pos: noun, gender: f}
+  - {term: der Schlüssel, translations: [key], pos: noun, gender: m}
+  - {term: die Tasche, translations: [bag], pos: noun, gender: f, notes: "Also \"pocket\"."}
+  - {term: der Hund, translations: [dog], pos: noun, gender: m}
+  - {term: die Katze, translations: [cat], pos: noun, gender: f}
+  - {term: die Party, alternatives: [die Feier, das Fest], translations: [party], pos: noun, gender: f}
+  - {term: das Problem, translations: [problem], pos: noun, gender: n}
+  - {key: cloze-eine-frage, kind: cloze, term: "Ich habe eine ___.", answer: Frage, translations: ["I have a question."]}
+  - {key: cloze-sprachen, kind: cloze, term: "Sie spricht drei ___.", answer: Sprachen, translations: ["She speaks three languages."]}

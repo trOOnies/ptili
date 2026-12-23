@@ -1,0 +1,20 @@
+cefr: A1
+title: Months and dates
+description: "Name the months, give the date and talk about birthdays."
+items:
+  - {term: 일월, reading: irwol, alternatives: [irwol, "1월"], translations: [January], pos: noun, notes: "The months are Sino-Korean numbers + 월."}
+  - {term: 이월, reading: iwol, alternatives: [iwol, "2월"], translations: [February], pos: noun}
+  - {term: 삼월, reading: samwol, alternatives: [samwol, "3월"], translations: [March], pos: noun}
+  - {term: 사월, reading: sawol, alternatives: [sawol, "4월"], translations: [April], pos: noun}
+  - {term: 오월, reading: owol, alternatives: [owol, "5월"], translations: [May], pos: noun}
+  - {term: 유월, reading: yuwol, alternatives: [yuwol, "6월"], translations: [June], pos: noun, notes: "Irregular: 유월, not 육월."}
+  - {term: 칠월, reading: chirwol, alternatives: [chirwol, "7월"], translations: [July], pos: noun}
+  - {term: 팔월, reading: parwol, alternatives: [parwol, "8월"], translations: [August], pos: noun}
+  - {term: 구월, reading: guwol, alternatives: [guwol, "9월"], translations: [September], pos: noun}
+  - {term: 시월, reading: siwol, alternatives: [siwol, "10월"], translations: [October], pos: noun, notes: "Irregular: 시월, not 십월."}
+  - {term: 십일월, reading: sibirwol, alternatives: [sibirwol, "11월"], translations: [November], pos: noun}
+  - {term: 십이월, reading: sibiwol, alternatives: [sibiwol, "12월"], translations: [December], pos: noun}
+  - {term: 날짜, reading: naljja, alternatives: [naljja], translations: ["date (day of the month)", date], pos: noun}
+  - {term: "오늘이 며칠이에요?", reading: oneuri myeochirieyo, alternatives: [oneuri myeochirieyo, "오늘 며칠이에요?"], translations: ["what's the date today?", "what is the date today?", "what's today's date?"], pos: phrase}
+  - {term: 생일, reading: saengil, alternatives: [saengil], translations: [birthday], pos: noun, notes: "생일 축하해요!: Happy birthday!"}
+  - {key: cloze-yuwol-e, kind: cloze, term: "유월___ 한국에 가요.", reading: "yuwor___ hanguge gayo.", answer: 에, alternatives: [e], translations: ["I'm going to Korea in June."], notes: "Times take 에."}

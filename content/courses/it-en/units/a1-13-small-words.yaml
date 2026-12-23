@@ -1,0 +1,29 @@
+cefr: A1
+title: Small words
+description: "And, but, with, without, something, nothing: the words that hold sentences together."
+items:
+  - {term: e, alternatives: [ed], translations: [and], pos: conj, notes: "Often ed before another e: ed Elena."}
+  - {term: o, alternatives: [oppure], translations: [or], pos: conj}
+  - {term: con, translations: [with], pos: prep}
+  - {term: senza, translations: [without], pos: prep}
+  - {term: per, translations: [for], pos: prep}
+  - {term: in, translations: [in, "to (a country)"], pos: prep, notes: "Joins the article: in + il = nel."}
+  - {term: su, translations: ["on"], pos: prep, notes: "Joins the article: su + il = sul."}
+  - {term: da, translations: [from, by], pos: prep, notes: "Joins the article: da + il = dal."}
+  - {term: di, translations: [of, "from (a city)"], pos: prep, notes: "Sono di Roma. Joins the article: di + il = del."}
+  - {term: non, translations: [not], pos: adv, notes: "Goes right before the verb: non capisco."}
+  - {term: questo, alternatives: [questa], translations: [this], pos: adj, notes: "Questo libro, questa casa. Before a vowel: quest'anno."}
+  - {term: quello, alternatives: [quella], translations: [that], pos: adj, notes: "Before a noun it changes like the article: quel libro, quella casa."}
+  - {term: più, translations: [more], pos: adv}
+  - {term: meno, translations: [less], pos: adv}
+  - {term: troppo, translations: [too much, too], pos: adv}
+  - {term: poco, translations: ["little (not much)", not much], pos: adv, notes: "Un po' di: a little, some."}
+  - {term: tutto, translations: [everything, all], pos: pron}
+  - {term: niente, alternatives: [nulla], translations: [nothing, anything], pos: pron, notes: "After a verb, add non: non voglio niente."}
+  - {term: qualcosa, translations: [something], pos: pron}
+  - {term: qualcuno, translations: [someone, somebody], pos: pron}
+  - {term: nessuno, translations: [nobody, no one], pos: pron}
+  - {term: altro, alternatives: [altra], translations: [other], pos: adj}
+  - {key: cloze-senza-zucchero, kind: cloze, term: "Bevo il caffè ___ zucchero.", answer: senza, translations: ["I drink my coffee without sugar."]}
+  - {key: cloze-non-niente, kind: cloze, term: "Non capisco ___.", answer: niente, alternatives: [nulla], translations: ["I don't understand anything."], notes: "Two negatives are normal in Italian."}
+  - {key: cloze-pane-e, kind: cloze, term: "Vorrei pane ___ formaggio.", answer: e, translations: ["I'd like bread and cheese."]}

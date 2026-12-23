@@ -1,0 +1,20 @@
+cefr: A1
+title: Months and dates
+description: "Name the months, give the date and talk about birthdays."
+items:
+  - {term: 一月, reading: "いちがつ (ichigatsu)", alternatives: [いちがつ, ichigatsu, "1月"], translations: [January], pos: noun, notes: "The months are numbers + 月 (がつ)."}
+  - {term: 二月, reading: "にがつ (nigatsu)", alternatives: [にがつ, nigatsu, "2月"], translations: [February], pos: noun}
+  - {term: 三月, reading: "さんがつ (sangatsu)", alternatives: [さんがつ, sangatsu, "3月"], translations: [March], pos: noun}
+  - {term: 四月, reading: "しがつ (shigatsu)", alternatives: [しがつ, shigatsu, "4月"], translations: [April], pos: noun, notes: "Always し here, never よん."}
+  - {term: 五月, reading: "ごがつ (gogatsu)", alternatives: [ごがつ, gogatsu, "5月"], translations: [May], pos: noun}
+  - {term: 六月, reading: "ろくがつ (rokugatsu)", alternatives: [ろくがつ, rokugatsu, "6月"], translations: [June], pos: noun}
+  - {term: 七月, reading: "しちがつ (shichigatsu)", alternatives: [しちがつ, shichigatsu, "7月"], translations: [July], pos: noun, notes: "Normally しち here, not なな."}
+  - {term: 八月, reading: "はちがつ (hachigatsu)", alternatives: [はちがつ, hachigatsu, "8月"], translations: [August], pos: noun}
+  - {term: 九月, reading: "くがつ (kugatsu)", alternatives: [くがつ, kugatsu, "9月"], translations: [September], pos: noun, notes: "Always く here, never きゅう."}
+  - {term: 十月, reading: "じゅうがつ (jūgatsu)", alternatives: [じゅうがつ, jūgatsu, "10月"], translations: [October], pos: noun}
+  - {term: 十一月, reading: "じゅういちがつ (jūichigatsu)", alternatives: [じゅういちがつ, jūichigatsu, "11月"], translations: [November], pos: noun}
+  - {term: 十二月, reading: "じゅうにがつ (jūnigatsu)", alternatives: [じゅうにがつ, jūnigatsu, "12月"], translations: [December], pos: noun}
+  - {term: 日付, reading: "ひづけ (hizuke)", alternatives: [ひづけ, hizuke], translations: ["date (day of the month)", date], pos: noun}
+  - {term: 今日は何日ですか, reading: "きょうはなんにちですか (kyō wa nannichi desu ka)", alternatives: [きょうはなんにちですか, kyō wa nannichi desu ka, 何日ですか], translations: ["what's the date today?", "what is the date today?", "what's today's date?"], pos: phrase}
+  - {term: 誕生日, reading: "たんじょうび (tanjōbi)", alternatives: [たんじょうび, tanjōbi], translations: [birthday], pos: noun, notes: "お誕生日おめでとう！: Happy birthday!"}
+  - {key: cloze-gogatsu-ni, kind: cloze, term: "五月___日本に行きます。", reading: "ごがつ___にほんにいきます。(gogatsu ___ nihon ni ikimasu.)", answer: に, alternatives: [ni], translations: ["I'm going to Japan in May."], notes: "A calendar time takes に."}

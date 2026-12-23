@@ -1,0 +1,21 @@
+cefr: A1
+title: Months and dates
+description: "Name the months, give the date and talk about birthdays."
+items:
+  - {term: Januar, alternatives: [Jänner], translations: [January], pos: noun, gender: m, notes: "All months are masculine. Jänner in Austria."}
+  - {term: Februar, translations: [February], pos: noun, gender: m}
+  - {term: März, translations: [March], pos: noun, gender: m}
+  - {term: April, translations: [April], pos: noun, gender: m}
+  - {term: Mai, translations: [May], pos: noun, gender: m}
+  - {term: Juni, translations: [June], pos: noun, gender: m}
+  - {term: Juli, translations: [July], pos: noun, gender: m}
+  - {term: August, translations: [August], pos: noun, gender: m}
+  - {term: September, translations: [September], pos: noun, gender: m}
+  - {term: Oktober, translations: [October], pos: noun, gender: m}
+  - {term: November, translations: [November], pos: noun, gender: m}
+  - {term: Dezember, translations: [December], pos: noun, gender: m}
+  - {term: das Datum, translations: ["date (day of the month)", date], pos: noun, gender: n}
+  - {term: "welches Datum ist heute?", alternatives: ["der Wievielte ist heute?", "den Wievielten haben wir heute?"], translations: ["what's the date today?", "what is the date today?", "what's today's date?"], pos: phrase}
+  - {term: der Geburtstag, translations: [birthday], pos: noun, gender: m}
+  - {key: cloze-im-juli, kind: cloze, term: "Wir fahren ___ Juli nach Italien.", answer: im, translations: ["We're going to Italy in July."], notes: "Months take im (in + dem)."}
+  - {key: cloze-am-dritten, kind: cloze, term: "Ich habe ___ dritten Mai Geburtstag.", answer: am, translations: ["My birthday is on the third of May."], notes: "Dates and days take am."}

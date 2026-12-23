@@ -1,0 +1,19 @@
+cefr: A1
+title: Asking questions
+description: "Ask who, what, where, when and why, and get to know people."
+items:
+  - {term: 누구, reading: nugu, alternatives: [nugu, 누가, nuga], translations: [who], pos: pron, notes: "As the subject: 누가 (누가 와요? Who's coming?)."}
+  - {term: 뭐, reading: mwo, alternatives: [mwo, 무엇, mueot], translations: [what], pos: pron, notes: "Short for 무엇."}
+  - {term: 어디, reading: eodi, alternatives: [eodi], translations: [where], pos: adv}
+  - {term: 언제, reading: eonje, alternatives: [eonje], translations: [when], pos: adv}
+  - {term: 왜, reading: wae, alternatives: [wae], translations: [why], pos: adv}
+  - {term: 어떻게, reading: eotteoke, alternatives: [eotteoke], translations: [how], pos: adv}
+  - {term: 얼마, reading: eolma, alternatives: [eolma, 얼마나, eolmana], translations: [how much], pos: adv, notes: "얼마예요?: How much is it?"}
+  - {term: 몇, reading: myeot, alternatives: [myeot], translations: [how many], pos: adv, notes: "Needs a counter: 몇 명 (how many people), 몇 개 (how many things)."}
+  - {term: 어느, reading: eoneu, alternatives: [eoneu, 어떤, eotteon, 무슨], translations: [which, which one], pos: adj}
+  - {term: "이름이 뭐예요?", reading: ireumi mwoyeyo, alternatives: [ireumi mwoyeyo, "성함이 어떻게 되세요?"], translations: ["what's your name?", "what is your name?"], pos: phrase, notes: "Very polite: 성함이 어떻게 되세요?"}
+  - {term: "어디에서 왔어요?", reading: eodieseo wasseoyo, alternatives: [eodieseo wasseoyo, "어디서 왔어요?", "어디에서 오셨어요?", "어느 나라 사람이에요?"], translations: ["where are you from?"], pos: phrase}
+  - {term: "어디에 살아요?", reading: eodie sarayo, alternatives: [eodie sarayo, "어디 살아요?", "어디에서 살아요?", "어디에 사세요?"], translations: ["where do you live?"], pos: phrase}
+  - {term: "무슨 일을 해요?", reading: museun ireul haeyo, alternatives: [museun ireul haeyo, "무슨 일을 하세요?", "직업이 뭐예요?"], translations: ["what do you do (for a living)?", "what do you do?", "what's your job?"], pos: phrase}
+  - {key: cloze-eonje-wayo, kind: cloze, term: "___ 와요?", reading: "___ wayo?", answer: 언제, alternatives: [eonje], translations: ["When are you coming?"]}
+  - {key: cloze-myeot-myeong, kind: cloze, term: "가족이 ___ 명이에요?", reading: "gajogi ___ myeongieyo?", answer: 몇, alternatives: [myeot], translations: ["How many people are in your family?"]}

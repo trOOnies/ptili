@@ -1,0 +1,22 @@
+cefr: A1
+title: Essential verbs
+description: "The verbs you'll need in almost every conversation."
+items:
+  - {term: いる, reading: iru, alternatives: [iru], translations: ["to be (people and animals)", to exist, to stay], pos: verb, notes: "For things use ある."}
+  - {term: ほしい, reading: hoshii, alternatives: [hoshii, 欲しい], translations: ["to want (something)", want], pos: adj, notes: "An adjective, and what you want takes が: 車がほしいです."}
+  - {term: 言う, reading: "いう (iu)", alternatives: [いう, iu], translations: [to say], pos: verb, notes: "ます form: 言います (iimasu)."}
+  - {term: あげる, reading: ageru, alternatives: [ageru], translations: [to give], pos: verb, notes: "For giving to others. Someone gives to me: くれる."}
+  - {term: 置く, reading: "おく (oku)", alternatives: [おく, oku], translations: [to put], pos: verb}
+  - {term: 見つける, reading: "みつける (mitsukeru)", alternatives: [みつける, mitsukeru], translations: [to find], pos: verb}
+  - {term: 答える, reading: "こたえる (kotaeru)", alternatives: [こたえる, kotaeru], translations: [to answer, to reply], pos: verb}
+  - {term: 出かける, reading: "でかける (dekakeru)", alternatives: [でかける, dekakeru, 出る, でる, deru], translations: [to go out], pos: verb}
+  - {term: 戻る, reading: "もどる (modoru)", alternatives: [もどる, modoru], translations: [to come back, to return], pos: verb, notes: "To return home: 帰る."}
+  - {term: 入る, reading: "はいる (hairu)", alternatives: [はいる, hairu], translations: [to enter, to go in, to come in], pos: verb, notes: "Takes に: 部屋に入ります."}
+  - {term: 電話する, reading: "でんわする (denwa suru)", alternatives: [でんわする, denwa suru, 電話をかける], translations: [to call, to phone], pos: verb, notes: "Takes に: 母に電話します."}
+  - {term: 会う, reading: "あう (au)", alternatives: [あう, au], translations: [to meet], pos: verb, notes: "Takes に: 友達に会います."}
+  - {term: 始める, reading: "はじめる (hajimeru)", alternatives: [はじめる, hajimeru, 始まる, はじまる, hajimaru], translations: [to start, to begin], pos: verb, notes: "Something starts by itself: 始まる."}
+  - {term: 終わる, reading: "おわる (owaru)", alternatives: [おわる, owaru, 終える], translations: [to finish, to end], pos: verb}
+  - {term: 必要, reading: "ひつよう (hitsuyō)", alternatives: [ひつよう, hitsuyō, 要る, いる], translations: [necessary, needed, to need], pos: verb, notes: "A な-adjective: パスポートが必要です (You need a passport)."}
+  - {term: 感じる, reading: "かんじる (kanjiru)", alternatives: [かんじる, kanjiru], translations: [to feel], pos: verb}
+  - {key: cloze-ai-masu, kind: cloze, term: "友達に___ます。", reading: "ともだちに___ます。(tomodachi ni ___masu.)", answer: 会い, alternatives: [あい, ai], translations: ["I'm meeting a friend."]}
+  - {key: cloze-haha-ni-denwa, kind: cloze, term: "母___電話します。", reading: "はは___でんわします。(haha ___ denwa shimasu.)", answer: に, alternatives: [ni], translations: ["I'm calling my mother."]}

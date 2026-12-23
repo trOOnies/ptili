@@ -1,0 +1,20 @@
+cefr: A1
+title: People and things
+description: "Names, questions, keys, pets and other everyday nouns."
+items:
+  - {term: la persona, translations: [person], pos: noun, gender: f, notes: "Always feminine, even for a man."}
+  - {term: la gente, alternatives: [le persone], translations: [people], pos: noun, gender: f, notes: "Singular in Italian: la gente è gentile."}
+  - {term: il nome, translations: [name], pos: noun, gender: m}
+  - {term: il cognome, translations: [surname, last name], pos: noun, gender: m}
+  - {term: la cosa, translations: [thing], pos: noun, gender: f}
+  - {term: il mondo, translations: [world], pos: noun, gender: m}
+  - {term: la lingua, translations: [language], pos: noun, gender: f, notes: "Also \"tongue\"."}
+  - {term: la domanda, translations: [question], pos: noun, gender: f, notes: "You \"make\" one: fare una domanda."}
+  - {term: la risposta, translations: [answer], pos: noun, gender: f}
+  - {term: la parola, translations: [word], pos: noun, gender: f}
+  - {term: la vita, translations: [life], pos: noun, gender: f}
+  - {term: l'indirizzo, translations: [address], pos: noun, gender: m}
+  - {term: la foto, alternatives: [la fotografia], translations: [photo, picture], pos: noun, gender: f, notes: "The same in the plural: le foto."}
+  - {term: la borsa, translations: [bag], pos: noun, gender: f}
+  - {key: cloze-una-domanda, kind: cloze, term: "Ho una ___.", answer: domanda, translations: ["I have a question."]}
+  - {key: cloze-gente-e, kind: cloze, term: "La gente ___ gentile qui.", answer: è, translations: ["People are kind here."], notes: "Gente is singular."}

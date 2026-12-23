@@ -1,0 +1,27 @@
+cefr: A1
+title: When and where
+description: "Say how often, how soon and in which place."
+items:
+  - {term: ici, alternatives: [là], translations: [here], pos: adv}
+  - {term: là-bas, alternatives: [là], translations: [there, over there], pos: adv}
+  - {term: toujours, translations: [always], pos: adv}
+  - {term: jamais, translations: [never], pos: adv, notes: "With ne: je ne fume jamais."}
+  - {term: souvent, translations: [often], pos: adv}
+  - {term: parfois, alternatives: [quelquefois, des fois], translations: [sometimes], pos: adv}
+  - {term: tôt, translations: [early], pos: adv}
+  - {term: tard, translations: ["late (in the day)"], pos: adv, notes: "Late for something is en retard."}
+  - {term: avant, translations: [before], pos: adv}
+  - {term: après, translations: [after, afterwards], pos: adv}
+  - {term: déjà, translations: [already], pos: adv}
+  - {term: encore, alternatives: [toujours], translations: [still, again], pos: adv}
+  - {term: peut-être, translations: [maybe, perhaps], pos: adv}
+  - {term: ensemble, translations: [together], pos: adv}
+  - {term: tout de suite, alternatives: [immédiatement], translations: [right away, immediately], pos: adv}
+  - {term: bientôt, translations: [soon], pos: adv, notes: "À bientôt !: See you soon!"}
+  - {term: sous, translations: [under], pos: prep}
+  - {term: derrière, translations: [behind], pos: prep}
+  - {term: devant, translations: [in front of], pos: prep}
+  - {term: entre, translations: [between], pos: prep}
+  - {term: loin, translations: [far, far away], pos: adv, notes: "Loin de: far from."}
+  - {key: cloze-jamais-viande, kind: cloze, term: "Je ne mange ___ de viande.", answer: jamais, translations: ["I never eat meat."]}
+  - {key: cloze-sous-table, kind: cloze, term: "Le chat est ___ la table.", answer: sous, translations: ["The cat is under the table."]}

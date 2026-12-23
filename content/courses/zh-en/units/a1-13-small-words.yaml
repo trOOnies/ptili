@@ -1,0 +1,28 @@
+cefr: A1
+title: Small words
+description: "And, but, with, without, something, nothing: the words that hold sentences together."
+items:
+  - {key: he-and, term: 和, reading: hé, alternatives: [hé, 跟, gēn], translations: [and, with], pos: conj, notes: "Only joins nouns, never whole sentences."}
+  - {term: 或者, reading: huòzhě, alternatives: [huòzhě, 还是, háishi], translations: [or], pos: conj, notes: "In a question, use 还是: 茶还是咖啡？"}
+  - {term: 但是, reading: dànshì, alternatives: [dànshì, 可是, kěshì, 不过, búguò], translations: [but], pos: conj}
+  - {term: 如果, reading: rúguǒ, alternatives: [rúguǒ, 要是, yàoshi], translations: [if], pos: conj}
+  - {term: 因为, reading: yīnwèi, alternatives: [yīnwèi], translations: [because], pos: conj, notes: "Often paired with 所以 (so): 因为……所以……."}
+  - {term: 所以, reading: suǒyǐ, alternatives: [suǒyǐ], translations: [so, therefore], pos: conj}
+  - {term: 里, reading: lǐ, alternatives: [lǐ, 里面, lǐmiàn], translations: [inside, in], pos: prep, notes: "Goes after the noun: 包里 (in the bag)."}
+  - {term: 上, reading: shàng, alternatives: [shàng, 上面, shàngmiàn], translations: ["on", on top of], pos: prep, notes: "Goes after the noun: 桌子上 (on the table)."}
+  - {term: 从, reading: cóng, alternatives: [cóng], translations: [from], pos: prep}
+  - {term: 这, reading: zhè, alternatives: [zhè, 这个, zhège], translations: [this], pos: adj}
+  - {key: na-that, term: 那, reading: nà, alternatives: [nà, 那个, nàge], translations: [that], pos: adj}
+  - {term: 也, reading: yě, alternatives: [yě], translations: [also, too, as well], pos: adv, notes: "Goes before the verb: 我也去 (I'm going too)."}
+  - {term: 只, reading: zhǐ, alternatives: [zhǐ], translations: [only, just], pos: adv}
+  - {term: 很多, reading: hěn duō, alternatives: [hěn duō, 多, duō], translations: [a lot, many], pos: adv}
+  - {term: 太, reading: tài, alternatives: [tài], translations: [too, excessively], pos: adv, notes: "Often with 了: 太贵了！ (Too expensive!)"}
+  - {term: 更, reading: gèng, alternatives: [gèng], translations: [more, even more], pos: adv, notes: "Before adjectives: 更好 (better)."}
+  - {term: 一点儿, reading: yìdiǎnr, alternatives: [yìdiǎnr, 一点, yìdiǎn], translations: [a little, a bit], pos: adv}
+  - {term: 都, reading: dōu, alternatives: [dōu], translations: [all, both], pos: pron, notes: "Goes before the verb: 我们都去 (We're all going)."}
+  - {term: 有人, reading: yǒu rén, alternatives: [yǒu rén, 某人], translations: [someone, somebody], pos: pron}
+  - {term: 没有人, reading: méiyǒu rén, alternatives: [méiyǒu rén, 没人, méi rén], translations: [nobody, no one], pos: pron}
+  - {term: 别的, reading: biéde, alternatives: [biéde, 其他, qítā, 其他的], translations: [other], pos: adj}
+  - {term: 每, reading: měi, alternatives: [měi], translations: [every, each], pos: adj, notes: "With a measure word: 每个人. But 每天 (every day)."}
+  - {key: cloze-ye-qu, kind: cloze, term: "他去，我___去。", reading: "Tā qù, wǒ ___ qù.", answer: 也, alternatives: [yě], translations: ["He's going, and I'm going too."]}
+  - {key: cloze-tai-gui-le, kind: cloze, term: "___贵了！", reading: "___ guì le!", answer: 太, alternatives: [tài], translations: ["It's too expensive!"]}

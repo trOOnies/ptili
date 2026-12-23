@@ -1,0 +1,24 @@
+cefr: A1
+title: More useful verbs
+description: "Help, look for, remember, forget and other everyday actions."
+items:
+  - {term: 잃어버리다, reading: ireobeorida, alternatives: [ireobeorida, 잃다], translations: [to lose], pos: verb, notes: "To forget is 잊어버리다: look closely."}
+  - {term: 생각하다, reading: saenggakada, alternatives: [saenggakada], translations: [to think], pos: verb}
+  - {term: 더 좋아하다, reading: deo joahada, alternatives: [deo joahada, 선호하다], translations: [to like more, to prefer], pos: verb}
+  - {term: 걷다, reading: geotda, alternatives: [geotda], translations: [to walk], pos: verb, notes: "Irregular: 걸어요 (georeoyo)."}
+  - {term: 뛰다, reading: ttwida, alternatives: [ttwida, 달리다, dallida], translations: [to run], pos: verb}
+  - {term: 씻다, reading: ssitda, alternatives: [ssitda], translations: [to wash], pos: verb, notes: "Polite present: 씻어요 (ssiseoyo). Clothes: 빨다."}
+  - {term: 도와주다, reading: dowajuda, alternatives: [dowajuda, 돕다, dopda], translations: [to help], pos: verb, notes: "도와주세요!: Please help me!"}
+  - {term: 요리하다, reading: yorihada, alternatives: [yorihada], translations: [to cook], pos: verb}
+  - {term: 기억하다, reading: gieokada, alternatives: [gieokada], translations: [to remember], pos: verb}
+  - {term: 잊어버리다, reading: ijeobeorida, alternatives: [ijeobeorida, 잊다, itda], translations: [to forget], pos: verb}
+  - {term: 바꾸다, reading: bakkuda, alternatives: [bakkuda], translations: [to change], pos: verb}
+  - {term: 설명하다, reading: seolmyeonghada, alternatives: [seolmyeonghada], translations: [to explain], pos: verb}
+  - {term: 가져오다, reading: gajyeooda, alternatives: [gajyeooda], translations: [to bring], pos: verb}
+  - {term: 앉다, reading: anda, alternatives: [anda], translations: [to sit down], pos: verb, notes: "Polite present: 앉아요 (anjayo). 앉으세요: please sit down."}
+  - {term: 보여 주다, reading: boyeo juda, alternatives: [boyeo juda, 보여주다, 보이다], translations: [to show], pos: verb, notes: "보여 주세요: please show me."}
+  - {term: 보내다, reading: bonaeda, alternatives: [bonaeda], translations: [to send], pos: verb}
+  - {term: 사랑하다, reading: saranghada, alternatives: [saranghada], translations: [to love], pos: verb}
+  - {term: 해 보다, reading: hae boda, alternatives: [hae boda, 해보다], translations: ["to try (doing something)", to try], pos: verb, notes: "Verb + 아/어 보다: 먹어 보세요 (try it, eat some)."}
+  - {key: cloze-dowa-juseyo, kind: cloze, term: "좀 ___ 주세요.", reading: "jom ___ juseyo.", answer: 도와, alternatives: [dowa], translations: ["Please help me."]}
+  - {key: cloze-saranghaeyo, kind: cloze, term: "가족을 ___.", reading: "gajogeul ___.", answer: 사랑해요, alternatives: [saranghaeyo], translations: ["I love my family."]}

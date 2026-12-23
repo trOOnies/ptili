@@ -21,6 +21,7 @@ items:
   - {term: chiudere, translations: [to close, to shut], pos: verb}
   - {term: capire, translations: [to understand], pos: verb, notes: "Adds -isc-: capisco, capisci, capisce, but capiamo.", example: "Non capisco.", example_translation: "I don't understand."}
   - {term: sapere, translations: ["to know (a fact, how to)"], pos: verb, notes: "Know a fact or how to do something; io so. To know a person or place: conoscere."}
+  - {term: conoscere, translations: ["to know (a person or place)", to meet (for the first time)], pos: verb, notes: "Conosco, conosci, conosce. Know a fact or how to do something: sapere.", example: "Conosci mia sorella?", example_translation: "Do you know my sister?"}
   - {term: aspettare, translations: [to wait, to wait for], pos: verb, notes: "No preposition: aspetto l'autobus."}
   - {key: cloze-vado, kind: cloze, term: "Stasera ___ al cinema.", answer: vado, translations: ["I'm going to the cinema tonight."]}
   - {key: cloze-puoi, kind: cloze, term: "Tu ___ venire con noi?", answer: puoi, translations: ["Can you come with us?"]}
@@ -29,3 +30,5 @@ items:
   - {key: cloze-apriamo, kind: cloze, term: "Noi ___ la finestra.", answer: apriamo, translations: ["We're opening the window."]}
   - {key: cloze-mi-alzo, kind: cloze, term: "Io ___ alzo alle sette.", answer: mi, translations: [I get up at seven.], notes: "Reflexive verbs carry a pronoun: mi alzo, ti alzi, si alza."}
   - {key: cloze-piace, kind: cloze, term: "Mi ___ il cioccolato.", answer: piace, translations: [I like chocolate.]}
+  - {key: cloze-conosco, kind: cloze, term: "Io ___ bene Roma.", answer: conosco, translations: [I know Rome well.], notes: "A place, so conoscere, not sapere."}
+  - {key: cloze-non-so, kind: cloze, term: "Non ___ dove abita Marco.", answer: so, translations: ["I don't know where Marco lives."], notes: "A fact, so sapere, not conoscere."}

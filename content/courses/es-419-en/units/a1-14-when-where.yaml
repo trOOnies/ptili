@@ -1,0 +1,27 @@
+cefr: A1
+title: When and where
+description: "Say how often, how soon and in which place."
+items:
+  - {term: aquí, alternatives: [acá], translations: [here], pos: adv}
+  - {term: allí, alternatives: [ahí, allá], translations: [there, over there], pos: adv}
+  - {term: siempre, translations: [always], pos: adv}
+  - {term: nunca, alternatives: [jamás], translations: [never], pos: adv}
+  - {term: a menudo, alternatives: [muchas veces, con frecuencia, seguido], translations: [often], pos: adv}
+  - {term: a veces, alternatives: [algunas veces], translations: [sometimes], pos: adv}
+  - {term: temprano, alternatives: [pronto], translations: [early], pos: adv}
+  - {term: antes, translations: [before], pos: adv, notes: "Before + noun or verb: antes de comer."}
+  - {term: después, alternatives: [luego], translations: [after, afterwards], pos: adv, notes: "After + noun or verb: después de comer."}
+  - {term: ya, translations: [already], pos: adv}
+  - {term: todavía, alternatives: [aún], translations: [still], pos: adv, notes: "Todavía no: not yet."}
+  - {term: otra vez, alternatives: [de nuevo], translations: [again], pos: adv}
+  - {term: quizás, alternatives: [quizá, tal vez, a lo mejor], translations: [maybe, perhaps], pos: adv}
+  - {term: juntos, alternatives: [juntas], translations: [together], pos: adv}
+  - {term: enseguida, alternatives: [inmediatamente, ahora mismo, en seguida], translations: [right away, immediately], pos: adv}
+  - {term: pronto, translations: [soon], pos: adv, notes: "¡Hasta pronto!: See you soon!"}
+  - {term: debajo de, alternatives: [bajo], translations: [under], pos: prep}
+  - {term: detrás de, alternatives: [atrás de], translations: [behind], pos: prep}
+  - {term: delante de, alternatives: [enfrente de, en frente de], translations: [in front of], pos: prep}
+  - {term: entre, translations: [between], pos: prep}
+  - {term: lejos, translations: [far, far away], pos: adv, notes: "Lejos de: far from."}
+  - {key: cloze-nunca-carne, kind: cloze, term: "___ como carne.", answer: Nunca, translations: ["I never eat meat."], notes: "At the start of the sentence nunca needs no other negative."}
+  - {key: cloze-debajo-mesa, kind: cloze, term: "El gato está ___ de la mesa.", answer: debajo, translations: ["The cat is under the table."]}

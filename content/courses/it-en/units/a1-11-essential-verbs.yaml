@@ -1,0 +1,26 @@
+cefr: A1
+title: Essential verbs
+description: "The verbs you'll need in almost every conversation."
+items:
+  - {term: essere, translations: [to be], pos: verb, notes: "Irregular: sono, sei, è, siamo, siete, sono."}
+  - {term: avere, translations: [to have], pos: verb, notes: "Irregular: ho, hai, ha, abbiamo, avete, hanno. The h is silent."}
+  - {term: stare, translations: ["to be (well or unwell)"], pos: verb, notes: "Sto, stai, sta, stiamo, state, stanno. Sto bene. Also \"to stay\"."}
+  - {term: restare, alternatives: [rimanere, stare], translations: [to stay], pos: verb, notes: "Rimanere means the same."}
+  - {term: dire, translations: [to say], pos: verb, notes: "Irregular: dico, dici, dice, diciamo, dite, dicono. Also \"to tell\"."}
+  - {term: dare, translations: [to give], pos: verb, notes: "Irregular: do, dai, dà, diamo, date, danno."}
+  - {term: mettere, translations: [to put], pos: verb}
+  - {term: trovare, translations: [to find], pos: verb}
+  - {term: chiedere, alternatives: [domandare], translations: [to ask], pos: verb}
+  - {term: rispondere, translations: [to answer, to reply], pos: verb, notes: "Takes a: rispondere a una domanda."}
+  - {term: uscire, translations: [to go out], pos: verb, notes: "Irregular: esco, esci, esce, usciamo, uscite, escono."}
+  - {term: tornare, alternatives: [ritornare], translations: [to come back, to return], pos: verb}
+  - {term: entrare, translations: [to enter, to go in, to come in], pos: verb, notes: "Followed by in: entrare in casa."}
+  - {term: chiamare, alternatives: [telefonare a, telefonare], translations: [to call, to phone], pos: verb, notes: "Telefonare takes a: telefono a Marco."}
+  - {term: incontrare, translations: [to meet], pos: verb, notes: "To meet for the first time: conoscere."}
+  - {term: sentire, translations: [to hear], pos: verb, notes: "Also \"to feel\" and \"to smell\"."}
+  - {term: cominciare, alternatives: [iniziare], translations: [to start, to begin], pos: verb, notes: "Before a verb, add a: comincio a capire."}
+  - {term: finire, alternatives: [terminare], translations: [to finish, to end], pos: verb, notes: "Adds -isc-: finisco. Before a verb, add di: finisco di mangiare."}
+  - {term: avere bisogno di, translations: [to need], pos: verb, notes: "Ho bisogno di aiuto: I need help."}
+  - {key: cloze-esco-amici, kind: cloze, term: "Stasera ___ con gli amici.", answer: esco, translations: ["I'm going out with friends tonight."], notes: "Uscire is irregular: io esco."}
+  - {key: cloze-dico-verita, kind: cloze, term: "Io ___ sempre la verità.", answer: dico, translations: ["I always tell the truth."]}
+  - {key: cloze-bisogno, kind: cloze, term: "Ho ___ di una penna.", answer: bisogno, translations: ["I need a pen."]}

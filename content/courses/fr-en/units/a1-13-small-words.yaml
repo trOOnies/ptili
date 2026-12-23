@@ -1,0 +1,33 @@
+cefr: A1
+title: Small words
+description: "And, but, with, without, something, nothing: the words that hold sentences together."
+items:
+  - {term: et, translations: [and], pos: conj, notes: "The t is never pronounced."}
+  - {key: ou-or, term: ou, translations: [or], pos: conj, notes: "Où, with an accent, means \"where\"."}
+  - {term: mais, translations: [but], pos: conj}
+  - {term: si, translations: [if], pos: conj, notes: "Becomes s' before il and ils: s'il vient."}
+  - {term: parce que, alternatives: [car], translations: [because], pos: conj}
+  - {term: avec, translations: [with], pos: prep}
+  - {term: sans, translations: [without], pos: prep}
+  - {term: pour, translations: [for], pos: prep}
+  - {term: dans, alternatives: [en], translations: [in, inside], pos: prep, notes: "Dans for inside something; en for countries and months: en France, en mai."}
+  - {term: sur, translations: ["on"], pos: prep}
+  - {term: de, translations: [from, of], pos: prep, notes: "De + le = du, de + les = des."}
+  - {term: ce, alternatives: [cet, cette], translations: [this, that], pos: adj, notes: "Ce livre, cet homme (before a vowel), cette femme, plural ces."}
+  - {term: ça, alternatives: [cela], translations: ["that (thing)", "this (thing)"], pos: adj, notes: "Stands alone: Ça va ? C'est quoi, ça ?"}
+  - {term: aussi, translations: [also, too, as well], pos: adv}
+  - {term: seulement, alternatives: [juste], translations: [only, just], pos: adv}
+  - {term: beaucoup, translations: [a lot], pos: adv, notes: "Before a noun, add de: beaucoup de pain."}
+  - {term: trop, translations: [too much, too], pos: adv, notes: "Trop de sucre: too much sugar. Trop cher: too expensive."}
+  - {term: plus, translations: [more], pos: adv}
+  - {term: moins, translations: [less], pos: adv}
+  - {term: tout, translations: [everything], pos: pron}
+  - {term: rien, translations: [nothing, anything], pos: pron, notes: "With ne: je ne vois rien."}
+  - {term: quelque chose, translations: [something], pos: pron}
+  - {term: quelqu'un, translations: [someone, somebody], pos: pron}
+  - {term: personne, translations: [nobody, no one], pos: pron, notes: "With ne: personne ne vient. Une personne is \"a person\"."}
+  - {term: autre, translations: [other], pos: adj}
+  - {term: chaque, translations: [every, each], pos: adj}
+  - {key: cloze-avec-amis, kind: cloze, term: "Je viens ___ mes amis.", answer: avec, translations: ["I'm coming with my friends."]}
+  - {key: cloze-sans-sucre, kind: cloze, term: "Je bois mon thé ___ sucre.", answer: sans, translations: ["I drink my tea without sugar."]}
+  - {key: cloze-ne-rien, kind: cloze, term: "Je ne comprends ___.", answer: rien, translations: ["I don't understand anything."]}

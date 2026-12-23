@@ -1,0 +1,26 @@
+cefr: A1
+title: People and things
+description: "Names, questions, keys, pets and other everyday nouns."
+items:
+  - {term: 人, reading: rén, alternatives: [rén], translations: [person, people], pos: noun}
+  - {term: 大家, reading: dàjiā, alternatives: [dàjiā], translations: [everybody, everyone], pos: noun, notes: "大家好！: Hello, everyone!"}
+  - {term: 名字, reading: míngzi, alternatives: [míngzi], translations: [name], pos: noun}
+  - {term: 姓, reading: xìng, alternatives: [xìng], translations: [surname, last name], pos: noun, notes: "Comes first in Chinese names: 李小龙 is Mr Li."}
+  - {term: 东西, reading: dōngxi, alternatives: [dōngxi], translations: [thing], pos: noun, notes: "Dōngxī, with a full second tone, means \"east and west\"."}
+  - {term: 世界, reading: shìjiè, alternatives: [shìjiè], translations: [world], pos: noun}
+  - {term: 国家, reading: guójiā, alternatives: [guójiā], translations: [country], pos: noun}
+  - {term: 语言, reading: yǔyán, alternatives: [yǔyán], translations: [language], pos: noun}
+  - {term: 问题, reading: wèntí, alternatives: [wèntí], translations: [question, problem], pos: noun, notes: "没问题！: No problem!"}
+  - {term: 答案, reading: dá'àn, alternatives: [dá'àn, 回答], translations: [answer], pos: noun}
+  - {term: 词, reading: cí, alternatives: [cí, 单词, dāncí, 字, zì], translations: [word], pos: noun, notes: "字 is a single character."}
+  - {term: 生活, reading: shēnghuó, alternatives: [shēnghuó, 生命], translations: [life], pos: noun}
+  - {term: 地址, reading: dìzhǐ, alternatives: [dìzhǐ], translations: [address], pos: noun}
+  - {term: 手机, reading: shǒujī, alternatives: [shǒujī, 电话, diànhuà], translations: [mobile phone, phone], pos: noun, notes: "Literally \"hand machine\"."}
+  - {term: 照片, reading: zhàopiàn, alternatives: [zhàopiàn], translations: [photo, picture], pos: noun}
+  - {term: 报纸, reading: bàozhǐ, alternatives: [bàozhǐ, 报, bào], translations: [newspaper], pos: noun}
+  - {term: 钥匙, reading: yàoshi, alternatives: [yàoshi], translations: [key], pos: noun}
+  - {term: 包, reading: bāo, alternatives: [bāo], translations: [bag], pos: noun}
+  - {term: 狗, reading: gǒu, alternatives: [gǒu], translations: [dog], pos: noun}
+  - {term: 猫, reading: māo, alternatives: [māo], translations: [cat], pos: noun}
+  - {term: 聚会, reading: jùhuì, alternatives: [jùhuì, 派对, pàiduì], translations: [party], pos: noun}
+  - {key: cloze-you-wenti, kind: cloze, term: "我有一个___。", reading: "Wǒ yǒu yí ge ___.", answer: 问题, alternatives: [wèntí], translations: ["I have a question."]}

@@ -1,0 +1,28 @@
+cefr: A1
+title: Essential verbs
+description: "The verbs you'll need in almost every conversation."
+items:
+  - {term: ser, translations: ["to be (identity, origin)"], pos: verb, notes: "Irregular: soy, eres, es, somos, son. For places and feelings use estar."}
+  - {term: estar, translations: ["to be (place, state)"], pos: verb, notes: "Estoy, estás, está, estamos, están. Estoy en casa. Estoy cansado."}
+  - {term: tener, translations: [to have], pos: verb, notes: "Irregular: tengo, tienes, tiene, tenemos, tienen."}
+  - {term: quedarse, translations: [to stay], pos: verb, notes: "Reflexive: me quedo en casa."}
+  - {term: decir, translations: [to say], pos: verb, notes: "Digo, dices, dice. Also \"to tell\"."}
+  - {term: dar, translations: [to give], pos: verb, notes: "Irregular: doy, das, da."}
+  - {term: poner, translations: [to put], pos: verb, notes: "Pongo, pones, pone."}
+  - {term: encontrar, translations: [to find], pos: verb, notes: "Encuentro, encuentras, encuentra."}
+  - {term: preguntar, translations: [to ask], pos: verb, notes: "For a question. To ask for something is pedir."}
+  - {term: pedir, translations: [to ask for, to order], pos: verb, notes: "Pido, pides, pide. Also in a restaurant."}
+  - {term: responder, alternatives: [contestar], translations: [to answer, to reply], pos: verb}
+  - {term: volver, alternatives: [regresar], translations: [to come back, to return], pos: verb, notes: "Vuelvo, vuelves, vuelve."}
+  - {term: entrar, translations: [to enter, to go in, to come in], pos: verb, notes: "Followed by en: entrar en la casa."}
+  - {term: llamar, translations: [to call, to phone], pos: verb, notes: "Takes a for people: llamo a Ana."}
+  - {term: encontrarse con, alternatives: [quedar con, reunirse con], translations: [to meet], pos: verb, notes: "To meet for the first time: conocer."}
+  - {term: conocer, translations: ["to know (a person or place)"], pos: verb, notes: "Conozco a Ana. To know a fact: saber."}
+  - {term: oír, alternatives: [escuchar], translations: [to hear], pos: verb, notes: "Oigo, oyes, oye."}
+  - {term: empezar, alternatives: [comenzar], translations: [to start, to begin], pos: verb, notes: "Empiezo, empiezas, empieza."}
+  - {term: terminar, alternatives: [acabar], translations: [to finish, to end], pos: verb}
+  - {term: tener que, alternatives: [deber], translations: [to have to, must], pos: verb, notes: "Tengo que + infinitive: I have to."}
+  - {term: necesitar, translations: [to need], pos: verb}
+  - {key: cloze-conozco-bien, kind: cloze, term: "Yo ___ bien Madrid.", answer: conozco, translations: ["I know Madrid well."], notes: "A place, so conocer, not saber."}
+  - {key: cloze-tengo-que, kind: cloze, term: "Mañana ___ que trabajar.", answer: tengo, translations: ["I have to work tomorrow."]}
+  - {key: cloze-estoy-en-casa, kind: cloze, term: "Hoy ___ en casa.", answer: estoy, translations: ["I'm at home today."], notes: "Location uses estar."}

@@ -1,0 +1,30 @@
+cefr: A1
+title: When and where
+description: "Say how often, how soon and in which place."
+items:
+  - {term: 여기, reading: yeogi, alternatives: [yeogi], translations: [here], pos: adv}
+  - {term: 거기, reading: geogi, alternatives: [geogi, 저기, jeogi], translations: [there, over there], pos: adv, notes: "거기 is near you, 저기 is over there."}
+  - {term: 항상, reading: hangsang, alternatives: [hangsang, 언제나, 늘], translations: [always], pos: adv}
+  - {term: 절대, reading: jeoldae, alternatives: [jeoldae, 전혀], translations: [never], pos: adv, notes: "With a negative verb: 절대 안 가요."}
+  - {term: 자주, reading: jaju, alternatives: [jaju], translations: [often], pos: adv}
+  - {term: 가끔, reading: gakkeum, alternatives: [gakkeum, 때때로], translations: [sometimes], pos: adv}
+  - {term: 일찍, reading: iljjik, alternatives: [iljjik], translations: [early], pos: adv}
+  - {term: 늦게, reading: neutge, alternatives: [neutge], translations: ["late (doing something late)", late], pos: adv}
+  - {term: 전에, reading: jeone, alternatives: [jeone], translations: [before], pos: adv, notes: "Goes after the noun: 식사 전에 (before the meal)."}
+  - {term: 후에, reading: hue, alternatives: [hue, 다음에], translations: [after, afterwards], pos: adv, notes: "Goes after the noun: 식사 후에 (after the meal)."}
+  - {term: 나중에, reading: najunge, alternatives: [najunge], translations: [later], pos: adv}
+  - {term: 이미, reading: imi, alternatives: [imi, 벌써, beolsseo], translations: [already], pos: adv}
+  - {term: 아직, reading: ajik, alternatives: [ajik], translations: [still], pos: adv, notes: "With a negative, \"not yet\": 아직 안 먹었어요."}
+  - {term: 다시, reading: dasi, alternatives: [dasi, 또, tto], translations: [again], pos: adv}
+  - {term: 아마, reading: ama, alternatives: [ama, 아마도, 어쩌면], translations: [maybe, probably], pos: adv}
+  - {term: 같이, reading: gachi, alternatives: [gachi, 함께, hamkke], translations: [together], pos: adv}
+  - {term: 바로, reading: baro, alternatives: [baro, 당장, 즉시], translations: [right away, immediately], pos: adv}
+  - {term: 곧, reading: got, alternatives: [got], translations: [soon], pos: adv}
+  - {term: 위, reading: wi, alternatives: [wi], translations: ["on", above, on top], pos: prep, notes: "책상 위에: on the desk."}
+  - {term: 아래, reading: arae, alternatives: [arae, 밑, mit], translations: [under, below], pos: prep}
+  - {term: 뒤, reading: dwi, alternatives: [dwi], translations: [behind], pos: prep}
+  - {term: 앞, reading: ap, alternatives: [ap], translations: [in front, in front of], pos: prep, notes: "역 앞에서: in front of the station."}
+  - {term: 사이, reading: sai, alternatives: [sai], translations: [between], pos: prep}
+  - {term: 멀다, reading: meolda, alternatives: [meolda], translations: [far, far away], pos: adv, notes: "Polite present: 멀어요 (meoreoyo)."}
+  - {key: cloze-gachi-gayo, kind: cloze, term: "___ 가요!", reading: "___ gayo!", answer: 같이, alternatives: [gachi, 함께, hamkke], translations: ["Let's go together!"]}
+  - {key: cloze-yeok-ape, kind: cloze, term: "역 ___에서 만나요.", reading: "yeok ___eseo mannayo.", answer: 앞, alternatives: [ap], translations: ["Let's meet in front of the station."]}

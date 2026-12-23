@@ -1,0 +1,25 @@
+cefr: A1
+title: People and things
+description: "Names, questions, keys, pets and other everyday nouns."
+items:
+  - {term: 人, reading: "ひと (hito)", alternatives: [ひと, hito], translations: [person, people], pos: noun}
+  - {term: 名前, reading: "なまえ (namae)", alternatives: [なまえ, namae], translations: [name], pos: noun}
+  - {term: 名字, reading: "みょうじ (myōji)", alternatives: [みょうじ, myōji, 苗字], translations: [surname, last name], pos: noun, notes: "Comes first in Japanese: 田中さくら."}
+  - {term: 物, reading: "もの (mono)", alternatives: [もの, mono], translations: [thing], pos: noun, notes: "For objects. An abstract thing is こと."}
+  - {term: 世界, reading: "せかい (sekai)", alternatives: [せかい, sekai], translations: [world], pos: noun}
+  - {term: 国, reading: "くに (kuni)", alternatives: [くに, kuni], translations: [country], pos: noun}
+  - {term: 言葉, reading: "ことば (kotoba)", alternatives: [ことば, kotoba, 単語], translations: [word, language], pos: noun, notes: "Languages end in 語 (ご): 英語, 日本語."}
+  - {term: 質問, reading: "しつもん (shitsumon)", alternatives: [しつもん, shitsumon], translations: [question], pos: noun}
+  - {term: 答え, reading: "こたえ (kotae)", alternatives: [こたえ, kotae], translations: [answer], pos: noun}
+  - {term: 生活, reading: "せいかつ (seikatsu)", alternatives: [せいかつ, seikatsu, 人生], translations: ["life (daily life)", life], pos: noun, notes: "Your whole life is 人生 (じんせい)."}
+  - {term: 住所, reading: "じゅうしょ (jūsho)", alternatives: [じゅうしょ, jūsho], translations: [address], pos: noun}
+  - {term: 電話, reading: "でんわ (denwa)", alternatives: [でんわ, denwa, 携帯, スマホ], translations: [phone, telephone], pos: noun, notes: "A smartphone is スマホ."}
+  - {term: 写真, reading: "しゃしん (shashin)", alternatives: [しゃしん, shashin], translations: [photo, picture], pos: noun}
+  - {term: 新聞, reading: "しんぶん (shinbun)", alternatives: [しんぶん, shinbun], translations: [newspaper], pos: noun}
+  - {term: 鍵, reading: "かぎ (kagi)", alternatives: [かぎ, kagi], translations: [key], pos: noun}
+  - {term: かばん, reading: kaban, alternatives: [kaban, 鞄, バッグ], translations: [bag], pos: noun}
+  - {term: 犬, reading: "いぬ (inu)", alternatives: [いぬ, inu], translations: [dog], pos: noun}
+  - {term: 猫, reading: "ねこ (neko)", alternatives: [ねこ, neko], translations: [cat], pos: noun}
+  - {term: パーティー, reading: pātī, alternatives: [pātī], translations: [party], pos: noun}
+  - {term: 問題, reading: "もんだい (mondai)", alternatives: [もんだい, mondai], translations: [problem], pos: noun}
+  - {key: cloze-shitsumon-ga, kind: cloze, term: "___があります。", reading: "___があります。(___ ga arimasu.)", answer: 質問, alternatives: [しつもん, shitsumon], translations: ["I have a question."]}

@@ -1,0 +1,28 @@
+cefr: A1
+title: When and where
+description: "Say how often, how soon and in which place."
+items:
+  - {term: aqui, alternatives: [cá], translations: [here], pos: adv}
+  - {term: lá, alternatives: [ali, aí], translations: [there, over there], pos: adv}
+  - {term: sempre, translations: [always], pos: adv}
+  - {term: nunca, alternatives: [jamais], translations: [never], pos: adv}
+  - {term: muitas vezes, alternatives: [frequentemente, com frequência], translations: [often], pos: adv}
+  - {term: às vezes, alternatives: [algumas vezes], translations: [sometimes], pos: adv}
+  - {term: cedo, translations: [early], pos: adv}
+  - {term: tarde, translations: ["late (in the day)"], pos: adv, notes: "Late for something is atrasado."}
+  - {term: antes, translations: [before], pos: adv, notes: "Antes de comer: before eating."}
+  - {term: depois, translations: [after, afterwards], pos: adv, notes: "Depois de comer: after eating."}
+  - {term: já, translations: [already], pos: adv}
+  - {term: ainda, translations: [still], pos: adv, notes: "Ainda não: not yet."}
+  - {term: de novo, alternatives: [novamente, outra vez], translations: [again], pos: adv}
+  - {term: talvez, translations: [maybe, perhaps], pos: adv}
+  - {term: juntos, alternatives: [juntas, junto], translations: [together], pos: adv}
+  - {term: imediatamente, alternatives: [agora mesmo, na hora], translations: [right away, immediately], pos: adv}
+  - {term: logo, alternatives: [em breve], translations: [soon], pos: adv, notes: "Até logo!: See you later!"}
+  - {term: embaixo de, alternatives: [debaixo de, sob], translations: [under], pos: prep}
+  - {term: atrás de, translations: [behind], pos: prep}
+  - {term: na frente de, alternatives: [em frente a, diante de], translations: [in front of], pos: prep}
+  - {term: entre, translations: [between], pos: prep}
+  - {term: longe, translations: [far, far away], pos: adv, notes: "Longe de: far from."}
+  - {key: cloze-nunca-carne, kind: cloze, term: "Eu ___ como carne.", answer: nunca, translations: ["I never eat meat."]}
+  - {key: cloze-embaixo-mesa, kind: cloze, term: "O gato está ___ da mesa.", answer: embaixo, alternatives: [debaixo], translations: ["The cat is under the table."]}

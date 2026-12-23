@@ -1,0 +1,24 @@
+cefr: A1
+title: Asking questions
+description: Ask who, what, where, when and why, and get to know people.
+items:
+  - {term: chi, translations: [who], pos: pron, example: "Chi è quella ragazza?", example_translation: "Who is that girl?"}
+  - {term: che cosa, translations: [what], alternatives: [cosa, che], pos: pron, notes: "Cosa and che alone mean the same: Che cosa fai? Cosa fai? Che fai?"}
+  - {term: dove, translations: [where], pos: adv, notes: "Dove + è becomes dov'è.", example: "Dove sono le chiavi?", example_translation: "Where are the keys?"}
+  - {term: quando, translations: [when], pos: adv, example: "Quando arriva il treno?", example_translation: "When does the train arrive?"}
+  - {term: perché, translations: [why, because], pos: conj, notes: "The same word asks and answers: Perché non vieni? Perché lavoro.", example: "Perché studi l'italiano?", example_translation: "Why are you studying Italian?"}
+  - {term: come, translations: [how], pos: adv, example: "Come sta tua madre?", example_translation: "How is your mother?"}
+  - {term: quanto, translations: [how much], alternatives: [quanta], pos: adj, notes: "Agrees with a noun: quanto latte, quanta acqua. With a verb it stays quanto.", example: "Quanto latte vuoi?", example_translation: "How much milk do you want?"}
+  - {term: quanti, translations: [how many], alternatives: [quante], pos: adj, notes: "Quanti for masculine nouns, quante for feminine ones."}
+  - {term: quale, translations: [which, which one], alternatives: [quali, qual], pos: adj, notes: "Plural: quali. Before è it becomes qual, with no apostrophe: qual è."}
+  - {term: con chi, translations: [with whom, who with], pos: phrase, notes: "The preposition always comes first: Con chi esci? (Who are you going out with?)"}
+  - {term: "come ti chiami?", translations: ["what's your name?", "what is your name?"], alternatives: ["come si chiama?"], pos: phrase, notes: "Informal. Formal: come si chiama?"}
+  - {term: "di dove sei?", translations: ["where are you from?"], alternatives: ["di dov'è?", "da dove vieni?", "da dove viene?"], pos: phrase, notes: "Informal. Answer with sono di + city: Sono di Londra."}
+  - {term: "dove abiti?", translations: ["where do you live?"], alternatives: ["dove abita?", "dove vivi?", "dove vive?"], pos: phrase}
+  - {term: "che lavoro fai?", translations: ["what do you do (for a living)?", "what do you do?", "what's your job?"], alternatives: ["che lavoro fa?", "cosa fai nella vita?"], pos: phrase}
+  - {key: cloze-chi-e, kind: cloze, term: "___ è quell'uomo?", answer: Chi, translations: ["Who is that man?"]}
+  - {key: cloze-dove-abita, kind: cloze, term: "___ abita tuo fratello?", answer: Dove, translations: ["Where does your brother live?"]}
+  - {key: cloze-quando-parti, kind: cloze, term: "___ parti per Roma?", answer: Quando, translations: ["When are you leaving for Rome?"]}
+  - {key: cloze-perche-lavoro, kind: cloze, term: "Non vengo ___ lavoro.", answer: perché, translations: ["I'm not coming because I'm working."]}
+  - {key: cloze-quante-sorelle, kind: cloze, term: "___ sorelle hai?", answer: Quante, translations: ["How many sisters do you have?"], notes: "Sorelle is feminine plural, so quante."}
+  - {key: cloze-qual-e, kind: cloze, term: "___ è il tuo numero di telefono?", answer: Qual, translations: ["What's your phone number?"], notes: "Italian asks \"which is your number?\". Qual è has no apostrophe."}

@@ -1,0 +1,20 @@
+cefr: A1
+title: Asking questions
+description: "Ask who, what, where, when and why, and get to know people."
+items:
+  - {term: wer, translations: [who], pos: pron, notes: "Who(m), as an object, is wen: Wen siehst du?"}
+  - {term: was, translations: [what], pos: pron}
+  - {term: wo, translations: [where], pos: adv, notes: "Where to is wohin, where from is woher."}
+  - {term: wann, translations: [when], pos: adv, notes: "Only for questions. \"When\" joining two sentences is wenn or als."}
+  - {term: warum, alternatives: [wieso, weshalb], translations: [why], pos: adv}
+  - {term: wie, translations: [how], pos: adv}
+  - {term: wie viel, alternatives: [wieviel], translations: [how much], pos: adv}
+  - {term: wie viele, alternatives: [wieviele], translations: [how many], pos: adv}
+  - {term: welcher, alternatives: [welche, welches], translations: [which, which one], pos: adj, notes: "The ending follows the noun: welcher Mann, welche Frau, welches Kind."}
+  - {term: "wie heißt du?", alternatives: ["wie heißen Sie?", "wie ist dein Name?", "wie ist Ihr Name?", "wie heisst du?"], translations: ["what's your name?", "what is your name?"], pos: phrase, notes: "Formal: Wie heißen Sie?"}
+  - {term: "woher kommst du?", alternatives: ["woher kommen Sie?", "wo kommst du her?"], translations: ["where are you from?"], pos: phrase}
+  - {term: "wo wohnst du?", alternatives: ["wo wohnen Sie?"], translations: ["where do you live?"], pos: phrase}
+  - {term: "was machst du beruflich?", alternatives: ["was machen Sie beruflich?", "was bist du von Beruf?", "was arbeitest du?"], translations: ["what do you do (for a living)?", "what do you do?", "what's your job?"], pos: phrase}
+  - {key: cloze-wer-ist-das, kind: cloze, term: "___ ist das?", answer: Wer, translations: ["Who is that?"], notes: "Wer means \"who\", not \"where\"."}
+  - {key: cloze-wohin-gehst, kind: cloze, term: "___ gehst du?", answer: Wohin, translations: ["Where are you going?"], notes: "Movement towards a place: wohin, not wo."}
+  - {key: cloze-wie-viele-kinder, kind: cloze, term: "Wie ___ Kinder hast du?", answer: viele, translations: ["How many children do you have?"]}

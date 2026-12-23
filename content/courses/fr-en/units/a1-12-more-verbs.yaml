@@ -1,0 +1,25 @@
+cefr: A1
+title: More useful verbs
+description: "Help, look for, remember, forget and other everyday actions."
+items:
+  - {term: utiliser, translations: [to use], pos: verb}
+  - {term: perdre, translations: [to lose], pos: verb}
+  - {term: chercher, translations: [to look for], pos: verb, notes: "No preposition: je cherche mes clés."}
+  - {term: penser, alternatives: [réfléchir], translations: [to think], pos: verb, notes: "Je pense que oui: I think so."}
+  - {term: préférer, translations: [to prefer], pos: verb, notes: "Je préfère, nous préférons."}
+  - {term: courir, translations: [to run], pos: verb}
+  - {term: laver, translations: [to wash], pos: verb, notes: "To wash yourself: se laver."}
+  - {term: s'habiller, translations: [to get dressed], pos: verb, notes: "Reflexive: je m'habille."}
+  - {term: aider, translations: [to help], pos: verb}
+  - {term: cuisiner, alternatives: [faire la cuisine], translations: [to cook], pos: verb}
+  - {term: se souvenir de, alternatives: [se rappeler, se souvenir], translations: [to remember], pos: verb, notes: "Je me souviens de toi: I remember you."}
+  - {term: oublier, translations: [to forget], pos: verb}
+  - {term: changer, translations: [to change], pos: verb}
+  - {term: expliquer, translations: [to explain], pos: verb}
+  - {term: apporter, alternatives: [amener], translations: [to bring], pos: verb, notes: "Apporter for things, amener for people."}
+  - {term: s'asseoir, translations: [to sit down], pos: verb, notes: "Je m'assieds or je m'assois. Assieds-toi ! (Sit down!)"}
+  - {term: vendre, translations: [to sell], pos: verb}
+  - {term: montrer, translations: [to show], pos: verb}
+  - {term: envoyer, translations: [to send], pos: verb, notes: "J'envoie, nous envoyons."}
+  - {key: cloze-cherche-cles, kind: cloze, term: "Je ___ mes clés.", answer: cherche, translations: ["I'm looking for my keys."], notes: "No word for \"for\"."}
+  - {key: cloze-aider-moi, kind: cloze, term: "Tu peux m'___ ?", answer: aider, translations: ["Can you help me?"]}

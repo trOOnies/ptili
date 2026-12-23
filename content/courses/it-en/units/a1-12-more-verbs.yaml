@@ -1,0 +1,16 @@
+cefr: A1
+title: More useful verbs
+description: "Help, look for, remember, forget and other everyday actions."
+items:
+  - {term: usare, alternatives: [utilizzare], translations: [to use], pos: verb}
+  - {term: perdere, translations: [to lose], pos: verb, notes: "Also \"to miss\" a train: perdere il treno."}
+  - {term: preferire, translations: [to prefer], pos: verb, notes: "Adds -isc-: preferisco, but preferiamo."}
+  - {term: correre, translations: [to run], pos: verb}
+  - {term: camminare, translations: [to walk], pos: verb, notes: "To go somewhere on foot: andare a piedi."}
+  - {term: vestirsi, translations: [to get dressed], pos: verb, notes: "Reflexive: mi vesto."}
+  - {term: aiutare, translations: [to help], pos: verb, notes: "No preposition: aiuto mia madre."}
+  - {term: sedersi, translations: [to sit down], pos: verb, notes: "Mi siedo, ti siedi. Siediti!: Sit down!"}
+  - {term: vendere, translations: [to sell], pos: verb}
+  - {term: amare, translations: [to love], pos: verb, notes: "For friends and family, say voler bene a: ti voglio bene."}
+  - {key: cloze-preferisco, kind: cloze, term: "Io ___ il tè.", answer: preferisco, translations: ["I prefer tea."], notes: "Preferire adds -isc-."}
+  - {key: cloze-aiutare-mi, kind: cloze, term: "Mi puoi ___?", answer: aiutare, translations: ["Can you help me?"]}

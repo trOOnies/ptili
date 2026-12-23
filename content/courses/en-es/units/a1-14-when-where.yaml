@@ -1,0 +1,28 @@
+cefr: A1
+title: Cuándo y dónde
+description: "Di con qué frecuencia, cuándo y en qué lugar."
+items:
+  - {term: here, translations: [aquí, acá], pos: adv}
+  - {term: there, translations: [allí, ahí, allá], pos: adv}
+  - {term: always, translations: [siempre], pos: adv}
+  - {term: never, translations: [nunca, jamás], pos: adv, notes: "Con el verbo en afirmativo: I never smoke."}
+  - {term: often, translations: [a menudo, muchas veces, con frecuencia], pos: adv}
+  - {term: sometimes, translations: [a veces], pos: adv}
+  - {term: early, translations: [temprano, pronto], pos: adv}
+  - {term: late, translations: [tarde], pos: adv, notes: "Llegar tarde: be late."}
+  - {term: before, translations: [antes, antes de], pos: prep}
+  - {term: after, translations: [después de, después], pos: prep}
+  - {term: already, translations: [ya], pos: adv}
+  - {term: still, translations: ["todavía (sigue igual)", todavía, aún], pos: adv, notes: "Todavía no es not yet."}
+  - {term: again, translations: [otra vez, de nuevo], pos: adv}
+  - {term: maybe, alternatives: [perhaps], translations: [quizás, quizá, tal vez, a lo mejor], pos: adv}
+  - {term: together, translations: [juntos, juntas], pos: adv}
+  - {term: right away, alternatives: [immediately, straight away], translations: [enseguida, inmediatamente, ahora mismo], pos: adv}
+  - {term: soon, translations: [pronto, dentro de poco], pos: adv}
+  - {term: under, translations: [debajo de, bajo], pos: prep}
+  - {term: behind, translations: [detrás de], pos: prep}
+  - {term: in front of, translations: [delante de], pos: prep}
+  - {term: between, translations: [entre], pos: prep}
+  - {term: far, alternatives: [far away], translations: [lejos], pos: adv, notes: "Far from: lejos de."}
+  - {key: cloze-never-meat, kind: cloze, term: "I ___ eat meat.", answer: never, translations: ["Nunca como carne."], notes: "Never va antes del verbo."}
+  - {key: cloze-under-table, kind: cloze, term: "The cat is ___ the table.", answer: under, translations: ["El gato está debajo de la mesa."]}

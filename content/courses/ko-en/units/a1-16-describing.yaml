@@ -1,0 +1,32 @@
+cefr: A1
+title: More descriptions
+description: "Say how people feel and what things are like."
+items:
+  - {term: 키가 크다, reading: kiga keuda, alternatives: [kiga keuda], translations: [to be tall, tall], pos: adj, notes: "Literally \"the height is big\". Polite: 키가 커요."}
+  - {term: 높다, reading: nopda, alternatives: [nopda], translations: [to be high, high], pos: adj, notes: "For buildings and mountains."}
+  - {term: 낮다, reading: natda, alternatives: [natda], translations: [to be low, low], pos: adj}
+  - {term: 짧다, reading: jjalda, alternatives: [jjalda], translations: ["to be short (in length)", short], pos: adj, notes: "A short person: 키가 작다."}
+  - {term: 길다, reading: gilda, alternatives: [gilda], translations: [to be long, long], pos: adj}
+  - {term: 쉽다, reading: swipda, alternatives: [swipda], translations: [to be easy, easy], pos: adj, notes: "Polite present: 쉬워요 (swiwoyo)."}
+  - {term: 어렵다, reading: eoryeopda, alternatives: [eoryeopda], translations: [to be difficult, difficult, hard], pos: adj, notes: "Polite present: 어려워요 (eoryeowoyo)."}
+  - {term: 비어 있다, reading: bieo itda, alternatives: [bieo itda, 비다], translations: [to be empty, empty], pos: adj}
+  - {term: 첫 번째, reading: cheot beonjjae, alternatives: [cheot beonjjae, 첫, 처음], translations: [first], pos: adj}
+  - {term: 마지막, reading: majimak, alternatives: [majimak], translations: [last], pos: adj}
+  - {term: 한가하다, reading: hangahada, alternatives: [hangahada, 시간이 있다], translations: ["to be free (not busy)", free], pos: adj, notes: "Costing nothing: 무료."}
+  - {term: 바쁘다, reading: bappeuda, alternatives: [bappeuda], translations: [to be busy, busy], pos: adj, notes: "Polite present: 바빠요 (bappayo)."}
+  - {term: 피곤하다, reading: pigonhada, alternatives: [pigonhada], translations: [to be tired, tired], pos: adj}
+  - {term: 행복하다, reading: haengbokada, alternatives: [haengbokada, 기쁘다], translations: [to be happy, happy], pos: adj}
+  - {term: 슬프다, reading: seulpeuda, alternatives: [seulpeuda], translations: [to be sad, sad], pos: adj, notes: "Polite present: 슬퍼요 (seulpeoyo)."}
+  - {term: 젊다, reading: jeomda, alternatives: [jeomda, 어리다], translations: [to be young, young], pos: adj, notes: "For children: 어리다."}
+  - {term: 중요하다, reading: jungyohada, alternatives: [jungyohada], translations: [to be important, important], pos: adj}
+  - {term: 같다, reading: gatda, alternatives: [gatda], translations: [to be the same, same], pos: adj}
+  - {term: 다르다, reading: dareuda, alternatives: [dareuda], translations: [to be different, different], pos: adj, notes: "Polite present: 달라요 (dallayo)."}
+  - {term: 빠르다, reading: ppareuda, alternatives: [ppareuda], translations: [to be fast, fast], pos: adj, notes: "Polite present: 빨라요 (ppallayo)."}
+  - {term: 느리다, reading: neurida, alternatives: [neurida], translations: [to be slow, slow], pos: adj}
+  - {term: 깨끗하다, reading: kkaekkeutada, alternatives: [kkaekkeutada], translations: [to be clean, clean], pos: adj}
+  - {term: 더럽다, reading: deoreopda, alternatives: [deoreopda], translations: [to be dirty, dirty], pos: adj}
+  - {term: 재미있다, reading: jaemiitda, alternatives: [jaemiitda], translations: [to be fun, to be interesting, interesting, fun], pos: adj}
+  - {term: 영국 사람, reading: yeongguk saram, alternatives: [yeongguk saram, 영국인], translations: [British person, English person], pos: adj}
+  - {term: 미국 사람, reading: miguk saram, alternatives: [miguk saram, 미국인], translations: [American person, American], pos: adj}
+  - {key: cloze-bappayo, kind: cloze, term: "오늘은 ___.", reading: "oneureun ___.", answer: 바빠요, alternatives: [bappayo], translations: ["I'm busy today."]}
+  - {key: cloze-eoryeowoyo, kind: cloze, term: "한국어가 ___?", reading: "hangugeoga ___?", answer: 어려워요, alternatives: [eoryeowoyo], translations: ["Is Korean difficult?"]}

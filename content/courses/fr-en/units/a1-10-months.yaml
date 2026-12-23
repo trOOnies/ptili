@@ -1,0 +1,22 @@
+cefr: A1
+title: Months and dates
+description: "Name the months, give the date and talk about birthdays."
+items:
+  - {term: janvier, translations: [January], pos: noun, gender: m, notes: "Months are not capitalised in French."}
+  - {term: février, translations: [February], pos: noun, gender: m}
+  - {term: mars, translations: [March], pos: noun, gender: m, notes: "The final s is pronounced."}
+  - {term: avril, translations: [April], pos: noun, gender: m}
+  - {term: mai, translations: [May], pos: noun, gender: m}
+  - {term: juin, translations: [June], pos: noun, gender: m}
+  - {term: juillet, translations: [July], pos: noun, gender: m}
+  - {term: août, translations: [August], pos: noun, gender: m, notes: "Usually pronounced like \"oot\"."}
+  - {term: septembre, translations: [September], pos: noun, gender: m}
+  - {term: octobre, translations: [October], pos: noun, gender: m}
+  - {term: novembre, translations: [November], pos: noun, gender: m}
+  - {term: décembre, translations: [December], pos: noun, gender: m}
+  - {term: la date, translations: ["date (day of the month)", date], pos: noun, gender: f}
+  - {term: "on est le combien aujourd'hui ?", alternatives: ["quelle est la date aujourd'hui ?", "nous sommes le combien aujourd'hui ?", "quelle date sommes-nous ?"], translations: ["what's the date today?", "what is the date today?", "what's today's date?"], pos: phrase}
+  - {term: l'anniversaire, translations: [birthday], pos: noun, gender: m}
+  - {key: cloze-premier-mai, kind: cloze, term: "C'est le ___ mai.", answer: premier, alternatives: ["1er"], translations: ["It's the first of May."], notes: "Only the first uses premier. After that, plain numbers: le deux, le trois."}
+  - {key: cloze-en-juillet, kind: cloze, term: "Je pars ___ juillet.", answer: en, translations: ["I'm leaving in July."], notes: "En + month. Au mois de juillet also works."}
+  - {key: cloze-le-trois-mars, kind: cloze, term: "Mon anniversaire est ___ trois mars.", answer: le, translations: ["My birthday is on the third of March."], notes: "No word for \"on\": just le."}

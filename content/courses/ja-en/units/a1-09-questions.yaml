@@ -1,0 +1,19 @@
+cefr: A1
+title: Asking questions
+description: "Ask who, what, where, when and why, and get to know people."
+items:
+  - {term: 誰, reading: "だれ (dare)", alternatives: [だれ, dare, どなた], translations: [who], pos: pron, notes: "More polite: どなた."}
+  - {term: 何, reading: "なに (nani)", alternatives: [なに, nani, なん, nan], translations: [what], pos: pron, notes: "Read なん before です: 何ですか."}
+  - {term: どこ, reading: doko, alternatives: [doko], translations: [where], pos: adv}
+  - {term: いつ, reading: itsu, alternatives: [itsu], translations: [when], pos: adv}
+  - {term: どうして, reading: dōshite, alternatives: [dōshite, なぜ, naze, なんで, nande], translations: [why], pos: adv}
+  - {term: どう, reading: dō, alternatives: [dō, どうやって, dōyatte], translations: [how], pos: adv, notes: "By what means: どうやって. \"How about...?\" is どうですか."}
+  - {term: いくら, reading: ikura, alternatives: [ikura], translations: ["how much (money)", how much], pos: adv, notes: "いくらですか: How much is it?"}
+  - {term: いくつ, reading: ikutsu, alternatives: [ikutsu], translations: [how many], pos: adv, notes: "Also \"how old\": おいくつですか."}
+  - {term: どれ, reading: dore, alternatives: [dore, どの, dono, どちら, どっち], translations: [which one, which], pos: adj, notes: "Before a noun: どの本 (which book). Out of two: どちら."}
+  - {term: お名前は何ですか, reading: "おなまえはなんですか (onamae wa nan desu ka)", alternatives: [おなまえはなんですか, onamae wa nan desu ka, お名前は, 名前は何ですか], translations: ["what's your name?", "what is your name?"], pos: phrase, notes: "お makes it polite, so don't use it for your own name."}
+  - {term: どこから来ましたか, reading: "どこからきましたか (doko kara kimashita ka)", alternatives: [どこからきましたか, doko kara kimashita ka, ご出身はどちらですか, 出身はどこですか], translations: ["where are you from?"], pos: phrase, notes: "More polite: ご出身はどちらですか."}
+  - {term: どこに住んでいますか, reading: "どこにすんでいますか (doko ni sunde imasu ka)", alternatives: [どこにすんでいますか, doko ni sunde imasu ka], translations: ["where do you live?"], pos: phrase}
+  - {term: お仕事は何ですか, reading: "おしごとはなんですか (oshigoto wa nan desu ka)", alternatives: [おしごとはなんですか, oshigoto wa nan desu ka, 仕事は何ですか], translations: ["what do you do (for a living)?", "what do you do?", "what's your job?"], pos: phrase}
+  - {key: cloze-dare-desu, kind: cloze, term: "あの人は___ですか。", reading: "あのひとは___ですか。(ano hito wa ___ desu ka.)", answer: 誰, alternatives: [だれ, dare, どなた], translations: ["Who is that person?"]}
+  - {key: cloze-itsu-kimasu, kind: cloze, term: "___来ますか。", reading: "___きますか。(___ kimasu ka.)", answer: いつ, alternatives: [itsu], translations: ["When are you coming?"]}

@@ -1,0 +1,33 @@
+cefr: A1
+title: Small words
+description: "And, but, with, without, something, nothing: the words that hold sentences together."
+items:
+  - {term: und, translations: [and], pos: conj}
+  - {term: oder, translations: [or], pos: conj}
+  - {term: aber, translations: [but], pos: conj}
+  - {term: wenn, alternatives: [falls], translations: [if, when], pos: conj, notes: "The verb goes to the end: wenn du kommst."}
+  - {term: weil, alternatives: [denn, da], translations: [because], pos: conj, notes: "After weil the verb goes to the end: weil ich müde bin."}
+  - {term: mit, translations: [with], pos: prep, notes: "Always with the dative: mit dem Auto."}
+  - {term: ohne, translations: [without], pos: prep}
+  - {term: für, translations: [for], pos: prep}
+  - {term: in, translations: [in], pos: prep, notes: "In + dem = im."}
+  - {term: auf, translations: ["on"], pos: prep, notes: "On a vertical surface: an."}
+  - {term: aus, translations: ["from (a country or city)", out of], pos: prep, notes: "Ich komme aus Spanien. From a person: von."}
+  - {term: nicht, translations: [not], pos: adv, notes: "Before a noun without an article use kein: kein Geld."}
+  - {term: dieser, alternatives: [diese, dieses], translations: [this], pos: adj, notes: "The ending follows the noun: dieser Mann, diese Frau, dieses Kind."}
+  - {term: auch, translations: [also, too, as well], pos: adv}
+  - {term: nur, translations: [only, just], pos: adv}
+  - {term: viel, translations: [a lot, much], pos: adv}
+  - {term: zu viel, alternatives: [zuviel], translations: [too much, too], pos: adv}
+  - {term: mehr, translations: [more], pos: adv}
+  - {term: weniger, translations: [less], pos: adv}
+  - {term: alles, translations: [everything], pos: pron}
+  - {term: nichts, translations: [nothing, anything], pos: pron}
+  - {term: etwas, alternatives: [was], translations: [something], pos: pron}
+  - {term: jemand, translations: [someone, somebody], pos: pron}
+  - {term: niemand, alternatives: [keiner], translations: [nobody, no one], pos: pron}
+  - {term: andere, alternatives: [anderer, anderes], translations: [other], pos: adj}
+  - {term: jeder, alternatives: [jede, jedes], translations: [every, each], pos: adj, notes: "The ending follows the noun: jeden Tag (every day)."}
+  - {key: cloze-ohne-zucker, kind: cloze, term: "Ich trinke Kaffee ___ Zucker.", answer: ohne, translations: ["I drink coffee without sugar."]}
+  - {key: cloze-weil-muede, kind: cloze, term: "Ich gehe ins Bett, ___ ich müde bin.", answer: weil, alternatives: [da], translations: ["I'm going to bed because I'm tired."], notes: "The verb is at the end, so weil, not denn."}
+  - {key: cloze-nichts-verstehe, kind: cloze, term: "Ich verstehe ___.", answer: nichts, translations: ["I don't understand anything."]}

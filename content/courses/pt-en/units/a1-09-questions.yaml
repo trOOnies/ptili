@@ -1,0 +1,20 @@
+cefr: A1
+title: Asking questions
+description: "Ask who, what, where, when and why, and get to know people."
+items:
+  - {term: quem, translations: [who], pos: pron}
+  - {term: o que, alternatives: [que, o quê], translations: [what], pos: pron}
+  - {term: onde, translations: [where], pos: adv, notes: "Where to: aonde."}
+  - {term: quando, translations: [when], pos: adv}
+  - {term: por que, alternatives: [por quê], translations: [why], pos: adv, notes: "Two words to ask, one word (porque) to answer."}
+  - {term: como, translations: [how], pos: adv}
+  - {term: quanto, alternatives: [quanta], translations: [how much], pos: adv, notes: "Agrees with a noun: quanta água."}
+  - {term: quantos, alternatives: [quantas], translations: [how many], pos: adv, notes: "Agrees with the noun: quantas irmãs."}
+  - {term: qual, alternatives: [quais], translations: [which, which one], pos: adj, notes: "Plural: quais."}
+  - {term: "qual é o seu nome?", alternatives: ["como você se chama?", "qual é o teu nome?", "qual o seu nome?"], translations: ["what's your name?", "what is your name?"], pos: phrase}
+  - {term: "de onde você é?", alternatives: ["você é de onde?", "de onde você vem?"], translations: ["where are you from?"], pos: phrase, notes: "Answer with sou de: Sou de Londres."}
+  - {term: "onde você mora?", alternatives: ["você mora onde?"], translations: ["where do you live?"], pos: phrase}
+  - {term: "o que você faz?", alternatives: ["com o que você trabalha?", "o que você faz da vida?", "em que você trabalha?"], translations: ["what do you do (for a living)?", "what do you do?", "what's your job?"], pos: phrase}
+  - {key: cloze-quem-e, kind: cloze, term: "___ é aquela mulher?", answer: Quem, translations: ["Who is that woman?"]}
+  - {key: cloze-quantas-irmas, kind: cloze, term: "___ irmãs você tem?", answer: Quantas, translations: ["How many sisters do you have?"], notes: "Irmãs is feminine plural."}
+  - {key: cloze-porque-trabalho, kind: cloze, term: "Não vou ___ trabalho.", answer: porque, translations: ["I'm not going because I'm working."], notes: "One word: \"because\"."}

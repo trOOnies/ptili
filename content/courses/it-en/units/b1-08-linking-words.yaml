@@ -5,7 +5,6 @@ items:
   - {term: ma, translations: [but], alternatives: [però], pos: conj}
   - {term: però, translations: [but, however], alternatives: [ma], pos: conj, notes: "Can go at the start or the end of a sentence, unlike ma."}
   - {term: quindi, translations: [so, therefore], alternatives: [perciò, dunque, allora], pos: conj}
-  - {term: perché, translations: [because, why], pos: conj}
   - {term: siccome, translations: [since (because), as], alternatives: [poiché, dato che, visto che], pos: conj, notes: "Goes at the start of the sentence."}
   - {term: anche, translations: [also, too, as well], alternatives: [pure], pos: adv, notes: "Goes before the word it refers to: anche io, anch'io."}
   - {term: neanche, translations: [not even, neither], alternatives: [nemmeno, neppure], pos: adv}

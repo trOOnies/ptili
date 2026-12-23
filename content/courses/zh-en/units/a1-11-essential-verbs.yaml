@@ -1,0 +1,24 @@
+cefr: A1
+title: Essential verbs
+description: "The verbs you'll need in almost every conversation."
+items:
+  - {term: 待, reading: dāi, alternatives: [dāi, 呆, 留, liú], translations: [to stay], pos: verb, notes: "待在家里: to stay at home."}
+  - {term: 告诉, reading: gàosu, alternatives: [gàosu], translations: [to tell], pos: verb, notes: "请告诉我: please tell me."}
+  - {term: 给, reading: gěi, alternatives: [gěi], translations: [to give], pos: verb}
+  - {term: 放, reading: fàng, alternatives: [fàng], translations: [to put], pos: verb}
+  - {term: 找到, reading: zhǎodào, alternatives: [zhǎodào], translations: [to find], pos: verb, notes: "找 is to look for; 到 shows you succeeded."}
+  - {term: 问, reading: wèn, alternatives: [wèn], translations: [to ask], pos: verb}
+  - {term: 回答, reading: huídá, alternatives: [huídá], translations: [to answer, to reply], pos: verb}
+  - {term: 出去, reading: chūqù, alternatives: [chūqù], translations: [to go out], pos: verb}
+  - {term: 回来, reading: huílái, alternatives: [huílái, 回, huí, 回去, huíqù], translations: [to come back, to return], pos: verb, notes: "回来 towards the speaker, 回去 away."}
+  - {term: 回家, reading: huíjiā, alternatives: [huíjiā], translations: [to go home], pos: verb}
+  - {term: 进, reading: jìn, alternatives: [jìn, 进来, jìnlái, 进去, jìnqù], translations: [to enter, to go in, to come in], pos: verb, notes: "请进！: Please come in!"}
+  - {term: 打电话, reading: dǎ diànhuà, alternatives: [dǎ diànhuà], translations: [to make a phone call, to call, to phone], pos: verb, notes: "Call someone: 给妈妈打电话."}
+  - {term: 见面, reading: jiànmiàn, alternatives: [jiànmiàn, 见, jiàn], translations: [to meet], pos: verb, notes: "With 跟: 我跟朋友见面 (I'm meeting a friend)."}
+  - {term: 认识, reading: rènshi, alternatives: [rènshi], translations: ["to know (a person or place)"], pos: verb, notes: "For people. To know a fact: 知道."}
+  - {term: 开始, reading: kāishǐ, alternatives: [kāishǐ], translations: [to start, to begin], pos: verb}
+  - {term: 结束, reading: jiéshù, alternatives: [jiéshù, 完成, wánchéng, 做完], translations: [to finish, to end], pos: verb}
+  - {term: 必须, reading: bìxū, alternatives: [bìxū, 得, děi], translations: [to have to, must], pos: verb, notes: "In speech, 得 (děi) is more common."}
+  - {term: 需要, reading: xūyào, alternatives: [xūyào], translations: [to need], pos: verb}
+  - {key: cloze-renshi-ta, kind: cloze, term: "我不___他。", reading: "Wǒ bú ___ tā.", answer: 认识, alternatives: [rènshi], translations: ["I don't know him."], notes: "A person, so 认识, not 知道."}
+  - {key: cloze-gei-mama, kind: cloze, term: "我___妈妈打电话。", reading: "Wǒ ___ māma dǎ diànhuà.", answer: 给, alternatives: [gěi], translations: ["I'm calling my mum."]}

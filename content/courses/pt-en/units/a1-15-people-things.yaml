@@ -1,0 +1,28 @@
+cefr: A1
+title: People and things
+description: "Names, questions, keys, pets and other everyday nouns."
+items:
+  - {term: a pessoa, translations: [person], pos: noun, gender: f, notes: "Always feminine, even for a man."}
+  - {term: as pessoas, translations: [people], pos: noun, gender: f, notes: "A gente, in speech, means \"we\"."}
+  - {term: o nome, translations: [name], pos: noun, gender: m}
+  - {term: o sobrenome, translations: [surname, last name], pos: noun, gender: m}
+  - {term: a coisa, translations: [thing], pos: noun, gender: f}
+  - {term: o mundo, translations: [world], pos: noun, gender: m, notes: "Todo mundo: everybody."}
+  - {term: o país, translations: [country], pos: noun, gender: m}
+  - {term: a língua, alternatives: [o idioma], translations: [language], pos: noun, gender: f}
+  - {term: a pergunta, translations: [question], pos: noun, gender: f, notes: "You \"make\" one: fazer uma pergunta."}
+  - {term: a resposta, translations: [answer], pos: noun, gender: f}
+  - {term: a palavra, translations: [word], pos: noun, gender: f}
+  - {term: a vida, translations: [life], pos: noun, gender: f}
+  - {term: o endereço, translations: [address], pos: noun, gender: m}
+  - {term: o celular, alternatives: [o telefone], translations: [mobile phone, phone], pos: noun, gender: m, notes: "Any phone: o telefone."}
+  - {term: a foto, alternatives: [a fotografia], translations: [photo, picture], pos: noun, gender: f}
+  - {term: o jornal, translations: [newspaper], pos: noun, gender: m}
+  - {term: a chave, translations: [key], pos: noun, gender: f}
+  - {term: a bolsa, translations: [handbag, bag], pos: noun, gender: f}
+  - {term: o cachorro, alternatives: [o cão], translations: [dog], pos: noun, gender: m}
+  - {term: o gato, translations: [cat], pos: noun, gender: m}
+  - {term: a festa, translations: [party], pos: noun, gender: f}
+  - {term: o problema, translations: [problem], pos: noun, gender: m, notes: "Masculine, although it ends in -a."}
+  - {key: cloze-uma-pergunta, kind: cloze, term: "Tenho uma ___.", answer: pergunta, translations: ["I have a question."]}
+  - {key: cloze-todo-mundo, kind: cloze, term: "Todo ___ está aqui.", answer: mundo, translations: ["Everybody is here."]}

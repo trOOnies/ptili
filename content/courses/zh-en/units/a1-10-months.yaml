@@ -1,0 +1,20 @@
+cefr: A1
+title: Months and dates
+description: "Name the months, give the date and talk about birthdays."
+items:
+  - {term: 一月, reading: yīyuè, alternatives: [yīyuè, "1月"], translations: [January], pos: noun, notes: "The months are just numbers: one-month, two-month..."}
+  - {term: 二月, reading: èryuè, alternatives: [èryuè, "2月"], translations: [February], pos: noun, notes: "Not 两月."}
+  - {term: 三月, reading: sānyuè, alternatives: [sānyuè, "3月"], translations: [March], pos: noun}
+  - {term: 四月, reading: sìyuè, alternatives: [sìyuè, "4月"], translations: [April], pos: noun}
+  - {term: 五月, reading: wǔyuè, alternatives: [wǔyuè, "5月"], translations: [May], pos: noun}
+  - {term: 六月, reading: liùyuè, alternatives: [liùyuè, "6月"], translations: [June], pos: noun}
+  - {term: 七月, reading: qīyuè, alternatives: [qīyuè, "7月"], translations: [July], pos: noun}
+  - {term: 八月, reading: bāyuè, alternatives: [bāyuè, "8月"], translations: [August], pos: noun}
+  - {term: 九月, reading: jiǔyuè, alternatives: [jiǔyuè, "9月"], translations: [September], pos: noun}
+  - {term: 十月, reading: shíyuè, alternatives: [shíyuè, "10月"], translations: [October], pos: noun}
+  - {term: 十一月, reading: shíyīyuè, alternatives: [shíyīyuè, "11月"], translations: [November], pos: noun}
+  - {term: 十二月, reading: shí'èryuè, alternatives: [shí'èryuè, "12月"], translations: [December], pos: noun}
+  - {term: 日期, reading: rìqī, alternatives: [rìqī], translations: ["date (day of the month)", date], pos: noun}
+  - {term: "今天几号？", reading: jīntiān jǐ hào, alternatives: [jīntiān jǐ hào, 今天是几号, 今天几月几号, jīntiān jǐ yuè jǐ hào], translations: ["what's the date today?", "what is the date today?", "what's today's date?"], pos: phrase, notes: "Answer from big to small: 五月三号 (the third of May)."}
+  - {term: 生日, reading: shēngrì, alternatives: [shēngrì], translations: [birthday], pos: noun, notes: "生日快乐！: Happy birthday!"}
+  - {key: cloze-san-hao, kind: cloze, term: "今天五月三___。", reading: "Jīntiān wǔyuè sān ___.", answer: 号, alternatives: [hào, 日, rì], translations: ["Today is the third of May."], notes: "号 in speech, 日 in writing."}

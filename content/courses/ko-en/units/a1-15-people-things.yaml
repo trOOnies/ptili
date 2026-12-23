@@ -1,0 +1,27 @@
+cefr: A1
+title: People and things
+description: "Names, questions, keys, pets and other everyday nouns."
+items:
+  - {term: 사람, reading: saram, alternatives: [saram], translations: [person], pos: noun}
+  - {term: 사람들, reading: saramdeul, alternatives: [saramdeul], translations: [people], pos: noun}
+  - {term: 이름, reading: ireum, alternatives: [ireum], translations: [name], pos: noun}
+  - {term: 성, reading: seong, alternatives: [seong], translations: [surname, last name], pos: noun, notes: "Comes first in Korean: 김민준."}
+  - {term: 것, reading: geot, alternatives: [geot, 거, 물건], translations: [thing], pos: noun, notes: "An object: 물건."}
+  - {term: 세계, reading: segye, alternatives: [segye, 세상, sesang], translations: [world], pos: noun}
+  - {term: 나라, reading: nara, alternatives: [nara], translations: [country], pos: noun}
+  - {term: 언어, reading: eoneo, alternatives: [eoneo, 말], translations: [language], pos: noun, notes: "Languages end in 어: 한국어, 영어."}
+  - {term: 질문, reading: jilmun, alternatives: [jilmun], translations: [question], pos: noun}
+  - {term: 대답, reading: daedap, alternatives: [daedap, 답], translations: [answer], pos: noun}
+  - {term: 단어, reading: daneo, alternatives: [daneo, 말], translations: [word], pos: noun}
+  - {term: 인생, reading: insaeng, alternatives: [insaeng, 삶, 생활], translations: [life], pos: noun}
+  - {term: 주소, reading: juso, alternatives: [juso], translations: [address], pos: noun}
+  - {term: 휴대폰, reading: hyudaepon, alternatives: [hyudaepon, 핸드폰, haendeupon, 전화], translations: [mobile phone, phone], pos: noun}
+  - {term: 사진, reading: sajin, alternatives: [sajin], translations: [photo, picture], pos: noun}
+  - {term: 신문, reading: sinmun, alternatives: [sinmun], translations: [newspaper], pos: noun}
+  - {term: 열쇠, reading: yeolsoe, alternatives: [yeolsoe, 키], translations: [key], pos: noun}
+  - {term: 가방, reading: gabang, alternatives: [gabang], translations: [bag], pos: noun}
+  - {term: 개, reading: gae, alternatives: [gae, 강아지, gangaji], translations: [dog], pos: noun, notes: "A puppy, and often any pet dog: 강아지."}
+  - {term: 고양이, reading: goyangi, alternatives: [goyangi], translations: [cat], pos: noun}
+  - {term: 파티, reading: pati, alternatives: [pati], translations: [party], pos: noun}
+  - {term: 문제, reading: munje, alternatives: [munje], translations: [problem], pos: noun}
+  - {key: cloze-jilmuni, kind: cloze, term: "___이 있어요.", reading: "___i isseoyo.", answer: 질문, alternatives: [jilmun], translations: ["I have a question."]}

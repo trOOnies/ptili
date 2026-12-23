@@ -1,0 +1,28 @@
+cefr: A1
+title: When and where
+description: "Say how often, how soon and in which place."
+items:
+  - {term: 这儿, reading: zhèr, alternatives: [zhèr, 这里, zhèlǐ], translations: [here], pos: adv}
+  - {key: nar-there, term: 那儿, reading: nàr, alternatives: [nàr, 那里, nàlǐ], translations: [there, over there], pos: adv}
+  - {term: 总是, reading: zǒngshì, alternatives: [zǒngshì, 一直, yìzhí, 老是], translations: [always], pos: adv}
+  - {term: 从来不, reading: cónglái bù, alternatives: [cónglái bù, 从不, cóng bù], translations: [never], pos: adv}
+  - {term: 常常, reading: chángcháng, alternatives: [chángcháng, 经常, jīngcháng, 常], translations: [often], pos: adv}
+  - {term: 有时候, reading: yǒu shíhou, alternatives: [yǒu shíhou, 有时, yǒushí], translations: [sometimes], pos: adv}
+  - {term: 早, reading: zǎo, alternatives: [zǎo], translations: [early], pos: adv}
+  - {key: wan-late, term: 晚, reading: wǎn, alternatives: [wǎn], translations: [late], pos: adv}
+  - {key: yiqian-before, term: 以前, reading: yǐqián, alternatives: [yǐqián, 之前, zhīqián], translations: [before, in the past], pos: adv, notes: "Goes after: 吃饭以前 (before eating)."}
+  - {term: 以后, reading: yǐhòu, alternatives: [yǐhòu, 之后, zhīhòu], translations: [after, later], pos: adv, notes: "Goes after: 吃饭以后 (after eating)."}
+  - {term: 已经, reading: yǐjīng, alternatives: [yǐjīng], translations: [already], pos: adv, notes: "Usually with 了: 他已经走了 (He's already left)."}
+  - {key: hai-still, term: 还, reading: hái, alternatives: [hái, 还是, háishi], translations: [still], pos: adv}
+  - {term: 再, reading: zài, alternatives: [zài, 又, yòu], translations: [again], pos: adv, notes: "再 for the future, 又 for the past. 再说一次: say it again."}
+  - {term: 也许, reading: yěxǔ, alternatives: [yěxǔ, 可能, kěnéng], translations: [maybe, perhaps], pos: adv}
+  - {term: 一起, reading: yìqǐ, alternatives: [yìqǐ], translations: [together], pos: adv}
+  - {term: 马上, reading: mǎshàng, alternatives: [mǎshàng, 立刻, lìkè], translations: [right away, immediately], pos: adv}
+  - {term: 很快, reading: hěn kuài, alternatives: [hěn kuài, 快], translations: [soon], pos: adv}
+  - {term: 下面, reading: xiàmiàn, alternatives: [xiàmiàn, 下, xià, 底下], translations: [under, below], pos: prep}
+  - {term: 后面, reading: hòumiàn, alternatives: [hòumiàn, 后边, hòubian], translations: [behind], pos: prep}
+  - {term: 前面, reading: qiánmiàn, alternatives: [qiánmiàn, 前边, qiánbian], translations: [in front of, ahead], pos: prep}
+  - {term: 中间, reading: zhōngjiān, alternatives: [zhōngjiān, 之间, zhījiān], translations: [between, in the middle], pos: prep}
+  - {term: 远, reading: yuǎn, alternatives: [yuǎn], translations: [far, far away], pos: adv, notes: "离 gives the distance: 离这儿远吗？ (Is it far from here?)"}
+  - {key: cloze-yiqi-qu, kind: cloze, term: "我们___去吧！", reading: "Wǒmen ___ qù ba!", answer: 一起, alternatives: [yìqǐ], translations: ["Let's go together!"]}
+  - {key: cloze-yijing-chi, kind: cloze, term: "我___吃饭了。", reading: "Wǒ ___ chīfàn le.", answer: 已经, alternatives: [yǐjīng], translations: ["I've already eaten."]}

@@ -1,0 +1,32 @@
+cefr: A1
+title: Small words
+description: "And, but, with, without, something, nothing: the words that hold sentences together."
+items:
+  - {term: 하고, reading: hago, alternatives: [hago, 와, 과, 랑, 이랑], translations: ["and (between nouns)", with], pos: conj, notes: "Written style: 와 after a vowel, 과 after a consonant."}
+  - {term: 그리고, reading: geurigo, alternatives: [geurigo], translations: ["and (between sentences)", and then], pos: conj}
+  - {term: 아니면, reading: animyeon, alternatives: [animyeon, 또는, 이나], translations: [or], pos: conj}
+  - {term: 하지만, reading: hajiman, alternatives: [hajiman, 그런데, geureonde, 그렇지만], translations: [but], pos: conj}
+  - {term: 만약, reading: manyak, alternatives: [manyak, 만약에], translations: [if], pos: conj, notes: "Used with a verb ending in 면: 비가 오면 (if it rains)."}
+  - {term: 왜냐하면, reading: waenyahamyeon, alternatives: [waenyahamyeon], translations: [because], pos: conj}
+  - {term: 그래서, reading: geuraeseo, alternatives: [geuraeseo], translations: [so, therefore], pos: conj}
+  - {term: 없이, reading: eopsi, alternatives: [eopsi], translations: [without], pos: prep, notes: "Goes after the noun: 설탕 없이 (without sugar)."}
+  - {term: 에서, reading: eseo, alternatives: [eseo], translations: ["at, in (where something happens)", from], pos: prep, notes: "학교에서 공부해요: I study at school."}
+  - {term: 안, reading: an, alternatives: [an], translations: [not], pos: adv, notes: "Goes before the verb: 안 가요 (I'm not going)."}
+  - {term: 이것, reading: igeot, alternatives: [igeot, 이거, igeo, 이], translations: ["this (thing)", this], pos: adj, notes: "In speech: 이거. Before a noun, just 이: 이 책 (this book)."}
+  - {term: 그것, reading: geugeot, alternatives: [geugeot, 그거, geugeo, 저것, 저거, 그, 저], translations: ["that (thing)", that], pos: adj, notes: "In speech: 그거. Before a noun, just 그: 그 책 (that book). Far from us both: 저."}
+  - {term: 도, reading: do, alternatives: [do], translations: [also, too, as well], pos: adv, notes: "Attached to the noun: 저도 가요 (I'm going too)."}
+  - {term: 만, reading: man, alternatives: [man], translations: [only, just], pos: adv, notes: "Attached to the noun: 물만 (only water)."}
+  - {term: 많이, reading: mani, alternatives: [mani], translations: [a lot], pos: adv}
+  - {term: 조금, reading: jogeum, alternatives: [jogeum, 좀, jom], translations: [a little, a bit], pos: adv}
+  - {term: 너무, reading: neomu, alternatives: [neomu], translations: [too, too much], pos: adv, notes: "In speech also \"so, really\"."}
+  - {term: 더, reading: deo, alternatives: [deo], translations: [more], pos: adv}
+  - {term: 덜, reading: deol, alternatives: [deol], translations: [less], pos: adv}
+  - {term: 다, reading: da, alternatives: [da, 모두, modu, 전부, jeonbu], translations: [all, everything], pos: pron}
+  - {term: 아무것도, reading: amugeotdo, alternatives: [amugeotdo], translations: [nothing, anything], pos: pron, notes: "With a negative verb: 아무것도 안 먹어요."}
+  - {term: 뭔가, reading: mwonga, alternatives: [mwonga, 무언가], translations: [something], pos: pron}
+  - {term: 누군가, reading: nugunga, alternatives: [nugunga], translations: [someone, somebody], pos: pron}
+  - {term: 아무도, reading: amudo, alternatives: [amudo], translations: [nobody, no one], pos: pron, notes: "With a negative verb: 아무도 없어요 (Nobody is here)."}
+  - {term: 다른, reading: dareun, alternatives: [dareun], translations: [other], pos: adj, notes: "Goes before the noun: 다른 사람."}
+  - {term: 매일, reading: maeil, alternatives: [maeil], translations: [every day], pos: adj, notes: "매 means \"every\": 매주 (every week), 매년 (every year)."}
+  - {key: cloze-jeo-do, kind: cloze, term: "저___ 가요.", reading: "jeo___ gayo.", answer: 도, alternatives: [do], translations: ["I'm going too."]}
+  - {key: cloze-an-meogeoyo, kind: cloze, term: "고기를 ___ 먹어요.", reading: "gogireul ___ meogeoyo.", answer: 안, alternatives: [an], translations: ["I don't eat meat."]}

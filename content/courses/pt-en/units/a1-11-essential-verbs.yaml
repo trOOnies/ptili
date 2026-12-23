@@ -1,0 +1,27 @@
+cefr: A1
+title: Essential verbs
+description: "The verbs you'll need in almost every conversation."
+items:
+  - {term: ser, translations: ["to be (identity, origin)"], pos: verb, notes: "Irregular: sou, é, somos, são. For passing states use estar."}
+  - {term: estar, translations: ["to be (state, right now)"], pos: verb, notes: "Estou, está, estamos, estão. Estou cansado."}
+  - {term: ter, translations: [to have], pos: verb, notes: "Irregular: tenho, tem, temos, têm."}
+  - {term: ficar, translations: [to stay], pos: verb, notes: "Also \"to become\": fiquei triste."}
+  - {term: dizer, alternatives: [falar], translations: [to say], pos: verb, notes: "Digo, diz, dizem. In speech Brazilians often use falar."}
+  - {term: dar, translations: [to give], pos: verb, notes: "Irregular: dou, dá, damos, dão."}
+  - {term: colocar, alternatives: [pôr, botar], translations: [to put], pos: verb}
+  - {term: achar, alternatives: [encontrar], translations: [to find], pos: verb, notes: "Achar also means \"to think\": acho que sim."}
+  - {term: perguntar, translations: [to ask], pos: verb, notes: "For a question. To ask for something is pedir."}
+  - {term: pedir, translations: [to ask for, to order], pos: verb, notes: "Peço, pede. Also in a restaurant."}
+  - {term: responder, translations: [to answer, to reply], pos: verb}
+  - {term: voltar, alternatives: [retornar], translations: [to come back, to return], pos: verb}
+  - {term: entrar, translations: [to enter, to go in, to come in], pos: verb, notes: "Followed by em: entrar na casa."}
+  - {term: ligar, alternatives: [telefonar, ligar para], translations: [to phone, to call], pos: verb, notes: "Ligo para você: I'll call you. To call a name out: chamar."}
+  - {term: encontrar, alternatives: [encontrar-se com, se encontrar com], translations: [to meet], pos: verb, notes: "To meet for the first time: conhecer."}
+  - {term: conhecer, translations: ["to know (a person or place)"], pos: verb, notes: "Conheço a Ana. To know a fact: saber."}
+  - {term: começar, alternatives: [iniciar], translations: [to start, to begin], pos: verb, notes: "Começo, começa."}
+  - {term: terminar, alternatives: [acabar], translations: [to finish, to end], pos: verb}
+  - {term: ter que, alternatives: [ter de, dever, precisar], translations: [to have to, must], pos: verb, notes: "Tenho que + infinitive: I have to."}
+  - {term: precisar de, alternatives: [precisar], translations: [to need], pos: verb, notes: "Preciso de ajuda: I need help. No de before a verb."}
+  - {key: cloze-conheco-bem, kind: cloze, term: "Eu ___ bem o Rio.", answer: conheço, translations: ["I know Rio well."], notes: "A place, so conhecer, not saber."}
+  - {key: cloze-tenho-que, kind: cloze, term: "Amanhã ___ que trabalhar.", answer: tenho, translations: ["I have to work tomorrow."]}
+  - {key: cloze-preciso-de, kind: cloze, term: "Preciso ___ ajuda.", answer: de, translations: ["I need help."]}

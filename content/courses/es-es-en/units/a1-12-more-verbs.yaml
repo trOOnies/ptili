@@ -1,0 +1,26 @@
+cefr: A1
+title: More useful verbs
+description: "Help, look for, remember, forget and other everyday actions."
+items:
+  - {term: usar, alternatives: [utilizar], translations: [to use], pos: verb}
+  - {term: perder, translations: [to lose], pos: verb, notes: "Pierdo, pierdes, pierde."}
+  - {term: buscar, translations: [to look for], pos: verb, notes: "No preposition: busco mis llaves."}
+  - {term: pensar, alternatives: [creer], translations: [to think], pos: verb, notes: "Pienso, piensas, piensa. Pensar en: to think about."}
+  - {term: preferir, translations: [to prefer], pos: verb, notes: "Prefiero, prefieres, prefiere."}
+  - {term: correr, translations: [to run], pos: verb}
+  - {term: lavar, translations: [to wash], pos: verb, notes: "To wash yourself: lavarse."}
+  - {term: vestirse, translations: [to get dressed], pos: verb, notes: "Reflexive: me visto."}
+  - {term: ayudar, translations: [to help], pos: verb, notes: "Takes a for people: ayudo a mi madre."}
+  - {term: cocinar, translations: [to cook], pos: verb}
+  - {term: recordar, alternatives: [acordarse de], translations: [to remember], pos: verb, notes: "Recuerdo, recuerdas. Or: me acuerdo de ti."}
+  - {term: olvidar, alternatives: [olvidarse de], translations: [to forget], pos: verb}
+  - {term: cambiar, translations: [to change], pos: verb}
+  - {term: explicar, translations: [to explain], pos: verb}
+  - {term: traer, translations: [to bring], pos: verb, notes: "Traigo, traes, trae. Towards here; to take there is llevar."}
+  - {term: intentar, alternatives: [tratar de], translations: ["to try (to do something)"], pos: verb, notes: "To try food or clothes: probar."}
+  - {term: sentarse, translations: [to sit down], pos: verb, notes: "Me siento, te sientas. Siéntate: sit down."}
+  - {term: vender, translations: [to sell], pos: verb}
+  - {term: mostrar, alternatives: [enseñar], translations: [to show], pos: verb, notes: "Muestro, muestras. Enseñar is also \"to teach\"."}
+  - {term: enviar, alternatives: [mandar], translations: [to send], pos: verb}
+  - {key: cloze-busco-llaves, kind: cloze, term: "___ mis llaves.", answer: Busco, translations: ["I'm looking for my keys."], notes: "No word for \"for\"."}
+  - {key: cloze-ayudar-me, kind: cloze, term: "¿Me puedes ___?", answer: ayudar, translations: ["Can you help me?"]}

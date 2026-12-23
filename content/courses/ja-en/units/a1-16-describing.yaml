@@ -1,0 +1,29 @@
+cefr: A1
+title: More descriptions
+description: "Say how people feel and what things are like."
+items:
+  - {term: 短い, reading: "みじかい (mijikai)", alternatives: [みじかい, mijikai], translations: ["short (in length)", short], pos: adj, notes: "A short person: 背が低い."}
+  - {term: 低い, reading: "ひくい (hikui)", alternatives: [ひくい, hikui], translations: [low], pos: adj}
+  - {term: 長い, reading: "ながい (nagai)", alternatives: [ながい, nagai], translations: [long], pos: adj}
+  - {term: 簡単, reading: "かんたん (kantan)", alternatives: [かんたん, kantan, 易しい, やさしい, yasashii], translations: [easy], pos: adj, notes: "A な-adjective."}
+  - {term: 難しい, reading: "むずかしい (muzukashii)", alternatives: [むずかしい, muzukashii], translations: [difficult, hard], pos: adj}
+  - {term: いっぱい, reading: ippai, alternatives: [ippai], translations: [full], pos: adj, notes: "お腹がいっぱいです: I'm full."}
+  - {term: 空っぽ, reading: "からっぽ (karappo)", alternatives: [からっぽ, karappo, 空, から], translations: [empty], pos: adj}
+  - {term: 最初, reading: "さいしょ (saisho)", alternatives: [さいしょ, saisho, 初めて, 一番目], translations: [first, the beginning], pos: adj, notes: "Before a noun: 最初の日. For the first time: 初めて."}
+  - {term: 最後, reading: "さいご (saigo)", alternatives: [さいご, saigo], translations: [last, the end], pos: adj, notes: "Before a noun: 最後の日."}
+  - {term: 暇, reading: "ひま (hima)", alternatives: [ひま, hima], translations: ["free (not busy)", free], pos: adj, notes: "Costing nothing: 無料."}
+  - {term: 忙しい, reading: "いそがしい (isogashii)", alternatives: [いそがしい, isogashii], translations: [busy], pos: adj}
+  - {term: 疲れた, reading: "つかれた (tsukareta)", alternatives: [つかれた, tsukareta, 疲れました, 疲れている], translations: [tired], pos: adj, notes: "A past verb: \"I got tired\"."}
+  - {term: 嬉しい, reading: "うれしい (ureshii)", alternatives: [うれしい, ureshii, 幸せ, しあわせ], translations: [happy], pos: adj, notes: "Glad right now. Deep happiness: 幸せ."}
+  - {term: 悲しい, reading: "かなしい (kanashii)", alternatives: [かなしい, kanashii], translations: [sad], pos: adj}
+  - {term: 若い, reading: "わかい (wakai)", alternatives: [わかい, wakai], translations: [young], pos: adj}
+  - {term: 大切, reading: "たいせつ (taisetsu)", alternatives: [たいせつ, taisetsu, 大事, だいじ, 重要], translations: [important], pos: adj, notes: "A な-adjective."}
+  - {term: 同じ, reading: "おなじ (onaji)", alternatives: [おなじ, onaji], translations: [same], pos: adj, notes: "Straight before the noun: 同じ人."}
+  - {term: 違う, reading: "ちがう (chigau)", alternatives: [ちがう, chigau], translations: [different, to be different, to be wrong], pos: adj, notes: "A verb. 違います！: No, that's wrong!"}
+  - {key: hayai-fast, term: 速い, reading: "はやい (hayai)", alternatives: [はやい, hayai, 速く], translations: [fast, quick], pos: adj, notes: "Sounds like 早い (early), with a different kanji."}
+  - {term: 汚い, reading: "きたない (kitanai)", alternatives: [きたない, kitanai], translations: [dirty], pos: adj}
+  - {term: 面白い, reading: "おもしろい (omoshiroi)", alternatives: [おもしろい, omoshiroi], translations: [interesting, funny], pos: adj}
+  - {term: イギリス人, reading: "イギリスじん (igirisujin)", alternatives: [イギリスじん, igirisujin], translations: [British person, English person], pos: adj}
+  - {term: アメリカ人, reading: "アメリカじん (amerikajin)", alternatives: [アメリカじん, amerikajin], translations: [American person, American], pos: adj}
+  - {key: cloze-isogashii-desu, kind: cloze, term: "今日は___です。", reading: "きょうは___です。(kyō wa ___ desu.)", answer: 忙しい, alternatives: [いそがしい, isogashii], translations: ["I'm busy today."]}
+  - {key: cloze-muzukashii-desu, kind: cloze, term: "日本語は___ですか。", reading: "にほんごは___ですか。(nihongo wa ___ desu ka.)", answer: 難しい, alternatives: [むずかしい, muzukashii], translations: ["Is Japanese difficult?"]}

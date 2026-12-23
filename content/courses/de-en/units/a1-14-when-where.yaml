@@ -1,0 +1,28 @@
+cefr: A1
+title: When and where
+description: "Say how often, how soon and in which place."
+items:
+  - {term: hier, translations: [here], pos: adv}
+  - {term: dort, alternatives: [da], translations: [there, over there], pos: adv}
+  - {term: immer, translations: [always], pos: adv}
+  - {term: nie, alternatives: [niemals], translations: [never], pos: adv}
+  - {term: oft, alternatives: [häufig], translations: [often], pos: adv}
+  - {term: manchmal, translations: [sometimes], pos: adv}
+  - {term: früh, translations: [early], pos: adv}
+  - {term: spät, translations: [late], pos: adv, notes: "Late for something: zu spät."}
+  - {term: vorher, translations: [beforehand, "before (that)"], pos: adv, notes: "Before a noun use vor: vor dem Essen."}
+  - {term: danach, alternatives: [nachher], translations: [afterwards, "after (that)"], pos: adv, notes: "Before a noun use nach: nach dem Essen."}
+  - {key: schon-already, term: schon, alternatives: [bereits], translations: [already], pos: adv}
+  - {term: noch, alternatives: [immer noch], translations: [still], pos: adv}
+  - {term: wieder, alternatives: [noch einmal, nochmal], translations: [again], pos: adv}
+  - {term: vielleicht, translations: [maybe, perhaps], pos: adv}
+  - {term: zusammen, translations: [together], pos: adv}
+  - {term: sofort, alternatives: [gleich], translations: [right away, immediately], pos: adv}
+  - {term: bald, translations: [soon], pos: adv, notes: "Bis bald!: See you soon!"}
+  - {term: unter, translations: [under], pos: prep}
+  - {term: hinter, translations: [behind], pos: prep}
+  - {term: vor, translations: [in front of, before], pos: prep}
+  - {term: zwischen, translations: [between], pos: prep}
+  - {term: weit, alternatives: [weit weg], translations: [far, far away], pos: adv}
+  - {key: cloze-nie-fleisch, kind: cloze, term: "Ich esse ___ Fleisch.", answer: nie, alternatives: [niemals], translations: ["I never eat meat."]}
+  - {key: cloze-unter-tisch, kind: cloze, term: "Die Katze ist ___ dem Tisch.", answer: unter, translations: ["The cat is under the table."]}

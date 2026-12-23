@@ -1,0 +1,31 @@
+cefr: A1
+title: Small words
+description: "And, but, with, without, something, nothing: the words that hold sentences together."
+items:
+  - {term: e, translations: [and], pos: conj, notes: "Without an accent. É, with one, means \"is\"."}
+  - {term: ou, translations: [or], pos: conj}
+  - {term: mas, translations: [but], pos: conj, notes: "Mais, with an i, means \"more\"."}
+  - {term: se, translations: [if], pos: conj}
+  - {term: porque, translations: [because], pos: conj}
+  - {term: com, translations: [with], pos: prep, notes: "With me: comigo."}
+  - {term: sem, translations: [without], pos: prep}
+  - {term: para, alternatives: [por, pra], translations: [for], pos: prep, notes: "In speech: pra."}
+  - {term: em, translations: [in, "on", at], pos: prep, notes: "Em + o = no, em + a = na."}
+  - {term: de, translations: [from, of], pos: prep, notes: "De + o = do, de + a = da."}
+  - {term: este, alternatives: [esta, esse, essa], translations: [this], pos: adj, notes: "In speech Brazilians mostly say esse, essa."}
+  - {term: aquele, alternatives: [aquela], translations: [that], pos: adj, notes: "For things far away. On its own: aquilo."}
+  - {term: também, translations: [also, too, as well], pos: adv}
+  - {term: só, alternatives: [somente, apenas], translations: [only, just], pos: adv}
+  - {term: demais, alternatives: [muito], translations: [too much, too], pos: adv}
+  - {term: mais, translations: [more], pos: adv, notes: "Mas, without the i, means \"but\"."}
+  - {term: menos, translations: [less], pos: adv}
+  - {term: tudo, translations: [everything], pos: pron, notes: "Before a noun use todo: todo o dia."}
+  - {term: nada, translations: [nothing, anything], pos: pron}
+  - {term: alguma coisa, alternatives: [algo], translations: [something], pos: pron}
+  - {term: alguém, translations: [someone, somebody], pos: pron}
+  - {term: ninguém, translations: [nobody, no one], pos: pron}
+  - {term: outro, alternatives: [outra], translations: [other], pos: adj}
+  - {term: cada, alternatives: [todo, toda], translations: [every, each], pos: adj, notes: "Every day is todo dia."}
+  - {key: cloze-sem-acucar, kind: cloze, term: "Bebo café ___ açúcar.", answer: sem, translations: ["I drink coffee without sugar."]}
+  - {key: cloze-nao-nada, kind: cloze, term: "Não entendo ___.", answer: nada, translations: ["I don't understand anything."], notes: "Two negatives are normal in Portuguese."}
+  - {key: cloze-pao-e, kind: cloze, term: "Quero pão ___ leite.", answer: e, translations: ["I want bread and milk."]}

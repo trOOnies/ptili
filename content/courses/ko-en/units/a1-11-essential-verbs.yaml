@@ -1,0 +1,21 @@
+cefr: A1
+title: Essential verbs
+description: "The verbs you'll need in almost every conversation."
+items:
+  - {term: 주다, reading: juda, alternatives: [juda], translations: [to give], pos: verb, notes: "Polite present: 줘요 (jwoyo). 주세요: please give me."}
+  - {term: 놓다, reading: nota, alternatives: [nota, 두다, duda], translations: [to put, to put down], pos: verb}
+  - {term: 찾다, reading: chatda, alternatives: [chatda], translations: [to look for, to find], pos: verb, notes: "Polite present: 찾아요 (chajayo)."}
+  - {term: 물어보다, reading: mureoboda, alternatives: [mureoboda, 묻다, mutda], translations: [to ask], pos: verb, notes: "Polite present: 물어봐요 (mureobwayo)."}
+  - {term: 대답하다, reading: daedapada, alternatives: [daedapada], translations: [to answer, to reply], pos: verb}
+  - {term: 나가다, reading: nagada, alternatives: [nagada], translations: [to go out], pos: verb, notes: "Polite present: 나가요 (nagayo)."}
+  - {term: 돌아오다, reading: doraoda, alternatives: [doraoda, 돌아가다, doragada], translations: [to come back, to return], pos: verb, notes: "돌아오다 towards here, 돌아가다 away."}
+  - {term: 들어가다, reading: deureogada, alternatives: [deureogada, 들어오다, deureooda], translations: [to go in, to enter], pos: verb, notes: "To come in: 들어오다."}
+  - {term: 전화하다, reading: jeonhwahada, alternatives: [jeonhwahada], translations: [to call, to phone], pos: verb, notes: "Takes 에게 or 한테: 친구한테 전화해요."}
+  - {term: 만나다, reading: mannada, alternatives: [mannada], translations: [to meet], pos: verb, notes: "Takes 을/를: 친구를 만나요."}
+  - {term: 시작하다, reading: sijakada, alternatives: [sijakada], translations: [to start, to begin], pos: verb}
+  - {term: 끝나다, reading: kkeunnada, alternatives: [kkeunnada, 끝내다, kkeunnaeda], translations: [to finish, to end], pos: verb, notes: "To finish something: 끝내다."}
+  - {term: 해야 해요, reading: haeya haeyo, alternatives: [haeya haeyo, 해야 돼요, haeya dwaeyo], translations: [have to do, must do], pos: verb, notes: "Verb + 아/어야 해요: 가야 해요 (I have to go)."}
+  - {term: 필요하다, reading: piryohada, alternatives: [piryohada], translations: [to need], pos: verb, notes: "What you need takes 이/가: 도움이 필요해요."}
+  - {term: 느끼다, reading: neukkida, alternatives: [neukkida], translations: [to feel], pos: verb}
+  - {key: cloze-mannayo, kind: cloze, term: "친구를 ___.", reading: "chingureul ___.", answer: 만나요, alternatives: [mannayo], translations: ["I'm meeting a friend."]}
+  - {key: cloze-gaya-haeyo, kind: cloze, term: "지금 가야 ___.", reading: "jigeum gaya ___.", answer: 해요, alternatives: [haeyo, 돼요, dwaeyo], translations: ["I have to go now."]}

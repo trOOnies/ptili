@@ -1,0 +1,21 @@
+cefr: A1
+title: Months and dates
+description: "Name the months, give the date and talk about birthdays."
+items:
+  - {term: janeiro, translations: [January], pos: noun, gender: m, notes: "Months are not capitalised in Brazil."}
+  - {term: fevereiro, translations: [February], pos: noun, gender: m}
+  - {term: março, translations: [March], pos: noun, gender: m}
+  - {term: abril, translations: [April], pos: noun, gender: m}
+  - {term: maio, translations: [May], pos: noun, gender: m}
+  - {term: junho, translations: [June], pos: noun, gender: m}
+  - {term: julho, translations: [July], pos: noun, gender: m}
+  - {term: agosto, translations: [August], pos: noun, gender: m}
+  - {term: setembro, translations: [September], pos: noun, gender: m}
+  - {term: outubro, translations: [October], pos: noun, gender: m}
+  - {term: novembro, translations: [November], pos: noun, gender: m}
+  - {term: dezembro, translations: [December], pos: noun, gender: m}
+  - {term: a data, translations: ["date (day of the month)", date], pos: noun, gender: f}
+  - {term: "que dia é hoje?", alternatives: ["qual é a data de hoje?", "que data é hoje?"], translations: ["what's the date today?", "what is the date today?", "what's today's date?"], pos: phrase}
+  - {term: o aniversário, translations: [birthday], pos: noun, gender: m, notes: "Feliz aniversário!: Happy birthday!"}
+  - {key: cloze-tres-de-maio, kind: cloze, term: "Hoje é três ___ maio.", answer: de, translations: ["Today is the third of May."]}
+  - {key: cloze-em-agosto, kind: cloze, term: "Vamos viajar ___ agosto.", answer: em, translations: ["We're going to travel in August."]}

@@ -1,0 +1,26 @@
+cefr: A1
+title: Essential verbs
+description: "The verbs you'll need in almost every conversation."
+items:
+  - {term: sein, translations: [to be], pos: verb, notes: "Irregular: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."}
+  - {term: haben, translations: [to have], pos: verb, notes: "Ich habe, du hast, er hat."}
+  - {term: bleiben, translations: [to stay], pos: verb}
+  - {term: sagen, translations: [to say], pos: verb}
+  - {term: geben, translations: [to give], pos: verb, notes: "Du gibst, er gibt."}
+  - {term: legen, alternatives: [stellen, setzen], translations: [to put, to lay], pos: verb, notes: "Legen for lying flat, stellen for standing upright."}
+  - {term: finden, translations: [to find], pos: verb}
+  - {term: fragen, translations: [to ask], pos: verb, notes: "To ask for something is bitten um."}
+  - {term: antworten, translations: [to answer, to reply], pos: verb}
+  - {term: ausgehen, alternatives: [rausgehen], translations: [to go out], pos: verb, notes: "Separable: ich gehe heute aus."}
+  - {term: zurückkommen, alternatives: [wiederkommen], translations: [to come back, to return], pos: verb, notes: "Separable: ich komme zurück."}
+  - {term: hereinkommen, alternatives: [reinkommen, eintreten, hineingehen], translations: [to come in, to enter], pos: verb}
+  - {term: anrufen, translations: [to call, to phone], pos: verb, notes: "Separable, with no preposition: ich rufe dich an."}
+  - {term: treffen, translations: [to meet], pos: verb, notes: "Du triffst, er trifft."}
+  - {term: kennen, translations: ["to know (a person or place)"], pos: verb, notes: "Ich kenne Paul. To know a fact: wissen."}
+  - {term: anfangen, alternatives: [beginnen], translations: [to start, to begin], pos: verb, notes: "Separable: der Film fängt an."}
+  - {term: beenden, alternatives: [fertig machen], translations: [to finish, to end], pos: verb, notes: "I've finished (I'm done): ich bin fertig."}
+  - {term: müssen, translations: [to have to, must], pos: verb, notes: "Ich muss, du musst, er muss. \"Must not\" is nicht dürfen."}
+  - {term: brauchen, translations: [to need], pos: verb, notes: "Takes a direct object: ich brauche Hilfe."}
+  - {key: cloze-kenne-anna, kind: cloze, term: "Ich ___ Anna gut.", answer: kenne, translations: ["I know Anna well."], notes: "A person, so kennen, not wissen."}
+  - {key: cloze-muss-arbeiten, kind: cloze, term: "Ich ___ morgen arbeiten.", answer: muss, translations: ["I have to work tomorrow."], notes: "The second verb goes to the end."}
+  - {key: cloze-rufe-an, kind: cloze, term: "Ich rufe dich morgen ___.", answer: an, translations: ["I'll call you tomorrow."], notes: "Anrufen splits: the prefix goes to the end."}

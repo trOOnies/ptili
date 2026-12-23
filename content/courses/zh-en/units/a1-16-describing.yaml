@@ -1,0 +1,32 @@
+cefr: A1
+title: More descriptions
+description: "Say how people feel and what things are like."
+items:
+  - {term: 高, reading: gāo, alternatives: [gāo], translations: [tall, high], pos: adj}
+  - {term: 短, reading: duǎn, alternatives: [duǎn], translations: ["short (in length)", short], pos: adj, notes: "For things. A short person is 矮 (ǎi)."}
+  - {term: 低, reading: dī, alternatives: [dī], translations: [low], pos: adj}
+  - {term: 长, reading: cháng, alternatives: [cháng], translations: [long], pos: adj}
+  - {term: 容易, reading: róngyì, alternatives: [róngyì, 简单, jiǎndān], translations: [easy], pos: adj}
+  - {term: 难, reading: nán, alternatives: [nán], translations: [difficult, hard], pos: adj}
+  - {term: 满, reading: mǎn, alternatives: [mǎn], translations: [full], pos: adj, notes: "Full after eating: 饱 (bǎo)."}
+  - {term: 空, reading: kōng, alternatives: [kōng], translations: [empty], pos: adj, notes: "With a fourth tone, 空 (kòng) means \"free time\"."}
+  - {term: 第一, reading: dì yī, alternatives: [dì yī], translations: [first], pos: adj, notes: "第 turns a number into an ordinal: 第二 (second)."}
+  - {term: 最后, reading: zuìhòu, alternatives: [zuìhòu], translations: [last], pos: adj}
+  - {term: 有空, reading: yǒu kòng, alternatives: [yǒu kòng, 有时间], translations: ["free (not busy)", to have time], pos: adj, notes: "Costing nothing: 免费."}
+  - {term: 忙, reading: máng, alternatives: [máng], translations: [busy], pos: adj}
+  - {term: 累, reading: lèi, alternatives: [lèi], translations: [tired], pos: adj}
+  - {term: 高兴, reading: gāoxìng, alternatives: [gāoxìng, 开心, kāixīn, 快乐, kuàilè], translations: [happy], pos: adj}
+  - {term: 难过, reading: nánguò, alternatives: [nánguò, 伤心, shāngxīn], translations: [sad], pos: adj}
+  - {term: 年轻, reading: niánqīng, alternatives: [niánqīng], translations: [young], pos: adj}
+  - {term: 重要, reading: zhòngyào, alternatives: [zhòngyào], translations: [important], pos: adj}
+  - {term: 一样, reading: yíyàng, alternatives: [yíyàng, 相同, xiāngtóng], translations: [same], pos: adj}
+  - {term: 不一样, reading: bù yíyàng, alternatives: [bù yíyàng, 不同, bùtóng], translations: [different], pos: adj}
+  - {key: kuai-fast, term: 快, reading: kuài, alternatives: [kuài], translations: [fast, quick], pos: adj}
+  - {key: man-slow, term: 慢, reading: màn, alternatives: [màn], translations: [slow], pos: adj, notes: "请说慢一点: please speak more slowly."}
+  - {term: 干净, reading: gānjìng, alternatives: [gānjìng], translations: [clean], pos: adj}
+  - {term: 脏, reading: zāng, alternatives: [zāng], translations: [dirty], pos: adj}
+  - {term: 有意思, reading: yǒu yìsi, alternatives: [yǒu yìsi, 有趣, yǒuqù], translations: [interesting], pos: adj}
+  - {term: 英国人, reading: Yīngguó rén, alternatives: [Yīngguó rén], translations: [British person, English person], pos: adj, notes: "The language is 英语."}
+  - {term: 美国人, reading: Měiguó rén, alternatives: [Měiguó rén], translations: [American person, American], pos: adj}
+  - {key: cloze-hen-lei, kind: cloze, term: "我今天很___。", reading: "Wǒ jīntiān hěn ___.", answer: 累, alternatives: [lèi], translations: ["I'm very tired today."]}
+  - {key: cloze-hen-mang, kind: cloze, term: "他工作很___。", reading: "Tā gōngzuò hěn ___.", answer: 忙, alternatives: [máng], translations: ["He's very busy with work."]}

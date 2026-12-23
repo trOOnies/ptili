@@ -1,0 +1,24 @@
+cefr: A1
+title: More useful verbs
+description: "Help, look for, remember, forget and other everyday actions."
+items:
+  - {term: 使う, reading: "つかう (tsukau)", alternatives: [つかう, tsukau], translations: [to use], pos: verb}
+  - {term: なくす, reading: nakusu, alternatives: [nakusu, 失くす], translations: ["to lose (a thing)", to lose], pos: verb, notes: "To lose a game: 負ける."}
+  - {term: 探す, reading: "さがす (sagasu)", alternatives: [さがす, sagasu, 捜す], translations: [to look for], pos: verb}
+  - {term: 思う, reading: "おもう (omou)", alternatives: [おもう, omou, 考える, かんがえる, kangaeru], translations: [to think], pos: verb, notes: "〜と思います: I think that..."}
+  - {term: 歩く, reading: "あるく (aruku)", alternatives: [あるく, aruku], translations: [to walk], pos: verb}
+  - {term: 走る, reading: "はしる (hashiru)", alternatives: [はしる, hashiru], translations: [to run], pos: verb}
+  - {term: 洗う, reading: "あらう (arau)", alternatives: [あらう, arau], translations: [to wash], pos: verb}
+  - {term: 着替える, reading: "きがえる (kigaeru)", alternatives: [きがえる, kigaeru], translations: [to change clothes, to get dressed], pos: verb}
+  - {term: 手伝う, reading: "てつだう (tetsudau)", alternatives: [てつだう, tetsudau, 助ける, たすける, tasukeru], translations: [to help], pos: verb, notes: "助ける is to rescue. In an emergency shout 助けて！"}
+  - {term: 覚える, reading: "おぼえる (oboeru)", alternatives: [おぼえる, oboeru], translations: [to memorise, to remember, to memorize], pos: verb, notes: "I remember: 覚えています."}
+  - {term: 忘れる, reading: "わすれる (wasureru)", alternatives: [わすれる, wasureru], translations: [to forget], pos: verb}
+  - {key: kaeru-change, term: 変える, reading: "かえる (kaeru)", alternatives: [かえる, kaeru, 変わる, かわる, kawaru], translations: [to change], pos: verb, notes: "Something changes by itself: 変わる."}
+  - {term: 説明する, reading: "せつめいする (setsumei suru)", alternatives: [せつめいする, setsumei suru], translations: [to explain], pos: verb}
+  - {term: 持ってくる, reading: "もってくる (motte kuru)", alternatives: [もってくる, motte kuru, 持って来る], translations: [to bring], pos: verb}
+  - {term: 座る, reading: "すわる (suwaru)", alternatives: [すわる, suwaru], translations: [to sit down], pos: verb, notes: "座ってください: please sit down."}
+  - {term: 売る, reading: "うる (uru)", alternatives: [うる, uru], translations: [to sell], pos: verb}
+  - {term: 見せる, reading: "みせる (miseru)", alternatives: [みせる, miseru], translations: [to show], pos: verb, notes: "見せてください: please show me."}
+  - {term: 送る, reading: "おくる (okuru)", alternatives: [おくる, okuru], translations: [to send], pos: verb}
+  - {key: cloze-sagashi, kind: cloze, term: "鍵を___ています。", reading: "かぎを___ています。(kagi o ___te imasu.)", answer: 探し, alternatives: [さがし, sagashi], translations: ["I'm looking for my key."]}
+  - {key: cloze-wasure, kind: cloze, term: "名前を___ました。", reading: "なまえを___ました。(namae o ___mashita.)", answer: 忘れ, alternatives: [わすれ, wasure], translations: ["I forgot the name."]}

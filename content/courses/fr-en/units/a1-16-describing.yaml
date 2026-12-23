@@ -1,0 +1,34 @@
+cefr: A1
+title: More descriptions
+description: "Say how people feel and what things are like."
+items:
+  - {term: court, translations: ["short (in length)", short], pos: adj, notes: "For things. A short person is petit."}
+  - {term: bas, alternatives: [basse], translations: [low], pos: adj}
+  - {term: haut, translations: [high], pos: adj, notes: "For things. A tall person is grand."}
+  - {term: long, alternatives: [longue], translations: [long], pos: adj, notes: "Feminine: longue."}
+  - {term: facile, translations: [easy], pos: adj}
+  - {term: difficile, alternatives: [dur], translations: [difficult, hard], pos: adj}
+  - {term: plein, translations: [full], pos: adj}
+  - {term: vide, translations: [empty], pos: adj}
+  - {term: ouvert, translations: ["open (not closed)", open], pos: adj}
+  - {term: fermé, translations: [closed, shut], pos: adj}
+  - {term: premier, alternatives: [première], translations: [first], pos: adj, notes: "Feminine: première."}
+  - {term: dernier, alternatives: [dernière], translations: [last], pos: adj, notes: "Feminine: dernière."}
+  - {term: libre, translations: ["free (not busy)", free], pos: adj, notes: "Costing nothing is gratuit."}
+  - {term: occupé, translations: [busy], pos: adj}
+  - {term: fatigué, translations: [tired], pos: adj}
+  - {term: heureux, alternatives: [heureuse, content, contente], translations: [happy], pos: adj, notes: "Feminine: heureuse."}
+  - {term: triste, translations: [sad], pos: adj}
+  - {term: jeune, translations: [young], pos: adj}
+  - {term: important, translations: [important], pos: adj}
+  - {term: même, translations: [same], pos: adj}
+  - {term: différent, translations: [different], pos: adj}
+  - {term: rapide, alternatives: [vite], translations: [fast, quick], pos: adj, notes: "Vite is the adverb: il court vite."}
+  - {term: lent, translations: [slow], pos: adj}
+  - {term: propre, translations: [clean], pos: adj}
+  - {term: sale, translations: [dirty], pos: adj}
+  - {term: intéressant, translations: [interesting], pos: adj}
+  - {term: anglais, translations: [English], pos: adj, notes: "Lower case, except for people: un Anglais."}
+  - {term: américain, translations: [American], pos: adj}
+  - {key: cloze-fatiguee, kind: cloze, term: "Marie est très ___.", answer: fatiguée, translations: ["Marie is very tired."], notes: "Marie is feminine, so add -e."}
+  - {key: cloze-premiere-fois, kind: cloze, term: "C'est la ___ fois.", answer: première, translations: ["It's the first time."], notes: "Fois is feminine."}

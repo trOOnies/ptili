@@ -1,0 +1,25 @@
+cefr: A1
+title: Small words
+description: "And, but, with, without, something, nothing: the words that hold sentences together."
+items:
+  - {term: と, reading: to, alternatives: [to], translations: [and, with], pos: conj, notes: "Only joins nouns: パンと水. With a friend: 友達と."}
+  - {term: または, reading: matawa, alternatives: [matawa, か], translations: [or], pos: conj}
+  - {term: でも, reading: demo, alternatives: [demo, しかし, shikashi, けど, kedo], translations: [but], pos: conj, notes: "Starts a sentence. Joining two halves: けど or が."}
+  - {term: もし, reading: moshi, alternatives: [moshi], translations: [if], pos: conj, notes: "Used with a verb ending like たら: もし雨が降ったら (if it rains)."}
+  - {term: から, reading: kara, alternatives: [kara, ので, node], translations: [because, from, since], pos: conj, notes: "Goes after the reason: 寒いから (because it's cold)."}
+  - {term: この, reading: kono, alternatives: [kono], translations: ["this (before a noun)", this], pos: adj, notes: "On its own: これ."}
+  - {term: その, reading: sono, alternatives: [sono, あの, ano], translations: ["that (before a noun)", that], pos: adj, notes: "その is near you, あの is far from us both."}
+  - {term: も, reading: mo, alternatives: [mo], translations: [also, too, as well], pos: adv, notes: "Replaces は or が: 私も行きます (I'm going too)."}
+  - {term: だけ, reading: dake, alternatives: [dake, しか], translations: [only, just], pos: adv, notes: "Goes after the word: 一つだけ (only one)."}
+  - {term: たくさん, reading: takusan, alternatives: [takusan], translations: [a lot], pos: adv}
+  - {term: 少し, reading: "すこし (sukoshi)", alternatives: [すこし, sukoshi, ちょっと, chotto], translations: [a little, a bit], pos: adv}
+  - {term: もっと, reading: motto, alternatives: [motto], translations: [more], pos: adv}
+  - {term: 全部, reading: "ぜんぶ (zenbu)", alternatives: [ぜんぶ, zenbu, すべて, みんな], translations: [everything], pos: pron}
+  - {term: 何も, reading: "なにも (nani mo)", alternatives: [なにも, nani mo], translations: [nothing, anything], pos: pron, notes: "With a negative verb: 何も食べません."}
+  - {term: 何か, reading: "なにか (nani ka)", alternatives: [なにか, nani ka], translations: [something], pos: pron}
+  - {term: 誰か, reading: "だれか (dare ka)", alternatives: [だれか, dare ka], translations: [someone, somebody], pos: pron}
+  - {term: 誰も, reading: "だれも (dare mo)", alternatives: [だれも, dare mo], translations: [nobody, no one], pos: pron, notes: "With a negative verb: 誰もいません (Nobody is here)."}
+  - {term: ほかの, reading: hoka no, alternatives: [hoka no, 他の, 別の], translations: [other], pos: adj}
+  - {term: 毎日, reading: "まいにち (mainichi)", alternatives: [まいにち, mainichi], translations: [every day], pos: adj, notes: "毎 means \"every\": 毎週 (every week), 毎年 (every year)."}
+  - {key: cloze-watashi-mo, kind: cloze, term: "私___行きます。", reading: "わたし___いきます。(watashi ___ ikimasu.)", answer: も, alternatives: [mo], translations: ["I'm going too."]}
+  - {key: cloze-pan-to, kind: cloze, term: "パン___牛乳を買います。", reading: "パン___ぎゅうにゅうをかいます。(pan ___ gyūnyū o kaimasu.)", answer: と, alternatives: [to], translations: ["I'll buy bread and milk."]}

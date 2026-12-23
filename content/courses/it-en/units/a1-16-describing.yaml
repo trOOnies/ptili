@@ -1,0 +1,33 @@
+cefr: A1
+title: More descriptions
+description: "Say how people feel and what things are like."
+items:
+  - {term: alto, translations: [tall, high], pos: adj}
+  - {term: basso, translations: [low, "short (person)"], pos: adj}
+  - {term: lungo, translations: [long], pos: adj, notes: "Feminine plural: lunghe."}
+  - {term: corto, translations: ["short (in length)", short], pos: adj, notes: "For things. A short person is basso."}
+  - {term: facile, translations: [easy], pos: adj}
+  - {term: difficile, translations: [difficult, hard], pos: adj}
+  - {term: pieno, translations: [full], pos: adj}
+  - {term: vuoto, translations: [empty], pos: adj}
+  - {term: aperto, translations: ["open (not closed)", open], pos: adj}
+  - {term: chiuso, translations: [closed, shut], pos: adj}
+  - {term: primo, alternatives: [prima], translations: [first], pos: adj}
+  - {term: ultimo, translations: [last], pos: adj}
+  - {term: libero, translations: ["free (not busy)", free], pos: adj, notes: "Costing nothing is gratis."}
+  - {term: occupato, alternatives: [impegnato], translations: [busy], pos: adj, notes: "Also \"taken\": il posto è occupato."}
+  - {term: stanco, translations: [tired], pos: adj}
+  - {term: contento, translations: [glad, happy], pos: adj}
+  - {term: cattivo, translations: [bad, nasty], pos: adj}
+  - {term: importante, translations: [important], pos: adj}
+  - {term: stesso, translations: [same], pos: adj, notes: "Lo stesso giorno: the same day."}
+  - {term: diverso, alternatives: [differente], translations: [different], pos: adj}
+  - {term: veloce, alternatives: [rapido], translations: [fast, quick], pos: adj}
+  - {term: lento, translations: [slow], pos: adj}
+  - {term: sporco, translations: [dirty], pos: adj}
+  - {term: italiano, translations: [Italian], pos: adj, notes: "Lower case in Italian, for people too."}
+  - {term: inglese, translations: [English], pos: adj}
+  - {term: americano, translations: [American], pos: adj}
+  - {key: cloze-stanca-anna, kind: cloze, term: "Anna è molto ___.", answer: stanca, translations: ["Anna is very tired."], notes: "Anna is feminine, so -a."}
+  - {key: cloze-prima-volta, kind: cloze, term: "È la ___ volta.", answer: prima, translations: ["It's the first time."], notes: "Volta is feminine."}
+  - {key: cloze-negozio-chiuso, kind: cloze, term: "Il negozio è ___ la domenica.", answer: chiuso, translations: ["The shop is closed on Sundays."]}

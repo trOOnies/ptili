@@ -1,0 +1,27 @@
+cefr: A1
+title: Essential verbs
+description: "The verbs you'll need in almost every conversation."
+items:
+  - {term: être, translations: [to be], pos: verb, notes: "Irregular: je suis, tu es, il est, nous sommes, vous êtes, ils sont."}
+  - {term: avoir, translations: [to have], pos: verb, notes: "Irregular: j'ai, tu as, il a, nous avons, vous avez, ils ont."}
+  - {term: rester, translations: [to stay], pos: verb, notes: "A false friend: it never means \"to rest\"."}
+  - {term: dire, translations: [to say], pos: verb, notes: "Irregular: je dis, vous dites, ils disent."}
+  - {term: donner, translations: [to give], pos: verb}
+  - {term: mettre, translations: [to put], pos: verb, notes: "Je mets, nous mettons. Also \"to put on\" clothes."}
+  - {term: trouver, translations: [to find], pos: verb}
+  - {term: demander, translations: [to ask], pos: verb, notes: "A false friend: it doesn't mean \"to demand\"."}
+  - {term: répondre, translations: [to answer, to reply], pos: verb, notes: "Takes à: répondre à une question."}
+  - {term: sortir, translations: [to go out], pos: verb, notes: "Je sors, nous sortons."}
+  - {term: revenir, alternatives: [rentrer, retourner], translations: [to come back, to return], pos: verb, notes: "Rentrer is to go or come back home."}
+  - {term: entrer, translations: [to enter, to go in, to come in], pos: verb, notes: "Followed by dans: entrer dans la maison."}
+  - {term: appeler, alternatives: [téléphoner à, téléphoner], translations: [to call, to phone], pos: verb, notes: "J'appelle, but nous appelons."}
+  - {term: rencontrer, alternatives: [retrouver], translations: [to meet], pos: verb, notes: "To meet friends as planned: retrouver."}
+  - {term: connaître, translations: ["to know (a person or place)"], pos: verb, notes: "Je connais Paul. To know a fact: savoir."}
+  - {term: entendre, translations: [to hear], pos: verb}
+  - {term: commencer, translations: [to start, to begin], pos: verb}
+  - {term: finir, alternatives: [terminer], translations: [to finish, to end], pos: verb, notes: "Je finis, nous finissons."}
+  - {term: devoir, translations: [to have to, must], pos: verb, notes: "Je dois, tu dois, il doit, nous devons. Followed by an infinitive."}
+  - {term: avoir besoin de, translations: [to need], pos: verb, notes: "J'ai besoin d'aide: I need help."}
+  - {key: cloze-je-connais, kind: cloze, term: "Je ___ bien Paris.", answer: connais, translations: ["I know Paris well."], notes: "A place, so connaître, not savoir."}
+  - {key: cloze-je-dois, kind: cloze, term: "Je ___ travailler demain.", answer: dois, translations: ["I have to work tomorrow."]}
+  - {key: cloze-besoin, kind: cloze, term: "J'ai ___ d'un stylo.", answer: besoin, translations: ["I need a pen."]}

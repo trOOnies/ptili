@@ -23,6 +23,18 @@ After *volere*, *potere* and *sapere*, the second verb stays in the infinitive:
 - ***Puoi aprire** la finestra?* Can you open the window?
 - ***So nuotare.*** I can (know how to) swim.
 
+## Sapere or conoscere?
+
+Both mean "to know":
+
+| | **sapere** | **conoscere** |
+|---|---|---|
+| used for | facts, and how to do things | people and places |
+| example | ***So** dove abita.* I know where he lives. | ***Conosco** Anna.* I know Anna. |
+
+*Sapere* is irregular: so, sai, sa, sappiamo, sapete, sanno. *Conoscere* has regular
+endings: conosco, conosci, conosce, conosciamo, conoscete, conoscono.
+
 ## Verbs in -isc-
 
 Some -*ire* verbs add **-isc-** in most forms. *Capire* (understand) is the one you'll

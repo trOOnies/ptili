@@ -1,0 +1,21 @@
+cefr: A1
+title: Hacer preguntas
+description: "Pregunta quién, qué, dónde, cuándo y por qué, y conoce gente."
+items:
+  - {term: who, translations: [quién, quiénes], pos: pron}
+  - {term: what, translations: [qué, cuál], pos: pron}
+  - {term: where, translations: [dónde], pos: adv}
+  - {term: when, translations: [cuándo, cuando], pos: adv}
+  - {term: why, translations: [por qué], pos: adv, notes: "Se responde con because."}
+  - {term: how, translations: [cómo], pos: adv}
+  - {term: how much, translations: [cuánto, cuánta], pos: adv, notes: "Con lo que no se cuenta: how much water. También para precios."}
+  - {term: how many, translations: [cuántos, cuántas], pos: adv, notes: "Con lo que se cuenta: how many books."}
+  - {term: which, alternatives: [which one], translations: [cuál, cuáles, qué], pos: adj, notes: "Para elegir entre pocas opciones."}
+  - {term: whose, translations: [de quién], pos: adj, notes: "Whose book is this?: ¿de quién es este libro?"}
+  - {term: "what's your name?", alternatives: ["what is your name?"], translations: ["¿cómo te llamas?", "¿cómo se llama?", "¿cuál es tu nombre?"], pos: phrase}
+  - {term: "where are you from?", translations: ["¿de dónde eres?", "¿de dónde es?"], pos: phrase, notes: "La preposición va al final."}
+  - {term: "where do you live?", translations: ["¿dónde vives?", "¿dónde vive?"], pos: phrase}
+  - {term: "what do you do?", alternatives: ["what's your job?"], translations: ["¿a qué te dedicas?", "¿en qué trabajas?", "¿a qué se dedica?"], pos: phrase}
+  - {key: cloze-who-is, kind: cloze, term: "___ is that woman?", answer: Who, translations: ["¿Quién es esa mujer?"]}
+  - {key: cloze-how-many-books, kind: cloze, term: "How ___ books do you have?", answer: many, translations: ["¿Cuántos libros tienes?"], notes: "Los libros se cuentan: many."}
+  - {key: cloze-do-you-live, kind: cloze, term: "Where ___ you live?", answer: do, translations: ["¿Dónde vives?"], notes: "Las preguntas en presente llevan do o does."}

@@ -1,0 +1,28 @@
+cefr: A1
+title: When and where
+description: "Say how often, how soon and in which place."
+items:
+  - {term: ここ, reading: koko, alternatives: [koko], translations: [here], pos: adv}
+  - {term: そこ, reading: soko, alternatives: [soko, あそこ, asoko], translations: [there, over there], pos: adv, notes: "そこ is near you, あそこ is over there."}
+  - {term: いつも, reading: itsumo, alternatives: [itsumo], translations: [always], pos: adv}
+  - {term: 全然, reading: "ぜんぜん (zenzen)", alternatives: [ぜんぜん, zenzen, 決して], translations: [not at all, never], pos: adv, notes: "With a negative verb: 全然分かりません (I don't understand at all)."}
+  - {term: よく, reading: yoku, alternatives: [yoku], translations: [often], pos: adv, notes: "Also \"well\"."}
+  - {term: 時々, reading: "ときどき (tokidoki)", alternatives: [ときどき, tokidoki, たまに, 時どき], translations: [sometimes], pos: adv}
+  - {term: 早い, reading: "はやい (hayai)", alternatives: [はやい, hayai, 早く, はやく, hayaku], translations: [early], pos: adv}
+  - {term: 遅い, reading: "おそい (osoi)", alternatives: [おそい, osoi, 遅く, おそく], translations: [late, slow], pos: adv}
+  - {term: 前, reading: "まえ (mae)", alternatives: [まえ, mae], translations: [before, in front], pos: adv, notes: "With の: 食事の前 (before the meal), 駅の前 (in front of the station)."}
+  - {term: 後で, reading: "あとで (ato de)", alternatives: [あとで, ato de, 後, あと, ato], translations: [later, after], pos: adv}
+  - {key: mo-already, term: もう, reading: mō, alternatives: [mō], translations: [already], pos: adv, notes: "Also \"any more\" with a negative."}
+  - {term: まだ, reading: mada, alternatives: [mada], translations: [still], pos: adv, notes: "With a negative, \"not yet\": まだ食べていません."}
+  - {term: また, reading: mata, alternatives: [mata, もう一度, もういちど], translations: [again], pos: adv, notes: "またね！: See you!"}
+  - {term: たぶん, reading: tabun, alternatives: [tabun, 多分, もしかしたら], translations: [maybe, probably], pos: adv}
+  - {term: 一緒に, reading: "いっしょに (issho ni)", alternatives: [いっしょに, issho ni], translations: [together], pos: adv}
+  - {term: すぐ, reading: sugu, alternatives: [sugu, すぐに, sugu ni], translations: [right away, soon, immediately], pos: adv}
+  - {term: 下, reading: "した (shita)", alternatives: [した, shita], translations: [under, below], pos: prep, notes: "テーブルの下: under the table."}
+  - {term: 上, reading: "うえ (ue)", alternatives: [うえ, ue], translations: ["on", above], pos: prep, notes: "テーブルの上: on the table."}
+  - {term: 中, reading: "なか (naka)", alternatives: [なか, naka], translations: [inside, in], pos: noun, notes: "かばんの中: in the bag."}
+  - {term: 後ろ, reading: "うしろ (ushiro)", alternatives: [うしろ, ushiro], translations: [behind], pos: prep}
+  - {term: 間, reading: "あいだ (aida)", alternatives: [あいだ, aida], translations: [between], pos: prep}
+  - {term: 遠い, reading: "とおい (tōi)", alternatives: [とおい, tōi], translations: [far, far away], pos: adv}
+  - {key: cloze-teburu-no-shita, kind: cloze, term: "猫はテーブルの___にいます。", reading: "ねこはテーブルの___にいます。(neko wa tēburu no ___ ni imasu.)", answer: 下, alternatives: [した, shita], translations: ["The cat is under the table."]}
+  - {key: cloze-issho-ni, kind: cloze, term: "___に行きましょう。", reading: "___にいきましょう。(___ ni ikimashō.)", answer: 一緒, alternatives: [いっしょ, issho], translations: ["Let's go together."]}

@@ -1,0 +1,19 @@
+cefr: A1
+title: Asking questions
+description: "Ask who, what, where, when and why, and get to know people."
+items:
+  - {term: qui, translations: [who], pos: pron}
+  - {term: que, alternatives: [quoi, qu'est-ce que], translations: [what], pos: pron, notes: "Que or qu'est-ce que at the start of a question; quoi at the end or after a preposition: Tu fais quoi ?"}
+  - {term: où, translations: [where], pos: adv, notes: "With the accent. Without it, ou means \"or\"."}
+  - {term: quand, translations: [when], pos: adv}
+  - {term: pourquoi, translations: [why], pos: adv, notes: "The answer starts with parce que."}
+  - {term: comment, translations: [how], pos: adv}
+  - {term: combien, translations: [how much, how many], pos: adv, notes: "Before a noun, add de: combien de pommes ?"}
+  - {term: quel, alternatives: [quelle, quels, quelles], translations: [which, what], pos: adj, notes: "Agrees with its noun: quel livre, quelle ville."}
+  - {term: "comment tu t'appelles ?", alternatives: ["comment t'appelles-tu ?", "tu t'appelles comment ?", "comment vous appelez-vous ?"], translations: ["what's your name?", "what is your name?"], pos: phrase, notes: "Formal: comment vous appelez-vous ?"}
+  - {term: "tu viens d'où ?", alternatives: ["d'où viens-tu ?", "d'où venez-vous ?", "vous venez d'où ?", "d'où tu viens ?"], translations: ["where are you from?"], pos: phrase}
+  - {term: "tu habites où ?", alternatives: ["où habites-tu ?", "où habitez-vous ?", "vous habitez où ?", "où tu habites ?"], translations: ["where do you live?"], pos: phrase}
+  - {term: "qu'est-ce que tu fais dans la vie ?", alternatives: ["tu fais quoi dans la vie ?", "que fais-tu dans la vie ?", "qu'est-ce que vous faites dans la vie ?"], translations: ["what do you do (for a living)?", "what do you do?", "what's your job?"], pos: phrase}
+  - {key: cloze-qui-est, kind: cloze, term: "___ est cette femme ?", answer: Qui, translations: ["Who is that woman?"]}
+  - {key: cloze-pourquoi-pleures, kind: cloze, term: "___ est-ce que tu pleures ?", answer: Pourquoi, translations: ["Why are you crying?"]}
+  - {key: cloze-quelle-heure, kind: cloze, term: "À ___ heure part le train ?", answer: quelle, translations: ["What time does the train leave?"], notes: "Heure is feminine, so quelle."}

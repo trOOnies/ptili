@@ -1,0 +1,28 @@
+cefr: A1
+title: People and things
+description: "Names, questions, keys, pets and other everyday nouns."
+items:
+  - {term: la personne, translations: [person], pos: noun, gender: f, notes: "Always feminine, even for a man."}
+  - {term: les gens, translations: [people], pos: noun, gender: m}
+  - {term: le nom, translations: [name], pos: noun, gender: m, notes: "First name: le prénom. Last name: le nom de famille."}
+  - {term: le nom de famille, alternatives: [le nom], translations: [surname, last name], pos: noun, gender: m}
+  - {term: la chose, alternatives: [le truc], translations: [thing], pos: noun, gender: f, notes: "Informal: un truc."}
+  - {term: le monde, translations: [world], pos: noun, gender: m, notes: "Tout le monde: everybody."}
+  - {term: le pays, translations: [country], pos: noun, gender: m}
+  - {term: la langue, translations: [language], pos: noun, gender: f}
+  - {term: la question, translations: [question], pos: noun, gender: f, notes: "You \"pose\" one: poser une question."}
+  - {term: la réponse, translations: [answer], pos: noun, gender: f}
+  - {term: le mot, translations: [word], pos: noun, gender: m}
+  - {term: la vie, translations: [life], pos: noun, gender: f}
+  - {term: l'adresse, translations: [address], pos: noun, gender: f, notes: "With one d in French."}
+  - {term: le téléphone, alternatives: [le portable], translations: [phone, telephone], pos: noun, gender: m, notes: "A mobile is un portable."}
+  - {term: la photo, translations: [photo, picture], pos: noun, gender: f}
+  - {term: le journal, translations: [newspaper], pos: noun, gender: m, notes: "Plural: les journaux."}
+  - {term: la clé, alternatives: [la clef], translations: [key], pos: noun, gender: f}
+  - {term: le sac, translations: [bag], pos: noun, gender: m}
+  - {term: le chien, translations: [dog], pos: noun, gender: m}
+  - {term: le chat, translations: [cat], pos: noun, gender: m}
+  - {term: la fête, alternatives: [la soirée], translations: [party], pos: noun, gender: f}
+  - {term: le problème, translations: [problem], pos: noun, gender: m}
+  - {key: cloze-monde, kind: cloze, term: "Tout le ___ est là.", answer: monde, translations: ["Everybody is here."]}
+  - {key: cloze-pose-question, kind: cloze, term: "J'ai une ___.", answer: question, translations: ["I have a question."]}

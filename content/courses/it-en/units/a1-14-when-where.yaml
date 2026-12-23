@@ -1,0 +1,16 @@
+cefr: A1
+title: When and where
+description: "Say how often, how soon and in which place."
+items:
+  - {term: qui, alternatives: [qua], translations: [here], pos: adv}
+  - {term: lì, alternatives: [là], translations: [there, over there], pos: adv, notes: "The accent matters: li and la are pronouns."}
+  - {term: a volte, alternatives: [qualche volta, ogni tanto], translations: [sometimes], pos: adv}
+  - {term: prima, translations: [beforehand, before, first], pos: adv, notes: "Before + noun or verb: prima di cena."}
+  - {term: subito, alternatives: [immediatamente], translations: [right away, immediately], pos: adv}
+  - {term: male, translations: [badly], pos: adv, notes: "Sto male: I feel unwell."}
+  - {term: così, translations: [like this, so], pos: adv}
+  - {term: dietro, translations: [behind], pos: prep}
+  - {term: davanti a, alternatives: [davanti], translations: [in front of], pos: prep, notes: "Davanti alla scuola: in front of the school."}
+  - {term: lontano, translations: [far, far away], pos: adv, notes: "Lontano da: far from."}
+  - {key: cloze-davanti-scuola, kind: cloze, term: "L'autobus si ferma ___ alla scuola.", answer: davanti, translations: ["The bus stops in front of the school."]}
+  - {key: cloze-lontano-da, kind: cloze, term: "La stazione è ___ da qui.", answer: lontano, alternatives: [lontana], translations: ["The station is far from here."]}

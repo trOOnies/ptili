@@ -1,0 +1,24 @@
+cefr: A1
+title: Months and dates
+description: Name the months, give the date and say when your birthday is.
+items:
+  - {term: gennaio, translations: [January], pos: noun, gender: m, notes: "Months are not capitalised in Italian, and all are masculine."}
+  - {term: febbraio, translations: [February], pos: noun, gender: m}
+  - {term: marzo, translations: [March], pos: noun, gender: m}
+  - {term: aprile, translations: [April], pos: noun, gender: m}
+  - {term: maggio, translations: [May], pos: noun, gender: m}
+  - {term: giugno, translations: [June], pos: noun, gender: m}
+  - {term: luglio, translations: [July], pos: noun, gender: m}
+  - {term: agosto, translations: [August], pos: noun, gender: m}
+  - {term: settembre, translations: [September], pos: noun, gender: m}
+  - {term: ottobre, translations: [October], pos: noun, gender: m}
+  - {term: novembre, translations: [November], pos: noun, gender: m}
+  - {term: dicembre, translations: [December], pos: noun, gender: m}
+  - {term: la data, translations: [date (day of the month), date], pos: noun, gender: f}
+  - {term: "che giorno è oggi?", translations: ["what day is it today?", "what day is it?"], alternatives: ["che giorno è?"], pos: phrase, notes: "To ask for the date you will also hear: quanti ne abbiamo oggi?"}
+  - {term: "quand'è il tuo compleanno?", translations: ["when is your birthday?", "when's your birthday?"], alternatives: ["quando è il tuo compleanno?", "quand'è il suo compleanno?"], pos: phrase, notes: "Answer: È il tre maggio."}
+  - {key: cloze-primo-maggio, kind: cloze, term: "Oggi è il ___ maggio.", answer: primo, alternatives: ["1", "1°"], translations: [Today is the first of May.], notes: "Only the first uses primo. After that, plain numbers: il due, il tre."}
+  - {key: cloze-il-tre-maggio, kind: cloze, term: "Il mio compleanno è ___ tre maggio.", answer: il, translations: [My birthday is on the third of May.], notes: "No word for \"on\": just the article."}
+  - {key: cloze-a-settembre, kind: cloze, term: "La scuola comincia ___ settembre.", answer: a, alternatives: [in], translations: [School starts in September.]}
+  - {key: cloze-nel-1990, kind: cloze, term: "Mia sorella è nata ___ 1990.", answer: nel, translations: [My sister was born in 1990.], notes: "Years take the article: in + il = nel."}
+  - {key: cloze-dodici-mesi, kind: cloze, term: "Un anno ha dodici ___.", answer: mesi, translations: [A year has twelve months.]}

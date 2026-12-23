@@ -1,0 +1,28 @@
+cefr: A1
+title: Acciones de todos los días
+description: "Di lo que haces cada día, lo que quieres y lo que puedes hacer."
+items:
+  - {term: go, translations: [ir], pos: verb, notes: "Pasado irregular: went. I go to school (con to), pero I go home (sin to)."}
+  - {term: come, translations: [venir], pos: verb, notes: "Pasado irregular: came."}
+  - {term: do, translations: ["hacer (una actividad)", hacer], pos: verb, notes: "Do the homework, do sport. También forma las preguntas: Do you like it?"}
+  - {term: make, translations: ["hacer (crear algo)", fabricar, preparar], pos: verb, notes: "Make a cake, make a coffee."}
+  - {term: see, translations: [ver], pos: verb, notes: "Pasado irregular: saw."}
+  - {term: read, translations: [leer], pos: verb, notes: "El pasado se escribe igual, pero suena como \"red\"."}
+  - {term: write, translations: [escribir], pos: verb, notes: "La w no suena."}
+  - {term: listen, alternatives: [listen to], translations: [escuchar], pos: verb, notes: "Con to: I listen to music."}
+  - {term: watch, translations: [mirar, "ver (la tele)"], pos: verb}
+  - {term: sleep, translations: [dormir], pos: verb}
+  - {term: buy, translations: [comprar], pos: verb, notes: "Pasado irregular: bought."}
+  - {term: want, translations: [querer], pos: verb, notes: "Con to antes de otro verbo: I want to go."}
+  - {term: can, alternatives: [be able to], translations: [poder, saber hacer], pos: verb, notes: "Sin to: I can swim. Es igual para todas las personas."}
+  - {term: like, translations: [gustar], pos: verb, notes: "Al revés que en español: I like coffee (me gusta el café)."}
+  - {term: take, translations: [tomar, coger, llevar], pos: verb, notes: "I take the bus. Pasado irregular: took."}
+  - {term: get up, translations: [levantarse], pos: verb}
+  - {term: open, translations: [abrir], pos: verb}
+  - {term: close, alternatives: [shut], translations: [cerrar], pos: verb}
+  - {term: understand, translations: [entender, comprender], pos: verb, notes: "I don't understand: no entiendo."}
+  - {term: know, translations: [saber, conocer], pos: verb, notes: "Vale para los dos: I know the answer, I know Ana. La k no suena."}
+  - {term: wait, alternatives: [wait for], translations: [esperar], pos: verb, notes: "Con for: I wait for the bus."}
+  - {key: cloze-she-goes, kind: cloze, term: "She ___ to school by bus.", answer: goes, translations: ["Ella va a la escuela en autobús."], notes: "Con he, she, it: go se convierte en goes."}
+  - {key: cloze-want-to, kind: cloze, term: "I want ___ sleep.", answer: to, translations: ["Quiero dormir."]}
+  - {key: cloze-dont-like, kind: cloze, term: "I ___ like fish.", answer: don't, alternatives: [do not], translations: ["No me gusta el pescado."]}
