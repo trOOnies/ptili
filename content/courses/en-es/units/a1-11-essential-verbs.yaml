@@ -1,27 +1,3 @@
 cefr: A1
 title: 🔑 Verbos esenciales
 description: "Los verbos que necesitas en casi todas las conversaciones."
-items:
-  - {term: be, translations: [ser, estar], pos: verb, notes: "Vale para ser y estar: I am, you are, he is, we are, they are."}
-  - {term: have, translations: [tener, haber], pos: verb, notes: "I have, she has. Pasado irregular: had."}
-  - {term: stay, translations: [quedarse], pos: verb}
-  - {term: say, translations: [decir], pos: verb, notes: "Say something. Pasado irregular: said."}
-  - {term: tell, translations: [contar, "decir (a alguien)"], pos: verb, notes: "Lleva persona: tell me. Pasado irregular: told."}
-  - {term: give, translations: [dar], pos: verb, notes: "Pasado irregular: gave."}
-  - {term: put, translations: [poner], pos: verb, notes: "No cambia en pasado: put."}
-  - {term: find, translations: [encontrar], pos: verb, notes: "Pasado irregular: found."}
-  - {term: ask, translations: [preguntar, pedir], pos: verb, notes: "Pedir algo es ask for: ask for help."}
-  - {term: answer, alternatives: [reply], translations: [responder, contestar], pos: verb, notes: "La w no suena."}
-  - {term: go out, translations: ["salir (a divertirse)", salir], pos: verb}
-  - {term: come back, alternatives: [return, go back], translations: [volver, regresar], pos: verb}
-  - {term: enter, alternatives: [go in, come in], translations: [entrar], pos: verb, notes: "Sin preposición: enter the room."}
-  - {term: call, alternatives: [phone], translations: [llamar], pos: verb, notes: "Sin preposición: I call my mum."}
-  - {term: meet, translations: ["conocer (por primera vez)", encontrarse con, quedar con], pos: verb, notes: "Pasado irregular: met."}
-  - {term: hear, translations: [oír], pos: verb, notes: "Pasado irregular: heard."}
-  - {term: start, alternatives: [begin], translations: [empezar, comenzar], pos: verb}
-  - {term: finish, alternatives: [end], translations: [terminar, acabar], pos: verb}
-  - {term: must, alternatives: [have to], translations: [deber, tener que], pos: verb, notes: "Sin to: I must go. Más común: I have to go."}
-  - {term: need, translations: [necesitar], pos: verb}
-  - {key: cloze-she-has, kind: cloze, term: "She ___ two brothers.", answer: has, translations: ["Ella tiene dos hermanos."]}
-  - {key: cloze-tell-me, kind: cloze, term: "___ me your name.", answer: Tell, translations: ["Dime tu nombre."], notes: "Con la persona justo detrás: tell, no say."}
-  - {key: cloze-have-to-work, kind: cloze, term: "I have ___ work tomorrow.", answer: to, translations: ["Mañana tengo que trabajar."]}

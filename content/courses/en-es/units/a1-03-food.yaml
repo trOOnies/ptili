@@ -1,26 +1,3 @@
 cefr: A1
 title: 🍎 Comidas y bebidas
 description: Pide en un café y habla de las comidas del día.
-items:
-  - {term: bread, translations: [el pan], pos: noun}
-  - {term: water, translations: [el agua], pos: noun, example: "A glass of water, please.", example_translation: "Un vaso de agua, por favor."}
-  - {term: wine, translations: [el vino], pos: noun}
-  - {term: coffee, translations: [el café], pos: noun}
-  - {term: milk, translations: [la leche], pos: noun}
-  - {term: apple, translations: [la manzana], pos: noun}
-  - {term: cheese, translations: [el queso], pos: noun}
-  - {term: fish, translations: [el pescado, el pez], pos: noun, notes: "Sirve para el pez vivo y para el pescado que se come."}
-  - {term: meat, translations: [la carne], pos: noun}
-  - {term: egg, translations: [el huevo], pos: noun}
-  - {term: beer, translations: [la cerveza], pos: noun}
-  - {term: sugar, translations: [el azúcar], pos: noun}
-  - {term: ice cream, translations: [el helado], pos: noun}
-  - {term: breakfast, translations: [el desayuno], pos: noun}
-  - {term: lunch, translations: [el almuerzo], pos: noun}
-  - {term: dinner, translations: [la cena], pos: noun}
-  - {term: to eat, translations: [comer], pos: verb}
-  - {term: to drink, translations: [beber, tomar], pos: verb}
-  - {term: "I'm hungry", alternatives: [I am hungry], translations: [tengo hambre], pos: phrase, notes: "En inglés el hambre se dice con to be, no con to have."}
-  - {key: cloze-an, kind: cloze, term: "I would like ___ apple.", answer: an, translations: [Quisiera una manzana.]}
-  - {key: cloze-a, kind: cloze, term: "I would like ___ coffee.", answer: a, translations: [Quisiera un café.]}
-  - {key: cloze-the, kind: cloze, term: "___ bread is fresh.", answer: the, translations: [El pan está fresco.]}

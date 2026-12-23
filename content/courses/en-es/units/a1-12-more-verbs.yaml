@@ -1,31 +1,3 @@
 cefr: A1
 title: 🧰 Más verbos útiles
 description: "Ayudar, buscar, recordar, olvidar y otras acciones cotidianas."
-items:
-  - {term: use, translations: [usar, utilizar], pos: verb}
-  - {term: lose, translations: [perder], pos: verb, notes: "Con una sola o. Loose es \"suelto\"."}
-  - {term: look for, translations: [buscar], pos: verb, notes: "Con for: I'm looking for my keys."}
-  - {term: think, translations: [pensar, creer], pos: verb, notes: "I think so: creo que sí."}
-  - {term: prefer, translations: [preferir], pos: verb}
-  - {term: walk, translations: [caminar, andar], pos: verb, notes: "La l no suena."}
-  - {term: run, translations: [correr], pos: verb}
-  - {term: wash, translations: [lavar], pos: verb}
-  - {term: get dressed, translations: [vestirse], pos: verb}
-  - {term: help, translations: [ayudar], pos: verb}
-  - {term: cook, translations: [cocinar], pos: verb}
-  - {term: remember, translations: [recordar, acordarse de], pos: verb}
-  - {term: forget, translations: [olvidar, olvidarse de], pos: verb}
-  - {term: change, translations: [cambiar], pos: verb}
-  - {term: explain, translations: [explicar], pos: verb, notes: "Lleva to: explain it to me, no \"explain me\"."}
-  - {term: bring, translations: [traer], pos: verb, notes: "Pasado irregular: brought."}
-  - {term: try, translations: [intentar, probar], pos: verb}
-  - {term: sit down, alternatives: [sit], translations: [sentarse], pos: verb}
-  - {term: sell, translations: [vender], pos: verb}
-  - {term: show, translations: [mostrar, enseñar], pos: verb}
-  - {term: send, translations: [enviar, mandar], pos: verb}
-  - {term: pay, translations: [pagar], pos: verb, notes: "Con for lo que compras: pay for the dinner."}
-  - {term: learn, translations: [aprender], pos: verb}
-  - {term: play, translations: [jugar, "tocar (un instrumento)"], pos: verb, notes: "Sin preposición: play football."}
-  - {term: love, translations: [amar, querer, encantar], pos: verb, notes: "I love it!: ¡Me encanta!"}
-  - {key: cloze-looking-for, kind: cloze, term: "I'm looking ___ my keys.", answer: for, translations: ["Estoy buscando mis llaves."]}
-  - {key: cloze-help-me, kind: cloze, term: "Can you ___ me?", answer: help, translations: ["¿Puedes ayudarme?"], notes: "Después de can, el verbo va sin to."}

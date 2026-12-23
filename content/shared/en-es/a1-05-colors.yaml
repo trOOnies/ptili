@@ -1,0 +1,30 @@
+cards:
+  - {es: el color, en: [colour, color], pos: noun, gender: m, example: {es: '¿De qué color es?', en: 'What colour is it?'}, notes: {en: 'Colour en el Reino Unido, color en Estados Unidos.'}}
+  - {es: rojo, en: red, pos: adj, notes: {es: 'Feminine: roja. Plural: rojos, rojas.'}}
+  - {es: azul, en: blue, pos: adj, notes: {es: 'Same form for masculine and feminine. Plural: azules.'}}
+  - {es: verde, en: green, pos: adj, notes: {es: 'Same form for masculine and feminine. Plural: verdes.'}}
+  - {es: amarillo, en: yellow, pos: adj}
+  - {es: negro, en: black, pos: adj}
+  - {es: blanco, en: white, pos: adj}
+  - {es: gris, en: [grey, gray], pos: adj, notes: {es: 'Plural: grises.', en: 'Grey en el Reino Unido, gray en Estados Unidos.'}}
+  - {es-419: [marrón, café], es-ES: marrón, en: brown, pos: adj, notes: {es-419: 'In Mexico, Colombia and Central America, café is more common: unos zapatos café.', es-ES: 'In Mexico and elsewhere, café is also common.'}}
+  - {es: [naranja, anaranjado], en: orange, pos: adj, notes: {es-419: 'Doesn''t change: los carros naranja. Also the fruit (la naranja).', es-ES: 'Doesn''t change: los coches naranja. Also the fruit (la naranja).'}}
+  - {es: [rosa, rosado], en: pink, pos: adj, notes: {es: 'Rosado is also used. As a noun, la rosa is a rose.'}}
+  - {es: grande, en: [big, large], pos: adj, notes: {es: 'Before a singular noun it becomes gran and means "great": un gran amigo.'}}
+  - {es: [pequeño, chico], en: [small, little], pos: adj}
+  - {es: [bonito, lindo], en: [pretty, nice, beautiful], pos: adj}
+  - {es: feo, en: ugly, pos: adj}
+  - {es: nuevo, en: new, pos: adj}
+  - {es: viejo, en: old, pos: adj, notes: {es: 'For people, mayor is more polite.', en: 'También para la edad: How old are you?'}}
+  - {es: bueno, en: good, pos: adj, notes: {es: 'Before a masculine singular noun: buen. Un buen día.', en: 'El adverbio es well: She sings well.'}}
+  - {es: malo, en: bad, pos: adj, notes: {es: 'Before a masculine singular noun: mal.'}}
+  - {es: [caliente, caluroso], en: hot, pos: adj, notes: {es: 'For food and things. For the weather: hace calor.', en: 'It''s hot: hace calor. I''m hot: tengo calor.'}}
+  - {es: frío, en: cold, pos: adj}
+  - {es: muy, en: very, pos: adv, example: {es: La casa es muy grande., en: The house is very big.}}
+  - {es: [hermoso, lindo, bonito], en: [beautiful, pretty], pos: adj}
+  - {kind: cloze, es: La camiseta es ___., en: The T-shirt is red., answer: roja, notes: {es: 'La camiseta is feminine, so rojo becomes roja.'}}
+  - {kind: cloze, es: Las flores son ___., en: The flowers are yellow., answer: amarillas}
+  - {kind: cloze, es: Tengo una bicicleta ___., en: I have a new bike., answer: nueva, notes: {es: Most adjectives come after the noun.}}
+  - {kind: cloze, en: I have a ___ car., es: Tengo un auto rojo., answer: red, key: {en: cloze-red-car}, notes: {en: En inglés el adjetivo va antes del sustantivo.}}
+  - {kind: cloze, en: The flowers ___ yellow., es: Las flores son amarillas., answer: are, key: {en: cloze-are-yellow}, notes: {en: 'El adjetivo no cambia en plural: yellow, no yellows.'}}
+  - {kind: cloze, en: It's a ___ old house., es: Es una casa muy vieja., answer: very}

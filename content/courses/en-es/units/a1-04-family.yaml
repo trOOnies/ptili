@@ -1,29 +1,3 @@
 cefr: A1
 title: 👪 La familia y las personas
 description: Habla de las personas de tu vida y de lo que hacen.
-items:
-  - {term: family, translations: [la familia], pos: noun}
-  - {term: mother, translations: [la madre], pos: noun}
-  - {term: mom, alternatives: [mum], translations: [mamá], pos: noun, notes: "Mom en Estados Unidos, mum en el Reino Unido."}
-  - {term: father, translations: [el padre], pos: noun}
-  - {term: dad, translations: [papá], pos: noun}
-  - {term: brother, translations: [el hermano], pos: noun}
-  - {term: sister, translations: [la hermana], pos: noun}
-  - {term: son, translations: [el hijo], pos: noun}
-  - {term: daughter, translations: [la hija], pos: noun}
-  - {term: husband, translations: [el esposo, el marido], pos: noun}
-  - {term: wife, translations: [la esposa, la mujer], pos: noun}
-  - {term: grandfather, alternatives: [grandpa], translations: [el abuelo], pos: noun}
-  - {term: grandmother, alternatives: [grandma], translations: [la abuela], pos: noun}
-  - {term: friend, translations: [el amigo, la amiga], pos: noun}
-  - {term: boy, translations: [el chico, el niño], pos: noun}
-  - {term: girl, translations: [la chica, la niña], pos: noun}
-  - {term: man, translations: [el hombre], pos: noun, notes: "Plural irregular: men."}
-  - {term: woman, translations: [la mujer], pos: noun, notes: "Plural irregular: women."}
-  - {term: child, alternatives: [kid], translations: [el niño, la niña], pos: noun, notes: "Plural irregular: children."}
-  - {term: to speak, alternatives: [to talk], translations: [hablar], pos: verb}
-  - {term: to live, translations: [vivir], pos: verb}
-  - {term: to work, translations: [trabajar], pos: verb}
-  - {key: cloze-speaks, kind: cloze, term: "She ___ English.", answer: speaks, translations: [Ella habla inglés.]}
-  - {key: cloze-live, kind: cloze, term: "They ___ in London.", answer: live, translations: [Viven en Londres.]}
-  - {key: cloze-works, kind: cloze, term: "He ___ a lot.", answer: works, translations: [Él trabaja mucho.]}

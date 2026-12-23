@@ -1,28 +1,3 @@
 cefr: A2
 title: 👕 Shopping and clothes
 description: Buy clothes, ask about prices and sizes, and compare things.
-items:
-  - {term: la ropa, translations: [clothes, clothing], pos: noun, gender: f, notes: "Singular in Spanish: la ropa es nueva (the clothes are new)."}
-  - {term: la camisa, translations: [shirt], pos: noun, gender: f}
-  - {term: la camiseta, translations: [T-shirt, tee shirt], pos: noun, gender: f, notes: "In Latin America also la playera, la remera or la polera."}
-  - {term: los pantalones, translations: [trousers, pants], pos: noun, gender: m, alternatives: [el pantalón]}
-  - {term: el vestido, translations: [dress], pos: noun, gender: m}
-  - {term: la falda, translations: [skirt], pos: noun, gender: f}
-  - {term: la chaqueta, translations: [jacket], pos: noun, gender: f, alternatives: [la cazadora], notes: "A casual zip-up jacket is often la cazadora."}
-  - {term: el abrigo, translations: [coat], pos: noun, gender: m}
-  - {term: los zapatos, translations: [shoes], pos: noun, gender: m}
-  - {term: el sombrero, translations: [hat], pos: noun, gender: m}
-  - {term: la talla, translations: [size], pos: noun, gender: f, notes: "For shoes, el número: ¿Qué número calza?"}
-  - {term: el precio, translations: [price], pos: noun, gender: m}
-  - {term: el dinero, translations: [money], pos: noun, gender: m, notes: "Informally la pasta in Spain."}
-  - {term: caro, translations: [expensive], pos: adj}
-  - {term: barato, translations: [cheap, inexpensive], pos: adj}
-  - {term: pagar, translations: [to pay, to pay for], pos: verb, notes: "No preposition: pago el café."}
-  - {term: probarse, translations: [to try on], pos: verb, notes: "O becomes ue: me pruebo. Without se, probar is to try or taste."}
-  - {term: llevar, translations: [to wear, to carry, to take], pos: verb}
-  - {term: "¿cuánto cuesta?", translations: ["how much is it?", "how much does it cost?"], alternatives: ["¿cuánto es?"], pos: phrase, notes: "For plurals: ¿cuánto cuestan?"}
-  - {term: la tarjeta, translations: [card, bank card], pos: noun, gender: f, example: "¿Puedo pagar con tarjeta?", example_translation: "Can I pay by card?"}
-  - {term: las rebajas, translations: [sales, the sales], pos: noun, gender: f, notes: "Las rebajas de enero and de verano are the big sales seasons. Las ofertas are special offers."}
-  - {key: cloze-mas, kind: cloze, term: "Este vestido es ___ caro que la falda.", answer: más, translations: [This dress is more expensive than the skirt.]}
-  - {key: cloze-que, kind: cloze, term: "El abrigo es menos caro ___ la chaqueta.", answer: que, translations: [The coat is cheaper than the jacket.], notes: "Más/menos ... que: more/less ... than."}
-  - {key: cloze-probarme, kind: cloze, term: "¿Puedo ___ esta chaqueta?", answer: probarme, translations: ["Can I try on this jacket?"]}

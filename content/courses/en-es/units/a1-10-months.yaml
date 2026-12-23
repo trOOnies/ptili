@@ -1,21 +1,3 @@
 cefr: A1
 title: 📅 Los meses y la fecha
 description: "Di los meses, la fecha y cuándo es tu cumpleaños."
-items:
-  - {term: January, translations: [enero], pos: noun, notes: "Los meses siempre van con mayúscula."}
-  - {term: February, translations: [febrero], pos: noun, notes: "La primera r casi no se oye."}
-  - {term: March, translations: [marzo], pos: noun}
-  - {term: April, translations: [abril], pos: noun}
-  - {term: May, translations: [mayo], pos: noun}
-  - {term: June, translations: [junio], pos: noun}
-  - {term: July, translations: [julio], pos: noun}
-  - {term: August, translations: [agosto], pos: noun}
-  - {term: September, translations: [septiembre, setiembre], pos: noun}
-  - {term: October, translations: [octubre], pos: noun}
-  - {term: November, translations: [noviembre], pos: noun}
-  - {term: December, translations: [diciembre], pos: noun}
-  - {term: date, translations: [la fecha], pos: noun, notes: "También \"cita romántica\"."}
-  - {term: birthday, translations: [el cumpleaños], pos: noun, notes: "Happy birthday!: ¡Feliz cumpleaños!"}
-  - {term: "what's the date today?", alternatives: ["what is the date today?", "what's today's date?"], translations: ["¿qué fecha es hoy?", "¿a qué día estamos?", "¿a cuánto estamos?"], pos: phrase, notes: "Se responde con ordinales: It's the third of May."}
-  - {key: cloze-on-may, kind: cloze, term: "My birthday is ___ the third of May.", answer: "on", translations: ["Mi cumpleaños es el tres de mayo."], notes: "On con fechas y días."}
-  - {key: cloze-in-july, kind: cloze, term: "We travel ___ July.", answer: in, translations: ["Viajamos en julio."], notes: "In con meses y años."}

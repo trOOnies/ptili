@@ -1,0 +1,21 @@
+cards:
+  - {es: [quién, quiénes], en: who, pos: pron, notes: {es: 'Plural: quiénes. Question words always carry an accent.'}}
+  - {es: [qué, cuál], en: what, pos: pron}
+  - {es: dónde, en: where, pos: adv, notes: {es: 'Where to: adónde.'}}
+  - {es: [cuándo, cuando], en: when, pos: adv}
+  - {es: por qué, en: why, pos: adv, notes: {es: 'Two words with an accent to ask, one word (porque) to answer.', en: Se responde con because.}}
+  - {es: cómo, en: how, pos: adv}
+  - {es: [cuánto, cuánta], en: how much, pos: adv, notes: {es: 'Agrees with a noun: cuánta agua.', en: 'Con lo que no se cuenta: how much water. También para precios.'}}
+  - {es: [cuántos, cuántas], en: how many, pos: adv, notes: {es: 'Agrees with the noun: cuántas hermanas.', en: 'Con lo que se cuenta: how many books.'}}
+  - {es: [cuál, cuáles, qué], en: [which, which one], pos: adj, notes: {es: 'Plural: cuáles.', en: Para elegir entre pocas opciones.}}
+  - {es: ['¿cómo te llamas?', '¿cómo se llama?', '¿cuál es tu nombre?', '¿cómo se llama usted?'], en: ['what''s your name?', 'what is your name?'], pos: phrase, notes: {es: 'Formal: ¿cómo se llama?'}}
+  - {es: ['¿de dónde eres?', '¿de dónde es?', '¿de dónde es usted?'], en: 'where are you from?', pos: phrase, notes: {es: 'Answer with soy de: Soy de Londres.', en: La preposición va al final.}}
+  - {es: ['¿dónde vives?', '¿dónde vive?', '¿dónde vive usted?'], en: 'where do you live?', pos: phrase}
+  - {es: ['¿a qué te dedicas?', '¿en qué trabajas?', '¿a qué se dedica?', '¿en qué trabaja?'], en: ['what do you do (for a living)?', 'what do you do?', 'what''s your job?'], pos: phrase}
+  - {es: de quién, en: whose, pos: adj, notes: {en: 'Whose book is this?: ¿de quién es este libro?'}}
+  - {kind: cloze, es: '¿___ es esa mujer?', en: 'Who is that woman?', answer: Quién, key: {es: cloze-quien-es}}
+  - {kind: cloze, es: '¿___ hermanas tienes?', en: 'How many sisters do you have?', answer: Cuántas, key: {es: cloze-cuantas-hermanas}, notes: {es: Hermanas is feminine plural.}}
+  - {kind: cloze, es: No voy ___ trabajo., en: I'm not going because I'm working., answer: porque, key: {es: cloze-porque-trabajo}, notes: {es: 'One word, no accent: "because".'}}
+  - {kind: cloze, en: '___ is that woman?', es: '¿Quién es esa mujer?', answer: Who, key: {en: cloze-who-is}}
+  - {kind: cloze, en: 'How ___ books do you have?', es: '¿Cuántos libros tienes?', answer: many, key: {en: cloze-how-many-books}, notes: {en: 'Los libros se cuentan: many.'}}
+  - {kind: cloze, en: 'Where ___ you live?', es: '¿Dónde vives?', answer: do, key: {en: cloze-do-you-live}, notes: {en: Las preguntas en presente llevan do o does.}}

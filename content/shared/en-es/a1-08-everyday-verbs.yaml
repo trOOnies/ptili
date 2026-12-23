@@ -1,0 +1,32 @@
+cards:
+  - {es: ir, en: to go, pos: verb, key: {en: go}, example: {es: Voy a la estación., en: I'm going to the station.}, notes: {es-419: 'Irregular: voy, vas, va, vamos, van.', es-ES: 'Irregular: voy, vas, va, vamos, vais, van.', en: 'Pasado irregular: went. I go to school (con to), pero I go home (sin to).'}}
+  - {es: venir, en: to come, pos: verb, key: {en: come}, notes: {es-419: 'Irregular: vengo, vienes, viene, venimos, vienen.', es-ES: 'Irregular: vengo, vienes, viene, venimos, venís, vienen.', en: 'Pasado irregular: came.'}}
+  - {es: hacer, en: [to do, to make], pos: verb, learn: [es], notes: {es: 'Only the yo form is irregular: hago.'}}
+  - {es: ver, en: [to see, to watch], pos: verb, key: {en: see}, notes: {es: 'Ver la tele: to watch TV. Yo veo.', en: 'Pasado irregular: saw.'}}
+  - {es: leer, en: to read, pos: verb, key: {en: read}, notes: {en: 'El pasado se escribe igual, pero suena como "red".'}}
+  - {es: escribir, en: to write, pos: verb, key: {en: write}, notes: {en: La w no suena.}}
+  - {es: escuchar, en: [to listen, to listen to], pos: verb, key: {en: listen}, notes: {es: 'No preposition: escucho la radio (I listen to the radio).', en: 'Con to: I listen to music.'}}
+  - {es: mirar, en: [to look at, to look, to watch], pos: verb}
+  - {es: dormir, en: to sleep, pos: verb, key: {en: sleep}, notes: {es: 'O becomes ue: duermo, duermes, but dormimos.'}}
+  - {es: comprar, en: to buy, pos: verb, key: {en: buy}, notes: {en: 'Pasado irregular: bought.'}}
+  - {es: querer, en: [to want, to love], pos: verb, key: {en: want}, notes: {es: 'E becomes ie: quiero. Te quiero: I love you.', en: 'Con to antes de otro verbo: I want to go.'}}
+  - {es: [poder, saber hacer], en: [can, to be able to], pos: verb, notes: {es: 'O becomes ue: puedo, puedes, puede. Followed by an infinitive: puedo venir.', en: 'Sin to: I can swim. Es igual para todas las personas.'}}
+  - {es: gustar, en: [to like, to please], pos: verb, key: {en: like}, notes: {es: 'Works backwards: me gusta el café (coffee pleases me). With plurals: me gustan los gatos.', en: 'Al revés que en español: I like coffee (me gusta el café).'}}
+  - {es: [tomar, coger, llevar], es-419: [tomar, llevar], en: [to take, to have], pos: verb, key: {en: take}, notes: {es-419: 'For drinks and transport too: tomo un café, tomo el autobús. Avoid coger, which is vulgar in much of Latin America.', es-ES: 'For drinks too: tomo un café (I''ll have a coffee).', en: 'I take the bus. Pasado irregular: took.'}}
+  - {es: levantarse, en: to get up, pos: verb, key: {en: get-up}, notes: {es: 'Reflexive: me levanto a las siete.'}}
+  - {es: abrir, en: to open, pos: verb, key: {en: open}}
+  - {es: cerrar, en: [to close, to shut], pos: verb, key: {en: close}, notes: {es: 'E becomes ie: cierro.'}}
+  - {es: [entender, comprender], en: to understand, pos: verb, key: {en: understand}, example: {es: No entiendo., en: I don't understand.}, notes: {es: 'E becomes ie: entiendo.', en: 'I don''t understand: no entiendo.'}}
+  - {es: [saber, conocer], en: to know, pos: verb, key: {en: know}, notes: {es: 'Know a fact or how to do something; yo sé. To know a person or place: conocer.', en: 'Vale para los dos: I know the answer, I know Ana. La k no suena.'}}
+  - {es: esperar, en: [to wait, to wait for, to hope], pos: verb, key: {en: wait}, notes: {es: 'No preposition: espero el autobús.', en: 'Con for: I wait for the bus.'}}
+  - {es-ES: coger, en: [to take, to catch, to pick up], pos: verb, learn: [es-ES], notes: {es-ES: 'Everyday in Spain: coger el autobús, coger el teléfono. Yo cojo. Avoid it in Latin America, where it''s vulgar; say tomar or agarrar.'}}
+  - {es: [hacer (una actividad), hacer], en: to do, pos: verb, key: {en: do}, learn: [en], notes: {en: 'Do the homework, do sport. También forma las preguntas: Do you like it?'}}
+  - {es: [hacer (crear algo), fabricar, preparar], en: to make, pos: verb, key: {en: make}, learn: [en], notes: {en: 'Make a cake, make a coffee.'}}
+  - {es: [mirar, ver (la tele)], en: to watch, pos: verb, key: {en: watch}, learn: [en]}
+  - {kind: cloze, es: Esta noche ___ al cine., en: I'm going to the cinema tonight., answer: voy, notes: {es: A + el becomes al.}}
+  - {kind: cloze, es: '¿Tú ___ venir con nosotros?', en: 'Can you come with us?', answer: puedes}
+  - {kind: cloze, es: Nosotros ___ un pastel., en: We're making a cake., answer: hacemos}
+  - {kind: cloze, es: Me ___ el chocolate., en: I like chocolate., answer: gusta}
+  - {kind: cloze, en: She ___ to school by bus., es: Ella va a la escuela en autobús., answer: goes, key: {en: cloze-she-goes}, notes: {en: 'Con he, she, it: go se convierte en goes.'}}
+  - {kind: cloze, en: I want ___ sleep., es: Quiero dormir., answer: to, key: {en: cloze-want-to}}
+  - {kind: cloze, en: I ___ like fish., es: No me gusta el pescado., answer: don't, alternatives: [do not], key: {en: cloze-dont-like}}

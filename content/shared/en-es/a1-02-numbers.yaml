@@ -1,0 +1,20 @@
+cards:
+  - {es: cero, en: zero, pos: num}
+  - {es: uno, en: one, pos: num, notes: {es: 'Before a masculine noun it becomes "un": un libro.'}}
+  - {es: dos, en: two, pos: num}
+  - {es: tres, en: three, pos: num}
+  - {es: cuatro, en: four, pos: num}
+  - {es: cinco, en: five, pos: num}
+  - {es: seis, en: six, pos: num}
+  - {es: siete, en: seven, pos: num}
+  - {es: ocho, en: eight, pos: num}
+  - {es: nueve, en: nine, pos: num}
+  - {es: diez, en: ten, pos: num}
+  - {es: once, en: eleven, pos: num}
+  - {es: doce, en: twelve, pos: num}
+  - {es: veinte, en: twenty, pos: num}
+  - {es: cien, en: [one hundred, a hundred, hundred], pos: num, notes: {es: 'From 101 it becomes "ciento": ciento uno.'}}
+  - {es: mil, en: [one thousand, a thousand, thousand], pos: num}
+  - {es: '¿cuántos años tienes?', en: 'how old are you?', pos: phrase, notes: {es: 'Literally "how many years do you have?".', en: 'En inglés la edad se dice con to be: I am twenty.'}}
+  - {kind: cloze, es: Tengo veinte ___., en: I am twenty years old., answer: años}
+  - {kind: cloze, en: I am twenty years ___., es: Tengo veinte años., answer: old}

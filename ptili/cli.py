@@ -30,9 +30,8 @@ def cmd_check(content_dir: Path) -> int:
         print(f"✗ {exc}", file=sys.stderr)
         return 1
     for course in courses:
-        items = sum(len(u.items) for u in course.units.values())
         print(
-            f"✓ {course.slug}: {len(course.units)} units, {items} items, "
+            f"✓ {course.slug}: {len(course.units)} units, {len(course.items)} cards, "
             f"{len(course.lessons)} lessons"
         )
     return 0
@@ -48,7 +47,7 @@ def cmd_seed(content_dir: Path) -> int:
         return 1
     print(
         f"✓ Loaded {report.courses} courses, {report.units} units, "
-        f"{report.items} items, {report.lessons} lessons."
+        f"{report.items} cards ({report.words} different), {report.lessons} lessons."
     )
     for removed in report.removed:
         print(f"  removed {removed}")

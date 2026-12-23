@@ -1,8 +1,9 @@
 """ORM models.
 
-Content tables (languages, courses, units, items, lessons) are filled by the content loader
-from the files in ``content/courses``. Learner tables (enrollments, cards, review_log,
-lesson_progress, settings) hold progress, always scoped by enrollment.
+Content tables (languages, courses, units, words, items, lessons) are filled by the content
+loader from the files in ``content``; words the learner adds are marked as custom. Learner
+tables (enrollments, cards, review_log, lesson_progress, settings) hold progress, always
+scoped by enrollment.
 """
 
 from datetime import UTC, datetime
@@ -21,6 +22,7 @@ from sqlalchemy import (
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from ptili.db import Base
+from ptili.languages import CLUE_RE, pick, pick_all
 
 
 def utcnow() -> datetime:
@@ -91,36 +93,115 @@ class Unit(Base):
     )
 
 
+class Word(Base):
+    """The text of a flashcard, stored once whatever the courses that use it.
+
+    It has a side per language, so the same word serves the courses that teach English to
+    Spanish speakers and Spanish to English speakers. Values by language are read with
+    ``ptili.languages``, which also handles regional variants.
+    """
+
+    __tablename__ = "words"
+
+    PTILI = "ptili"
+    CUSTOM = "custom"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    # Set for ptili's words: identifies them in the content files.
+    key: Mapped[str | None] = mapped_column(String(128), unique=True, nullable=True)
+    # "ptili": loaded from the content files. "custom": added by the learner.
+    source: Mapped[str] = mapped_column(String(8), index=True)
+    # "word", or "cloze" (a fill-in-the-blank sentence).
+    kind: Mapped[str] = mapped_column(String(8), default="word")
+    # {language: [main text, other accepted texts...]}. The gap of a cloze is "___".
+    texts: Mapped[dict[str, list[str]]] = mapped_column(JSON)
+    # Pronunciation guides by language (pinyin, kana/romaji...).
+    readings: Mapped[dict[str, str]] = mapped_column(JSON, default=dict)
+    pos: Mapped[str] = mapped_column(String(16), default="")
+    gender: Mapped[str] = mapped_column(String(4), default="")
+    # An example sentence by language.
+    examples: Mapped[dict[str, str]] = mapped_column(JSON, default=dict)
+    # Notes by the language being learned ("*": any), written in the other one.
+    notes: Mapped[dict[str, str]] = mapped_column(JSON, default=dict)
+    # Cloze only: the word that fills the gap, then other accepted spellings.
+    answers: Mapped[list[str]] = mapped_column(JSON, default=list)
+
+
 class Item(Base):
-    """One thing to learn: a word, a phrase, or a fill-in-the-blank sentence (cloze)."""
+    """A word placed in a course: one thing to learn. The text is the word's, seen from the
+    course's languages."""
 
     __tablename__ = "items"
     __table_args__ = (UniqueConstraint("course_id", "key"),)
 
     id: Mapped[int] = mapped_column(primary_key=True)
     course_id: Mapped[int] = mapped_column(ForeignKey("courses.id", ondelete="CASCADE"))
-    unit_id: Mapped[int] = mapped_column(ForeignKey("units.id", ondelete="CASCADE"))
+    # Custom words don't belong to a unit.
+    unit_id: Mapped[int | None] = mapped_column(
+        ForeignKey("units.id", ondelete="CASCADE"), nullable=True
+    )
+    word_id: Mapped[int] = mapped_column(ForeignKey("words.id", ondelete="CASCADE"), index=True)
     key: Mapped[str] = mapped_column(String(64))
     position: Mapped[int] = mapped_column(Integer)
-    kind: Mapped[str] = mapped_column(String(8), default="word")
-    # Target-language text. For a cloze, the gap is written as "___".
-    term: Mapped[str] = mapped_column(String(256))
-    # Pronunciation guide shown with the term (pinyin, kana/romaji...); may be empty.
-    reading: Mapped[str] = mapped_column(String(256), default="")
-    # Translations into the base language; the first one is shown as the main answer.
-    translations: Mapped[list[str]] = mapped_column(JSON)
-    # Extra accepted target-language spellings: of the term, or of a cloze's answer
-    # (romanizations, for scripts that need another keyboard).
-    alternatives: Mapped[list[str]] = mapped_column(JSON, default=list)
-    pos: Mapped[str] = mapped_column(String(16), default="")
-    gender: Mapped[str] = mapped_column(String(4), default="")
-    example: Mapped[str] = mapped_column(Text, default="")
-    example_translation: Mapped[str] = mapped_column(Text, default="")
-    notes: Mapped[str] = mapped_column(Text, default="")
-    # Cloze only: the word that fills the gap.
-    answer: Mapped[str] = mapped_column(String(128), default="")
 
-    unit: Mapped[Unit] = relationship(back_populates="items")
+    course: Mapped[Course] = relationship()
+    unit: Mapped[Unit | None] = relationship(back_populates="items")
+    word: Mapped[Word] = relationship(lazy="joined", innerjoin=True)
+
+    @property
+    def kind(self) -> str:
+        return self.word.kind
+
+    @property
+    def custom(self) -> bool:
+        return self.word.source == Word.CUSTOM
+
+    @property
+    def terms(self) -> list[str]:
+        """The accepted texts in the language being learned."""
+        texts = pick_all(self.word.texts, self.course.target_lang)
+        if self.custom:
+            return texts
+        # Clues are for the speakers of the language, not for its learners.
+        return list(dict.fromkeys(CLUE_RE.sub("", text) or text for text in texts))
+
+    @property
+    def term(self) -> str:
+        return self.terms[0]
+
+    @property
+    def translations(self) -> list[str]:
+        """The accepted texts in the teaching language; the first is the main answer."""
+        return pick_all(self.word.texts, self.course.base_lang)
+
+    @property
+    def alternatives(self) -> list[str]:
+        """Other accepted spellings of the term, or of a cloze's answer."""
+        return self.word.answers[1:] if self.kind == "cloze" else self.terms[1:]
+
+    @property
+    def answer(self) -> str:
+        return self.word.answers[0] if self.word.answers else ""
+
+    @property
+    def reading(self) -> str:
+        return pick(self.word.readings, self.course.target_lang)
+
+    @property
+    def pos(self) -> str:
+        return self.word.pos
+
+    @property
+    def example(self) -> str:
+        return pick(self.word.examples, self.course.target_lang)
+
+    @property
+    def example_translation(self) -> str:
+        return pick(self.word.examples, self.course.base_lang)
+
+    @property
+    def notes(self) -> str:
+        return pick(self.word.notes, self.course.target_lang)
 
 
 class Lesson(Base):

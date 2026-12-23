@@ -1,0 +1,39 @@
+cards:
+  - {es: alto, en: [tall, high], pos: adj, learn: [es]}
+  - {es: corto, en: [short (in length), short], pos: adj, learn: [es], notes: {es: For things. A short person is bajo.}}
+  - {es: bajo, en: [low, short (person)], pos: adj, learn: [es]}
+  - {es: [largo, larga], en: long, pos: adj, notes: {es: 'A false friend: large is grande.'}}
+  - {es: fácil, en: easy, pos: adj}
+  - {es: difícil, en: [difficult, hard], pos: adj}
+  - {es: [lleno, llena], en: full, pos: adj}
+  - {es: [vacío, vacía], en: empty, pos: adj, notes: {en: La p casi no suena.}}
+  - {es: abierto, en: [open (not closed), open], pos: adj, key: {en: open-adj}}
+  - {es: [cerrado, cerrada], en: [closed, shut], pos: adj}
+  - {es: [primero, primer, primera], en: first, pos: adj, notes: {es: 'Before a masculine noun: el primer día.'}}
+  - {es: [último, última, pasado], en: last, pos: adj, notes: {en: 'Last week: la semana pasada.'}}
+  - {es: libre, en: [free (not busy), free], pos: adj, learn: [es], notes: {es: Costing nothing is gratis.}}
+  - {es: [ocupado, ocupada], en: busy, pos: adj}
+  - {es: [cansado, cansada], en: tired, pos: adj}
+  - {es: [feliz, contento, alegre, contenta], en: happy, pos: adj, notes: {es: 'With estar for today''s mood: estoy feliz.'}}
+  - {es: triste, en: sad, pos: adj}
+  - {es: joven, en: young, pos: adj}
+  - {es: importante, en: important, pos: adj}
+  - {es: [mismo, misma, igual], en: same, pos: adj, notes: {es: 'El mismo día: the same day.', en: 'Con the: the same day.'}}
+  - {es: [diferente, distinto], en: different, pos: adj}
+  - {es: [rápido, rápida], en: [fast, quick], pos: adj}
+  - {es: [lento, lenta], en: slow, pos: adj}
+  - {es: [limpio, limpia], en: clean, pos: adj}
+  - {es: [sucio, sucia], en: dirty, pos: adj}
+  - {es: interesante, en: interesting, pos: adj}
+  - {es: [inglés, inglesa], en: English, pos: adj, notes: {en: Siempre con mayúscula.}}
+  - {es: [estadounidense, americano, americana], en: American, pos: adj}
+  - {es: [alto (persona o edificio), alto, alta], en: tall, pos: adj, learn: [en], notes: {en: 'Para personas y edificios. Una montaña o un precio: high.'}}
+  - {es: [bajo (persona), corto, bajo, baja, corta], en: short, pos: adj, learn: [en]}
+  - {es: ['alto (montaña, precio)', alto, alta], en: high, pos: adj, learn: [en]}
+  - {es: ['bajo (precio, volumen)', bajo, baja], en: low, pos: adj, learn: [en]}
+  - {es: [libre, gratis, gratuito], en: free, pos: adj, learn: [en], notes: {en: Significa las dos cosas.}}
+  - {es: [español, española], en: Spanish, pos: adj, notes: {en: Siempre con mayúscula.}}
+  - {kind: cloze, es: María está ___., en: María is tired., answer: cansada, key: {es: cloze-cansada-maria}, notes: {es: 'María is feminine, so -a.'}}
+  - {kind: cloze, es: Es la ___ vez., en: It's the first time., answer: primera, key: {es: cloze-primera-vez}, notes: {es: Vez is feminine.}}
+  - {kind: cloze, en: They ___ tired., es: Están cansados., answer: are, key: {en: cloze-very-tired}, notes: {en: 'El adjetivo no cambia en plural: tired, nunca "tireds".'}}
+  - {kind: cloze, en: It's the ___ time., es: Es la primera vez., answer: first, key: {en: cloze-first-time}}

@@ -1,32 +1,3 @@
 cefr: A1
 title: 🏠 La casa y la ciudad
 description: Habla de dónde vives y oriéntate por la ciudad.
-items:
-  - {term: house, translations: [la casa], pos: noun, notes: "House es el edificio; home es tu hogar: I'm at home."}
-  - {term: home, translations: [el hogar, la casa], pos: noun, notes: "Sin preposición con go: I go home (voy a casa)."}
-  - {term: apartment, alternatives: [flat], translations: [el departamento, el apartamento, el piso], pos: noun, notes: "Apartment en Estados Unidos, flat en el Reino Unido."}
-  - {term: room, translations: [la habitación, el cuarto], pos: noun}
-  - {term: bedroom, translations: [el dormitorio, la habitación], pos: noun}
-  - {term: kitchen, translations: [la cocina], pos: noun}
-  - {term: bathroom, translations: [el baño], pos: noun}
-  - {term: door, translations: [la puerta], pos: noun}
-  - {term: window, translations: [la ventana], pos: noun}
-  - {term: bed, translations: [la cama], pos: noun}
-  - {term: table, translations: [la mesa], pos: noun}
-  - {term: chair, translations: [la silla], pos: noun}
-  - {term: city, alternatives: [town], translations: [la ciudad], pos: noun, notes: "Town es una ciudad más pequeña o un pueblo."}
-  - {term: street, translations: [la calle], pos: noun}
-  - {term: shop, alternatives: [store], translations: [la tienda], pos: noun, notes: "Shop en el Reino Unido, store en Estados Unidos."}
-  - {term: supermarket, translations: [el supermercado], pos: noun}
-  - {term: school, translations: [la escuela, el colegio], pos: noun}
-  - {term: hospital, translations: [el hospital], pos: noun, notes: "La h sí suena en inglés."}
-  - {term: station, translations: [la estación], pos: noun}
-  - {term: bank, translations: [el banco], pos: noun}
-  - {term: "where is...?", alternatives: [where is], translations: ["¿dónde está...?", dónde está], pos: phrase, example: "Excuse me, where is the station?", example_translation: "Disculpe, ¿dónde está la estación?"}
-  - {term: there is, translations: [hay], pos: phrase, notes: "En plural cambia: there are two chairs (hay dos sillas)."}
-  - {term: on the right, translations: [a la derecha], pos: phrase}
-  - {term: on the left, translations: [a la izquierda], pos: phrase}
-  - {term: near, alternatives: [close to], translations: [cerca de], pos: prep, example: "I live near the station.", example_translation: "Vivo cerca de la estación."}
-  - {key: cloze-there-is, kind: cloze, term: "There ___ a bank near here.", answer: is, translations: [Hay un banco cerca de aquí.]}
-  - {key: cloze-there-are, kind: cloze, term: "There ___ two chairs in the kitchen.", answer: are, translations: [Hay dos sillas en la cocina.], notes: "Hay con plural es there are."}
-  - {key: cloze-at-home, kind: cloze, term: "I'm staying ___ home tonight.", answer: at, translations: [Esta noche me quedo en casa.]}

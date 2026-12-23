@@ -1,0 +1,26 @@
+cards:
+  - {es: [aquí, acá], en: here, pos: adv}
+  - {es: [allí, ahí, allá], en: [there, over there], pos: adv}
+  - {es: siempre, en: always, pos: adv}
+  - {es: [nunca, jamás], en: never, pos: adv, notes: {en: 'Con el verbo en afirmativo: I never smoke.'}}
+  - {es-419: [a menudo, muchas veces, con frecuencia, seguido], es-ES: [a menudo, muchas veces, con frecuencia], en: often, pos: adv}
+  - {es: [a veces, algunas veces], en: sometimes, pos: adv}
+  - {es: [temprano, pronto], en: early, pos: adv}
+  - {es: [antes, antes de], en: before, pos: adv, notes: {es: 'Before + noun or verb: antes de comer.'}}
+  - {es: [después, luego, después de], en: [after, afterwards], pos: adv, notes: {es: 'After + noun or verb: después de comer.'}}
+  - {es: ya, en: already, pos: adv}
+  - {es: [todavía (sigue igual), aún], en: still, pos: adv, notes: {es: 'Todavía no: not yet.', en: Todavía no es not yet.}}
+  - {es: [otra vez, de nuevo], en: again, pos: adv}
+  - {es: [quizás, quizá, tal vez, a lo mejor], en: [maybe, perhaps], pos: adv}
+  - {es: [juntos, juntas], en: together, pos: adv}
+  - {es: [enseguida, inmediatamente, ahora mismo, en seguida], en: [right away, immediately, straight away], pos: adv}
+  - {es: [pronto, dentro de poco], en: soon, pos: adv, notes: {es: '¡Hasta pronto!: See you soon!'}}
+  - {es: [debajo de, bajo], en: under, pos: prep}
+  - {es: [detrás de, atrás de], en: behind, pos: prep}
+  - {es: [delante de, enfrente de, en frente de], en: in front of, pos: prep}
+  - {es: entre, en: between, pos: prep}
+  - {es: lejos, en: [far, far away], pos: adv, notes: {es: 'Lejos de: far from.', en: 'Far from: lejos de.'}}
+  - {kind: cloze, es: ___ como carne., en: I never eat meat., answer: Nunca, key: {es: cloze-nunca-carne}, notes: {es: At the start of the sentence nunca needs no other negative.}}
+  - {kind: cloze, es: El gato está ___ de la mesa., en: The cat is under the table., answer: debajo, key: {es: cloze-debajo-mesa}}
+  - {kind: cloze, en: I ___ eat meat., es: Nunca como carne., answer: never, key: {en: cloze-never-meat}, notes: {en: Never va antes del verbo.}}
+  - {kind: cloze, en: The cat is ___ the table., es: El gato está debajo de la mesa., answer: under, key: {en: cloze-under-table}}

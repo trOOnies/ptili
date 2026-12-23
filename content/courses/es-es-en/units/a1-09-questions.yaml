@@ -1,20 +1,3 @@
 cefr: A1
 title: ❓ Asking questions
 description: "Ask who, what, where, when and why, and get to know people."
-items:
-  - {term: quién, alternatives: [quiénes], translations: [who], pos: pron, notes: "Plural: quiénes. Question words always carry an accent."}
-  - {term: qué, translations: [what], pos: pron}
-  - {term: dónde, translations: [where], pos: adv, notes: "Where to: adónde."}
-  - {term: cuándo, translations: [when], pos: adv}
-  - {term: por qué, translations: [why], pos: adv, notes: "Two words with an accent to ask, one word (porque) to answer."}
-  - {term: cómo, translations: [how], pos: adv}
-  - {term: cuánto, alternatives: [cuánta], translations: [how much], pos: adv, notes: "Agrees with a noun: cuánta agua."}
-  - {term: cuántos, alternatives: [cuántas], translations: [how many], pos: adv, notes: "Agrees with the noun: cuántas hermanas."}
-  - {term: cuál, alternatives: [cuáles], translations: [which, which one], pos: adj, notes: "Plural: cuáles."}
-  - {term: "¿cómo te llamas?", alternatives: ["¿cómo se llama?", "¿cuál es tu nombre?", "¿cómo se llama usted?"], translations: ["what's your name?", "what is your name?"], pos: phrase, notes: "Formal: ¿cómo se llama?"}
-  - {term: "¿de dónde eres?", alternatives: ["¿de dónde es?", "¿de dónde es usted?"], translations: ["where are you from?"], pos: phrase, notes: "Answer with soy de: Soy de Londres."}
-  - {term: "¿dónde vives?", alternatives: ["¿dónde vive?", "¿dónde vive usted?"], translations: ["where do you live?"], pos: phrase}
-  - {term: "¿a qué te dedicas?", alternatives: ["¿en qué trabajas?", "¿a qué se dedica?", "¿en qué trabaja?"], translations: ["what do you do (for a living)?", "what do you do?", "what's your job?"], pos: phrase}
-  - {key: cloze-quien-es, kind: cloze, term: "¿___ es esa mujer?", answer: Quién, translations: ["Who is that woman?"]}
-  - {key: cloze-cuantas-hermanas, kind: cloze, term: "¿___ hermanas tienes?", answer: Cuántas, translations: ["How many sisters do you have?"], notes: "Hermanas is feminine plural."}
-  - {key: cloze-porque-trabajo, kind: cloze, term: "No voy ___ trabajo.", answer: porque, translations: ["I'm not going because I'm working."], notes: "One word, no accent: \"because\"."}

@@ -1,0 +1,21 @@
+cards:
+  - {es: enero, en: January, pos: noun, gender: m, notes: {es: Months are not capitalised in Spanish., en: Los meses siempre van con mayúscula.}}
+  - {es: febrero, en: February, pos: noun, gender: m, notes: {en: La primera r casi no se oye.}}
+  - {es: marzo, en: March, pos: noun, gender: m}
+  - {es: abril, en: April, pos: noun, gender: m}
+  - {es: mayo, en: May, pos: noun, gender: m}
+  - {es: junio, en: June, pos: noun, gender: m}
+  - {es: julio, en: July, pos: noun, gender: m}
+  - {es: agosto, en: August, pos: noun, gender: m}
+  - {es: [septiembre, setiembre], en: September, pos: noun, gender: m}
+  - {es: octubre, en: October, pos: noun, gender: m}
+  - {es: noviembre, en: November, pos: noun, gender: m}
+  - {es: diciembre, en: December, pos: noun, gender: m}
+  - {es: la fecha, en: [date (day of the month), date], pos: noun, gender: f, notes: {en: También "cita romántica".}}
+  - {es: ['¿qué fecha es hoy?', '¿a qué día estamos?', '¿a cuánto estamos?', '¿qué día es hoy?', '¿cuál es la fecha de hoy?', '¿a cuántos estamos?'], en: ['what''s the date today?', 'what is the date today?', 'what''s today''s date?'], pos: phrase, notes: {en: 'Se responde con ordinales: It''s the third of May.'}}
+  - {es: el cumpleaños, en: birthday, pos: noun, gender: m, notes: {es: 'The same in the plural: los cumpleaños.', en: 'Happy birthday!: ¡Feliz cumpleaños!'}}
+  - {kind: cloze, es: Hoy es el tres ___ mayo., en: Today is the third of May., answer: de, key: {es: cloze-tres-de-mayo}}
+  - {kind: cloze, es: Mi cumpleaños es ___ cinco de julio., en: My birthday is on the fifth of July., answer: el, key: {es: cloze-el-cinco}, notes: {es: 'No word for "on": just el.'}}
+  - {kind: cloze, es: Viajamos ___ agosto., en: We're travelling in August., answer: en, key: {es: cloze-en-agosto}}
+  - {kind: cloze, en: My birthday is ___ the third of May., es: Mi cumpleaños es el tres de mayo., answer: 'on', key: {en: cloze-on-may}, notes: {en: On con fechas y días.}}
+  - {kind: cloze, en: We travel ___ July., es: Viajamos en julio., answer: in, key: {en: cloze-in-july}, notes: {en: In con meses y años.}}

@@ -1,29 +1,3 @@
 cefr: A1
 title: 👪 Family and people
 description: Talk about the people in your life and what they do.
-items:
-  - {term: la familia, translations: [family], pos: noun, gender: f}
-  - {term: la madre, translations: [mother], pos: noun, gender: f}
-  - {term: la mamá, translations: [mum, mom], pos: noun, gender: f}
-  - {term: el padre, translations: [father], pos: noun, gender: m}
-  - {term: el papá, translations: [dad], pos: noun, gender: m}
-  - {term: el hermano, translations: [brother], pos: noun, gender: m}
-  - {term: la hermana, translations: [sister], pos: noun, gender: f}
-  - {term: el hijo, translations: [son], pos: noun, gender: m}
-  - {term: la hija, translations: [daughter], pos: noun, gender: f}
-  - {term: el marido, translations: [husband], alternatives: [el esposo], pos: noun, gender: m, notes: "Mi marido and mi mujer are the everyday words in Spain."}
-  - {term: la esposa, translations: [wife], pos: noun, gender: f}
-  - {term: el abuelo, translations: [grandfather, grandpa], pos: noun, gender: m}
-  - {term: la abuela, translations: [grandmother, grandma], pos: noun, gender: f}
-  - {term: el amigo, translations: [friend], pos: noun, gender: m, notes: "A female friend is la amiga."}
-  - {term: el chico, translations: [boy], pos: noun, gender: m}
-  - {term: la chica, translations: [girl], pos: noun, gender: f}
-  - {term: el hombre, translations: [man], pos: noun, gender: m}
-  - {term: la mujer, translations: [woman, wife], pos: noun, gender: f}
-  - {term: el niño, translations: [child, boy, kid], pos: noun, gender: m}
-  - {term: hablar, translations: [to speak, to talk], pos: verb}
-  - {term: vivir, translations: [to live], pos: verb, notes: "An -ir verb: vivo, vives, vive, vivimos, vivís, viven."}
-  - {term: trabajar, translations: [to work], pos: verb}
-  - {key: cloze-vivimos, kind: cloze, term: "Nosotros ___ en Madrid.", answer: vivimos, translations: [We live in Madrid.]}
-  - {key: cloze-hablas, kind: cloze, term: "¿Tú ___ inglés?", answer: hablas, translations: ["Do you speak English?"]}
-  - {key: cloze-trabajan, kind: cloze, term: "Ellos ___ mucho.", answer: trabajan, translations: [They work a lot.]}

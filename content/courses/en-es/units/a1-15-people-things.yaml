@@ -1,31 +1,3 @@
 cefr: A1
 title: 👥 Personas y cosas
 description: "Nombres, preguntas, llaves, mascotas y otras palabras cotidianas."
-items:
-  - {term: person, translations: [la persona], pos: noun, notes: "El plural es people."}
-  - {term: people, translations: [la gente, las personas], pos: noun, notes: "Es plural: people are kind."}
-  - {term: name, translations: [el nombre], pos: noun}
-  - {term: surname, alternatives: [last name, family name], translations: [el apellido], pos: noun}
-  - {term: thing, translations: [la cosa], pos: noun}
-  - {term: world, translations: [el mundo], pos: noun}
-  - {term: country, translations: [el país, el campo], pos: noun}
-  - {term: language, translations: [el idioma, la lengua, el lenguaje], pos: noun}
-  - {term: question, translations: [la pregunta], pos: noun, notes: "Hacer una pregunta: ask a question."}
-  - {term: word, translations: [la palabra], pos: noun}
-  - {term: life, translations: [la vida], pos: noun, notes: "Plural irregular: lives."}
-  - {term: address, translations: [la dirección], pos: noun, notes: "Con dos d."}
-  - {term: phone, alternatives: [mobile, cell phone, telephone], translations: [el teléfono, el celular, el móvil], pos: noun}
-  - {term: photo, alternatives: [picture], translations: [la foto, la fotografía], pos: noun}
-  - {term: newspaper, alternatives: [paper], translations: [el periódico, el diario], pos: noun}
-  - {term: book, translations: [el libro], pos: noun}
-  - {term: key, translations: [la llave, la clave, la tecla], pos: noun}
-  - {term: bag, translations: [la bolsa, el bolso], pos: noun}
-  - {term: money, translations: [el dinero, la plata], pos: noun}
-  - {term: job, alternatives: [work], translations: [el trabajo, el empleo], pos: noun, notes: "Job se cuenta (a job); work, no."}
-  - {term: car, translations: [el coche, el carro, el auto], pos: noun}
-  - {term: dog, translations: [el perro], pos: noun}
-  - {term: cat, translations: [el gato], pos: noun}
-  - {term: party, translations: [la fiesta, el partido político], pos: noun}
-  - {term: problem, translations: [el problema], pos: noun}
-  - {key: cloze-a-question, kind: cloze, term: "I have a ___.", answer: question, translations: ["Tengo una pregunta."]}
-  - {key: cloze-people-are, kind: cloze, term: "People ___ very kind here.", answer: are, translations: ["La gente es muy amable aquí."], notes: "People es plural en inglés."}

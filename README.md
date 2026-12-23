@@ -19,9 +19,9 @@ account, no cloud, and your progress stays in a single SQLite file.
 | `en-es` | English | Spanish |
 
 The courses taught in English cover CEFR levels A1 and A2, with 21 units each, except
-`it-en`, which goes all the way to C2 with 52 units; `en-es` covers A1. Enroll in as many
-as you like; each course keeps its own progress. The Courses tab lists the courses taught
-in your interface language.
+`it-en`, which goes all the way to C2 with 52 units; `en-es` also has 21 units, with lessons
+for A1. Enroll in as many as you like; each course keeps its own progress. The Courses tab
+lists the courses taught in your interface language.
 
 **What you can do:**
 
@@ -71,7 +71,7 @@ ptili/            the app
   templates/      Jinja2 templates
   static/         CSS and JS
   locales/        interface strings (en, es)
-content/          the courses, as YAML and Markdown files
+content/          the courses and shared cards, as YAML and Markdown files
 migrations/       Alembic migrations
 tests/
 ```
@@ -110,6 +110,35 @@ items:
     alternatives: [nǐ hǎo]      # other accepted answers when typing it
     translations: [hello]
 ```
+
+### Cards for both directions
+
+When two courses teach the same pair of languages in opposite directions, their cards are
+written once, in `content/shared/<name>/`, with a file per unit (named like the units).
+A course uses them with `shared: <name>` in its `course.yaml`; its unit files keep the title
+and description, and may have more `items`. English and Spanish work like this
+(`content/shared/en-es/`):
+
+```yaml
+cards:
+  - {es: el padre, en: [father, dad], pos: noun}      # the first text is the main one
+  - es-ES: el coche                                   # regional words, in a single card
+    es-419: [el carro, el auto]
+    en: car
+    notes: {es-419: "In Spain, el coche."}            # by the language being learned
+  - {es: "alto (persona o edificio)", en: tall, learn: [en]}
+  - {kind: cloze, es: Yo ___ estudiante., en: I am a student., answer: soy}
+```
+
+- `learn` limits a card to learning those languages, when it wouldn't make sense reversed.
+- Text in parentheses is a clue for the speakers of that language; its learners don't see it.
+- `key` is also by language: `key: {en: go}`.
+
+`make check-content` rejects a card that is written twice. In the database, the text is in the
+`words` table (`source` is `ptili`, or `custom` for the learner's own cards), and `items` places
+words in courses.
+
+### Keys and progress
 
 Each item is identified by its `key` (by default, made from the term, or from the
 `reading` when the term has no Latin letters). Progress is

@@ -1,38 +1,3 @@
 cefr: A1
 title: 🧩 Palabras pequeñas
 description: "Y, pero, con, sin, algo, nada: las palabras que unen las frases."
-items:
-  - {term: and, translations: ["y", e], pos: conj}
-  - {term: or, translations: [o, u], pos: conj}
-  - {term: but, translations: [pero], pos: conj}
-  - {term: if, translations: [si], pos: conj}
-  - {term: because, translations: [porque], pos: conj}
-  - {term: with, translations: [con], pos: prep}
-  - {term: without, translations: [sin], pos: prep}
-  - {term: for, translations: [para, por], pos: prep}
-  - {term: in, translations: [en, dentro de], pos: prep, notes: "In the box (dentro), in May, in Spain."}
-  - {term: "on", translations: [sobre, encima de, en], pos: prep, notes: "On the table (encima), on Monday."}
-  - {term: at, translations: ["en (un punto o una hora)", a], pos: prep, notes: "At home, at the station, at three o'clock."}
-  - {term: from, translations: [desde, "de (origen)", de], pos: prep, notes: "I'm from Peru."}
-  - {term: of, translations: ["de (posesión)", de], pos: prep, notes: "The capital of Peru. Con personas se usa 's: Ana's house."}
-  - {term: to, translations: [a, hacia, para], pos: prep}
-  - {term: not, translations: ["no (en negaciones)", "no"], pos: adv, notes: "Acompaña a un auxiliar: I do not know."}
-  - {term: this, translations: [este, esta, esto], pos: adj, notes: "Plural: these."}
-  - {term: that, translations: [ese, esa, eso, aquel, aquella, aquello, que], pos: adj, notes: "Plural: those."}
-  - {term: also, alternatives: [too, as well], translations: [también], pos: adv, notes: "Also va antes del verbo; too, al final."}
-  - {term: only, alternatives: [just], translations: [solo, solamente, sólo], pos: adv}
-  - {term: a lot, alternatives: [much, lots], translations: [mucho], pos: adv, notes: "Con un nombre: a lot of water."}
-  - {term: many, alternatives: [a lot of, lots of], translations: [muchos, muchas], pos: adj, notes: "Con lo que se cuenta: many books."}
-  - {term: too much, translations: [demasiado, demasiada], pos: adv}
-  - {term: more, translations: [más], pos: adv}
-  - {term: less, translations: [menos], pos: adv}
-  - {term: everything, translations: [todo], pos: pron}
-  - {term: nothing, translations: [nada], pos: pron, notes: "Con el verbo en afirmativo: I see nothing. O bien: I don't see anything."}
-  - {term: something, translations: [algo], pos: pron}
-  - {term: someone, alternatives: [somebody], translations: [alguien], pos: pron}
-  - {term: nobody, alternatives: [no one], translations: [nadie], pos: pron, notes: "Con el verbo en afirmativo: nobody knows."}
-  - {term: other, translations: [otro, otra, otros, otras], pos: adj, notes: "\"Otro más\" es another, en una palabra."}
-  - {term: every, alternatives: [each], translations: [cada, todos los, todas las], pos: adj, notes: "Con singular: every day."}
-  - {key: cloze-without-sugar, kind: cloze, term: "I drink coffee ___ sugar.", answer: without, translations: ["Bebo café sin azúcar."]}
-  - {key: cloze-because-tired, kind: cloze, term: "I'm going to bed ___ I'm tired.", answer: because, translations: ["Me voy a la cama porque estoy cansado."]}
-  - {key: cloze-these-shoes, kind: cloze, term: "___ shoes are new.", answer: These, translations: ["Estos zapatos son nuevos."], notes: "Shoes es plural: these, no this."}

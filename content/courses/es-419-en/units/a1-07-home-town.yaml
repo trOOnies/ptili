@@ -1,31 +1,3 @@
 cefr: A1
 title: 🏠 Home and town
 description: Talk about where you live and find your way around town.
-items:
-  - {term: la casa, translations: [house, home], pos: noun, gender: f, notes: "En casa: at home. A casa: home (going there)."}
-  - {term: el apartamento, translations: [apartment, flat], pos: noun, gender: m, alternatives: [el departamento], notes: "El departamento in Mexico, Argentina, Chile and Peru. In Spain, el piso."}
-  - {term: el cuarto, translations: [room, bedroom], pos: noun, gender: m, alternatives: [la habitación, el dormitorio, la recámara], notes: "La recámara in Mexico. In a hotel, la habitación."}
-  - {term: la cocina, translations: [kitchen, cooking, cuisine], pos: noun, gender: f}
-  - {term: el baño, translations: [bathroom, toilet, bath], pos: noun, gender: m}
-  - {term: la puerta, translations: [door], pos: noun, gender: f}
-  - {term: la ventana, translations: [window], pos: noun, gender: f}
-  - {term: la cama, translations: [bed], pos: noun, gender: f}
-  - {term: la mesa, translations: [table], pos: noun, gender: f}
-  - {term: la silla, translations: [chair], pos: noun, gender: f}
-  - {term: la ciudad, translations: [city, town], pos: noun, gender: f}
-  - {term: la calle, translations: [street], pos: noun, gender: f}
-  - {term: la plaza, translations: [square, town square], pos: noun, gender: f}
-  - {term: la tienda, translations: [shop, store], pos: noun, gender: f}
-  - {term: el supermercado, translations: [supermarket], pos: noun, gender: m}
-  - {term: la escuela, translations: [school], pos: noun, gender: f, alternatives: [el colegio]}
-  - {term: el hospital, translations: [hospital], pos: noun, gender: m}
-  - {term: la estación, translations: [station, train station], pos: noun, gender: f}
-  - {term: el banco, translations: [bank, bench], pos: noun, gender: m}
-  - {term: "¿dónde está?", translations: ["where is it?", where is], pos: phrase, example: "Perdón, ¿dónde está la estación?", example_translation: "Excuse me, where is the station?"}
-  - {term: hay, translations: [there is, there are], pos: verb, notes: "One word for both: hay un bar, hay dos bares."}
-  - {term: a la derecha, translations: [on the right, to the right, right], pos: phrase}
-  - {term: a la izquierda, translations: [on the left, to the left, left], pos: phrase}
-  - {term: cerca, translations: [near, nearby, close], pos: adv, notes: "Near something: cerca de. Cerca de la estación."}
-  - {key: cloze-hay, kind: cloze, term: "Cerca de aquí ___ un bar.", answer: hay, translations: [There's a bar near here.]}
-  - {key: cloze-esta-banco, kind: cloze, term: "¿Dónde ___ el banco?", answer: está, translations: ["Where is the bank?"], notes: "Location uses estar, not ser."}
-  - {key: cloze-en-casa, kind: cloze, term: "Esta noche me quedo ___ casa.", answer: en, translations: [I'm staying at home tonight.]}

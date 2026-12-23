@@ -1,0 +1,28 @@
+cards:
+  - {es: [usar, utilizar], en: to use, pos: verb, key: {en: use}}
+  - {es: perder, en: to lose, pos: verb, key: {en: lose}, notes: {es: 'Pierdo, pierdes, pierde.', en: Con una sola o. Loose es "suelto".}}
+  - {es: buscar, en: to look for, pos: verb, key: {en: look-for}, notes: {es: 'No preposition: busco mis llaves.', en: 'Con for: I''m looking for my keys.'}}
+  - {es: [pensar, creer], en: to think, pos: verb, key: {en: think}, notes: {es: 'Pienso, piensas, piensa. Pensar en: to think about.', en: 'I think so: creo que sí.'}}
+  - {es: preferir, en: to prefer, pos: verb, key: {en: prefer}, notes: {es: 'Prefiero, prefieres, prefiere.'}}
+  - {es: correr, en: to run, pos: verb, key: {en: run}}
+  - {es: lavar, en: to wash, pos: verb, key: {en: wash}, notes: {es: 'To wash yourself: lavarse.'}}
+  - {es: vestirse, en: to get dressed, pos: verb, key: {en: get-dressed}, notes: {es: 'Reflexive: me visto.'}}
+  - {es: ayudar, en: to help, pos: verb, key: {en: help}, notes: {es: 'Takes a for people: ayudo a mi madre.'}}
+  - {es: cocinar, en: to cook, pos: verb, key: {en: cook}}
+  - {es: [recordar, acordarse de], en: to remember, pos: verb, key: {en: remember}, notes: {es: 'Recuerdo, recuerdas. Or: me acuerdo de ti.'}}
+  - {es: [olvidar, olvidarse de], en: to forget, pos: verb, key: {en: forget}}
+  - {es: cambiar, en: to change, pos: verb, key: {en: change}}
+  - {es: explicar, en: to explain, pos: verb, key: {en: explain}, notes: {en: 'Lleva to: explain it to me, no "explain me".'}}
+  - {es: traer, en: to bring, pos: verb, key: {en: bring}, notes: {es: 'Traigo, traes, trae. Towards here; to take there is llevar.', en: 'Pasado irregular: brought.'}}
+  - {es: [intentar, tratar de], en: to try (to do something), pos: verb, learn: [es], notes: {es: 'To try food or clothes: probar.'}}
+  - {es: sentarse, en: [to sit down, sit], pos: verb, key: {en: sit-down}, notes: {es: 'Me siento, te sientas. Siéntate: sit down.'}}
+  - {es: vender, en: to sell, pos: verb, key: {en: sell}}
+  - {es: [mostrar, enseñar], en: to show, pos: verb, key: {en: show}, notes: {es: 'Muestro, muestras. Enseñar is also "to teach".'}}
+  - {es: [enviar, mandar], en: to send, pos: verb, key: {en: send}}
+  - {es: [caminar, andar], en: to walk, pos: verb, key: {en: walk}, notes: {en: La l no suena.}}
+  - {es: [intentar, probar], en: to try, pos: verb, key: {en: try}, learn: [en]}
+  - {es: [amar, querer, encantar], en: to love, pos: verb, key: {en: love}, notes: {en: 'I love it!: ¡Me encanta!'}}
+  - {kind: cloze, es: ___ mis llaves., en: I'm looking for my keys., answer: Busco, key: {es: cloze-busco-llaves}, notes: {es: No word for "for".}}
+  - {kind: cloze, es: '¿Me puedes ___?', en: 'Can you help me?', answer: ayudar, key: {es: cloze-ayudar-me}}
+  - {kind: cloze, en: I'm looking ___ my keys., es: Estoy buscando mis llaves., answer: for, key: {en: cloze-looking-for}}
+  - {kind: cloze, en: 'Can you ___ me?', es: '¿Puedes ayudarme?', answer: help, key: {en: cloze-help-me}, notes: {en: 'Después de can, el verbo va sin to.'}}

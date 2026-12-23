@@ -1,22 +1,3 @@
 cefr: A1
 title: 📅 Months and dates
 description: "Name the months, give the date and talk about birthdays."
-items:
-  - {term: enero, translations: [January], pos: noun, gender: m, notes: "Months are not capitalised in Spanish."}
-  - {term: febrero, translations: [February], pos: noun, gender: m}
-  - {term: marzo, translations: [March], pos: noun, gender: m}
-  - {term: abril, translations: [April], pos: noun, gender: m}
-  - {term: mayo, translations: [May], pos: noun, gender: m}
-  - {term: junio, translations: [June], pos: noun, gender: m}
-  - {term: julio, translations: [July], pos: noun, gender: m}
-  - {term: agosto, translations: [August], pos: noun, gender: m}
-  - {term: septiembre, alternatives: [setiembre], translations: [September], pos: noun, gender: m}
-  - {term: octubre, translations: [October], pos: noun, gender: m}
-  - {term: noviembre, translations: [November], pos: noun, gender: m}
-  - {term: diciembre, translations: [December], pos: noun, gender: m}
-  - {term: la fecha, translations: ["date (day of the month)", date], pos: noun, gender: f}
-  - {term: "¿qué fecha es hoy?", alternatives: ["¿a qué día estamos?", "¿a cuánto estamos?", "¿qué día es hoy?", "¿cuál es la fecha de hoy?", "¿a cuántos estamos?"], translations: ["what's the date today?", "what is the date today?", "what's today's date?"], pos: phrase}
-  - {term: el cumpleaños, translations: [birthday], pos: noun, gender: m, notes: "The same in the plural: los cumpleaños."}
-  - {key: cloze-tres-de-mayo, kind: cloze, term: "Hoy es el tres ___ mayo.", answer: de, translations: ["Today is the third of May."]}
-  - {key: cloze-el-cinco, kind: cloze, term: "Mi cumpleaños es ___ cinco de julio.", answer: el, translations: ["My birthday is on the fifth of July."], notes: "No word for \"on\": just el."}
-  - {key: cloze-en-agosto, kind: cloze, term: "Viajamos ___ agosto.", answer: en, translations: ["We're travelling in August."]}

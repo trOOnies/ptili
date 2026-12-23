@@ -1,38 +1,3 @@
 cefr: A1
 title: 🔍 Más descripciones
 description: "Di cómo se siente la gente y cómo son las cosas."
-items:
-  - {term: tall, translations: ["alto (persona o edificio)", alto, alta], pos: adj, notes: "Para personas y edificios. Una montaña o un precio: high."}
-  - {term: short, translations: ["bajo (persona)", corto, bajo, baja, corta], pos: adj}
-  - {term: long, translations: [largo, larga], pos: adj}
-  - {term: high, translations: ["alto (montaña, precio)", alto, alta], pos: adj}
-  - {term: low, translations: ["bajo (precio, volumen)", bajo, baja], pos: adj}
-  - {term: easy, translations: [fácil], pos: adj}
-  - {term: difficult, alternatives: [hard], translations: [difícil], pos: adj}
-  - {term: full, translations: [lleno, llena], pos: adj}
-  - {term: empty, translations: [vacío, vacía], pos: adj, notes: "La p casi no suena."}
-  - {term: closed, alternatives: [shut], translations: [cerrado, cerrada], pos: adj}
-  - {term: first, translations: [primero, primera, primer], pos: adj}
-  - {term: last, translations: [último, última, pasado], pos: adj, notes: "Last week: la semana pasada."}
-  - {term: free, translations: [libre, gratis, gratuito], pos: adj, notes: "Significa las dos cosas."}
-  - {term: busy, translations: [ocupado, ocupada], pos: adj}
-  - {term: tired, translations: [cansado, cansada], pos: adj}
-  - {term: happy, translations: [feliz, contento, contenta], pos: adj}
-  - {term: sad, translations: [triste], pos: adj}
-  - {term: young, translations: [joven], pos: adj}
-  - {term: sick, alternatives: [ill], translations: [enfermo, enferma], pos: adj}
-  - {term: important, translations: [importante], pos: adj}
-  - {term: same, translations: [mismo, misma, igual], pos: adj, notes: "Con the: the same day."}
-  - {term: different, translations: [diferente, distinto], pos: adj}
-  - {term: fast, alternatives: [quick], translations: [rápido, rápida], pos: adj}
-  - {term: slow, translations: [lento, lenta], pos: adj}
-  - {term: clean, translations: [limpio, limpia], pos: adj}
-  - {term: dirty, translations: [sucio, sucia], pos: adj}
-  - {term: cheap, translations: [barato, barata], pos: adj}
-  - {term: expensive, translations: [caro, cara], pos: adj}
-  - {term: interesting, translations: [interesante], pos: adj}
-  - {term: English, translations: [inglés, inglesa], pos: adj, notes: "Siempre con mayúscula."}
-  - {term: Spanish, translations: [español, española], pos: adj, notes: "Siempre con mayúscula."}
-  - {term: American, translations: [estadounidense, americano, americana], pos: adj}
-  - {key: cloze-very-tired, kind: cloze, term: "They ___ tired.", answer: are, translations: ["Están cansados."], notes: "El adjetivo no cambia en plural: tired, nunca \"tireds\"."}
-  - {key: cloze-first-time, kind: cloze, term: "It's the ___ time.", answer: first, translations: ["Es la primera vez."]}

@@ -1,31 +1,3 @@
 cefr: A2
 title: 🩺 Body and health
 description: Name parts of the body, say what hurts and visit the doctor.
-items:
-  - {term: el cuerpo, translations: [body], pos: noun, gender: m}
-  - {term: la cabeza, translations: [head], pos: noun, gender: f}
-  - {term: los ojos, translations: [eyes], pos: noun, gender: m, notes: "One eye: el ojo."}
-  - {term: la oreja, translations: [ear], pos: noun, gender: f, notes: "The inner ear, and hearing, is el oído."}
-  - {term: la nariz, translations: [nose], pos: noun, gender: f}
-  - {term: la boca, translations: [mouth], pos: noun, gender: f}
-  - {term: el diente, translations: [tooth], pos: noun, gender: m}
-  - {term: el brazo, translations: [arm], pos: noun, gender: m}
-  - {term: la mano, translations: [hand], pos: noun, gender: f, notes: "Feminine, even though it ends in -o."}
-  - {term: la pierna, translations: [leg], pos: noun, gender: f}
-  - {term: el pie, translations: [foot], pos: noun, gender: m}
-  - {term: la espalda, translations: [back], pos: noun, gender: f}
-  - {term: el estómago, translations: [stomach], pos: noun, gender: m, alternatives: [la barriga]}
-  - {term: las gafas, translations: [glasses, spectacles], pos: noun, gender: f, notes: "Always plural. Sunglasses: las gafas de sol. In Latin America, los lentes or los anteojos."}
-  - {term: la salud, translations: [health], pos: noun, gender: f, example: "¡Salud!", example_translation: "Cheers! / Bless you!"}
-  - {term: enfermo, translations: [ill, sick], pos: adj, notes: "With estar: estoy enfermo (enferma for a woman)."}
-  - {term: la fiebre, translations: [fever, temperature], pos: noun, gender: f}
-  - {term: el resfriado, translations: [cold, a cold], pos: noun, gender: m, alternatives: [el catarro], notes: "Estoy resfriado: I have a cold."}
-  - {term: estar constipado, translations: [to have a cold], pos: phrase, notes: "A false friend: in Spain it means you have a cold, not that you're constipated."}
-  - {term: la medicina, translations: [medicine, medication], pos: noun, gender: f, alternatives: [el medicamento]}
-  - {term: la farmacia, translations: [pharmacy, chemist's, drugstore], pos: noun, gender: f}
-  - {term: la cita, translations: [appointment, date], pos: noun, gender: f}
-  - {term: me duele, translations: [it hurts, my ... hurts], pos: phrase, notes: "Works like gustar: me duele la cabeza (my head hurts), me duelen los pies (my feet hurt)."}
-  - {term: sentirse, translations: [to feel], pos: verb, notes: "E becomes ie: me siento.", example: "No me siento bien.", example_translation: "I don't feel well."}
-  - {key: cloze-duele, kind: cloze, term: "Me ___ la cabeza.", answer: duele, translations: [I have a headache.]}
-  - {key: cloze-duelen, kind: cloze, term: "Me ___ los pies.", answer: duelen, translations: [My feet hurt.], notes: "Plural body part, plural verb."}
-  - {key: cloze-dolor-de, kind: cloze, term: "Tengo dolor ___ estómago.", answer: de, translations: [I have a stomach ache.]}

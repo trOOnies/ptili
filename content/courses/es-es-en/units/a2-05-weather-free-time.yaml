@@ -1,28 +1,3 @@
 cefr: A2
 title: ⛅ Weather and free time
 description: Talk about the weather and the seasons, and make plans for the weekend.
-items:
-  - {term: el tiempo, translations: [weather, time], pos: noun, gender: m, example: "¿Qué tiempo hace?", example_translation: "What's the weather like?"}
-  - {term: hace buen tiempo, translations: ["the weather's nice", "it's nice out"], pos: phrase, notes: "Hace mal tiempo: the weather's bad."}
-  - {term: llueve, translations: ["it's raining", it rains], pos: verb, notes: "Right now: está lloviendo."}
-  - {term: nieva, translations: ["it's snowing", it snows], pos: verb}
-  - {term: el sol, translations: [sun], pos: noun, gender: m, notes: "Hace sol: it's sunny."}
-  - {term: la lluvia, translations: [rain], pos: noun, gender: f}
-  - {term: el viento, translations: [wind], pos: noun, gender: m, notes: "Hace viento: it's windy."}
-  - {term: la nube, translations: [cloud], pos: noun, gender: f}
-  - {term: la primavera, translations: [spring], pos: noun, gender: f}
-  - {term: el verano, translations: [summer], pos: noun, gender: m}
-  - {term: el otoño, translations: [autumn, fall], pos: noun, gender: m}
-  - {term: el invierno, translations: [winter], pos: noun, gender: m}
-  - {term: el fin de semana, translations: [weekend], pos: noun, gender: m}
-  - {term: el tiempo libre, translations: [free time, spare time, leisure], pos: noun, gender: m}
-  - {term: el deporte, translations: [sport, sports], pos: noun, gender: m, notes: "Hacer deporte: to do sport, to exercise."}
-  - {term: jugar, translations: [to play], pos: verb, notes: "U becomes ue: juego. For games: jugar al fútbol. For music: tocar la guitarra."}
-  - {term: nadar, translations: [to swim], pos: verb}
-  - {term: la música, translations: [music], pos: noun, gender: f}
-  - {term: el libro, translations: [book], pos: noun, gender: m}
-  - {term: la película, translations: [film, movie], pos: noun, gender: f}
-  - {term: el paseo, translations: [walk, stroll], pos: noun, gender: m, notes: "Dar un paseo: to go for a walk."}
-  - {key: cloze-hace, kind: cloze, term: "Hoy ___ calor.", answer: hace, translations: ["It's hot today."], notes: "Weather uses hacer: hace calor, hace frío, hace sol."}
-  - {key: cloze-vamos, kind: cloze, term: "Este fin de semana ___ a dar un paseo.", answer: vamos, translations: ["This weekend we're going to go for a walk."], notes: "Ir a + infinitive: the near future."}
-  - {key: cloze-al-futbol, kind: cloze, term: "¿Juegas ___ fútbol los sábados?", answer: al, translations: ["Do you play football on Saturdays?"]}

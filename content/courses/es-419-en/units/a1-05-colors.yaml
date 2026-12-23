@@ -1,29 +1,3 @@
 cefr: A1
 title: 🎨 Colours and descriptions
 description: Describe things and people with colours and everyday adjectives.
-items:
-  - {term: el color, translations: [colour, color], pos: noun, gender: m, example: "¿De qué color es?", example_translation: "What colour is it?"}
-  - {term: rojo, translations: [red], pos: adj, notes: "Feminine: roja. Plural: rojos, rojas."}
-  - {term: azul, translations: [blue], pos: adj, notes: "Same form for masculine and feminine. Plural: azules."}
-  - {term: verde, translations: [green], pos: adj, notes: "Same form for masculine and feminine. Plural: verdes."}
-  - {term: amarillo, translations: [yellow], pos: adj}
-  - {term: negro, translations: [black], pos: adj}
-  - {term: blanco, translations: [white], pos: adj}
-  - {term: gris, translations: [grey, gray], pos: adj, notes: "Plural: grises."}
-  - {term: marrón, translations: [brown], pos: adj, alternatives: [café], notes: "In Mexico, Colombia and Central America, café is more common: unos zapatos café."}
-  - {term: naranja, translations: [orange], pos: adj, notes: "Doesn't change: los carros naranja. Also the fruit (la naranja)."}
-  - {term: rosa, translations: [pink], pos: adj, notes: "Rosado is also used. As a noun, la rosa is a rose."}
-  - {term: grande, translations: [big, large], pos: adj, notes: "Before a singular noun it becomes gran and means \"great\": un gran amigo."}
-  - {term: pequeño, translations: [small, little], pos: adj}
-  - {term: bonito, translations: [pretty, nice, beautiful], pos: adj, alternatives: [lindo]}
-  - {term: feo, translations: [ugly], pos: adj}
-  - {term: nuevo, translations: [new], pos: adj}
-  - {term: viejo, translations: [old], pos: adj, notes: "For people, mayor is more polite."}
-  - {term: bueno, translations: [good], pos: adj, notes: "Before a masculine singular noun: buen. Un buen día."}
-  - {term: malo, translations: [bad], pos: adj, notes: "Before a masculine singular noun: mal."}
-  - {term: caliente, translations: [hot], pos: adj, notes: "For food and things. For the weather: hace calor."}
-  - {term: frío, translations: [cold], pos: adj}
-  - {term: muy, translations: [very], pos: adv, example: "La casa es muy grande.", example_translation: "The house is very big."}
-  - {key: cloze-roja, kind: cloze, term: "La camiseta es ___.", answer: roja, translations: [The T-shirt is red.], notes: "La camiseta is feminine, so rojo becomes roja."}
-  - {key: cloze-amarillas, kind: cloze, term: "Las flores son ___.", answer: amarillas, translations: [The flowers are yellow.]}
-  - {key: cloze-nueva, kind: cloze, term: "Tengo una bicicleta ___.", answer: nueva, translations: [I have a new bike.], notes: "Most adjectives come after the noun."}

@@ -21,6 +21,10 @@ def run_migrations_offline() -> None:
 def run_migrations_online() -> None:
     engine = make_engine(_url())
     with engine.connect() as connection:
+        # Changing a table in SQLite means copying it and dropping the old one. With foreign
+        # keys on, that would delete the rows that point to it (the learner's progress).
+        connection.exec_driver_sql("PRAGMA foreign_keys=OFF")
+        connection.commit()
         context.configure(
             connection=connection, target_metadata=target_metadata, render_as_batch=True
         )

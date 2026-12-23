@@ -1,27 +1,3 @@
 cefr: A1
 title: 👥 People and things
 description: "Names, questions, keys, pets and other everyday nouns."
-items:
-  - {term: la persona, translations: [person], pos: noun, gender: f, notes: "Always feminine, even for a man."}
-  - {term: la gente, translations: [people], pos: noun, gender: f, notes: "Singular in Spanish: la gente es amable."}
-  - {term: el nombre, translations: [name], pos: noun, gender: m}
-  - {term: el apellido, translations: [surname, last name], pos: noun, gender: m, notes: "Most people have two."}
-  - {term: la cosa, translations: [thing], pos: noun, gender: f}
-  - {term: el mundo, translations: [world], pos: noun, gender: m, notes: "Todo el mundo: everybody."}
-  - {term: el país, translations: [country], pos: noun, gender: m}
-  - {term: el idioma, alternatives: [la lengua], translations: [language], pos: noun, gender: m, notes: "Masculine, although it ends in -a."}
-  - {term: la pregunta, translations: [question], pos: noun, gender: f, notes: "You \"make\" one: hacer una pregunta."}
-  - {term: la respuesta, translations: [answer], pos: noun, gender: f}
-  - {term: la palabra, translations: [word], pos: noun, gender: f}
-  - {term: la vida, translations: [life], pos: noun, gender: f}
-  - {term: la dirección, translations: [address], pos: noun, gender: f, notes: "Also \"direction\"."}
-  - {term: la foto, alternatives: [la fotografía], translations: [photo, picture], pos: noun, gender: f, notes: "Feminine: short for la fotografía."}
-  - {term: el periódico, alternatives: [el diario], translations: [newspaper], pos: noun, gender: m}
-  - {term: la llave, translations: [key], pos: noun, gender: f}
-  - {term: la bolsa, alternatives: [el bolso, la cartera], translations: [bag], pos: noun, gender: f, notes: "Handbags change name by country: la bolsa (Mexico), la cartera (Argentina, Peru), el bolso (Colombia)."}
-  - {term: el perro, translations: [dog], pos: noun, gender: m}
-  - {term: el gato, translations: [cat], pos: noun, gender: m}
-  - {term: la fiesta, translations: [party], pos: noun, gender: f}
-  - {term: el problema, translations: [problem], pos: noun, gender: m, notes: "Masculine, although it ends in -a."}
-  - {key: cloze-una-pregunta, kind: cloze, term: "Tengo una ___.", answer: pregunta, translations: ["I have a question."]}
-  - {key: cloze-la-gente-es, kind: cloze, term: "La gente ___ muy amable.", answer: es, translations: ["People are very kind."], notes: "Gente is singular."}

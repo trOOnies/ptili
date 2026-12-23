@@ -1,29 +1,3 @@
 cefr: A1
 title: 🏃 Everyday actions
 description: Say what you do every day, what you want and what you can do.
-items:
-  - {term: ir, translations: [to go], pos: verb, notes: "Irregular: voy, vas, va, vamos, vais, van.", example: "Voy a la estación.", example_translation: "I'm going to the station."}
-  - {term: venir, translations: [to come], pos: verb, notes: "Irregular: vengo, vienes, viene, venimos, venís, vienen."}
-  - {term: hacer, translations: [to do, to make], pos: verb, notes: "Only the yo form is irregular: hago."}
-  - {term: ver, translations: [to see, to watch], pos: verb, notes: "Ver la tele: to watch TV. Yo veo."}
-  - {term: leer, translations: [to read], pos: verb}
-  - {term: escribir, translations: [to write], pos: verb}
-  - {term: escuchar, translations: [to listen, to listen to], pos: verb, notes: "No preposition: escucho la radio (I listen to the radio)."}
-  - {term: mirar, translations: [to look at, to look, to watch], pos: verb}
-  - {term: dormir, translations: [to sleep], pos: verb, notes: "O becomes ue: duermo, duermes, but dormimos."}
-  - {term: comprar, translations: [to buy], pos: verb}
-  - {term: querer, translations: [to want, to love], pos: verb, notes: "E becomes ie: quiero. Te quiero: I love you."}
-  - {term: poder, translations: [can, to be able to], pos: verb, notes: "O becomes ue: puedo, puedes, puede. Followed by an infinitive: puedo venir."}
-  - {term: gustar, translations: [to like, to please], pos: verb, notes: "Works backwards: me gusta el café (coffee pleases me). With plurals: me gustan los gatos."}
-  - {term: tomar, translations: [to take, to have], pos: verb, notes: "For drinks too: tomo un café (I'll have a coffee)."}
-  - {term: coger, translations: [to take, to catch, to pick up], pos: verb, notes: "Everyday in Spain: coger el autobús, coger el teléfono. Yo cojo. Avoid it in Latin America, where it's vulgar; say tomar or agarrar."}
-  - {term: levantarse, translations: [to get up], pos: verb, notes: "Reflexive: me levanto a las siete."}
-  - {term: abrir, translations: [to open], pos: verb}
-  - {term: cerrar, translations: [to close, to shut], pos: verb, notes: "E becomes ie: cierro."}
-  - {term: entender, translations: [to understand], pos: verb, notes: "E becomes ie: entiendo.", example: "No entiendo.", example_translation: "I don't understand."}
-  - {term: saber, translations: [to know], pos: verb, notes: "Know a fact or how to do something; yo sé. To know a person or place: conocer."}
-  - {term: esperar, translations: [to wait, to wait for, to hope], pos: verb, notes: "No preposition: espero el autobús."}
-  - {key: cloze-voy, kind: cloze, term: "Esta noche ___ al cine.", answer: voy, translations: ["I'm going to the cinema tonight."], notes: "A + el becomes al."}
-  - {key: cloze-puedes, kind: cloze, term: "¿Tú ___ venir con nosotros?", answer: puedes, translations: ["Can you come with us?"]}
-  - {key: cloze-hacemos, kind: cloze, term: "Nosotros ___ un pastel.", answer: hacemos, translations: ["We're making a cake."]}
-  - {key: cloze-gusta, kind: cloze, term: "Me ___ el chocolate.", answer: gusta, translations: [I like chocolate.]}

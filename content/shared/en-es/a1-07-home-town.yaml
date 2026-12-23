@@ -1,0 +1,35 @@
+cards:
+  - {es: la casa, en: [house, home], pos: noun, gender: f, notes: {es: 'En casa: at home. A casa: home (going there).', en: 'House es el edificio; home es tu hogar: I''m at home.'}}
+  - {es-419: [el apartamento, el departamento], es: [el departamento, el apartamento, el piso], en: [apartment, flat], pos: noun, gender: m, learn: [en, es-419], notes: {es-419: 'El departamento in Mexico, Argentina, Chile and Peru. In Spain, el piso.', en: 'Apartment en Estados Unidos, flat en el Reino Unido.'}}
+  - {es-ES: [la habitación, el cuarto, el dormitorio], es-419: [el cuarto, la habitación, el dormitorio, la recámara], en: [room, bedroom], pos: noun, notes: {es-419: 'La recámara in Mexico. In a hotel, la habitación.'}}
+  - {es: la cocina, en: [kitchen, cooking, cuisine], pos: noun, gender: f}
+  - {es: el baño, en: [bathroom, toilet, bath], pos: noun, gender: m}
+  - {es: la puerta, en: door, pos: noun, gender: f}
+  - {es: la ventana, en: window, pos: noun, gender: f}
+  - {es: la cama, en: bed, pos: noun, gender: f}
+  - {es: la mesa, en: table, pos: noun, gender: f}
+  - {es: la silla, en: chair, pos: noun, gender: f}
+  - {es: la ciudad, en: [city, town], pos: noun, gender: f, notes: {en: Town es una ciudad más pequeña o un pueblo.}}
+  - {es: la calle, en: street, pos: noun, gender: f}
+  - {es: la plaza, en: [square, town square], pos: noun, gender: f}
+  - {es: la tienda, en: [shop, store], pos: noun, gender: f, notes: {en: 'Shop en el Reino Unido, store en Estados Unidos.'}}
+  - {es: el supermercado, en: supermarket, pos: noun, gender: m}
+  - {es: [la escuela, el colegio], en: school, pos: noun, gender: f}
+  - {es: el hospital, en: hospital, pos: noun, gender: m, notes: {en: La h sí suena en inglés.}}
+  - {es: la estación, en: [station, train station], pos: noun, gender: f}
+  - {es: el banco, en: [bank, bench], pos: noun, gender: m}
+  - {es: ['¿dónde está?', '¿dónde está...?', dónde está], en: ['where is it?', where is], pos: phrase, key: {en: where-is}, example: {es: 'Perdón, ¿dónde está la estación?', en: 'Excuse me, where is the station?'}}
+  - {es: hay, en: [there is, there are], pos: verb, notes: {es: 'One word for both: hay un bar, hay dos bares.', en: 'En plural cambia: there are two chairs (hay dos sillas).'}}
+  - {es: a la derecha, en: [on the right, to the right, right], pos: phrase}
+  - {es: a la izquierda, en: [on the left, to the left, left], pos: phrase}
+  - {es: cerca, en: [near, nearby, close], pos: adv, learn: [es], notes: {es: 'Near something: cerca de. Cerca de la estación.'}}
+  - {es-ES: el piso, en: [apartment, flat, floor], pos: noun, gender: m, learn: [es-ES], notes: {es-ES: 'In Latin America, el departamento or el apartamento.'}}
+  - {es: [el hogar, la casa], en: home, pos: noun, notes: {en: 'Sin preposición con go: I go home (voy a casa).'}}
+  - {es: [el dormitorio, la habitación], en: bedroom, pos: noun}
+  - {es: cerca de, en: [near, close to], pos: prep, learn: [en], example: {en: I live near the station., es: Vivo cerca de la estación.}}
+  - {kind: cloze, es: Cerca de aquí ___ un bar., en: There's a bar near here., answer: hay}
+  - {kind: cloze, es: '¿Dónde ___ el banco?', en: 'Where is the bank?', answer: está, key: {es: cloze-esta-banco}, notes: {es: 'Location uses estar, not ser.'}}
+  - {kind: cloze, es: Esta noche me quedo ___ casa., en: I'm staying at home tonight., answer: en, key: {es: cloze-en-casa}}
+  - {kind: cloze, en: There ___ a bank near here., es: Hay un banco cerca de aquí., answer: is, key: {en: cloze-there-is}}
+  - {kind: cloze, en: There ___ two chairs in the kitchen., es: Hay dos sillas en la cocina., answer: are, key: {en: cloze-there-are}, notes: {en: Hay con plural es there are.}}
+  - {kind: cloze, en: I'm staying ___ home tonight., es: Esta noche me quedo en casa., answer: at, key: {en: cloze-at-home}}

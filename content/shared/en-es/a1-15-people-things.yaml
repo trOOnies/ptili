@@ -1,0 +1,27 @@
+cards:
+  - {es: la persona, en: person, pos: noun, gender: f, notes: {es: 'Always feminine, even for a man.', en: El plural es people.}}
+  - {es: [la gente, las personas], en: people, pos: noun, gender: f, notes: {es: 'Singular in Spanish: la gente es amable.', en: 'Es plural: people are kind.'}}
+  - {es: el nombre, en: name, pos: noun, gender: m}
+  - {es: el apellido, en: [surname, last name, family name], pos: noun, gender: m, notes: {es: Most people have two.}}
+  - {es: la cosa, en: thing, pos: noun, gender: f}
+  - {es: el mundo, en: world, pos: noun, gender: m, notes: {es: 'Todo el mundo: everybody.'}}
+  - {es: [el país, el campo], en: country, pos: noun, gender: m}
+  - {es: [el idioma, la lengua, el lenguaje], en: language, pos: noun, gender: m, notes: {es: 'Masculine, although it ends in -a.'}}
+  - {es: la pregunta, en: question, pos: noun, gender: f, notes: {es: 'You "make" one: hacer una pregunta.', en: 'Hacer una pregunta: ask a question.'}}
+  - {es: la respuesta, en: [an answer, answer], pos: noun, gender: f}
+  - {es: la palabra, en: word, pos: noun, gender: f}
+  - {es: la vida, en: life, pos: noun, gender: f, notes: {en: 'Plural irregular: lives.'}}
+  - {es: la dirección, en: address, pos: noun, gender: f, notes: {es: Also "direction"., en: Con dos d.}}
+  - {es: [la foto, la fotografía], en: [photo, picture], pos: noun, gender: f, notes: {es: 'Feminine: short for la fotografía.'}}
+  - {es: [el periódico, el diario], en: [newspaper, paper], pos: noun, gender: m}
+  - {es: [la llave, la clave, la tecla], en: key, pos: noun, gender: f}
+  - {es-419: [la bolsa, el bolso, la cartera], es-ES: el bolso, en: bag, pos: noun, notes: {es-419: 'Handbags change name by country: la bolsa (Mexico), la cartera (Argentina, Peru), el bolso (Colombia).', es-ES: A handbag. A plastic or paper bag is una bolsa.}}
+  - {es: el perro, en: dog, pos: noun, gender: m}
+  - {es: el gato, en: cat, pos: noun, gender: m}
+  - {es: [la fiesta, el partido político], en: party, pos: noun, gender: f}
+  - {es: el problema, en: problem, pos: noun, gender: m, notes: {es: 'Masculine, although it ends in -a.'}}
+  - {es: [el teléfono, el celular, el móvil], en: [phone, mobile, cell phone, telephone], pos: noun}
+  - {kind: cloze, es: Tengo una ___., en: I have a question., answer: pregunta, key: {es: cloze-una-pregunta}}
+  - {kind: cloze, es: La gente ___ muy amable., en: People are very kind., answer: es, key: {es: cloze-la-gente-es}, notes: {es: Gente is singular.}}
+  - {kind: cloze, en: I have a ___., es: Tengo una pregunta., answer: question, key: {en: cloze-a-question}}
+  - {kind: cloze, en: People ___ very kind here., es: La gente es muy amable aquí., answer: are, key: {en: cloze-people-are}, notes: {en: People es plural en inglés.}}

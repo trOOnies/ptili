@@ -5,7 +5,7 @@ import pytest
 from sqlalchemy import func, select
 
 from ptili.config import ROOT_DIR
-from ptili.models import Card, Course, Item, Lesson, utcnow
+from ptili.models import Card, Course, Item, Lesson, Word, utcnow
 from ptili.services import queue
 from ptili.services.loader import ContentError, load_content, parse_all
 
@@ -199,4 +199,105 @@ def test_item_without_a_usable_key_is_rejected(content_copy):
         encoding="utf-8",
     )
     with pytest.raises(ContentError, match="set 'key' explicitly"):
+        parse_all(content_copy)
+
+
+SHARED = "shared/en-es"
+
+
+def _items(session, slug):
+    course = session.scalar(select(Course).where(Course.slug == slug))
+    return {i.key: i for i in session.scalars(select(Item).where(Item.course_id == course.id))}
+
+
+def test_a_card_is_stored_once_for_both_directions(session):
+    english, spain, latin = (_items(session, s) for s in ("en-es", "es-es-en", "es-419-en"))
+    father = english["father"]
+    assert father.term == "father" and father.translations[0] == "el padre"
+    assert spain["el-padre"].term == "el padre" and spain["el-padre"].translations[0] == "father"
+    assert father.word_id == spain["el-padre"].word_id == latin["el-padre"].word_id
+
+    # Regional words are sides of the same card, and English learners may use any of them.
+    car = english["car"]
+    assert car.word_id == spain["el-coche"].word_id == latin["el-carro"].word_id
+    assert spain["el-coche"].terms == ["el coche"] and latin["el-carro"].term == "el carro"
+    assert {"el coche", "el carro"} <= set(car.translations)
+    assert "zumo" in latin["el-jugo"].notes and "jugo" in spain["el-zumo"].notes
+
+    placed = sum(len(items) for items in (english, spain, latin))
+    ids = {i.word_id for items in (english, spain, latin) for i in items.values()}
+    assert len(ids) < placed / 2
+
+
+def test_reversed_cards_make_sense(session):
+    english, spain = _items(session, "en-es"), _items(session, "es-es-en")
+    # Gaps are only filled in the language that has them.
+    assert all("___" in i.term for items in (english, spain) for i in items.values() if i.answer)
+    # Clues are for the speakers of the language, not for its learners.
+    assert english["tall"].translations[0] == "alto (persona o edificio)"
+    assert not [i.term for items in (english, spain) for i in items.values() if "(" in i.term]
+    # "alto" is both "tall" and "high", so it isn't one card each way.
+    assert spain["alto"].word_id != english["tall"].word_id
+    assert "coger" not in _items(session, "es-419-en")["tomar"].terms
+
+
+def test_loading_again_changes_nothing(session):
+    def rows():
+        items = select(Item.id, Item.word_id, Item.course_id, Item.unit_id, Item.position)
+        return session.execute(items).all(), session.execute(select(Word.id, Word.key)).all()
+
+    before = rows()
+    report = load_content(session, ROOT_DIR / "content")
+    assert rows() == before and report.removed == []
+    assert report.words == len(before[1]) < report.items == len(before[0])
+
+
+@pytest.mark.parametrize(
+    ("card", "message"),
+    [
+        ("{en: father, es: papi}", "used in units"),
+        ("{en: a father, es: el padre, key: {en: dad-2}}", "used in units"),
+        ("{en: only}", "at least two languages"),
+        ("{en: x, fr: y, it: z}", "unknown language"),
+        ("{en: x, es: ' '}", "must not be blank"),
+        ("{en: x, es: y, learn: [fr]}", "no text in 'fr'"),
+        ("{en: x, es: y, color: red}", "Extra inputs"),
+        ("{kind: cloze, en: x ___, es: y ___, answer: z}", "exactly one '___' gap"),
+        ("{kind: cloze, en: x ___, es: y}", "needs an 'answer'"),
+        ("{en: x, es: y, answer: z}", "only used by cloze"),
+        ("{en: custom-1, es: y}", "reserved"),
+        ("{en: Bread, es: El pan, key: {en: b, es: p}}", "duplicate card"),
+    ],
+)
+def test_shared_card_errors(content_copy, card, message):
+    languages = content_copy / "languages.yaml"
+    if message == "unknown language":
+        text = languages.read_text(encoding="utf-8")
+        languages.write_text(text.replace("code: fr", "code: nl"), encoding="utf-8")
+    path = content_copy / SHARED / "a1-16-describing.yaml"
+    path.write_text(path.read_text(encoding="utf-8") + f"  - {card}\n", encoding="utf-8")
+    with pytest.raises(ContentError, match=re.escape(message)):
+        parse_all(content_copy)
+
+
+def test_shared_folder_and_units_must_exist(content_copy):
+    (content_copy / SHARED / "a1-99-nope.yaml").write_text("cards: [{en: x, es: y}]\n")
+    with pytest.raises(ContentError, match="unknown unit 'a1-99-nope'"):
+        parse_all(content_copy)
+    shutil.rmtree(content_copy / "shared")
+    with pytest.raises(ContentError, match="no cards in content/shared/en-es"):
+        parse_all(content_copy)
+
+
+def test_unit_without_items_is_rejected(content_copy):
+    _write(content_copy, f"{IT}/units/a1-99-empty.yaml", "cefr: A1\ntitle: T\n")
+    with pytest.raises(ContentError, match="'a1-99-empty' has no items"):
+        parse_all(content_copy)
+
+
+def test_the_same_card_in_two_directions_is_rejected(content_copy):
+    _write(content_copy, "courses/en-it/course.yaml", "target: en\nbase: it\ntitle: T\n")
+    unit = "cefr: A1\ntitle: T\nitems:\n  - {term: bread, translations: [il pane]}\n"
+    _write(content_copy, "courses/en-it/units/a1-01-x.yaml", unit)
+    with pytest.raises(ContentError, match="duplicate card.*write it once"):
         parse_all(content_copy)

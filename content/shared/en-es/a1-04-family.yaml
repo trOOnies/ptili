@@ -1,0 +1,30 @@
+cards:
+  - {es: la familia, en: family, pos: noun, gender: f}
+  - {es: la madre, en: mother, pos: noun, gender: f}
+  - {es: [la mamá, mamá], en: [mum, mom], pos: noun, gender: f, key: {en: mom}, notes: {en: 'Mom en Estados Unidos, mum en el Reino Unido.'}}
+  - {es: el padre, en: father, pos: noun, gender: m}
+  - {es: [el papá, papá], en: dad, pos: noun, gender: m}
+  - {es: el hermano, en: brother, pos: noun, gender: m}
+  - {es: la hermana, en: sister, pos: noun, gender: f}
+  - {es: el hijo, en: son, pos: noun, gender: m}
+  - {es: la hija, en: daughter, pos: noun, gender: f}
+  - {es-419: [el esposo, el marido], es-ES: [el marido, el esposo], en: husband, pos: noun, gender: m, notes: {es-ES: Mi marido and mi mujer are the everyday words in Spain.}}
+  - {es: [la esposa, la mujer], en: wife, pos: noun, gender: f}
+  - {es: el abuelo, en: [grandfather, grandpa], pos: noun, gender: m}
+  - {es: la abuela, en: [grandmother, grandma], pos: noun, gender: f}
+  - {es: [el amigo, la amiga], en: friend, pos: noun, gender: m, notes: {es: A female friend is la amiga.}}
+  - {es: [el chico, el niño], en: boy, pos: noun, gender: m}
+  - {es: [la chica, la niña], en: girl, pos: noun, gender: f}
+  - {es: el hombre, en: man, pos: noun, gender: m, notes: {en: 'Plural irregular: men.'}}
+  - {es: la mujer, en: [woman, wife], pos: noun, gender: f, notes: {en: 'Plural irregular: women.'}}
+  - {es: [el niño, la niña], en: [child, boy, kid], pos: noun, gender: m, notes: {en: 'Plural irregular: children.'}}
+  - {es: hablar, en: [to speak, to talk], pos: verb}
+  - {es: vivir, en: to live, pos: verb, notes: {es-419: 'An -ir verb: vivo, vives, vive, vivimos, viven.', es-ES: 'An -ir verb: vivo, vives, vive, vivimos, vivís, viven.'}}
+  - {es: trabajar, en: to work, pos: verb}
+  - {kind: cloze, es-419: Nosotros ___ en Bogotá., en: We live in Bogotá., answer: vivimos}
+  - {kind: cloze, es: '¿Tú ___ inglés?', en: 'Do you speak English?', answer: hablas}
+  - {kind: cloze, es: Ellos ___ mucho., en: They work a lot., answer: trabajan}
+  - {kind: cloze, es-ES: Nosotros ___ en Madrid., en: We live in Madrid., answer: vivimos}
+  - {kind: cloze, en: She ___ English., es: Ella habla inglés., answer: speaks}
+  - {kind: cloze, en: They ___ in London., es: Viven en Londres., answer: live}
+  - {kind: cloze, en: He ___ a lot., es: Él trabaja mucho., answer: works}

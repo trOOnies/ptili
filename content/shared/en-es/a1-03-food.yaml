@@ -1,0 +1,30 @@
+cards:
+  - {es: el pan, en: bread, pos: noun, gender: m}
+  - {es: el agua, en: water, pos: noun, gender: f, example: {en: 'A glass of water, please.', es: 'Un vaso de agua, por favor.'}, notes: {es: 'Feminine, but takes "el" because it starts with a stressed a: el agua fría.'}}
+  - {es: el vino, en: wine, pos: noun, gender: m}
+  - {es: el café, en: coffee, pos: noun, gender: m}
+  - {es: la leche, en: milk, pos: noun, gender: f}
+  - {es: la manzana, en: apple, pos: noun, gender: f}
+  - {es: el queso, en: cheese, pos: noun, gender: m}
+  - {es: [el pescado, el pez], en: fish, pos: noun, gender: m, notes: {es: Fish as food. A live fish is "el pez"., en: Sirve para el pez vivo y para el pescado que se come.}}
+  - {es: la carne, en: meat, pos: noun, gender: f}
+  - {es: el huevo, en: egg, pos: noun, gender: m}
+  - {es-419: el jugo, es-ES: el zumo, en: juice, pos: noun, gender: m, example: {es-419: 'Un jugo de naranja, por favor.', en: 'An orange juice, please.', es-ES: 'Un zumo de naranja, por favor.'}, notes: {es-419: 'In Spain, el zumo.', es-ES: 'In Latin America, el jugo.'}}
+  - {es-419: la papa, es-ES: la patata, en: potato, pos: noun, gender: f, notes: {es-419: 'Las papas fritas: chips, fries. In Spain, la patata. El Papa is the Pope.', es-ES: 'Patatas bravas: fried potatoes with a spicy sauce. In Latin America, la papa.'}}
+  - {es: la cerveza, en: beer, pos: noun, gender: f}
+  - {es: el azúcar, en: sugar, pos: noun, gender: m}
+  - {es: el helado, en: ice cream, pos: noun, gender: m}
+  - {es: el desayuno, en: breakfast, pos: noun, gender: m}
+  - {es-419: el almuerzo, en: lunch, pos: noun, gender: m, notes: {es-419: 'Almorzar: to have lunch. In Mexico, la comida is also lunch.'}}
+  - {es: la cena, en: dinner, pos: noun, gender: f}
+  - {es: comer, en: to eat, pos: verb, example: {es: Comemos a las dos., en: We eat at two.}}
+  - {es: [beber, tomar], en: to drink, pos: verb}
+  - {es: tengo hambre, en: [I'm hungry, I am hungry], pos: phrase, notes: {es: Literally "I have hunger"., en: 'En inglés el hambre se dice con to be, no con to have.'}}
+  - {es-ES: la comida, en: [lunch, food, meal], pos: noun, gender: f, learn: [es-ES], notes: {es-ES: 'In Spain, lunch is la comida, eaten around two o''clock. El almuerzo is a mid-morning snack.'}}
+  - {kind: cloze, es: ___ manzana es roja., en: The apple is red., answer: la, key: {es: cloze-la-manzana}}
+  - {kind: cloze, es-419: ___ queso es de México., en: The cheese is from Mexico., answer: el, key: {es-419: cloze-el-queso}}
+  - {kind: cloze, es: 'Quiero ___ café, por favor.', en: 'I want a coffee, please.', answer: un, key: {es: cloze-un-cafe}}
+  - {kind: cloze, es-ES: ___ queso es de España., en: The cheese is from Spain., answer: el, key: {es-ES: cloze-el-queso}}
+  - {kind: cloze, en: I would like ___ apple., es: Quisiera una manzana., answer: an}
+  - {kind: cloze, en: I would like ___ coffee., es: Quisiera un café., answer: a}
+  - {kind: cloze, en: ___ bread is fresh., es: El pan está fresco., answer: the}

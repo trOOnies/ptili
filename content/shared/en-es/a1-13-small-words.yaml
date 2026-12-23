@@ -1,0 +1,39 @@
+cards:
+  - {es: [y, e], en: and, pos: conj, notes: {es: 'Becomes e before an i- sound: padre e hijo.'}}
+  - {es: [o, u], en: or, pos: conj, notes: {es: 'Becomes u before an o- sound: siete u ocho.'}}
+  - {es: pero, en: but, pos: conj}
+  - {es: si, en: if, pos: conj, key: {es: si-if}, notes: {es: 'Without an accent. Sí, with one, means "yes".'}}
+  - {es: porque, en: because, pos: conj}
+  - {es: con, en: with, pos: prep, notes: {es: 'With me: conmigo. With you: contigo.'}}
+  - {es: sin, en: without, pos: prep}
+  - {es: [para, por], en: [for, in order to], pos: prep, notes: {es: Para for a purpose or a person; por for a reason or an exchange.}}
+  - {es: [en, dentro de], en: [in, 'on', at], pos: prep, notes: {en: 'In the box (dentro), in May, in Spain.'}}
+  - {es: [sobre, encima de, en], en: ['on', on top of, about], pos: prep, notes: {en: 'On the table (encima), on Monday.'}}
+  - {es: de, en: [from, of], pos: prep, learn: [es], notes: {es: De + el = del.}}
+  - {es: [este, esta, esto], en: this, pos: adj, notes: {es: 'Este libro, esta casa. "This" on its own: esto.', en: 'Plural: these.'}}
+  - {es: [ese, esa, aquel, aquella, eso, aquello, que], en: that, pos: adj, notes: {es: 'Ese for near you, aquel for far away. On its own: eso.', en: 'Plural: those.'}}
+  - {es: también, en: [also, too, as well], pos: adv, notes: {en: 'Also va antes del verbo; too, al final.'}}
+  - {es: [solo, solamente, sólo, únicamente], en: [only, just], pos: adv}
+  - {es: mucho, en: [a lot, much, lots], pos: adv, notes: {es: 'Before a noun it agrees: mucha agua, muchos libros.', en: 'Con un nombre: a lot of water.'}}
+  - {es: [demasiado, demasiada], en: [too much, too], pos: adv}
+  - {es: más, en: more, pos: adv, notes: {es: With an accent.}}
+  - {es: menos, en: less, pos: adv}
+  - {es: todo, en: [everything, all], pos: pron}
+  - {es: nada, en: [nothing, anything], pos: pron, notes: {es: 'With a verb before it, add no: no quiero nada.', en: 'Con el verbo en afirmativo: I see nothing. O bien: I don''t see anything.'}}
+  - {es: algo, en: something, pos: pron}
+  - {es: alguien, en: [someone, somebody], pos: pron}
+  - {es: nadie, en: [nobody, no one], pos: pron, notes: {en: 'Con el verbo en afirmativo: nobody knows.'}}
+  - {es: [otro, otra, otros, otras], en: other, pos: adj, notes: {es: 'Never with un: otro café (another coffee).', en: '"Otro más" es another, en una palabra.'}}
+  - {es: [cada, todos los, todas las], en: [every, each], pos: adj, notes: {es: Every day is usually todos los días., en: 'Con singular: every day.'}}
+  - {es: [en (un punto o una hora), a], en: at, pos: prep, learn: [en], notes: {en: 'At home, at the station, at three o''clock.'}}
+  - {es: [desde, de (origen), de], en: from, pos: prep, notes: {en: I'm from Peru.}}
+  - {es: [de (posesión), de], en: of, pos: prep, learn: [en], notes: {en: 'The capital of Peru. Con personas se usa ''s: Ana''s house.'}}
+  - {es: [a, hacia, para], en: to, pos: prep}
+  - {es: [no (en negaciones), 'no'], en: not, pos: adv, learn: [en], notes: {en: 'Acompaña a un auxiliar: I do not know.'}}
+  - {es: [muchos, muchas], en: [many, a lot of, lots of], pos: adj, notes: {en: 'Con lo que se cuenta: many books.'}}
+  - {kind: cloze, es: Bebo el café ___ azúcar., en: I drink my coffee without sugar., answer: sin, key: {es: cloze-sin-azucar}}
+  - {kind: cloze, es: No entiendo ___., en: I don't understand anything., answer: nada, key: {es: cloze-no-nada}, notes: {es: Two negatives are normal in Spanish.}}
+  - {kind: cloze, es: Quiero pan ___ leche., en: I want bread and milk., answer: y, key: {es: cloze-y-leche}}
+  - {kind: cloze, en: I drink coffee ___ sugar., es: Bebo café sin azúcar., answer: without, key: {en: cloze-without-sugar}}
+  - {kind: cloze, en: I'm going to bed ___ I'm tired., es: Me voy a la cama porque estoy cansado., answer: because, key: {en: cloze-because-tired}}
+  - {kind: cloze, en: ___ shoes are new., es: Estos zapatos son nuevos., answer: These, key: {en: cloze-these-shoes}, notes: {en: 'Shoes es plural: these, no this.'}}

@@ -1,0 +1,26 @@
+cards:
+  - {es: la ropa, en: [clothes, clothing], pos: noun, gender: f, notes: {es: 'Singular in Spanish: la ropa es nueva (the clothes are new).'}}
+  - {es: la camisa, en: shirt, pos: noun, gender: f}
+  - {es-419: [la camiseta, la playera, la remera, la polera], es-ES: la camiseta, en: [T-shirt, tee shirt], pos: noun, gender: f, notes: {es-419: 'La playera in Mexico, la remera in Argentina, la polera in Chile.', es-ES: 'In Latin America also la playera, la remera or la polera.'}}
+  - {es: [los pantalones, el pantalón], en: [trousers, pants], pos: noun, gender: m}
+  - {es: el vestido, en: dress, pos: noun, gender: m}
+  - {es-419: [la falda, la pollera], es-ES: la falda, en: skirt, pos: noun, gender: f}
+  - {es-419: [la chaqueta, la chamarra, la campera], es-ES: [la chaqueta, la cazadora], en: jacket, pos: noun, gender: f, notes: {es-419: 'La chamarra in Mexico, la campera in Argentina.', es-ES: A casual zip-up jacket is often la cazadora.}}
+  - {es: el abrigo, en: coat, pos: noun, gender: m}
+  - {es: los zapatos, en: shoes, pos: noun, gender: m}
+  - {es: el sombrero, en: hat, pos: noun, gender: m}
+  - {es: la talla, en: size, pos: noun, gender: f, notes: {es: 'For shoes, el número: ¿Qué número calza?'}}
+  - {es: el precio, en: price, pos: noun, gender: m}
+  - {es: [el dinero, la plata], en: money, pos: noun, gender: m, notes: {es-419: Informally la plata in much of Latin America., es-ES: Informally la pasta in Spain.}}
+  - {es: [caro, cara], en: expensive, pos: adj}
+  - {es: [barato, barata], en: [cheap, inexpensive], pos: adj}
+  - {es: pagar, en: [to pay, to pay for], pos: verb, key: {en: pay}, notes: {es: 'No preposition: pago el café.', en: 'Con for lo que compras: pay for the dinner.'}}
+  - {es: probarse, en: to try on, pos: verb, notes: {es: 'O becomes ue: me pruebo. Without se, probar is to try or taste.'}}
+  - {es: llevar, en: [to wear, to carry, to take], pos: verb}
+  - {es: ['¿cuánto cuesta?', '¿cuánto es?'], en: ['how much is it?', 'how much does it cost?'], pos: phrase, notes: {es: 'For plurals: ¿cuánto cuestan?'}}
+  - {es: la tarjeta, en: [card, bank card], pos: noun, gender: f, example: {es: '¿Puedo pagar con tarjeta?', en: 'Can I pay by card?'}}
+  - {es-419: [las ofertas, la liquidación], en: [sales, special offers, deals], pos: noun, gender: f, notes: {es-419: 'En oferta: on sale. In Spain, the sales are las rebajas.'}}
+  - {es-ES: las rebajas, en: [sales, the sales], pos: noun, gender: f, learn: [es-ES], notes: {es-ES: Las rebajas de enero and de verano are the big sales seasons. Las ofertas are special offers.}}
+  - {kind: cloze, es: Este vestido es ___ caro que la falda., en: This dress is more expensive than the skirt., answer: más}
+  - {kind: cloze, es: El abrigo es menos caro ___ la chaqueta., en: The coat is cheaper than the jacket., answer: que, notes: {es: 'Más/menos ... que: more/less ... than.'}}
+  - {kind: cloze, es: '¿Puedo ___ esta chaqueta?', en: 'Can I try on this jacket?', answer: probarme}

@@ -6,6 +6,7 @@ Layout::
     content/courses/<slug>/course.yaml
     content/courses/<slug>/units/<unit-key>.yaml      # sorted by file name
     content/courses/<slug>/lessons/<lesson-key>.md    # YAML front matter + Markdown
+    content/shared/<name>/<unit-key>.yaml             # cards used by several courses
 """
 
 import re
@@ -14,7 +15,13 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
+from ptili.languages import CLUE_RE, base_language, keys_for, pick, pick_all
+
 KEY_RE = r"^[a-z0-9][a-z0-9-]*$"
+# A language, optionally with a region (BCP 47): "es", "es-ES", "es-419".
+LANG_RE = r"^[a-z]{2,3}(-([A-Z]{2}|[0-9]{3}))?$"
+# The keys of the learner's own cards start with this.
+CUSTOM_PREFIX = "custom-"
 CEFR = Literal["A1", "A2", "B1", "B2", "C1", "C2"]
 
 
@@ -29,8 +36,7 @@ class _Strict(BaseModel):
 
 
 class LanguageFile(_Strict):
-    # A language, optionally with a region (BCP 47): "es", "es-ES", "es-419".
-    code: str = Field(pattern=r"^[a-z]{2,3}(-([A-Z]{2}|[0-9]{3}))?$")
+    code: str = Field(pattern=LANG_RE)
     english_name: str
     native_name: str
 
@@ -44,6 +50,17 @@ class CourseFile(_Strict):
     base: str = Field(description="Language the course is taught in (code).")
     title: str
     description: str = ""
+    # Folder in content/shared with cards for this course's units, besides their own.
+    shared: str | None = Field(default=None, pattern=KEY_RE)
+
+
+def item_key(kind: str, term: str, reading: str, answer: str) -> str:
+    """The key of an item that doesn't set one, or '' if it can't be made."""
+    if kind == "cloze":
+        slug = slugify(answer)
+        return f"cloze-{slug}" if slug else ""
+    # Terms in other scripts (你好) have no ASCII letters: use their reading (nǐ hǎo).
+    return slugify(term) or slugify(reading)
 
 
 class ItemFile(_Strict):
@@ -85,20 +102,89 @@ class ItemFile(_Strict):
 
     @property
     def resolved_key(self) -> str:
-        if self.key:
-            return self.key
+        return self.key or item_key(self.kind, self.term, self.reading, self.answer)
+
+
+class SharedCard(_Strict):
+    """A card used in both directions: learning any of its languages from another one.
+
+    In the file, each language is a field with its text, or a list of them with the main one
+    first: ``{es: el jugo, en: juice}``.
+    """
+
+    kind: Literal["word", "cloze"] = "word"
+    texts: dict[str, list[str]]
+    answer: str = ""
+    alternatives: list[str] = []
+    pos: str = ""
+    gender: Literal["", "m", "f", "mf", "n"] = ""
+    readings: dict[str, str] = {}
+    # A sentence in each language.
+    example: dict[str, str] = {}
+    # By the language being learned: they are written in the other one.
+    notes: dict[str, str] = {}
+    key: dict[str, str] = {}
+    # The languages that can be learned with this card, if not all of them.
+    learn: list[str] = []
+
+    @model_validator(mode="before")
+    @classmethod
+    def _collect_texts(cls, data: object) -> object:
+        if not isinstance(data, dict) or "texts" in data:
+            return data
+        rest, texts = {}, {}
+        for name, value in data.items():
+            if name not in cls.model_fields and re.match(LANG_RE, str(name)):
+                texts[name] = value if isinstance(value, list) else [value]
+            else:
+                rest[name] = value
+        return {**rest, "texts": texts}
+
+    @model_validator(mode="after")
+    def _check(self) -> "SharedCard":
+        if len({base_language(code) for code in self.texts}) < 2:
+            raise ValueError("a shared card needs at least two languages")
+        if any(not values or not all(v.strip() for v in values) for values in self.texts.values()):
+            raise ValueError("texts must not be blank")
+        for field in ("readings", "example", "notes", "key", "learn"):
+            for code in getattr(self, field):
+                if not keys_for(self.texts, code) and not keys_for(self.texts, base_language(code)):
+                    raise ValueError(f"{field}: the card has no text in {code!r}")
+        gaps = [t for values in self.texts.values() for t in values if "___" in t]
         if self.kind == "cloze":
-            slug = slugify(self.answer)
-            return f"cloze-{slug}" if slug else ""
-        # Terms in other scripts (你好) have no ASCII letters: use their reading (nǐ hǎo).
-        return slugify(self.term) or slugify(self.reading)
+            if len(gaps) != 1 or gaps[0].count("___") != 1:
+                raise ValueError("a cloze must have exactly one '___' gap, in one language")
+            if not self.answer:
+                raise ValueError("a cloze needs an 'answer'")
+        elif self.answer or self.alternatives:
+            raise ValueError("'answer' and 'alternatives' are only used by cloze cards")
+        return self
+
+    def teaches(self, target: str, base: str) -> bool:
+        """Whether a course that teaches ``target`` in ``base`` uses this card."""
+        if not (keys_for(self.texts, target) and keys_for(self.texts, base)):
+            return False
+        if self.kind == "cloze":  # only in the language with the gap
+            return "___" in pick_all(self.texts, target)[0]
+        return not self.learn or target in self.learn or base_language(target) in self.learn
+
+    def key_for(self, target: str) -> str:
+        term = CLUE_RE.sub("", pick_all(self.texts, target)[0])
+        return pick(self.key, target) or item_key(
+            self.kind, term, pick(self.readings, target), self.answer
+        )
+
+
+class SharedFile(_Strict):
+    cards: list[SharedCard] = Field(min_length=1)
 
 
 class UnitFile(_Strict):
     cefr: CEFR
     title: str
     description: str = ""
-    items: list[ItemFile] = Field(min_length=1)
+    # Besides the cards of the course's shared folder.
+    items: list[ItemFile] = []
 
     @model_validator(mode="after")
     def _unique_keys(self) -> "UnitFile":

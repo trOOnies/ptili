@@ -1,0 +1,26 @@
+cards:
+  - {es: el tiempo, en: [weather, time], pos: noun, gender: m, example: {es: '¿Qué tiempo hace?', en: 'What''s the weather like?'}}
+  - {es: hace buen tiempo, en: [the weather's nice, it's nice out], pos: phrase, notes: {es: 'Hace mal tiempo: the weather''s bad.'}}
+  - {es: llueve, en: [it's raining, it rains], pos: verb, notes: {es: 'Right now: está lloviendo.'}}
+  - {es: nieva, en: [it's snowing, it snows], pos: verb}
+  - {es: el sol, en: sun, pos: noun, gender: m, notes: {es: 'Hace sol: it''s sunny.'}}
+  - {es: la lluvia, en: rain, pos: noun, gender: f}
+  - {es: el viento, en: wind, pos: noun, gender: m, notes: {es: 'Hace viento: it''s windy.'}}
+  - {es: la nube, en: cloud, pos: noun, gender: f}
+  - {es: la primavera, en: spring, pos: noun, gender: f}
+  - {es: el verano, en: summer, pos: noun, gender: m}
+  - {es: el otoño, en: [autumn, fall], pos: noun, gender: m}
+  - {es: el invierno, en: winter, pos: noun, gender: m}
+  - {es: el fin de semana, en: weekend, pos: noun, gender: m}
+  - {es: el tiempo libre, en: [free time, spare time, leisure], pos: noun, gender: m}
+  - {es: el deporte, en: [sport, sports], pos: noun, gender: m, notes: {es: 'Hacer deporte: to do sport, to exercise.'}}
+  - {es: [jugar, tocar (un instrumento)], en: to play, pos: verb, key: {en: play}, notes: {es-419: 'U becomes ue: juego. For games: jugar fútbol (al is often dropped). For music: tocar la guitarra.', es-ES: 'U becomes ue: juego. For games: jugar al fútbol. For music: tocar la guitarra.', en: 'Sin preposición: play football.'}}
+  - {es: nadar, en: to swim, pos: verb}
+  - {es: la música, en: music, pos: noun, gender: f}
+  - {es: el libro, en: book, pos: noun, gender: m}
+  - {es: la película, en: [film, movie], pos: noun, gender: f}
+  - {es: el paseo, en: [a walk, walk, stroll], pos: noun, gender: m, notes: {es: 'Dar un paseo: to go for a walk.'}}
+  - {kind: cloze, es: Hoy ___ calor., en: It's hot today., answer: hace, notes: {es: 'Weather uses hacer: hace calor, hace frío, hace sol.'}}
+  - {kind: cloze, es: Este fin de semana ___ a dar un paseo., en: This weekend we're going to go for a walk., answer: vamos, notes: {es: 'Ir a + infinitive: the near future.'}}
+  - {kind: cloze, es-419: '¿Tú ___ fútbol los sábados?', en: 'Do you play soccer on Saturdays?', answer: juegas}
+  - {kind: cloze, es-ES: '¿Juegas ___ fútbol los sábados?', en: 'Do you play football on Saturdays?', answer: al, key: {es-ES: cloze-al-futbol}}

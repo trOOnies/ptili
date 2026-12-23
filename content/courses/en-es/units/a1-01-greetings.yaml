@@ -1,29 +1,3 @@
 cefr: A1
 title: 👋 Saludos y lo básico
 description: Saluda, preséntate y habla con cortesía.
-items:
-  - {term: hello, alternatives: [hi], translations: [hola], pos: interj, example: "Hello, how are you?", example_translation: "Hola, ¿cómo estás?"}
-  - {term: good morning, translations: [buenos días], pos: phrase}
-  - {term: good afternoon, translations: [buenas tardes], pos: phrase}
-  - {term: good evening, translations: [buenas noches (al llegar)], pos: phrase, notes: "Para saludar por la noche. Para despedirse se dice good night."}
-  - {term: good night, translations: [buenas noches (al despedirse)], pos: phrase}
-  - {term: goodbye, alternatives: [bye], translations: [adiós, chau], pos: interj}
-  - {term: see you later, translations: [hasta luego], pos: phrase}
-  - {term: please, translations: [por favor], pos: adv}
-  - {term: thank you, alternatives: [thanks], translations: [gracias], pos: phrase, example: "Thank you very much!", example_translation: "¡Muchas gracias!"}
-  - {term: "you're welcome", alternatives: [you are welcome], translations: [de nada], pos: phrase}
-  - {term: sorry, translations: [perdón, lo siento], pos: interj, notes: "Para pedir perdón. Para pedir permiso o llamar la atención se dice excuse me."}
-  - {term: excuse me, translations: [disculpe, permiso], pos: phrase}
-  - {term: "yes", translations: [sí], pos: adv}
-  - {term: "no", translations: ["no"], pos: adv}
-  - {term: "how are you?", translations: ["¿cómo estás?", "¿cómo está usted?"], pos: phrase}
-  - {term: fine, translations: [bien], pos: adj, example: "I'm fine, thanks.", example_translation: "Estoy bien, gracias."}
-  - {term: my name is, translations: [me llamo, mi nombre es], pos: phrase, example: "My name is Ana.", example_translation: "Me llamo Ana."}
-  - {term: nice to meet you, translations: [mucho gusto, encantado], pos: phrase}
-  - {term: I, translations: [yo], pos: pron, notes: "Siempre se escribe con mayúscula."}
-  - {term: "you", translations: [tú, usted, ustedes], pos: pron, notes: "En inglés hay una sola palabra para tú, usted y ustedes."}
-  - {term: he, translations: [él], pos: pron}
-  - {term: she, translations: [ella], pos: pron}
-  - {key: cloze-am, kind: cloze, term: "I ___ a student.", answer: am, translations: [Soy estudiante.]}
-  - {key: cloze-are, kind: cloze, term: "___ you from Spain?", answer: are, translations: ["¿Eres de España?"]}
-  - {key: cloze-is, kind: cloze, term: "She ___ from Mexico.", answer: is, translations: [Ella es de México.]}

@@ -5,6 +5,7 @@ import unicodedata
 from dataclasses import dataclass
 from enum import StrEnum
 
+from ptili.languages import base_language
 from ptili.services.srs import Rating
 
 # Leading words that may be left out of an answer (articles, the English "to" of infinitives).
@@ -37,11 +38,6 @@ class Grade:
     rating: Rating
     # The accepted answer closest to what was typed (shown as the correction).
     expected: str
-
-
-def base_language(code: str) -> str:
-    """'es-419' -> 'es': regional variants share their language's rules."""
-    return code.split("-", 1)[0]
 
 
 def normalize(text: str, lang: str) -> str:

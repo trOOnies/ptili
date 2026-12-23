@@ -1,34 +1,3 @@
 cefr: A1
 title: 🔍 More descriptions
 description: "Say how people feel and what things are like."
-items:
-  - {term: alto, translations: [tall, high], pos: adj}
-  - {term: corto, translations: ["short (in length)", short], pos: adj, notes: "For things. A short person is bajo."}
-  - {term: bajo, translations: [low, "short (person)"], pos: adj}
-  - {term: largo, translations: [long], pos: adj, notes: "A false friend: large is grande."}
-  - {term: fácil, translations: [easy], pos: adj}
-  - {term: difícil, translations: [difficult, hard], pos: adj}
-  - {term: lleno, translations: [full], pos: adj}
-  - {term: vacío, translations: [empty], pos: adj}
-  - {term: abierto, translations: ["open (not closed)", open], pos: adj}
-  - {term: cerrado, translations: [closed, shut], pos: adj}
-  - {term: primero, alternatives: [primer, primera], translations: [first], pos: adj, notes: "Before a masculine noun: el primer día."}
-  - {term: último, translations: [last], pos: adj}
-  - {term: libre, translations: ["free (not busy)", free], pos: adj, notes: "Costing nothing is gratis."}
-  - {term: ocupado, translations: [busy], pos: adj}
-  - {term: cansado, translations: [tired], pos: adj}
-  - {term: feliz, alternatives: [contento, alegre], translations: [happy], pos: adj, notes: "With estar for today's mood: estoy feliz."}
-  - {term: triste, translations: [sad], pos: adj}
-  - {term: joven, translations: [young], pos: adj}
-  - {term: importante, translations: [important], pos: adj}
-  - {term: mismo, translations: [same], pos: adj, notes: "El mismo día: the same day."}
-  - {term: diferente, alternatives: [distinto], translations: [different], pos: adj}
-  - {term: rápido, translations: [fast, quick], pos: adj}
-  - {term: lento, translations: [slow], pos: adj}
-  - {term: limpio, translations: [clean], pos: adj}
-  - {term: sucio, translations: [dirty], pos: adj}
-  - {term: interesante, translations: [interesting], pos: adj}
-  - {term: inglés, alternatives: [inglesa], translations: [English], pos: adj}
-  - {term: estadounidense, alternatives: [americano], translations: [American], pos: adj}
-  - {key: cloze-cansada-maria, kind: cloze, term: "María está ___.", answer: cansada, translations: ["María is tired."], notes: "María is feminine, so -a."}
-  - {key: cloze-primera-vez, kind: cloze, term: "Es la ___ vez.", answer: primera, translations: ["It's the first time."], notes: "Vez is feminine."}

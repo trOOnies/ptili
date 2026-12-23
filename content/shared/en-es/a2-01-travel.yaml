@@ -1,0 +1,30 @@
+cards:
+  - {es: el viaje, en: [trip, journey, travel], pos: noun, gender: m, example: {es: ¡Buen viaje!, en: Have a good trip!}}
+  - {es: viajar, en: to travel, pos: verb}
+  - {es: el tren, en: train, pos: noun, gender: m}
+  - {es-419: [el autobús, el bus, el camión, el colectivo], es-ES: el autobús, en: bus, pos: noun, gender: m, notes: {es-419: 'Many local words: el camión in Mexico, el colectivo in Argentina, la guagua in the Caribbean. El autobús is understood everywhere.', es-ES: Also el bus. A long-distance coach is also el autocar.}}
+  - {es: el avión, en: [plane, airplane, aeroplane], pos: noun, gender: m, notes: {es: 'En avión: by plane.'}}
+  - {es-ES: el coche, es-419: [el carro, el auto], en: car, pos: noun, gender: m, notes: {es-419: 'El auto in Argentina, Chile and Uruguay. In Spain, el coche.', es-ES: 'In Latin America, el carro or el auto.'}}
+  - {es: [la bicicleta, la bici], en: [bike, bicycle], pos: noun, gender: f}
+  - {es: el metro, en: [underground, subway, metro], pos: noun, gender: m}
+  - {es-419: [el boleto, el pasaje], en: ticket, pos: noun, gender: m, notes: {es-419: 'For travel, el pasaje is also common. El billete is a banknote.'}}
+  - {es: el aeropuerto, en: airport, pos: noun, gender: m}
+  - {es: el hotel, en: hotel, pos: noun, gender: m, notes: {es: The h is silent.}}
+  - {es-419: [la maleta, la valija], es-ES: la maleta, en: suitcase, pos: noun, gender: f, notes: {es-419: 'Hacer la maleta: to pack. La valija in Argentina and Uruguay.', es-ES: 'Hacer la maleta: to pack.'}}
+  - {es: el pasaporte, en: passport, pos: noun, gender: m}
+  - {es: la playa, en: beach, pos: noun, gender: f}
+  - {es: el mar, en: sea, pos: noun, gender: m}
+  - {es: la montaña, en: [mountain, mountains], pos: noun, gender: f}
+  - {es: las vacaciones, en: [holidays, holiday, vacation], pos: noun, gender: f, notes: {es: 'Always plural: estar de vacaciones (to be on holiday).'}}
+  - {es: salir, en: [to leave, to go out], pos: verb, learn: [es], notes: {es: 'Yo salgo. El tren sale a las tres: the train leaves at three.'}}
+  - {es: llegar, en: [to arrive, to get to], pos: verb}
+  - {es-419: manejar, es-ES: conducir, en: to drive, pos: verb, notes: {es-419: 'In Spain, conducir.', es-ES: 'Yo conduzco. In Latin America, manejar.'}}
+  - {es: a pie, en: on foot, pos: phrase, example: {es: Voy a pie., en: I'm walking.}}
+  - {es: tarde, en: late, pos: adv, notes: {es: 'Llegar tarde: to be late. Early is temprano. La tarde is the afternoon.', en: 'Llegar tarde: be late.'}}
+  - {es-ES: el billete, en: [ticket, banknote], pos: noun, gender: m, learn: [es-ES], notes: {es-ES: 'Also a banknote: un billete de diez euros. In Latin America, a ticket is el boleto.'}}
+  - {kind: cloze, es: Ayer ___ el tren., en: I took the train yesterday., answer: tomé, notes: {es: '-ar verbs in the preterite: tomé, tomaste, tomó...'}}
+  - {kind: cloze, es-419: El verano pasado ___ a Cartagena., en: Last summer we went to Cartagena., answer: fuimos, notes: {es-419: 'Ir is irregular in the past: fui, fuiste, fue, fuimos...'}}
+  - {kind: cloze, es-419: Hoy ___ arroz con pollo., en: I had chicken and rice today., answer: comí, key: {es-419: cloze-comi-hoy}, notes: {es-419: 'Latin America uses the preterite for things that happened today, too.'}}
+  - {kind: cloze, es: Ella ___ a las ocho., en: She arrived at eight o'clock., answer: llegó}
+  - {kind: cloze, es-ES: El verano pasado ___ a Málaga., en: Last summer we went to Málaga., answer: fuimos, notes: {es-ES: 'Ir is irregular in the past: fui, fuiste, fue, fuimos...'}}
+  - {kind: cloze, es-ES: Hoy ___ comido paella., en: I've had paella today., answer: he, key: {es-ES: cloze-he-comido}, notes: {es-ES: 'In Spain, things that happened today use the perfect: he comido, has ido, ha llegado.'}}

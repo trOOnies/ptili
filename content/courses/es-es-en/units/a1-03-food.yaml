@@ -1,28 +1,3 @@
 cefr: A1
 title: 🍎 Food and drink
 description: Order at a café and talk about meals.
-items:
-  - {term: el pan, translations: [bread], pos: noun, gender: m}
-  - {term: el agua, translations: [water], pos: noun, gender: f, notes: "Feminine, but takes \"el\" because it starts with a stressed a: el agua fría."}
-  - {term: el vino, translations: [wine], pos: noun, gender: m}
-  - {term: el café, translations: [coffee], pos: noun, gender: m}
-  - {term: la leche, translations: [milk], pos: noun, gender: f}
-  - {term: la manzana, translations: [apple], pos: noun, gender: f}
-  - {term: el queso, translations: [cheese], pos: noun, gender: m}
-  - {term: el pescado, translations: [fish], pos: noun, gender: m, notes: "Fish as food. A live fish is \"el pez\"."}
-  - {term: la carne, translations: [meat], pos: noun, gender: f}
-  - {term: el huevo, translations: [egg], pos: noun, gender: m}
-  - {term: el zumo, translations: [juice], pos: noun, gender: m, example: "Un zumo de naranja, por favor.", example_translation: "An orange juice, please.", notes: "In Latin America, el jugo."}
-  - {term: la patata, translations: [potato], pos: noun, gender: f, notes: "Patatas bravas: fried potatoes with a spicy sauce. In Latin America, la papa."}
-  - {term: la cerveza, translations: [beer], pos: noun, gender: f}
-  - {term: el azúcar, translations: [sugar], pos: noun, gender: m}
-  - {term: el helado, translations: [ice cream], pos: noun, gender: m}
-  - {term: el desayuno, translations: [breakfast], pos: noun, gender: m}
-  - {term: la comida, translations: [lunch, food, meal], pos: noun, gender: f, notes: "In Spain, lunch is la comida, eaten around two o'clock. El almuerzo is a mid-morning snack."}
-  - {term: la cena, translations: [dinner], pos: noun, gender: f}
-  - {term: comer, translations: [to eat], pos: verb, example: "Comemos a las dos.", example_translation: "We eat at two."}
-  - {term: beber, translations: [to drink], pos: verb}
-  - {term: tengo hambre, translations: ["I'm hungry", I am hungry], pos: phrase, notes: "Literally \"I have hunger\"."}
-  - {key: cloze-la-manzana, kind: cloze, term: "___ manzana es roja.", answer: la, translations: [The apple is red.]}
-  - {key: cloze-el-queso, kind: cloze, term: "___ queso es de España.", answer: el, translations: [The cheese is from Spain.]}
-  - {key: cloze-un-cafe, kind: cloze, term: "Quiero ___ café, por favor.", answer: un, translations: ["I want a coffee, please."]}

@@ -1,0 +1,28 @@
+cards:
+  - {es: el cuerpo, en: body, pos: noun, gender: m}
+  - {es: la cabeza, en: head, pos: noun, gender: f}
+  - {es: los ojos, en: eyes, pos: noun, gender: m, notes: {es: 'One eye: el ojo.'}}
+  - {es: la oreja, en: ear, pos: noun, gender: f, notes: {es: 'The inner ear, and hearing, is el oído.'}}
+  - {es: la nariz, en: nose, pos: noun, gender: f}
+  - {es: la boca, en: mouth, pos: noun, gender: f}
+  - {es: el diente, en: tooth, pos: noun, gender: m}
+  - {es: el brazo, en: arm, pos: noun, gender: m}
+  - {es: la mano, en: hand, pos: noun, gender: f, notes: {es: 'Feminine, even though it ends in -o.'}}
+  - {es: la pierna, en: leg, pos: noun, gender: f}
+  - {es: el pie, en: foot, pos: noun, gender: m}
+  - {es: la espalda, en: back, pos: noun, gender: f}
+  - {es: [el estómago, la barriga], en: stomach, pos: noun, gender: m}
+  - {es-419: [los lentes, los anteojos], es-ES: las gafas, en: [glasses, spectacles], pos: noun, notes: {es-419: 'Always plural. Sunglasses: los lentes de sol. In Spain, las gafas.', es-ES: 'Always plural. Sunglasses: las gafas de sol. In Latin America, los lentes or los anteojos.'}}
+  - {es: la salud, en: health, pos: noun, gender: f, example: {es: ¡Salud!, en: Cheers! / Bless you!}}
+  - {es: [enfermo, enferma], en: [ill, sick], pos: adj, key: {en: sick}, notes: {es: 'With estar: estoy enfermo (enferma for a woman).'}}
+  - {es: la fiebre, en: [fever, temperature], pos: noun, gender: f}
+  - {es-419: [el resfriado, el resfrío], es-ES: [el resfriado, el catarro], en: [a cold, cold], pos: noun, gender: m, notes: {es-419: 'Estoy resfriado: I have a cold. El resfrío in the Southern Cone; in Mexico and Colombia, la gripa.', es-ES: 'Estoy resfriado: I have a cold.'}}
+  - {es: [la medicina, el medicamento], en: [medicine, medication], pos: noun, gender: f}
+  - {es: la farmacia, en: [pharmacy, chemist's, drugstore], pos: noun, gender: f}
+  - {es: la cita, en: [appointment, date], pos: noun, gender: f}
+  - {es: me duele, en: [it hurts, my ... hurts], pos: phrase, notes: {es: 'Works like gustar: me duele la cabeza (my head hurts), me duelen los pies (my feet hurt).'}}
+  - {es: sentirse, en: to feel, pos: verb, example: {es: No me siento bien., en: I don't feel well.}, notes: {es: 'E becomes ie: me siento.'}}
+  - {es-ES: estar constipado, en: to have a cold, pos: phrase, learn: [es-ES], notes: {es-ES: 'A false friend: in Spain it means you have a cold, not that you''re constipated.'}}
+  - {kind: cloze, es: Me ___ la cabeza., en: I have a headache., answer: duele}
+  - {kind: cloze, es: Me ___ los pies., en: My feet hurt., answer: duelen, notes: {es: 'Plural body part, plural verb.'}}
+  - {kind: cloze, es: Tengo dolor ___ estómago., en: I have a stomach ache., answer: de, key: {es: cloze-dolor-de}}

@@ -1,0 +1,36 @@
+cards:
+  - {es: hola, en: [hello, hi], pos: interj, example: {es: 'Hola, ¿qué tal?', en: 'Hi, how''s it going?'}}
+  - {es: buenos días, en: good morning, pos: phrase}
+  - {es: buenas tardes, en: good afternoon, pos: phrase}
+  - {es: buenas noches, en: [good evening, good night], pos: phrase, learn: [es]}
+  - {es: [adiós, chau], en: [goodbye, bye], pos: interj}
+  - {es: hasta luego, en: see you later, pos: phrase}
+  - {es-419: [chao, chau], en: [bye, see you], pos: interj, learn: [es-419], notes: {es-419: 'Very common when leaving, from the Italian ciao. Spelled chau in Argentina and Uruguay.'}}
+  - {es: por favor, en: please, pos: phrase}
+  - {es: gracias, en: [thank you, thanks], pos: interj, example: {es: Muchas gracias., en: Thank you very much.}}
+  - {es: de nada, en: [you're welcome, you are welcome], pos: phrase}
+  - {es: [perdón, lo siento], en: [sorry, excuse me], pos: interj, notes: {en: Para pedir perdón. Para pedir permiso o llamar la atención se dice excuse me.}}
+  - {es: sí, en: 'yes', pos: adv, notes: {es: 'Without the accent, "si" means "if".'}}
+  - {es: 'no', en: 'no', pos: adv}
+  - {es: ['¿cómo estás?', '¿cómo está usted?'], en: 'how are you?', pos: phrase, notes: {es: 'Informal. Formal: ¿cómo está usted?'}}
+  - {es: bien, en: [well, fine, good], pos: adv, key: {en: fine}, example: {es: 'Estoy bien, gracias.', en: 'I''m fine, thanks.'}}
+  - {es: [me llamo, mi nombre es], en: my name is, pos: phrase, example: {es: Me llamo Lucía., en: My name is Lucía.}}
+  - {es: [mucho gusto, encantado], en: nice to meet you, pos: phrase}
+  - {es: yo, en: I, pos: pron, notes: {en: Siempre se escribe con mayúscula.}}
+  - {es: [tú, usted, ustedes], en: you, pos: pron, notes: {es-419: 'Informal, one person. Without the accent, "tu" means "your". In Argentina, Uruguay and parts of Central America, people say vos instead.', es-ES: 'Informal, one person. Without the accent, "tu" means "your".', en: 'En inglés hay una sola palabra para tú, usted y ustedes.'}}
+  - {es: usted, en: you (formal), pos: pron, learn: [es], notes: {es: 'Formal, one person. Uses the same verb form as él and ella.'}}
+  - {es: él, en: he, pos: pron}
+  - {es: ella, en: she, pos: pron}
+  - {es-419: ustedes, en: [you (plural), you all, you guys], pos: pron, learn: [es-419], notes: {es-419: '"You" for several people, formal or not. Uses the same verb form as ellos: ¿Ustedes son de aquí?'}}
+  - {es-ES: vale, en: [OK, okay, all right], pos: interj, learn: [es-ES], example: {es-ES: '¿Quedamos a las ocho? —Vale.', en: 'Shall we meet at eight? —OK.'}, notes: {es-ES: 'Heard constantly in Spain. In Latin America, people say bueno or dale.'}}
+  - {es-ES: vosotros, en: [you (plural), you all, you guys], pos: pron, learn: [es-ES], notes: {es-ES: 'Informal "you" for several people, used in Spain. For a group of women: vosotras. The formal plural is ustedes.'}}
+  - {es: buenas noches (al llegar), en: good evening, pos: phrase, learn: [en], notes: {en: Para saludar por la noche. Para despedirse se dice good night.}}
+  - {es: buenas noches (al despedirse), en: good night, pos: phrase, learn: [en]}
+  - {es: [disculpe, permiso], en: excuse me, pos: phrase}
+  - {kind: cloze, es: Yo ___ estudiante., en: I am a student., answer: soy}
+  - {kind: cloze, es: '¿Cómo ___ tú?', en: 'How are you?', answer: estás}
+  - {kind: cloze, es-419: Ella ___ de México., en: She is from Mexico., answer: es}
+  - {kind: cloze, es-ES: Ella ___ de Sevilla., en: She is from Seville., answer: es}
+  - {kind: cloze, en: I ___ a student., es: Soy estudiante., answer: am}
+  - {kind: cloze, en: '___ you from Spain?', es: '¿Eres de España?', answer: are}
+  - {kind: cloze, en: She ___ from Mexico., es: Ella es de México., answer: is}

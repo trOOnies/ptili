@@ -1,33 +1,3 @@
 cefr: A1
 title: 🧩 Small words
 description: "And, but, with, without, something, nothing: the words that hold sentences together."
-items:
-  - {term: "y", alternatives: [e], translations: [and], pos: conj, notes: "Becomes e before an i- sound: padre e hijo."}
-  - {term: o, alternatives: [u], translations: [or], pos: conj, notes: "Becomes u before an o- sound: siete u ocho."}
-  - {term: pero, translations: [but], pos: conj}
-  - {key: si-if, term: si, translations: [if], pos: conj, notes: "Without an accent. Sí, with one, means \"yes\"."}
-  - {term: porque, translations: [because], pos: conj}
-  - {term: con, translations: [with], pos: prep, notes: "With me: conmigo. With you: contigo."}
-  - {term: sin, translations: [without], pos: prep}
-  - {term: para, alternatives: [por], translations: [for, in order to], pos: prep, notes: "Para for a purpose or a person; por for a reason or an exchange."}
-  - {term: en, translations: [in, "on", at], pos: prep}
-  - {term: sobre, alternatives: [encima de, en], translations: ["on", on top of, about], pos: prep}
-  - {term: de, translations: [from, of], pos: prep, notes: "De + el = del."}
-  - {term: este, alternatives: [esta], translations: [this], pos: adj, notes: "Este libro, esta casa. \"This\" on its own: esto."}
-  - {term: ese, alternatives: [esa, aquel, aquella], translations: [that], pos: adj, notes: "Ese for near you, aquel for far away. On its own: eso."}
-  - {term: también, translations: [also, too, as well], pos: adv}
-  - {term: solo, alternatives: [solamente, sólo, únicamente], translations: [only, just], pos: adv}
-  - {term: mucho, translations: [a lot, much], pos: adv, notes: "Before a noun it agrees: mucha agua, muchos libros."}
-  - {term: demasiado, translations: [too much, too], pos: adv}
-  - {term: más, translations: [more], pos: adv, notes: "With an accent."}
-  - {term: menos, translations: [less], pos: adv}
-  - {term: todo, translations: [everything, all], pos: pron}
-  - {term: nada, translations: [nothing, anything], pos: pron, notes: "With a verb before it, add no: no quiero nada."}
-  - {term: algo, translations: [something], pos: pron}
-  - {term: alguien, translations: [someone, somebody], pos: pron}
-  - {term: nadie, translations: [nobody, no one], pos: pron}
-  - {term: otro, alternatives: [otra], translations: [other], pos: adj, notes: "Never with un: otro café (another coffee)."}
-  - {term: cada, translations: [every, each], pos: adj, notes: "Every day is usually todos los días."}
-  - {key: cloze-sin-azucar, kind: cloze, term: "Bebo el café ___ azúcar.", answer: sin, translations: ["I drink my coffee without sugar."]}
-  - {key: cloze-no-nada, kind: cloze, term: "No entiendo ___.", answer: nada, translations: ["I don't understand anything."], notes: "Two negatives are normal in Spanish."}
-  - {key: cloze-y-leche, kind: cloze, term: "Quiero pan ___ leche.", answer: "y", translations: ["I want bread and milk."]}

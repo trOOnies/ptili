@@ -1,0 +1,28 @@
+cards:
+  - {es: [el trabajo, el empleo], en: [work, job], pos: noun, gender: m, key: {en: job}, notes: {en: 'Job se cuenta (a job); work, no.'}}
+  - {es: la profesión, en: [profession, job, occupation], pos: noun, gender: f, example: {es: '¿A qué te dedicas?', en: 'What do you do for a living?'}}
+  - {es: la oficina, en: office, pos: noun, gender: f}
+  - {es: el médico, en: doctor, pos: noun, gender: m, notes: {es: A female doctor is la médica.}}
+  - {es: el enfermero, en: nurse, pos: noun, gender: m, notes: {es: A female nurse is la enfermera.}}
+  - {es: el profesor, en: [teacher, professor], pos: noun, gender: m, notes: {es: A female teacher is la profesora.}}
+  - {es: el estudiante, en: student, pos: noun, gender: mf, notes: {es: 'Same word for women: la estudiante.'}}
+  - {es: el ingeniero, en: engineer, pos: noun, gender: m}
+  - {es-419: [el mesero, el mozo], es-ES: el camarero, en: [waiter, server], pos: noun, gender: m, notes: {es-419: A waitress is la mesera. El mozo in Argentina; el camarero in Spain., es-ES: 'In Latin America, el mesero.'}}
+  - {es-419: [el vendedor, el dependiente], en: [shop assistant, salesperson, seller], pos: noun, gender: m, notes: {es-419: A saleswoman is la vendedora.}}
+  - {es-419: [la computadora, el computador], es-ES: el ordenador, en: computer, pos: noun, notes: {es-419: 'El computador in Colombia and Chile. In Spain, el ordenador.', es-ES: 'In Latin America, la computadora.'}}
+  - {es-419: el celular, es-ES: el móvil, en: [mobile phone, cell phone, mobile, phone], pos: noun, gender: m, notes: {es-419: 'In Spain, el móvil.', es-ES: 'In Latin America, el celular.'}}
+  - {es: la empresa, en: [company, business, firm], pos: noun, gender: f}
+  - {es: el compañero, en: [colleague, classmate, partner], pos: noun, gender: m, notes: {es: 'Compañero de trabajo: coworker. A woman is la compañera.'}}
+  - {es: el jefe, en: boss, pos: noun, gender: m, notes: {es: A female boss is la jefa.}}
+  - {es: la reunión, en: meeting, pos: noun, gender: f}
+  - {es: [el sueldo, el salario], en: [salary, wages, pay], pos: noun, gender: m}
+  - {es: la universidad, en: [university, college], pos: noun, gender: f}
+  - {es: la clase, en: [class, lesson, classroom], pos: noun, gender: f}
+  - {es: el examen, en: [exam, examination, test], pos: noun, gender: m, notes: {es: 'Plural: los exámenes.'}}
+  - {es: aprender, en: to learn, pos: verb, key: {en: learn}, notes: {es: 'Aprender a + infinitive: aprendo a nadar.'}}
+  - {es: estudiar, en: to study, pos: verb}
+  - {es: ganar, en: [to earn, to win], pos: verb}
+  - {es-ES: [el dependiente, el vendedor], en: [shop assistant, salesperson, clerk], pos: noun, gender: m, learn: [es-ES]}
+  - {kind: cloze, es: Yo ___ enfermera., en: I'm a nurse., answer: soy, key: {es: cloze-soy-enfermera}, notes: {es: 'Jobs use ser and no article: soy enfermera, not soy una enfermera.'}}
+  - {kind: cloze, es: Trabajo ___ una empresa grande., en: I work for a big company., answer: en, key: {es: cloze-en-empresa}}
+  - {kind: cloze, es: Nosotros ___ español en la universidad., en: We're learning Spanish at university., answer: aprendemos}

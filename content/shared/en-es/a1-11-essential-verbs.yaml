@@ -1,0 +1,34 @@
+cards:
+  - {es: ser, en: 'to be (identity, origin)', pos: verb, learn: [es], notes: {es: 'Irregular: soy, eres, es, somos, son. For places and feelings use estar.'}}
+  - {es: estar, en: 'to be (place, state)', pos: verb, learn: [es], notes: {es: 'Estoy, estás, está, estamos, están. Estoy en casa. Estoy cansado.'}}
+  - {es: [tener, haber], en: to have, pos: verb, key: {en: have}, notes: {es: 'Irregular: tengo, tienes, tiene, tenemos, tienen.', en: 'I have, she has. Pasado irregular: had.'}}
+  - {es: quedarse, en: to stay, pos: verb, key: {en: stay}, notes: {es: 'Reflexive: me quedo en casa.'}}
+  - {es: decir, en: to say, pos: verb, key: {en: say}, notes: {es: 'Digo, dices, dice. Also "to tell".', en: 'Say something. Pasado irregular: said.'}}
+  - {es: dar, en: to give, pos: verb, key: {en: give}, notes: {es: 'Irregular: doy, das, da.', en: 'Pasado irregular: gave.'}}
+  - {es: poner, en: to put, pos: verb, key: {en: put}, notes: {es: 'Pongo, pones, pone.', en: 'No cambia en pasado: put.'}}
+  - {es: encontrar, en: to find, pos: verb, key: {en: find}, notes: {es: 'Encuentro, encuentras, encuentra.', en: 'Pasado irregular: found.'}}
+  - {es: [preguntar, pedir], en: to ask, pos: verb, key: {en: ask}, notes: {es: For a question. To ask for something is pedir., en: 'Pedir algo es ask for: ask for help.'}}
+  - {es: pedir, en: [to ask for, to order], pos: verb, notes: {es: 'Pido, pides, pide. Also in a restaurant.'}}
+  - {es: [responder, contestar], en: [to answer, to reply], pos: verb, key: {en: answer}, notes: {en: La w no suena.}}
+  - {es: [volver, regresar], en: [to come back, to return, go back], pos: verb, key: {en: come-back}, notes: {es: 'Vuelvo, vuelves, vuelve.'}}
+  - {es: entrar, en: [to enter, to go in, to come in], pos: verb, key: {en: enter}, notes: {es-419: 'Entrar a or entrar en: entrar a la casa.', es-ES: 'Followed by en: entrar en la casa.', en: 'Sin preposición: enter the room.'}}
+  - {es: llamar, en: [to call, to phone], pos: verb, key: {en: call}, notes: {es: 'Takes a for people: llamo a Ana.', en: 'Sin preposición: I call my mum.'}}
+  - {es: [encontrarse con, quedar con, reunirse con], en: to meet, pos: verb, learn: [es], notes: {es: 'To meet for the first time: conocer.'}}
+  - {es: conocer, en: to know (a person or place), pos: verb, learn: [es], notes: {es: 'Conozco a Ana. To know a fact: saber.'}}
+  - {es: [oír, escuchar], en: to hear, pos: verb, key: {en: hear}, notes: {es: 'Oigo, oyes, oye.', en: 'Pasado irregular: heard.'}}
+  - {es: [empezar, comenzar], en: [to start, to begin], pos: verb, key: {en: start}, notes: {es: 'Empiezo, empiezas, empieza.'}}
+  - {es: [terminar, acabar], en: [to finish, to end], pos: verb, key: {en: finish}}
+  - {es: [tener que, deber], en: [to have to, must], pos: verb, notes: {es: 'Tengo que + infinitive: I have to.'}}
+  - {es: necesitar, en: to need, pos: verb, key: {en: need}}
+  - {es: [ser, estar], en: to be, pos: verb, key: {en: be}, learn: [en], notes: {en: 'Vale para ser y estar: I am, you are, he is, we are, they are.'}}
+  - {es: [contar, decir (a alguien)], en: to tell, pos: verb, key: {en: tell}, notes: {en: 'Lleva persona: tell me. Pasado irregular: told.'}}
+  - {es: [salir (a divertirse), salir], en: to go out, pos: verb, key: {en: go-out}, learn: [en]}
+  - {es: [conocer (por primera vez), encontrarse con, quedar con], en: to meet, pos: verb, key: {en: meet}, learn: [en], notes: {en: 'Pasado irregular: met.'}}
+  - {es: [deber, tener que], en: [must, have to], pos: verb, notes: {en: 'Sin to: I must go. Más común: I have to go.'}}
+  - {kind: cloze, es-419: Yo ___ bien Lima., en: I know Lima well., answer: conozco, key: {es-419: cloze-conozco-bien}, notes: {es-419: 'A place, so conocer, not saber.'}}
+  - {kind: cloze, es: Mañana ___ que trabajar., en: I have to work tomorrow., answer: tengo, key: {es: cloze-tengo-que}}
+  - {kind: cloze, es: Hoy ___ en casa., en: I'm at home today., answer: estoy, key: {es: cloze-estoy-en-casa}, notes: {es: Location uses estar.}}
+  - {kind: cloze, es-ES: Yo ___ bien Madrid., en: I know Madrid well., answer: conozco, key: {es-ES: cloze-conozco-bien}, notes: {es-ES: 'A place, so conocer, not saber.'}}
+  - {kind: cloze, en: She ___ two brothers., es: Ella tiene dos hermanos., answer: has, key: {en: cloze-she-has}}
+  - {kind: cloze, en: ___ me your name., es: Dime tu nombre., answer: Tell, key: {en: cloze-tell-me}, notes: {en: 'Con la persona justo detrás: tell, no say.'}}
+  - {kind: cloze, en: I have ___ work tomorrow., es: Mañana tengo que trabajar., answer: to, key: {en: cloze-have-to-work}}

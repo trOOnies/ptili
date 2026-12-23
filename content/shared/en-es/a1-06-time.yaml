@@ -1,0 +1,30 @@
+cards:
+  - {es: lunes, en: Monday, pos: noun, gender: m, notes: {es: Days of the week are not capitalised in Spanish., en: Los días de la semana siempre se escriben con mayúscula en inglés.}}
+  - {es: martes, en: Tuesday, pos: noun, gender: m}
+  - {es: miércoles, en: Wednesday, pos: noun, gender: m, notes: {en: 'Se pronuncia "uénsdei": la primera d no suena.'}}
+  - {es: jueves, en: Thursday, pos: noun, gender: m}
+  - {es: viernes, en: Friday, pos: noun, gender: m}
+  - {es: sábado, en: Saturday, pos: noun, gender: m}
+  - {es: domingo, en: Sunday, pos: noun, gender: m}
+  - {es: el día, en: day, pos: noun, gender: m, notes: {es: 'Masculine, even though it ends in -a.'}}
+  - {es: la semana, en: week, pos: noun, gender: f}
+  - {es: el mes, en: month, pos: noun, gender: m}
+  - {es: el año, en: year, pos: noun, gender: m, notes: {es: 'Don''t drop the tilde: ano means something else entirely.'}}
+  - {es: la hora, en: [hour, time], pos: noun, gender: f, notes: {es: Time on the clock. Time in general is el tiempo., en: 'La h no suena: an hour. Para preguntar la hora se usa time.'}}
+  - {es: hoy, en: today, pos: adv}
+  - {es: mañana, en: [tomorrow, morning], pos: adv, example: {es: ¡Hasta mañana!, en: See you tomorrow!}, notes: {es: 'La mañana is the morning: mañana por la mañana, tomorrow morning.'}}
+  - {es: ayer, en: yesterday, pos: adv}
+  - {es: ahora, en: now, pos: adv}
+  - {es: la tarde, en: [afternoon, evening], pos: noun, gender: f}
+  - {es: la noche, en: [night, evening], pos: noun, gender: f}
+  - {es: '¿qué hora es?', en: 'what time is it?', pos: phrase}
+  - {es: son las tres, en: [it's three o'clock, it is three o'clock], pos: phrase, notes: {en: O'clock solo se usa con la hora en punto.}}
+  - {es: y media, en: [half past, thirty], pos: phrase, example: {es: Son las cuatro y media., en: It's half past four.}}
+  - {es: la mañana, en: morning, pos: noun}
+  - {es: [la tarde, la noche (temprano)], en: evening, pos: noun, learn: [en], notes: {en: Desde que oscurece hasta la hora de dormir.}}
+  - {kind: cloze, es: ___ las dos., en: It's two o'clock., answer: son, key: {es: cloze-son-las-dos}}
+  - {kind: cloze, es: ___ la una., en: It's one o'clock., answer: es, key: {es: cloze-es-la-una}, notes: {es: 'One o''clock is singular: es la una.'}}
+  - {kind: cloze, es: ___ sábados voy a la playa., en: On Saturdays I go to the beach., answer: los, key: {es: cloze-los-sabados}, notes: {es: 'With los, a day means "every": los sábados, on Saturdays.'}}
+  - {kind: cloze, en: I go to the gym ___ Monday., es: Voy al gimnasio el lunes., answer: 'on', key: {en: cloze-on-monday}, notes: {en: 'Con los días se usa on: on Monday, on Sundays.'}}
+  - {kind: cloze, en: The train leaves ___ eight o'clock., es: El tren sale a las ocho., answer: at, key: {en: cloze-at-eight}, notes: {en: Con la hora se usa at.}}
+  - {kind: cloze, en: I drink coffee ___ the morning., es: Tomo café por la mañana., answer: in, key: {en: cloze-in-the-morning}, notes: {en: 'In the morning, in the afternoon, in the evening, pero at night.'}}

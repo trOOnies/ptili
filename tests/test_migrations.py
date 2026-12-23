@@ -1,8 +1,12 @@
 import pytest
 from alembic import command
-from sqlalchemy import create_engine, text
+from sqlalchemy import create_engine, select, text
 
+from ptili import db
 from ptili.cli import alembic_config
+from ptili.config import ROOT_DIR
+from ptili.models import Item
+from ptili.services.loader import load_content
 
 
 @pytest.mark.parametrize(
@@ -51,4 +55,92 @@ def test_spanish_course_becomes_spanish_spain(tmp_path):
     assert slugs() == ["es-es-en"]
     command.downgrade(alembic_config(url), "d11b62faa1f0")
     assert slugs() == ["es-en"]
+    engine.dispose()
+
+
+def test_items_become_shared_words_and_keep_progress(tmp_path):
+    url = f"sqlite:///{tmp_path / 'old.db'}"
+    command.upgrade(alembic_config(url), "5e1a9c3b7f20")
+    engine = create_engine(url)
+    when = "2026-12-20 10:00:00.000000"
+    with engine.begin() as conn:
+        for sql in (
+            "INSERT INTO languages VALUES ('es', 'Spanish', 'E'), ('es-ES', 'S', 'E'), "
+            "('en', 'English', 'E')",
+            "INSERT INTO courses (id, slug, target_lang, base_lang, title, description) VALUES "
+            "(1, 'en-es', 'en', 'es', 'T', ''), (2, 'es-es-en', 'es-ES', 'en', 'T', '')",
+            "INSERT INTO units (id, course_id, key, cefr, position, title, description) VALUES "
+            "(1, 1, 'a1-04-family', 'A1', 0, 'T', ''), (2, 2, 'a1-04-family', 'A1', 0, 'T', '')",
+            "INSERT INTO items (id, course_id, unit_id, key, position, kind, term, reading, "
+            "translations, alternatives, pos, gender, example, example_translation, notes, answer)"
+            " VALUES "
+            "(7, 1, 1, 'father', 0, 'word', 'father', '', '[\"el padre\"]', '[\"dad\"]', "
+            "'noun', '', 'My father.', 'Mi padre.', 'Nota', ''),"
+            "(8, 2, 2, 'el-padre', 0, 'word', 'el padre', '', '[\"father\"]', '[]', "
+            "'noun', 'm', '', '', '', ''),"
+            "(9, 2, 2, 'cloze-es', 1, 'cloze', 'Ella ___ alta.', '', '[\"She is tall.\"]', "
+            "'[\"ES\"]', '', '', '', '', '', 'es')",
+            f"INSERT INTO enrollments (id, course_id, enrolled_at, new_per_day) VALUES "
+            f"(1, 1, '{when}', 10), (2, 2, '{when}', 10)",
+            "INSERT INTO cards (id, enrollment_id, item_id, direction, state, due, reps, lapses, "
+            f"introduced_at) VALUES (1, 1, 7, 'recognize', 2, '{when}', 5, 0, '{when}'), "
+            f"(2, 2, 8, 'recognize', 2, '{when}', 6, 1, '{when}')",
+            "INSERT INTO review_log (id, card_id, enrollment_id, mode, rating, answer, correct, "
+            f"reviewed_at) VALUES (1, 1, 1, 'flip', 3, '', 1, '{when}')",
+        ):
+            conn.execute(text(sql))
+        before = conn.execute(text("SELECT * FROM items ORDER BY id")).mappings().all()
+
+    def progress():
+        with engine.connect() as conn:
+            cards = conn.execute(text("SELECT id, item_id, reps FROM cards ORDER BY id")).all()
+            return cards, conn.execute(text("SELECT card_id FROM review_log")).all()
+
+    expected = [(1, 7, 5), (2, 8, 6)], [(1,)]
+    command.upgrade(alembic_config(url), "head")
+    assert progress() == expected
+    with engine.connect() as conn:
+        assert conn.execute(text("PRAGMA foreign_key_check")).all() == []
+        assert conn.execute(text("SELECT count(*) FROM words")).scalar() == 3
+
+    # The content turns the two cards for "father" into one, and progress stays.
+    db.configure(url)
+    with db.session_factory()() as session:
+        load_content(session, ROOT_DIR / "content")
+        father, padre = session.get(Item, 7), session.get(Item, 8)
+        assert father.word_id == padre.word_id
+        assert father.term == "father" and padre.term == "el padre"
+    db.get_engine().dispose()
+    assert progress() == expected
+
+    command.downgrade(alembic_config(url), "5e1a9c3b7f20")
+    assert progress() == expected
+    with engine.connect() as conn:
+        rows = conn.execute(text("SELECT * FROM items WHERE id < 10 ORDER BY id")).mappings().all()
+    assert [r["term"] for r in rows][:2] == [r["term"] for r in before][:2]
+    assert rows[0]["translations"].startswith('["el padre"') and rows[1]["key"] == "el-padre"
+    engine.dispose()
+
+
+def test_downgrade_restores_the_items(tmp_path):
+    url = f"sqlite:///{tmp_path / 'new.db'}"
+    command.upgrade(alembic_config(url), "head")
+    db.configure(url)
+    with db.session_factory()() as session:
+        load_content(session, ROOT_DIR / "content")
+        columns = ("kind", "term", "reading", "answer", "pos", "example", "notes")
+        items = {
+            i.id: [getattr(i, c) for c in columns]
+            for i in session.scalars(select(Item))
+            if "(" not in "".join(i.word.texts[next(iter(i.word.texts))])
+        }
+    db.get_engine().dispose()
+    command.downgrade(alembic_config(url), "5e1a9c3b7f20")
+    engine = create_engine(url)
+    with engine.connect() as conn:
+        rows = conn.execute(text("SELECT * FROM items")).mappings().all()
+    old = {r["id"]: [r[c] for c in columns] for r in rows}
+    assert {k: v for k, v in old.items() if k in items and "(" not in v[1]} == {
+        k: v for k, v in items.items() if "(" not in old[k][1]
+    }
     engine.dispose()
