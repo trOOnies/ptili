@@ -17,7 +17,7 @@ items:
   - {term: il gelato, translations: [ice cream], pos: noun, gender: m}
   - {term: la colazione, translations: [breakfast], pos: noun, gender: f}
   - {term: il pranzo, translations: [lunch], pos: noun, gender: m}
-  - {term: la cena, translations: [dinner], pos: noun, gender: f}
+  - {term: la cena, translations: [dinner, supper], pos: noun, gender: f}
   - {term: mangiare, translations: [to eat], pos: verb, example: "Mangiamo la pizza stasera.", example_translation: "We're eating pizza tonight."}
   - {term: bere, translations: [to drink], pos: verb}
   - {term: ho fame, translations: ["I'm hungry", I am hungry], pos: phrase}

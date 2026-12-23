@@ -7,6 +7,7 @@ items:
   - {term: la mamma, translations: [mum, mom], pos: noun, gender: f}
   - {term: il padre, translations: [father], pos: noun, gender: m}
   - {term: il papà, translations: [dad], pos: noun, gender: m}
+  - {term: i genitori, translations: [parents], pos: noun, gender: m, notes: "False friend: i parenti are relatives, not parents."}
   - {term: il fratello, translations: [brother], pos: noun, gender: m}
   - {term: la sorella, translations: [sister], pos: noun, gender: f}
   - {term: il figlio, translations: [son], pos: noun, gender: m}
@@ -15,15 +16,17 @@ items:
   - {term: la moglie, translations: [wife], pos: noun, gender: f}
   - {term: il nonno, translations: [grandfather, grandpa], pos: noun, gender: m}
   - {term: la nonna, translations: [grandmother, grandma], pos: noun, gender: f}
-  - {term: l'amico, translations: [friend], pos: noun, gender: m, notes: "A female friend is l'amica."}
+  - {term: l'amico, translations: [friend], alternatives: [l'amica], pos: noun, gender: m, notes: "A female friend is l'amica."}
   - {term: il ragazzo, translations: [boy, boyfriend], pos: noun, gender: m}
   - {term: la ragazza, translations: [girl, girlfriend], pos: noun, gender: f}
   - {term: l'uomo, translations: [man], pos: noun, gender: m, notes: "Irregular plural: gli uomini."}
   - {term: la donna, translations: [woman], pos: noun, gender: f}
   - {term: il bambino, translations: [child, little boy, kid], pos: noun, gender: m}
   - {term: parlare, translations: [to speak, to talk], pos: verb}
-  - {term: abitare, translations: [to live], pos: verb, notes: "To live somewhere: Abito a Torino."}
+  - {term: abitare, translations: [to live], alternatives: [vivere], pos: verb, notes: "To live somewhere: Abito a Torino."}
   - {term: lavorare, translations: [to work], pos: verb}
+  - {key: cloze-mia-sorella, kind: cloze, term: "___ sorella abita a Roma.", answer: Mia, translations: [My sister lives in Rome.], notes: "No article before mio, tuo, suo... + one family member."}
+  - {key: cloze-il-mio-amico, kind: cloze, term: "Paolo è il ___ amico.", answer: mio, translations: [Paolo is my friend.], notes: "Outside the family, use the article: il mio amico."}
   - {key: cloze-abitiamo, kind: cloze, term: "Noi ___ a Milano.", answer: abitiamo, translations: [We live in Milan.]}
   - {key: cloze-parli, kind: cloze, term: "Tu ___ inglese?", answer: parli, translations: ["Do you speak English?"]}
   - {key: cloze-lavorano, kind: cloze, term: "Loro ___ molto.", answer: lavorano, translations: [They work a lot.]}

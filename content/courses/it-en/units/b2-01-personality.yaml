@@ -2,7 +2,7 @@ cefr: B2
 title: Personality and behaviour
 description: "Describe character, good qualities and flaws."
 items:
-  - {term: il carattere, translations: [character, personality, temper], pos: noun, gender: m, notes: "A character in a story is il personaggio."}
+  - {term: il carattere, translations: [character (temperament), personality, temper], pos: noun, gender: m, notes: "A character in a story is il personaggio."}
   - {term: l'atteggiamento, translations: [attitude], pos: noun, gender: m}
   - {term: comportarsi, translations: [to behave], pos: verb}
   - {term: il pregio, translations: [good quality, merit, strength], pos: noun, gender: m}

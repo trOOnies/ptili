@@ -5,7 +5,7 @@ items:
   - {term: il colore, translations: [colour, color], pos: noun, gender: m, example: "Di che colore è?", example_translation: "What colour is it?"}
   - {term: rosso, translations: [red], pos: adj, notes: "Feminine: rossa. Plural: rossi, rosse."}
   - {term: blu, translations: [blue, dark blue], pos: adj, notes: "Never changes: il mare blu, le macchine blu."}
-  - {term: azzurro, translations: [light blue, sky blue], pos: adj, notes: "The colour of the sky, and of Italy's national teams."}
+  - {term: azzurro, translations: [light blue, sky blue], alternatives: [celeste], pos: adj, notes: "The colour of the sky, and of Italy's national teams."}
   - {term: verde, translations: [green], pos: adj, notes: "Same form for masculine and feminine. Plural: verdi."}
   - {term: giallo, translations: [yellow], pos: adj}
   - {term: nero, translations: [black], pos: adj}
@@ -16,11 +16,11 @@ items:
   - {term: rosa, translations: [pink], pos: adj, notes: "Never changes. As a noun, la rosa is a rose."}
   - {term: grande, translations: [big, large, great], pos: adj}
   - {term: piccolo, translations: [small, little], pos: adj}
-  - {term: bello, translations: [beautiful, nice, handsome], pos: adj, example: "Che bella giornata!", example_translation: "What a beautiful day!"}
+  - {term: bello, translations: [beautiful, nice, handsome], pos: adj, example: "Che bella giornata!", example_translation: "What a beautiful day!", notes: "Shortens before a masculine noun: un bel libro, un bell'uomo."}
   - {term: brutto, translations: [ugly, bad], pos: adj, notes: "Brutto tempo: bad weather."}
   - {term: nuovo, translations: [new], pos: adj}
   - {term: vecchio, translations: [old], pos: adj, notes: "For people, anziano is more polite."}
-  - {term: buono, translations: [good], pos: adj, notes: "Good as in tasty or kind. Bene is the adverb: sto bene."}
+  - {term: buono, translations: [good], pos: adj, notes: "Good as in tasty or kind. Bene is the adverb: sto bene. Before most masculine nouns: buon, as in un buon vino."}
   - {term: caldo, translations: [hot, warm], pos: adj, notes: "Fa caldo: it's hot (weather). Ho caldo: I'm hot."}
   - {term: freddo, translations: [cold], pos: adj}
   - {term: molto, translations: [very, a lot], pos: adv, example: "La casa è molto grande.", example_translation: "The house is very big."}

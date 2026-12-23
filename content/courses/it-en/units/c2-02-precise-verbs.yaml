@@ -3,7 +3,7 @@ title: The exact verb
 description: Formal verbs that say in one word what others say in five.
 items:
   - {term: ribadire, translations: [to reiterate, to reaffirm], pos: verb, notes: "Adds -isc-: ribadisco."}
-  - {term: sancire, translations: [to sanction (by law), to ratify, to enshrine], pos: verb, notes: "Adds -isc-. I diritti sanciti dalla Costituzione."}
+  - {term: sancire, translations: [to enshrine (in law), to ratify, to sanction (by law)], pos: verb, notes: "Adds -isc-. I diritti sanciti dalla Costituzione."}
   - {term: avallare, translations: [to endorse, to back up], pos: verb}
   - {term: inficiare, translations: [to invalidate, to undermine], pos: verb}
   - {term: ledere, translations: [to harm (rights or interests), to infringe], pos: verb, notes: "Participle: leso."}

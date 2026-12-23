@@ -10,7 +10,7 @@ items:
   - {term: il primo, translations: [first course], pos: noun, gender: m, notes: "Usually pasta, rice or soup."}
   - {term: il secondo, translations: [main course, second course], pos: noun, gender: m, notes: "Usually meat or fish; vegetables are ordered separately."}
   - {term: il contorno, translations: [side dish], pos: noun, gender: m}
-  - {term: il dolce, translations: [dessert, sweet, cake], pos: noun, gender: m}
+  - {term: il dolce, translations: [dessert, sweet, cake], alternatives: [il dessert], pos: noun, gender: m}
   - {term: il conto, translations: [bill, check], pos: noun, gender: m, example: "Il conto, per favore.", example_translation: "The bill, please."}
   - {term: la mancia, translations: [tip], pos: noun, gender: f, notes: "Not expected in Italy, but welcome. Many places add il coperto (a cover charge)."}
   - {term: il piatto, translations: [plate, dish], pos: noun, gender: m}
@@ -19,7 +19,7 @@ items:
   - {term: la forchetta, translations: [fork], pos: noun, gender: f}
   - {term: il coltello, translations: [knife], pos: noun, gender: m}
   - {term: il cucchiaio, translations: [spoon], pos: noun, gender: m}
-  - {term: la verdura, translations: [vegetables, vegetable], pos: noun, gender: f, notes: "Usually singular, even for vegetables in general."}
+  - {term: la verdura, translations: [vegetables, vegetable], alternatives: [le verdure], pos: noun, gender: f, notes: "Usually singular, even for vegetables in general."}
   - {term: la frutta, translations: [fruit], pos: noun, gender: f, notes: "Fruit in general. One piece of fruit is un frutto."}
   - {term: il pollo, translations: [chicken], pos: noun, gender: m}
   - {term: assaggiare, translations: [to taste, to try], pos: verb, notes: "For food only. To try on clothes: provare."}

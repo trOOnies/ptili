@@ -20,7 +20,8 @@ The first three persons are identical, so add *io*, *tu* or *lui* when it isn't 
 
 Common irregulars: *essere → **sia***, *avere → **abbia***, *andare → **vada***,
 *fare → **faccia***, *potere → **possa***, *venire → **venga***, *dire → **dica***,
-*sapere → **sappia***, *stare → **stia***.
+*sapere → **sappia***, *stare → **stia***, *dare → **dia***, *volere → **voglia***,
+*dovere → **debba***.
 
 ## What triggers it
 

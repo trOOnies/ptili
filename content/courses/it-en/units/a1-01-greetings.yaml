@@ -19,10 +19,11 @@ items:
     translations: [good night]
     pos: interj
   - term: arrivederci
-    translations: [goodbye]
+    translations: [goodbye, bye]
     pos: interj
   - term: per favore
     translations: [please]
+    alternatives: [per piacere]
     pos: phrase
   - term: grazie
     translations: [thank you, thanks]
@@ -30,12 +31,13 @@ items:
     example: Grazie mille!
     example_translation: Thanks a lot!
   - term: prego
-    translations: [you're welcome]
-    alternatives: []
+    translations: [you're welcome, you are welcome]
+    alternatives: [di niente]
     pos: interj
     notes: Also means "please, go ahead" when offering something.
   - term: scusa
     translations: [sorry, excuse me]
+    alternatives: [scusi, mi dispiace]
     pos: interj
     notes: Informal. The formal version is "scusi".
   - term: sì
@@ -46,6 +48,7 @@ items:
     pos: adv
   - term: come stai?
     translations: ["how are you?"]
+    alternatives: ["come sta?"]
     pos: phrase
     notes: Informal. Formal is "come sta?".
   - term: bene
@@ -65,9 +68,8 @@ items:
     translations: [I]
     pos: pron
   - term: tu
-    translations: ["you"]
+    translations: ["you (one person, informal)"]
     pos: pron
-    notes: Informal, one person.
   - term: lui
     translations: [he]
     pos: pron
@@ -75,6 +77,16 @@ items:
     translations: [she]
     pos: pron
     notes: Written "Lei", it is also the formal "you".
+  - term: noi
+    translations: [we]
+    pos: pron
+  - term: voi
+    translations: ["you (several people)"]
+    pos: pron
+  - term: loro
+    translations: [they]
+    pos: pron
+    notes: Also means "their".
   - key: cloze-io-sono
     kind: cloze
     term: Io ___ inglese.
@@ -91,3 +103,8 @@ items:
     term: Lei ___ di Roma.
     answer: è
     translations: [She is from Rome.]
+  - key: cloze-noi-siamo
+    kind: cloze
+    term: Noi ___ amici.
+    answer: siamo
+    translations: [We are friends.]

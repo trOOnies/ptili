@@ -2,15 +2,15 @@ cefr: C2
 title: Proverbs
 description: "Folk wisdom, usually quoted by its first half alone."
 items:
-  - {term: chi va piano va sano e va lontano, translations: [slow and steady wins the race], alternatives: ["chi va piano, va sano e va lontano", chi va piano va sano, chi va piano], pos: phrase}
+  - {term: "chi va piano, va sano e va lontano", translations: [slow and steady wins the race], alternatives: [chi va piano va sano, chi va piano], pos: phrase}
   - {term: chi dorme non piglia pesci, translations: [the early bird catches the worm, "you snooze, you lose"], pos: phrase, notes: "Literally \"who sleeps catches no fish\"."}
   - {term: tra il dire e il fare c'è di mezzo il mare, translations: [easier said than done], alternatives: [fra il dire e il fare c'è di mezzo il mare, tra il dire e il fare], pos: phrase}
   - {term: l'abito non fa il monaco, translations: [don't judge a book by its cover, clothes don't make the man], pos: phrase, notes: "Literally \"the habit doesn't make the monk\"."}
   - {term: a caval donato non si guarda in bocca, translations: [don't look a gift horse in the mouth], alternatives: [a caval donato], pos: phrase}
   - {term: non è tutto oro quel che luccica, translations: [all that glitters is not gold], alternatives: [non è tutto oro quello che luccica, non è tutto oro ciò che luccica], pos: phrase}
-  - {term: chi la fa l'aspetti, translations: [what goes around comes around], alternatives: ["chi la fa, l'aspetti"], pos: phrase}
+  - {term: "chi la fa, l'aspetti", translations: [what goes around comes around], pos: phrase}
   - {term: il lupo perde il pelo ma non il vizio, translations: [a leopard can't change its spots], pos: phrase, notes: "Literally \"the wolf loses its fur but not its bad habits\"."}
-  - {term: a buon intenditor poche parole, translations: [a word to the wise is enough, a word to the wise], alternatives: [a buon intenditore poche parole], pos: phrase}
+  - {term: "a buon intenditor, poche parole", translations: [a word to the wise is enough, a word to the wise], alternatives: ["a buon intenditore, poche parole"], pos: phrase}
   - {term: meglio tardi che mai, translations: [better late than never], pos: phrase}
   - {term: chi troppo vuole nulla stringe, translations: ["grasp all, lose all"], pos: phrase}
   - {term: non dire gatto se non ce l'hai nel sacco, translations: [don't count your chickens before they hatch], alternatives: [non dire gatto finché non ce l'hai nel sacco, mai dire gatto se non ce l'hai nel sacco], pos: phrase}
@@ -18,9 +18,9 @@ items:
   - {term: una rondine non fa primavera, translations: [one swallow doesn't make a summer], pos: phrase, notes: "In Italian the swallow brings spring."}
   - {term: ride bene chi ride ultimo, translations: [he who laughs last laughs longest], pos: phrase}
   - {term: i panni sporchi si lavano in famiglia, translations: [don't wash your dirty linen in public, don't air your dirty laundry in public], pos: phrase}
-  - {term: patti chiari amicizia lunga, translations: [clear agreements make good friends], alternatives: ["patti chiari, amicizia lunga"], pos: phrase}
+  - {term: "patti chiari, amicizia lunga", translations: [clear agreements make good friends], pos: phrase}
   - {term: la gatta frettolosa ha fatto i gattini ciechi, translations: [haste makes waste, "more haste, less speed"], alternatives: [la gatta frettolosa fece i gattini ciechi, la gatta frettolosa fa i gattini ciechi], pos: phrase, notes: "Literally \"the hasty cat had blind kittens\"."}
-  - {term: occhio non vede cuore non duole, translations: ["out of sight, out of mind", "what the eye doesn't see, the heart doesn't grieve over"], alternatives: ["occhio non vede, cuore non duole"], pos: phrase}
+  - {term: "occhio non vede, cuore non duole", translations: ["out of sight, out of mind", "what the eye doesn't see, the heart doesn't grieve over"], pos: phrase}
   - {term: non tutto il male viene per nuocere, translations: [every cloud has a silver lining], pos: phrase, notes: "Literally \"not all evil comes to do harm\"."}
   - {key: cloze-ben-comincia, kind: cloze, term: "Chi ben comincia è a ___ dell'opera.", answer: metà, translations: ["Well begun is half done."]}
   - {key: cloze-al-cuor, kind: cloze, term: "Al cuor non si ___.", answer: comanda, translations: ["The heart wants what it wants."], notes: "Literally \"you can't give orders to the heart\"."}

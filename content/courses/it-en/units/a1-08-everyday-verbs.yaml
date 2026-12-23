@@ -13,16 +13,19 @@ items:
   - {term: dormire, translations: [to sleep], pos: verb}
   - {term: comprare, translations: [to buy], pos: verb}
   - {term: volere, translations: [to want], pos: verb, notes: "Voglio (I want). More polite: vorrei (I would like)."}
-  - {term: potere, translations: [can, to be able to], pos: verb, notes: "Posso, puoi, può. Followed by an infinitive: posso venire."}
+  - {term: potere, translations: [to be able to, can], pos: verb, notes: "Posso, puoi, può. Followed by an infinitive: posso venire."}
   - {key: piacere-verb, term: piacere, translations: [to like, to please], pos: verb, notes: "As a greeting, piacere! means \"nice to meet you\". Works backwards: mi piace il caffè (coffee pleases me). With plurals: mi piacciono i gatti."}
   - {term: prendere, translations: [to take, to have], pos: verb, notes: "For food and drink too: prendo un caffè (I'll have a coffee)."}
   - {term: alzarsi, translations: [to get up], pos: verb, notes: "Reflexive: mi alzo alle sette."}
   - {term: aprire, translations: [to open], pos: verb}
   - {term: chiudere, translations: [to close, to shut], pos: verb}
   - {term: capire, translations: [to understand], pos: verb, notes: "Adds -isc-: capisco, capisci, capisce, but capiamo.", example: "Non capisco.", example_translation: "I don't understand."}
-  - {term: sapere, translations: [to know], pos: verb, notes: "Know a fact or how to do something; io so. To know a person or place: conoscere."}
+  - {term: sapere, translations: ["to know (a fact, how to)"], pos: verb, notes: "Know a fact or how to do something; io so. To know a person or place: conoscere."}
   - {term: aspettare, translations: [to wait, to wait for], pos: verb, notes: "No preposition: aspetto l'autobus."}
   - {key: cloze-vado, kind: cloze, term: "Stasera ___ al cinema.", answer: vado, translations: ["I'm going to the cinema tonight."]}
   - {key: cloze-puoi, kind: cloze, term: "Tu ___ venire con noi?", answer: puoi, translations: ["Can you come with us?"]}
   - {key: cloze-facciamo, kind: cloze, term: "Noi ___ una torta.", answer: facciamo, translations: ["We're making a cake."]}
+  - {key: cloze-leggono, kind: cloze, term: "Loro ___ molti libri.", answer: leggono, translations: [They read a lot of books.], notes: "Loro ends in -ono for -ere and -ire verbs."}
+  - {key: cloze-apriamo, kind: cloze, term: "Noi ___ la finestra.", answer: apriamo, translations: ["We're opening the window."]}
+  - {key: cloze-mi-alzo, kind: cloze, term: "Io ___ alzo alle sette.", answer: mi, translations: [I get up at seven.], notes: "Reflexive verbs carry a pronoun: mi alzo, ti alzi, si alza."}
   - {key: cloze-piace, kind: cloze, term: "Mi ___ il cioccolato.", answer: piace, translations: [I like chocolate.]}

@@ -8,7 +8,7 @@ items:
   - {term: il tasso, translations: [rate], pos: noun, gender: m, notes: "Il tasso d'interesse: interest rate. Il tasso is also a badger."}
   - {term: il prestito, translations: [loan], pos: noun, gender: m}
   - {term: i risparmi, translations: [savings], pos: noun, gender: m}
-  - {term: il commercio, translations: [trade, commerce], pos: noun, gender: m}
+  - {term: il commercio, translations: ["trade (buying and selling)", commerce], pos: noun, gender: m}
   - {term: lo scambio, translations: [exchange], pos: noun, gender: m}
   - {term: il potere d'acquisto, translations: [purchasing power, buying power], pos: noun, gender: m}
   - {term: il ceto medio, translations: [middle class], pos: noun, gender: m}
@@ -28,6 +28,6 @@ items:
   - {term: la bozza, translations: [draft], pos: noun, gender: f}
   - {term: schierarsi, translations: [to take sides, to side], pos: verb, notes: "Schierarsi con: to side with."}
   - {term: stando a, translations: [according to (reports), going by], alternatives: [secondo, in base a], pos: phrase}
-  - {key: cloze-si-sarebbe-dimesso, kind: cloze, term: "Secondo la stampa, il ministro si ___ dimesso.", answer: sarebbe, translations: ["According to the press, the minister has resigned."], notes: "Journalists use the conditional for unconfirmed news."}
+  - {key: cloze-si-sarebbe-dimesso, kind: cloze, term: "Secondo la stampa, il ministro si ___ dimesso.", answer: sarebbe, translations: ["According to the press, the minister has reportedly resigned."], notes: "Journalists use the conditional for unconfirmed news. The plain è would present it as a fact."}
   - {key: cloze-a-pagare, kind: cloze, term: "Sono i giovani ___ pagare il prezzo più alto.", answer: a, translations: ["It's young people who pay the highest price."], notes: "Essere + subject + a + infinitive puts the focus on the subject."}
   - {key: cloze-lo-sanno-tutti, kind: cloze, term: "Che i prezzi siano aumentati, ___ sanno tutti.", answer: lo, translations: ["Everyone knows that prices have gone up."], notes: "A clause moved to the front is picked up by lo."}

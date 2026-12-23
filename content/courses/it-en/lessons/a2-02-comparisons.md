@@ -15,10 +15,13 @@ joins the article (*di + il = del*, *di + la = della*):
 
 ## Di or che?
 
-Use **che** when you compare two adjectives, verbs or things with a preposition:
+Use **che** when you compare two nouns, adjectives or verbs with each other, or before a
+preposition:
 
+- *Ho **più** scarpe **che** vestiti.* I have more shoes than clothes.
 - *È **più** bello **che** comodo.* It's more beautiful than comfortable.
 - *Mi piace **più** leggere **che** guardare la TV.* I like reading more than watching TV.
+- *Fa **più** caldo a Roma **che** a Milano.* It's hotter in Rome than in Milan.
 
 ## As ... as
 

@@ -44,3 +44,6 @@ hundreds more:
 
 Verbs ending in **-iare** (like *mangiare*) keep only one *i*: *tu mangi*,
 *noi mangiamo* (not *mangii*, *mangiiamo*).
+
+Verbs ending in **-care** and **-gare** add an *h* before *i*, to keep the hard sound:
+*giocare → tu giochi, noi giochiamo*; *pagare → tu paghi, noi paghiamo*.

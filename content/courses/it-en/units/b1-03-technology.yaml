@@ -23,7 +23,7 @@ items:
   - {term: collegarsi, translations: [to connect, to log in], alternatives: [connettersi], pos: verb}
   - {term: scaricare, translations: [to download], pos: verb, notes: "A phone with no battery is scarico."}
   - {term: caricare, translations: [to upload, to charge, to load], pos: verb}
-  - {term: salvare, translations: [to save], pos: verb, notes: "A file or a life. To save money or time: risparmiare."}
+  - {term: salvare, translations: [to save (a file or a life)], pos: verb, notes: "A file or a life. To save money or time: risparmiare."}
   - {term: cancellare, translations: [to delete, to erase, to cancel], pos: verb}
   - {term: aggiornare, translations: [to update], pos: verb}
   - {term: condividere, translations: [to share], pos: verb, notes: "Participle: condiviso."}

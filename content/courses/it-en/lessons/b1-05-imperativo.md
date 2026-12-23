@@ -31,6 +31,8 @@ present subjunctive.
 | essere | **sii** | sia |
 | avere | **abbi** | abbia |
 
+For *voi*, *essere* and *avere* have **siate** and **abbiate**.
+
 ## Saying "don't"
 
 For *tu*, use **non + infinitive**. For everyone else, just add *non*:

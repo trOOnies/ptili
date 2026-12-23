@@ -29,6 +29,7 @@ The endings never change, only the stem:
 | andare | **andrò** | vedere | **vedrò** |
 | fare | **farò** | venire | **verrò** |
 | stare | **starò** | volere | **vorrò** |
+| sapere | **saprò** | bere | **berrò** |
 
 ## Present or future?
 
@@ -54,4 +55,5 @@ The future also means "it's probably...":
 - *Che ore sono? **Saranno** le tre.* What time is it? It must be about three.
 
 > Tip: verbs in *-care* and *-gare* add an *h* to keep the hard sound: *cercare → cercherò*,
-> *pagare → pagherò*.
+> *pagare → pagherò*. Verbs in *-ciare* and *-giare* drop the *i*: *cominciare → comincerò*,
+> *mangiare → mangerò*.

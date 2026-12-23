@@ -4,7 +4,7 @@ description: "Rent a flat, do the housework and get things repaired."
 items:
   - {term: l'affitto, translations: [rent], pos: noun, gender: m}
   - {term: affittare, translations: [to rent, to rent out], pos: verb, notes: "For flats. To rent a car: noleggiare."}
-  - {term: il proprietario, translations: [owner, landlord], pos: noun, gender: m}
+  - {term: il proprietario, translations: [owner, landlord], alternatives: [il padrone di casa], pos: noun, gender: m}
   - {term: l'inquilino, translations: [tenant], pos: noun, gender: m}
   - {term: il vicino, translations: [neighbour, neighbor], pos: noun, gender: m, notes: "As an adverb, vicino means near."}
   - {term: il trasloco, translations: [move (of house), moving house], pos: noun, gender: m}
@@ -24,9 +24,9 @@ items:
   - {term: lavare, translations: [to wash], pos: verb}
   - {term: stirare, translations: [to iron], pos: verb}
   - {term: cucinare, translations: [to cook], pos: verb}
-  - {term: accendere, translations: [to turn on, to light], pos: verb, notes: "Participle: acceso."}
+  - {term: accendere, translations: [to turn on, to switch on, to light], pos: verb, notes: "Participle: acceso."}
   - {term: spegnere, translations: [to turn off, to switch off], pos: verb, notes: "Irregular: spengo, spegni. Participle: spento."}
-  - {term: la spazzatura, translations: [rubbish, garbage, trash], alternatives: [l'immondizia], pos: noun, gender: f, notes: "Portare fuori la spazzatura: to take out the rubbish."}
+  - {term: la spazzatura, translations: [rubbish, garbage, trash], alternatives: [l'immondizia, i rifiuti], pos: noun, gender: f, notes: "Portare fuori la spazzatura: to take out the rubbish."}
   - {key: cloze-dovremmo, kind: cloze, term: "Noi ___ comprare un frigorifero nuovo.", answer: dovremmo, translations: ["We should buy a new fridge."], notes: "The conditional of dovere means \"should\"."}
   - {key: cloze-potresti, kind: cloze, term: "Mi ___ aiutare, per favore?", answer: potresti, alternatives: [puoi], translations: ["Could you help me, please? (to a friend)"]}
   - {key: cloze-vorrei-affittare, kind: cloze, term: "Io ___ affittare un appartamento in centro.", answer: vorrei, translations: ["I would like to rent a flat in the centre."]}

@@ -15,9 +15,23 @@ items:
   - {term: dieci, translations: [ten], pos: num}
   - {term: undici, translations: [eleven], pos: num}
   - {term: dodici, translations: [twelve], pos: num}
-  - {term: venti, translations: [twenty], pos: num}
-  - {term: cento, translations: [one hundred, a hundred, hundred], pos: num}
-  - {term: mille, translations: [one thousand, a thousand, thousand], pos: num, notes: "Plural: duemila (two thousand)."}
+  - {term: tredici, translations: [thirteen], pos: num}
+  - {term: quattordici, translations: [fourteen], pos: num}
+  - {term: quindici, translations: [fifteen], pos: num}
+  - {term: sedici, translations: [sixteen], pos: num}
+  - {term: diciassette, translations: [seventeen], pos: num, notes: "From here to nineteen, dici- comes first."}
+  - {term: diciotto, translations: [eighteen], pos: num}
+  - {term: diciannove, translations: [nineteen], pos: num}
+  - {term: venti, translations: [twenty], pos: num, notes: "Tens lose their last vowel before uno and otto: ventuno, ventotto, but ventidue. Same for trentuno, quarantotto..."}
+  - {term: trenta, translations: [thirty], pos: num}
+  - {term: quaranta, translations: [forty], pos: num}
+  - {term: cinquanta, translations: [fifty], pos: num}
+  - {term: sessanta, translations: [sixty], pos: num}
+  - {term: settanta, translations: [seventy], pos: num}
+  - {term: ottanta, translations: [eighty], pos: num}
+  - {term: novanta, translations: [ninety], pos: num}
+  - {term: cento, translations: [one hundred, hundred], pos: num}
+  - {term: mille, translations: [one thousand, thousand], pos: num, notes: "Plural: duemila (two thousand)."}
   - term: quanti anni hai?
     translations: ["how old are you?"]
     pos: phrase
@@ -27,3 +41,4 @@ items:
     term: Ho venti ___.
     answer: anni
     translations: [I am twenty years old.]
+    notes: "In speech, venti anni usually becomes vent'anni."

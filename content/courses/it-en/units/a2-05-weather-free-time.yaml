@@ -3,9 +3,9 @@ title: Weather and free time
 description: Talk about the weather and the seasons, and make plans for the weekend.
 items:
   - {term: il tempo, translations: [weather, time], pos: noun, gender: m, example: "Che tempo fa?", example_translation: "What's the weather like?"}
-  - {term: fa bel tempo, translations: ["the weather's nice", "it's nice out"], pos: phrase, notes: "Fa brutto tempo: the weather's bad."}
-  - {term: piove, translations: ["it's raining", it rains], pos: verb}
-  - {term: nevica, translations: ["it's snowing", it snows], pos: verb}
+  - {term: fa bel tempo, translations: ["the weather's nice", the weather is nice, "it's nice weather", "it's nice out"], alternatives: [è bel tempo], pos: phrase, notes: "Fa brutto tempo: the weather's bad."}
+  - {term: piove, translations: ["it's raining", it is raining, it rains], pos: verb}
+  - {term: nevica, translations: ["it's snowing", it is snowing, it snows], pos: verb}
   - {term: il sole, translations: [sun], pos: noun, gender: m, notes: "C'è il sole: it's sunny."}
   - {term: la pioggia, translations: [rain], pos: noun, gender: f}
   - {term: il vento, translations: [wind], pos: noun, gender: m, notes: "C'è vento: it's windy."}
@@ -18,7 +18,7 @@ items:
   - {term: il fine settimana, translations: [weekend], pos: noun, gender: m, alternatives: [il weekend]}
   - {term: il tempo libero, translations: [free time, spare time, leisure], pos: noun, gender: m}
   - {term: lo sport, translations: [sport, sports], pos: noun, gender: m, notes: "Fare sport: to do sport, to exercise."}
-  - {term: giocare, translations: [to play], pos: verb, notes: "For games: giocare a calcio. For music: suonare la chitarra."}
+  - {term: giocare, translations: ["to play (a game or sport)"], pos: verb, notes: "For games: giocare a calcio. For music: suonare la chitarra."}
   - {term: nuotare, translations: [to swim], pos: verb}
   - {term: la musica, translations: [music], pos: noun, gender: f}
   - {term: il libro, translations: [book], pos: noun, gender: m}

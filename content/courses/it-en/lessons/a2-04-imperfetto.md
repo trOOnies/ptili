@@ -47,4 +47,4 @@ Two actions going on at the same time are both imperfect: *Io **cucinavo** e lui
 | conoscere | *conoscevo* (I knew) | *ho conosciuto* (I met) |
 
 > Tip: *di solito*, *sempre*, *ogni giorno* and *mentre* often go with the imperfect;
-> *ieri*, *una volta* and *all'improvviso* with the passato prossimo.
+> *ieri*, *all'improvviso* and *a un certo punto* (at one point) with the passato prossimo.

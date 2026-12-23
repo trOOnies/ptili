@@ -5,7 +5,7 @@ items:
   - {term: il governo, translations: [government], pos: noun, gender: m}
   - {term: il parlamento, translations: [parliament], pos: noun, gender: m}
   - {term: la legge, translations: [law], pos: noun, gender: f}
-  - {term: il diritto, translations: [right, law], pos: noun, gender: m, notes: "Il diritto di voto: the right to vote. As a subject, law."}
+  - {term: il diritto, translations: [right (entitlement), law], pos: noun, gender: m, notes: "Il diritto di voto: the right to vote. As a subject, law."}
   - {term: il dovere, translations: [duty], pos: noun, gender: m}
   - {term: il cittadino, translations: [citizen], pos: noun, gender: m}
   - {term: la cittadinanza, translations: [citizenship], pos: noun, gender: f}

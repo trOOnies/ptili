@@ -20,7 +20,7 @@ items:
   - {term: innamorarsi, translations: [to fall in love], pos: verb, notes: "Innamorarsi di: to fall in love with."}
   - {term: il fidanzato, translations: [fiancé, boyfriend], pos: noun, gender: m, notes: "Il ragazzo is also used for a boyfriend, la ragazza for a girlfriend."}
   - {term: lasciarsi, translations: [to break up, to split up], pos: verb}
-  - {term: litigare, translations: [to argue, to quarrel], pos: verb}
+  - {term: litigare, translations: [to argue, to quarrel], alternatives: [discutere], pos: verb}
   - {term: fare pace, translations: [to make up, to make peace], pos: phrase}
   - {term: andare d'accordo, translations: [to get along, to get on well], pos: phrase, example: "Vado d'accordo con mia suocera.", example_translation: "I get along with my mother-in-law."}
   - {term: fidarsi, translations: [to trust], pos: verb, notes: "Fidarsi di qualcuno: to trust someone."}

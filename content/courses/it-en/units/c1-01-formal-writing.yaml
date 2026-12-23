@@ -18,14 +18,14 @@ items:
   - {term: il mittente, translations: [sender], pos: noun, gender: m}
   - {term: il destinatario, translations: [recipient, addressee], pos: noun, gender: m}
   - {term: sollecitare, translations: [to chase up, to urge], pos: verb, example: "Vi scrivo per sollecitare una risposta.", example_translation: "I am writing to chase up a reply."}
-  - {term: usufruire, translations: [to make use of, to benefit from], pos: verb, notes: "Usufruire di uno sconto."}
+  - {term: usufruire, translations: [to make use of, to benefit from], alternatives: [avvalersi], pos: verb, notes: "Usufruire di uno sconto."}
   - {term: avvalersi, translations: [to make use of (a right), to avail oneself of], pos: verb, notes: "Avvalersi di. Participle: avvalso."}
   - {term: gentile, translations: [dear (formal), kind], pos: adj, notes: "Opens most formal letters: Gentile Dottoressa Rossi. Egregio is stiffer, and for men."}
   - {term: in merito a, translations: [regarding, with regard to, concerning], alternatives: [riguardo a, in relazione a], pos: phrase}
   - {term: ai sensi di, translations: [pursuant to, under], pos: phrase, notes: "Legal: ai sensi dell'articolo 5."}
   - {term: in attesa di un riscontro, translations: [awaiting your reply, looking forward to your reply], pos: phrase}
   - {term: cordiali saluti, translations: [kind regards, best regards, yours sincerely], alternatives: [distinti saluti], pos: phrase}
-  - {term: qualora, translations: [should, in the event that, if], pos: conj, notes: "Formal \"if\", always with the subjunctive."}
+  - {term: qualora, translations: [in the event that, should, if], pos: conj, notes: "Formal \"if\", always with the subjunctive."}
   - {key: cloze-qualora-avesse, kind: cloze, term: "___ avesse bisogno di chiarimenti, non esiti a contattarci.", answer: Qualora, alternatives: [Se, Nel caso, Nel caso in cui, Ove], translations: ["Should you need any clarification, do not hesitate to contact us."]}
   - {key: cloze-porgo, kind: cloze, term: "In attesa di un Suo riscontro, Le ___ cordiali saluti.", answer: porgo, alternatives: [invio], translations: ["I look forward to your reply and send you my kind regards."], notes: "Porgere saluti: a set phrase for closing a letter."}
   - {key: cloze-avvalersi-del, kind: cloze, term: "Il cliente può avvalersi ___ diritto di recesso.", answer: del, translations: ["The customer may exercise the right of withdrawal."]}

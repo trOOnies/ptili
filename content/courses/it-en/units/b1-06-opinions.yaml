@@ -4,7 +4,7 @@ description: "Say what you think, agree, disagree and give advice."
 items:
   - {term: l'opinione, translations: [opinion], pos: noun, gender: f}
   - {term: secondo me, translations: [in my opinion], alternatives: [a mio parere, per me], pos: phrase, notes: "Followed by the indicative: secondo me è vero."}
-  - {term: pensare, translations: [to think], pos: verb, notes: "Pensare a: to think about. Pensare di + infinitive: to plan to."}
+  - {term: pensare, translations: [to think], alternatives: [credere], pos: verb, notes: "Pensare a: to think about. Pensare di + infinitive: to plan to."}
   - {term: credere, translations: [to believe, to think], pos: verb}
   - {term: sembrare, translations: [to seem, to look like], pos: verb, example: "Mi sembra strano.", example_translation: "It seems strange to me."}
   - {term: avere ragione, translations: [to be right], pos: phrase}
@@ -22,7 +22,7 @@ items:
   - {term: il dubbio, translations: [doubt], pos: noun, gender: m}
   - {term: dubitare, translations: [to doubt], pos: verb}
   - {term: la verità, translations: [truth], pos: noun, gender: f}
-  - {term: la bugia, translations: [lie], pos: noun, gender: f}
+  - {term: la bugia, translations: [lie], alternatives: [la menzogna], pos: noun, gender: f}
   - {term: mentire, translations: [to lie], alternatives: [dire bugie], pos: verb}
   - {term: dipendere, translations: [to depend], pos: verb, notes: "Dipende da te: it depends on you."}
   - {term: sicuro, translations: [sure, certain, safe], pos: adj}

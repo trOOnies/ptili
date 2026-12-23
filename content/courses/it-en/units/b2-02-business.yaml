@@ -17,7 +17,7 @@ items:
   - {term: lo sciopero, translations: [strike], pos: noun, gender: m, notes: "Fare sciopero: to go on strike."}
   - {term: la concorrenza, translations: [competition (in business)], pos: noun, gender: f, notes: "A contest is una gara or un concorso."}
   - {term: il fatturato, translations: [turnover, revenue], pos: noun, gender: m}
-  - {term: il bilancio, translations: [budget, balance sheet], pos: noun, gender: m}
+  - {term: il bilancio, translations: [budget, balance sheet], alternatives: [il budget], pos: noun, gender: m}
   - {term: investire, translations: [to invest, to run over], pos: verb}
   - {term: la crescita, translations: [growth], pos: noun, gender: f}
   - {term: il mutuo, translations: [mortgage], pos: noun, gender: m}
@@ -27,7 +27,7 @@ items:
   - {term: firmare, translations: [to sign], pos: verb}
   - {term: fallire, translations: [to go bankrupt, to fail], pos: verb, notes: "To fail an exam is essere bocciato."}
   - {term: gestire, translations: [to run (a business), to manage], pos: verb, notes: "Adds -isc-: gestisco."}
-  - {term: la sede, translations: [head office, headquarters, branch], pos: noun, gender: f}
+  - {term: la sede, translations: [headquarters, head office, premises], pos: noun, gender: f, notes: "To stress that it's the head office: la sede centrale. A branch is una filiale."}
   - {key: cloze-si-parlano, kind: cloze, term: "In questa azienda si ___ molte lingue.", answer: parlano, translations: ["Many languages are spoken in this company."], notes: "With si, the verb agrees with the thing: lingue is plural."}
   - {key: cloze-e-stato-firmato, kind: cloze, term: "Il contratto ___ firmato ieri dal direttore.", answer: è stato, alternatives: [venne, fu], translations: ["The contract was signed by the manager yesterday."]}
   - {key: cloze-va-finito, kind: cloze, term: "Il progetto ___ finito entro venerdì.", answer: va, alternatives: [deve essere, dev'essere], translations: ["The project must be finished by Friday."], notes: "Andare + participle: something must be done."}

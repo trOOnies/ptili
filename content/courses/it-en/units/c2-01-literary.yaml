@@ -6,8 +6,8 @@ items:
   - {term: il crepuscolo, translations: [twilight, dusk], pos: noun, gender: m}
   - {term: l'oblio, translations: [oblivion], pos: noun, gender: m}
   - {term: l'ombra, translations: [shadow, shade], pos: noun, gender: f}
-  - {term: il fruscio, translations: [rustle, rustling], pos: noun, gender: m, notes: "Stress on the second-to-last i: fruscìo."}
-  - {term: il brusio, translations: [murmur (of voices), hum, buzz], pos: noun, gender: m}
+  - {term: il fruscio, translations: [rustle, rustling], pos: noun, gender: m, notes: "Stress on the i: fruscìo."}
+  - {term: il brusio, translations: [murmur (of voices), hum, buzz], pos: noun, gender: m, notes: "Stress on the i: brusìo."}
   - {term: il sussurro, translations: [whisper], pos: noun, gender: m}
   - {term: lo struggimento, translations: [yearning, longing], pos: noun, gender: m}
   - {term: effimero, translations: [ephemeral, fleeting], pos: adj}
@@ -16,7 +16,7 @@ items:
   - {term: fievole, translations: [feeble, faint], alternatives: [flebile, fioco], pos: adj}
   - {term: lieve, translations: [slight, light, gentle], pos: adj}
   - {term: tetro, translations: [gloomy, grim], pos: adj}
-  - {term: impervio, translations: [impassable, inaccessible], pos: adj}
+  - {term: impervio, translations: [impassable, inaccessible], pos: adj, notes: "Of paths and places. False friend: impervious is impermeabile or insensibile."}
   - {term: limpido, translations: [limpid, crystal clear, clear], pos: adj}
   - {term: struggente, translations: [heartbreaking, poignant], pos: adj}
   - {term: scorgere, translations: [to catch sight of, to glimpse, to make out], alternatives: [intravedere], pos: verb, notes: "Participle: scorto."}
@@ -27,6 +27,6 @@ items:
   - {term: lambire, translations: [to lap against, to brush against], pos: verb}
   - {term: destarsi, translations: [to awaken, to wake up], alternatives: [svegliarsi, ridestarsi], pos: verb, notes: "Literary for svegliarsi."}
   - {term: dileguarsi, translations: [to vanish, to fade away], alternatives: [svanire], pos: verb}
-  - {key: cloze-ebbe-letto, kind: cloze, term: "Appena ebbe ___ la lettera, scoppiò a piangere.", answer: letto, alternatives: [letta, finito], translations: ["As soon as she had read the letter, she burst into tears."], notes: "Trapassato remoto: passato remoto of avere + participle."}
+  - {key: cloze-ebbe-letto, kind: cloze, term: "Appena ebbe ___ la lettera, scoppiò a piangere.", answer: letto, alternatives: [letta], translations: ["As soon as she had read the letter, she burst into tears."], notes: "Trapassato remoto: passato remoto of avere + participle."}
   - {key: cloze-volgeva-al, kind: cloze, term: "Il sole volgeva ___ tramonto.", answer: al, translations: ["The sun was about to set."], notes: "Volgere al termine: to draw to a close."}
   - {key: cloze-naufragar, kind: cloze, term: "E il naufragar m'è ___ in questo mare.", answer: dolce, translations: ["And to be shipwrecked is sweet to me in this sea."], notes: "The last line of Leopardi's L'infinito (1819)."}

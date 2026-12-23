@@ -2,7 +2,7 @@ cefr: C1
 title: Advanced linking words
 description: "Concede, restrict and refine what you say."
 items:
-  - {term: tuttavia, translations: [however, nevertheless], alternatives: [però, ciononostante], pos: conj}
+  - {term: tuttavia, translations: [however, nevertheless], alternatives: [però, comunque, ciononostante], pos: conj}
   - {term: sebbene, translations: [although, even though], alternatives: [benché, nonostante, malgrado], pos: conj, notes: "With the subjunctive: sebbene sia tardi."}
   - {term: affinché, translations: [so that, in order that], alternatives: [perché], pos: conj, notes: "With the subjunctive."}
   - {term: purché, translations: [provided that, as long as], alternatives: [a patto che, a condizione che], pos: conj, notes: "With the subjunctive."}

@@ -26,8 +26,8 @@ items:
   - {term: la fetta, translations: [slice], pos: noun, gender: f}
   - {term: crudo, translations: [raw], pos: adj, notes: "Prosciutto crudo is cured ham."}
   - {term: cotto, translations: [cooked], pos: adj}
-  - {term: salato, translations: [salty, savoury], pos: adj}
+  - {term: salato, translations: [salty, savoury, savory], pos: adj}
   - {term: piccante, translations: [spicy, hot], pos: adj}
-  - {key: cloze-aggiunga, kind: cloze, term: "Signora, ___ un pizzico di sale.", answer: aggiunga, translations: ["Madam, add a pinch of salt."], notes: "The formal imperative is the same as the subjunctive."}
+  - {key: cloze-aggiunga, kind: cloze, term: "Signora, ___ un pizzico di sale.", answer: aggiunga, alternatives: [metta], translations: ["Madam, add a pinch of salt."], notes: "The formal imperative is the same as the subjunctive."}
   - {key: cloze-mettila, kind: cloze, term: "Taglia la cipolla e ___ in padella.", answer: mettila, translations: ["Chop the onion and put it in the pan. (to a friend)"], notes: "Pronouns are attached to the end of the tu imperative."}
   - {key: cloze-non-aprire, kind: cloze, term: "Marco, non ___ il forno!", answer: aprire, translations: ["Marco, don't open the oven!"], notes: "Negative tu imperative: non + infinitive."}

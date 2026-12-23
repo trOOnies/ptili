@@ -30,6 +30,9 @@ Most verbs use **avere**. Verbs of movement or change of state usually use **ess
 
 > andare, venire, arrivare, partire, entrare, uscire, tornare, restare, stare, nascere, morire
 
+Watch out: verbs that describe *how* you move, not where to, take **avere**: *ho viaggiato*
+(I travelled), *ho camminato* (I walked), *ho nuotato* (I swam).
+
 Reflexive verbs also use *essere*: *mi sono alzato* (I got up).
 
 ## Agreement with essere

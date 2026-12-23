@@ -16,9 +16,9 @@ summary: "Integerrimo, celeberrimo, and what -ino, -one, -accio and -astro reall
 | benefico | benefic**entissimo** |
 | benevolo | benevol**entissimo** |
 
-Some comparatives also come straight from Latin: *ottimo, pessimo, massimo, minimo, sommo,
-infimo, estremo, intimo*. They're already absolute, so avoid *più ottimo*. The same goes for
-*più migliore*.
+Some superlatives come straight from Latin with a form of their own: *ottimo, pessimo, massimo, minimo, sommo,
+infimo, estremo, intimo*. They already mean "extremely" or "most", so avoid *più ottimo*. *Migliore,
+peggiore, maggiore* and *minore* already contain "more", so *più migliore* is wrong too.
 
 ## Suffixes that colour a word
 

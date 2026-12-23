@@ -42,7 +42,8 @@ Some everyday expressions use *avere*:
 
 - *Ho fame.* I'm hungry (literally: I have hunger).
 - *Hai sete?* Are you thirsty?
-- *Ho venti anni.* I'm twenty (literally: I have twenty years).
+- *Ho venti anni.* I'm twenty (literally: I have twenty years). In speech, usually
+  *vent'anni*.
 
 ## Dropping the pronoun
 

@@ -3,16 +3,16 @@ title: Work and study
 description: Talk about jobs, the workplace and your studies.
 items:
   - {term: il lavoro, translations: [work, job], pos: noun, gender: m, example: "Che lavoro fai?", example_translation: "What do you do for a living?"}
-  - {term: il mestiere, translations: [job, trade, profession], pos: noun, gender: m}
+  - {term: il mestiere, translations: ["trade (occupation)", job, profession], pos: noun, gender: m}
   - {term: l'ufficio, translations: [office], pos: noun, gender: m}
-  - {term: il medico, translations: [doctor], pos: noun, gender: m, notes: "Used for women too: lei è medico."}
-  - {term: l'infermiere, translations: [nurse], pos: noun, gender: m, notes: "A female nurse is l'infermiera."}
-  - {term: l'insegnante, translations: [teacher], pos: noun, gender: mf, notes: "Same word for men and women."}
-  - {term: lo studente, translations: [student], pos: noun, gender: m, notes: "A female student is la studentessa."}
+  - {term: il medico, translations: [doctor], alternatives: [il dottore, la dottoressa], pos: noun, gender: m, notes: "Used for women too: lei è medico."}
+  - {term: l'infermiere, translations: [nurse], alternatives: [l'infermiera], pos: noun, gender: m, notes: "A female nurse is l'infermiera."}
+  - {term: l'insegnante, translations: [teacher], alternatives: [il professore, la professoressa], pos: noun, gender: mf, notes: "Same word for men and women."}
+  - {term: lo studente, translations: [student], alternatives: [la studentessa], pos: noun, gender: m, notes: "A female student is la studentessa."}
   - {term: l'ingegnere, translations: [engineer], pos: noun, gender: m}
   - {term: il cameriere, translations: [waiter, server], pos: noun, gender: m, notes: "A waitress is la cameriera."}
-  - {term: il commesso, translations: [shop assistant, salesperson, clerk], pos: noun, gender: m, notes: "A saleswoman is la commessa."}
-  - {term: l'azienda, translations: [company, business, firm], pos: noun, gender: f}
+  - {term: il commesso, translations: [shop assistant, salesperson, clerk], alternatives: [la commessa], pos: noun, gender: m, notes: "A saleswoman is la commessa."}
+  - {term: l'azienda, translations: [company, business, firm], alternatives: [la ditta, l'impresa, la società], pos: noun, gender: f}
   - {term: il collega, translations: [colleague, coworker], pos: noun, gender: mf, notes: "Plural: i colleghi, le colleghe."}
   - {term: il capo, translations: [boss, head], pos: noun, gender: m}
   - {term: la riunione, translations: [meeting], pos: noun, gender: f}
@@ -24,5 +24,5 @@ items:
   - {term: studiare, translations: [to study], pos: verb}
   - {term: guadagnare, translations: [to earn], pos: verb}
   - {key: cloze-faccio-infermiera, kind: cloze, term: "Io ___ l'infermiera.", answer: faccio, translations: [I'm a nurse.], notes: "Two ways to give your job: faccio l'infermiera, or sono infermiera (no article)."}
-  - {key: cloze-in-azienda, kind: cloze, term: "Lavoro ___ una grande azienda.", answer: in, translations: [I work for a big company.]}
+  - {key: cloze-in-azienda, kind: cloze, term: "Lavoro ___ una grande azienda.", answer: in, alternatives: [per], translations: [I work for a big company.], notes: "Lavorare in names the workplace; lavorare per, the employer."}
   - {key: cloze-impariamo, kind: cloze, term: "Noi ___ l'italiano all'università.", answer: impariamo, translations: [We're learning Italian at university.]}

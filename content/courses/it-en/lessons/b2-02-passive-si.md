@@ -9,7 +9,7 @@ summary: "Three ways to say \"it is done\", and the everyday alternative with si
 The participle agrees with the subject, and "by" is **da**:
 
 - *Il contratto **è stato firmato dal** direttore.* The contract was signed by the manager.
-- *Le tasse **saranno aumentate**.* Taxes will be raised.
+- *Le tasse **saranno abbassate**.* Taxes will be lowered.
 
 ## Venire instead of essere
 

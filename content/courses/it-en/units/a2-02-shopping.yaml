@@ -14,7 +14,7 @@ items:
   - {term: il cappello, translations: [hat], pos: noun, gender: m, notes: "Not capello (one hair)!"}
   - {term: la taglia, translations: [size], pos: noun, gender: f, notes: "For shoes, il numero."}
   - {term: il prezzo, translations: [price], pos: noun, gender: m}
-  - {term: i soldi, translations: [money], pos: noun, gender: m, notes: "Always plural."}
+  - {term: i soldi, translations: [money], alternatives: [il denaro], pos: noun, gender: m, notes: "Always plural."}
   - {term: caro, translations: [expensive, dear], pos: adj}
   - {term: economico, translations: [cheap, inexpensive, economical], pos: adj}
   - {term: pagare, translations: [to pay, to pay for], pos: verb, notes: "No preposition: pago il caffè."}

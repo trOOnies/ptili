@@ -4,15 +4,15 @@ description: The small words that turn sentences into a conversation.
 items:
   - {term: ma, translations: [but], alternatives: [però], pos: conj}
   - {term: però, translations: [but, however], alternatives: [ma], pos: conj, notes: "Can go at the start or the end of a sentence, unlike ma."}
-  - {term: quindi, translations: [so, therefore], alternatives: [perciò, dunque], pos: conj}
+  - {term: quindi, translations: [so, therefore], alternatives: [perciò, dunque, allora], pos: conj}
   - {term: perché, translations: [because, why], pos: conj}
   - {term: siccome, translations: [since (because), as], alternatives: [poiché, dato che, visto che], pos: conj, notes: "Goes at the start of the sentence."}
-  - {term: anche, translations: [also, too, as well], pos: adv, notes: "Goes before the word it refers to: anche io, anch'io."}
+  - {term: anche, translations: [also, too, as well], alternatives: [pure], pos: adv, notes: "Goes before the word it refers to: anche io, anch'io."}
   - {term: neanche, translations: [not even, neither], alternatives: [nemmeno, neppure], pos: adv}
   - {term: invece, translations: [instead, on the other hand], pos: adv}
   - {term: inoltre, translations: [besides, moreover, furthermore], pos: adv}
   - {term: infatti, translations: [in fact, indeed], pos: conj, notes: "Confirms what was just said. To contradict it, use in realtà."}
-  - {term: anche se, translations: [even though, even if, although], pos: conj}
+  - {term: anche se, translations: [even though, even if, although], alternatives: [sebbene, benché], pos: conj}
   - {term: nonostante, translations: [despite, in spite of], alternatives: [malgrado], pos: prep}
   - {term: prima di, translations: [before], pos: prep, notes: "Prima di + infinitive: prima di uscire (before going out)."}
   - {term: dopo, translations: [after, later], pos: prep}
@@ -26,7 +26,7 @@ items:
   - {term: ormai, translations: [by now, by then], pos: adv}
   - {term: magari, translations: [if only, maybe], pos: adv, notes: "Alone, as a reply: Magari! (I wish!)"}
   - {term: allora, translations: [so (then), then], pos: adv}
-  - {term: cioè, translations: [that is, I mean], pos: adv}
+  - {term: cioè, translations: [that is, I mean], alternatives: [ossia, ovvero], pos: adv}
   - {term: comunque, translations: [anyway, in any case, however], pos: adv}
   - {term: già, translations: [already], pos: adv}
   - {term: ancora, translations: [still, again, yet], pos: adv, notes: "Non ancora: not yet."}

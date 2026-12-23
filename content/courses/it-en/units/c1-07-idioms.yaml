@@ -8,7 +8,7 @@ items:
   - {term: gettare la spugna, translations: [to throw in the towel], pos: phrase}
   - {term: cogliere la palla al balzo, translations: [to seize the opportunity], pos: phrase, notes: "Literally \"to catch the ball on the bounce\"."}
   - {term: avere il coltello dalla parte del manico, translations: [to have the upper hand], pos: phrase, notes: "Literally \"to hold the knife by the handle\"."}
-  - {term: mettere il dito nella piaga, translations: [to rub salt in the wound], alternatives: [girare il coltello nella piaga], pos: phrase}
+  - {term: mettere il dito nella piaga, translations: [to rub salt in the wound, to touch a sore spot], alternatives: [girare il coltello nella piaga], pos: phrase}
   - {term: farsi in quattro, translations: [to bend over backwards, to go out of your way], pos: phrase, notes: "Literally \"to split yourself into four\"."}
   - {term: prendere con le pinze, translations: [to take with a pinch of salt, to take with a grain of salt], pos: phrase, notes: "Literally \"to handle with tongs\"."}
   - {term: piantare in asso, translations: [to leave in the lurch, to walk out on], alternatives: [lasciare in asso], pos: phrase}

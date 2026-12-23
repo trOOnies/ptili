@@ -21,7 +21,7 @@ items:
   - {term: tutto fa brodo, translations: [every little helps], pos: phrase, notes: "Literally \"everything makes broth\"."}
   - {term: meno male, translations: [thank goodness, just as well], pos: phrase, notes: "Followed by che: meno male che ci sei."}
   - {term: figurati, translations: [don't mention it, not at all], pos: interj, notes: "Informal. Formal: si figuri. Also \"imagine that!\""}
-  - {term: boh, translations: [I don't know, no idea], pos: interj, notes: "Very informal, usually with a shrug."}
+  - {term: boh, translations: [I don't know, I do not know, dunno, no idea], pos: interj, notes: "Very informal, usually with a shrug."}
   - {term: mica, translations: [not at all, not], pos: adv, example: "Non è mica facile!", example_translation: "It's not easy at all!"}
   - {term: magari no, translations: [maybe not], pos: phrase}
   - {term: "che ne dici?", translations: ["what do you think?", "how about it?"], pos: phrase, notes: "Che ne dici di uscire?: How about going out?"}

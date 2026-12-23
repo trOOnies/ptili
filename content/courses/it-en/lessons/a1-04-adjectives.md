@@ -46,6 +46,21 @@ A few short, common ones often come **before** it: *bello*, *brutto*, *buono*,
 
 Colours always come after the noun.
 
+## Bello and buono before a noun
+
+When they come first, these two change shape. *Bello* copies the endings of *il / lo / l'*,
+and *buono* those of *un / uno*:
+
+| | bello | buono |
+|---|---|---|
+| most masculine nouns | un **bel** libro | un **buon** vino |
+| z, s + consonant | un **bello** zaino | un **buono** zaino |
+| masculine + vowel | un **bell'uomo** | un **buon** amico |
+| feminine | una **bella** casa | una **buona** pizza |
+
+After the noun or the verb they are regular: *Il libro è bello.* In the plural, *bello* gives
+**bei** libri and **begli** occhi.
+
 ## Very
 
 Put **molto** before the adjective. It doesn't change: *molto bello*, *molto bella*,
