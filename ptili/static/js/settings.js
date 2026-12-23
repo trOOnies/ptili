@@ -113,13 +113,13 @@ function nudge() {
 
 // ---- blocking everything but the form with changes
 
-// Inside that form: its fields, Save and Undo (not "Leave course"). Outside, only the theme
+// Inside that form: its fields, Save, Undo and [data-in-form] buttons (not "Leave course"). Outside, only the theme
 // button, which doesn't leave the page.
 function allowed(element) {
   if (element.closest(".theme-toggle")) return true;
   if (!dirtyForm.contains(element)) return false;
   const action = element.closest("button, a[href]");
-  return !action || action.matches("[type=submit], button:not([type]), [data-undo]");
+  return !action || action.matches("[type=submit], button:not([type]), [data-undo], [data-in-form]");
 }
 
 function blocked(event) {

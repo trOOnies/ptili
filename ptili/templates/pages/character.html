@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import unsaved_controls %}
+{% from "partials/character.html" import character_scene %}
+{% block title %}{{ t('character.title') }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ t('character.title') }}</h1>
+  <p class="muted">{{ t('character.subtitle') }}</p>
+</div>
+{% if saved %}<p class="notice" role="status">{{ t('character.saved') }}</p>{% endif %}
+
+<form method="post" action="/character" class="character-editor" autocomplete="off" data-track-changes data-character>
+  <div class="panel character-preview">
+    {{ character_scene(character, editor=True, label=t('character.preview')) }}
+    <div class="row">
+      <button class="button" type="submit">{{ t('settings.save') }}</button>
+      <button class="button secondary" type="button" data-random data-in-form hidden>{{ t('character.random') }}</button>
+      {{ unsaved_controls(t) }}
+    </div>
+  </div>
+  <div class="stack">
+    {% for group, names in groups.items() %}
+    <section class="panel" aria-labelledby="group-{{ group }}">
+      <h2 id="group-{{ group }}">{{ t('character.group.' ~ group) }}</h2>
+      {% for name in names %}
+      {% set part = parts[name] %}
+      <fieldset class="bare">
+        <legend>{{ t('character.' ~ name) }}</legend>
+        <div class="character-options">
+          {% for option in part.options %}
+          {% if part.colors %}
+          {% set color = part.colors[option] %}
+          {% set text = t('character.tone', n=loop.index) if name == 'skin' else t('color.' ~ option) %}
+          <label class="swatch" title="{{ text }}" style="--swatch: {{ color }}">
+            <input type="radio" name="{{ name }}" value="{{ option }}" data-color="{{ color }}" data-shade="{{ shade(color) }}" {% if character.choices[name] == option %}checked{% endif %}>
+            <span class="visually-hidden">{{ text }}</span>
+          </label>
+          {% else %}
+          <label class="chip">
+            <input type="radio" name="{{ name }}" value="{{ option }}" {% if character.choices[name] == option %}checked{% endif %}>
+            {{ t('character.' ~ name ~ '.' ~ option) }}
+          </label>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </fieldset>
+      {% endfor %}
+    </section>
+    {% endfor %}
+  </div>
+</form>
+
+<p class="toast" id="unsaved-toast" role="alert" hidden data-text="{{ t('settings.unsaved_toast') }}"></p>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ static_url('js/settings.js') }}" nonce="{{ nonce }}"></script>
+<script type="module" src="{{ static_url('js/character.js') }}" nonce="{{ nonce }}"></script>
+{% endblock %}

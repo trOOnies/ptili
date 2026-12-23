@@ -795,3 +795,100 @@
     }
   }
 }
+
+/* ------------------------------------------------------------- character (character.js) */
+@layer components {
+  .character-scene {
+    display: block;
+    inline-size: 100%;
+    aspect-ratio: 1;
+    border-radius: var(--radius);
+    .scene-sky { fill: light-dark(#8fd0f5, #1d2450); }
+    .scene-stars { fill: light-dark(transparent, #f4e9b0); }
+    .scene-cloud { fill: light-dark(#ffffff, #38427a); }
+    .scene-bush { fill: light-dark(#4fa83d, #23562f); }
+    .scene-grass { fill: light-dark(#6cc644, #337a3a); }
+    .scene-dirt { fill: light-dark(#b9743f, #5f3b28); }
+    .scene-dirt-edge { fill: light-dark(#8a5029, #432718); }
+  }
+
+  .dashboard-head { display: flex; align-items: center; gap: var(--space); }
+  .character-link { flex: none; inline-size: 6rem; border-radius: var(--radius); }
+  @media (prefers-reduced-motion: no-preference) {
+    /* Two hops when the page opens and when pointed at. */
+    .character-link .character-body { animation: character-hop 0.4s step-end 0.5s 2; }
+    .character-link:is(:hover, :focus-visible) .character-body { animation: character-hop-again 0.4s step-end 2; }
+  }
+  /* In sprite pixels. The same hop twice: a new name restarts the animation. */
+  @keyframes character-hop {
+    0%, 100% { transform: translateY(0); }
+    15%, 65% { transform: translateY(-2px); }
+    30% { transform: translateY(-3px); }
+    80% { transform: translateY(0); }
+  }
+  @keyframes character-hop-again {
+    0%, 100% { transform: translateY(0); }
+    15%, 65% { transform: translateY(-2px); }
+    30% { transform: translateY(-3px); }
+    80% { transform: translateY(0); }
+  }
+
+  .character-editor {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space);
+    align-items: start;
+  }
+  /* The preview stays in view while the options scroll. */
+  .character-preview {
+    position: sticky;
+    inset-block-start: 0.5rem;
+    z-index: 5;
+    .character-scene { inline-size: 8rem; flex: none; }
+    flex-direction: row;
+    align-items: center;
+    padding: 0.75rem;
+  }
+  @media (width >= 40rem) {
+    .character-editor { grid-template-columns: 16rem minmax(0, 1fr); }
+    .character-preview {
+      inset-block-start: var(--space);
+      flex-direction: column;
+      align-items: stretch;
+      padding: var(--space);
+      .character-scene { inline-size: 100%; }
+      .button { flex: 1 0 100%; }
+    }
+  }
+
+  .character-options { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-block-start: 0.4rem; }
+  .chip, .swatch {
+    position: relative;
+    min-block-size: 2.75rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    /* The radio button covers its label, unseen: it keeps the keyboard and the focus. */
+    > input { position: absolute; inset: 0; margin: 0; inline-size: 100%; block-size: 100%; opacity: 0; cursor: pointer; }
+    &:has(:focus-visible) { outline: 3px solid var(--brand); outline-offset: 2px; }
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.9rem;
+    border: 2px solid var(--border);
+    background: var(--bg);
+    &:hover { border-color: var(--brand); }
+    &:has(:checked) { border-color: var(--brand); background: var(--brand); color: var(--on-brand); font-weight: 600; }
+  }
+  .swatch {
+    inline-size: 2.75rem;
+    background: var(--swatch);
+    border: 2px solid color-mix(in oklch, var(--swatch) 70%, var(--text));
+    &:hover { border-color: var(--brand); }
+    &:has(:checked) { border: 4px solid var(--surface); box-shadow: 0 0 0 3px var(--brand); }
+  }
+  @media (forced-colors: active) {
+    .swatch, .character-scene { forced-color-adjust: none; }
+    .chip:has(:checked), .swatch:has(:checked) { outline: 3px solid Highlight; }
+  }
+}

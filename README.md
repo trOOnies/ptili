@@ -35,6 +35,8 @@ in your interface language.
 - **Grammar lessons** for each unit, written in the course's teaching language.
 - **Dashboard** with your progress in each course and overall: activity calendar, words
   started, accuracy by week and how well you know your words.
+- **Your character**: a pixel-art you for the dashboard, with your skin, hair, face and
+  clothes.
 - Interface in English or Spanish, works without JavaScript.
 - Light and dark themes: your browser's by default, switched with the sun/moon button (top
   right).

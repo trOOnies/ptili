@@ -13,6 +13,7 @@ from sqlalchemy import func, select
 from ptili.i18n import DEFAULT_LOCALE, LOCALES
 from ptili.models import Course, Enrollment, Lesson, LessonProgress, Unit, utcnow
 from ptili.services import progress
+from ptili.services.character import GROUPS, PARTS, Character, CharacterForm, shade
 from ptili.services.overview import ACCURACY_DAYS, overview
 from ptili.web import (
     THEMES,
@@ -32,11 +33,18 @@ from ptili.web import (
 router = APIRouter(dependencies=[Depends(require_username)])
 setup_router = APIRouter()
 
+CHARACTER_KEY = "character"
 USERNAME_FIELD = {"max_length": USERNAME_MAX_LENGTH, "pattern": USERNAME_PATTERN}
 
 
 def redirect(url: str) -> RedirectResponse:
     return RedirectResponse(url, status_code=303)
+
+
+def clear_prefetched(response: Response) -> Response:
+    """Drop the pages prefetched by the speculation rules: they show the old settings."""
+    response.headers["Clear-Site-Data"] = '"prefetchCache", "prerenderCache"'
+    return response
 
 
 def _active_enrollments(ctx) -> list[Enrollment]:  # noqa: ANN001
@@ -92,12 +100,8 @@ def save_theme(ctx: CtxDep, theme: Annotated[str, Form()]):
     set_setting(ctx.session, "theme", None if theme == "system" else theme)
     ctx.session.commit()
     if "text/html" in ctx.request.headers.get("accept", ""):
-        response: Response = redirect(_back_url(ctx))
-    else:
-        response = Response(status_code=204)
-    # Pages prefetched by the speculation rules still have the old theme.
-    response.headers["Clear-Site-Data"] = '"prefetchCache", "prerenderCache"'
-    return response
+        return clear_prefetched(redirect(_back_url(ctx)))
+    return clear_prefetched(Response(status_code=204))
 
 
 @router.get("/")
@@ -111,8 +115,28 @@ def dashboard(ctx: CtxDep):
         accuracy_days=ACCURACY_DAYS,
         overall=overview(ctx.session, courses, now) if courses else None,
         name=get_setting(ctx.session, USERNAME_KEY),
+        character=Character.load(get_setting(ctx.session, CHARACTER_KEY)),
         streak=progress.streak(ctx.session, [e.id for e in enrollments], now),
     )
+
+
+@router.get("/character")
+def character_page(ctx: CtxDep, saved: bool = False):
+    return ctx.render(
+        "pages/character.html",
+        character=Character.load(get_setting(ctx.session, CHARACTER_KEY)),
+        parts=PARTS,
+        groups=GROUPS,
+        shade=shade,
+        saved=saved,
+    )
+
+
+@router.post("/character")
+def save_character(ctx: CtxDep, form: Annotated[CharacterForm, Form()]):
+    set_setting(ctx.session, CHARACTER_KEY, Character(form.model_dump()).dump())
+    ctx.session.commit()
+    return clear_prefetched(redirect("/character?saved=1"))
 
 
 @router.get("/courses")

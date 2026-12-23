@@ -1,0 +1,19 @@
+{# The learner's character (services/character.py) standing in a small platform-game scene,
+   32x32 "pixels". ``editor`` also draws the options not chosen, hidden, for character.js. #}
+{% macro character_scene(character, editor=False, label=None) %}
+<svg class="character-scene" viewBox="0 0 32 32" shape-rendering="crispEdges" style="{{ character.style }}"
+  {% if label %}role="img" aria-label="{{ label }}"{% else %}aria-hidden="true"{% endif %}>
+  <path class="scene-sky" d="M0 0h32v32h-32z"/>
+  <path class="scene-stars" d="M3 4h1v1h-1zM9 2h1v1h-1zM27 3h1v1h-1zM23 9h1v1h-1zM6 11h1v1h-1zM29 14h1v1h-1zM2 17h1v1h-1z"/>
+  <path class="scene-cloud" d="M2 7h7v2h-7zM3 6h5v1h-5zM5 5h2v1h-2zM24 5h6v2h-6zM26 4h3v1h-3z"/>
+  <path class="scene-bush" d="M25 26h7v2h-7zM26 25h5v1h-5zM28 24h2v1h-2zM0 27h4v1h-4zM0 26h3v1h-3z"/>
+  <path class="scene-dirt" d="M0 28h32v4h-32z"/>
+  <path class="scene-dirt-edge" d="M7 30h1v2h-1zM15 30h1v2h-1zM23 30h1v2h-1zM31 30h1v2h-1zM0 31h32v1h-32z"/>
+  <path class="scene-grass" d="M0 28h32v1h-32zM1 29h2v1h-2zM6 29h1v1h-1zM10 29h3v1h-3zM17 29h1v1h-1zM21 29h2v1h-2zM27 29h2v1h-2z"/>
+  <g transform="translate(8 4)"><g class="character-body">
+    {% for drawn in character.drawing(editor) %}
+    <g{% if editor %} data-part="{{ drawn.layer.part }}" data-option="{{ drawn.layer.option }}" data-hidden-by="{{ drawn.layer.hidden_by | join(' ') }}"{% endif %}{% if not drawn.visible %} hidden{% endif %}>{% for fill, path in drawn.paths %}<path fill="{{ fill }}" d="{{ path }}"/>{% endfor %}</g>
+    {% endfor %}
+  </g></g>
+</svg>
+{% endmacro %}
