@@ -29,6 +29,10 @@ lists the courses taught in your interface language.
   you see each word again right before you'd forget it.
 - **Either direction**: any exercise can go from the language you're learning to yours, the
   other way round, or mixed. Each side of a card shows its language's flag.
+- **Flashcards tab**: start a session in any of your languages, or browse a unit's cards and
+  turn them over freely, without affecting your progress.
+- **Your own flashcards**: add cards to any course you're enrolled in. They're studied like the
+  rest, and are marked as yours.
 - **Type the answer**, with forgiving checks: articles are optional, and a missing accent
   or a one-letter typo counts as "almost" and shows the correct spelling. For Chinese,
   Japanese and Korean you can type the romanization instead of the native script.

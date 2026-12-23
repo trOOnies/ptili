@@ -30,6 +30,7 @@
       <ul>
         <li><a href="/" {% if path == '/' %}aria-current="page"{% endif %}>{{ t('nav.dashboard') }}</a></li>
         <li><a href="/courses" {% if path == '/courses' %}aria-current="page"{% endif %}>{{ t('nav.courses') }}</a></li>
+        <li><a href="/flashcards" {% if path == '/flashcards' %}aria-current="page"{% endif %}>{{ t('nav.flashcards') }}</a></li>
         <li><a href="/character" {% if path == '/character' %}aria-current="page"{% endif %}>{{ t('nav.character') }}</a></li>
         <li><a href="/settings" {% if path == '/settings' %}aria-current="page"{% endif %}>{{ t('nav.settings') }}</a></li>
         <li><a href="/docs" target="_blank" rel="noopener">{{ t('nav.api') }}<span class="visually-hidden"> {{ t('nav.new_tab') }}</span></a></li>

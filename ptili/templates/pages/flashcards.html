@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import flag, lang_flag, lang_title, side_picker %}
+{% block title %}{{ t('nav.flashcards') }}{% endblock %}
+
+{# The gap of a fill-in-the-gap sentence, filled with its answer. #}
+{% macro filled(item) %}{% set before, after = item.term.split('___') %}{{ before }}<mark>{{ item.answer }}</mark>{{ after }}{% endmacro %}
+
+{% macro term(item) %}
+{{ lang_flag(t, course.target_lang) }}
+<span class="flashcard-text" lang="{{ course.target_lang }}">{{ item.term }}</span>
+{% if item.reading %}<span class="muted" lang="{{ course.target_lang }}">{{ item.reading }}</span>{% endif %}
+{% endmacro %}
+
+{% macro meaning(item) %}
+{{ lang_flag(t, course.base_lang) }}
+<span class="flashcard-text" lang="{{ course.base_lang }}">{{ item.translations | join(', ') }}</span>
+{% if item.pos %}<span class="small muted">{{ t('pos.' ~ item.pos) }}</span>{% endif %}
+{% endmacro %}
+
+{# One card: a checkbox turns it over, so it works with the keyboard and without JS. #}
+{% macro flashcard(card) %}
+{% set item = card.item %}
+<label class="flashcard">
+  <input type="checkbox" autocomplete="off">
+  <span class="flashcard-inner">
+    <span class="flashcard-face front">
+      {% if item.kind == 'cloze' %}
+      {{ term(item) }}
+      <span class="muted" lang="{{ course.base_lang }}">{{ item.translations[0] }}</span>
+      {% elif card.front == 'term' %}{{ term(item) }}
+      {% else %}{{ meaning(item) }}{% endif %}
+      <span class="flashcard-stage small muted"><i class="stage-{{ card.stage }}" aria-hidden="true"></i> {{ t('flashcards.stage_new') if card.stage == 'new' else t('overall.stage.' ~ card.stage) }}{% if item.custom %} · {{ t('flashcards.custom') }}{% endif %}</span>
+    </span>
+    <span class="flashcard-face back">
+      {% if item.kind == 'cloze' %}
+      {{ lang_flag(t, course.target_lang) }}
+      <span class="flashcard-text" lang="{{ course.target_lang }}">{{ filled(item) }}</span>
+      <span class="muted" lang="{{ course.base_lang }}">{{ item.translations[0] }}</span>
+      {% elif card.front == 'term' %}{{ meaning(item) }}
+      {% else %}{{ term(item) }}{% endif %}
+      {% if item.example %}
+      <span class="small"><span class="example" lang="{{ course.target_lang }}">{{ item.example }}</span>
+        {% if item.example_translation %}<br><span class="muted" lang="{{ course.base_lang }}">{{ item.example_translation }}</span>{% endif %}</span>
+      {% endif %}
+      {% if item.notes %}<span class="small muted" lang="{{ course.base_lang }}">{{ item.notes }}</span>{% endif %}
+    </span>
+  </span>
+</label>
+{% if item.custom %}
+<a class="flashcard-edit small" href="/flashcards/{{ item.id }}/edit" aria-label="{{ t('flashcards.edit_card', card=item.term) }}">{{ t('flashcards.edit') }}</a>
+{% endif %}
+{% endmacro %}
+
+{% block content %}
+<div class="page-head">
+  <h1>{{ t('flashcards.title') }}</h1>
+  <p class="muted">{{ t('flashcards.subtitle') }}</p>
+</div>
+
+{% if not enrollments %}
+<section class="panel" aria-labelledby="empty-title">
+  <h2 id="empty-title">{{ t('dashboard.empty_title') }}</h2>
+  <p>{{ t('flashcards.empty_body') }}</p>
+  <p><a class="button" href="/courses">{{ t('dashboard.browse') }}</a></p>
+</section>
+{% else %}
+{% if enrollments | length > 1 %}
+<nav aria-label="{{ t('dashboard.your_courses') }}">
+  <ul class="deck-tabs">
+    {% for e in enrollments %}
+    <li><a class="chip" href="/flashcards?course={{ e.course.slug }}" {% if e.course_id == course.id %}aria-current="true"{% endif %}>{{ flag(e.course.target_lang, 'flag small') }} {{ lang_title(t, e.course.target_lang) }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}
+
+{% if done %}<p class="notice" role="status">{{ t('flashcards.done.' ~ done) }}</p>{% endif %}
+
+<section class="panel" aria-labelledby="study-title">
+  <h2 id="study-title" class="title-with-flag">{{ flag(course.target_lang, 'flag small') }} {{ t('flashcards.study', lang=t('lang.' ~ course.target_lang)) }}</h2>
+  <p>
+    {% if stats.to_study %}<strong>{{ t('dashboard.to_study', due=stats.due_now, new=stats.new_today) }}</strong>
+    {% else %}{{ t('dashboard.all_done') }}{% endif %}
+  </p>
+  <p class="small muted">{{ t('flashcards.study_help') }}</p>
+  <form method="get" action="/c/{{ course.slug }}/study" class="stack" aria-labelledby="study-title">
+    <input type="hidden" name="mode" value="flip">
+    {{ side_picker(t, course) }}
+    <div class="row">
+      <button class="button" type="submit">{{ t('flashcards.start') }}</button>
+      <button class="button secondary" type="submit" name="focus" value="weak">{{ t('mode.weak') }}</button>
+    </div>
+  </form>
+</section>
+
+<section class="stack" aria-labelledby="browse-title">
+  <div class="page-head">
+    <h2 id="browse-title">{{ t('flashcards.browse') }}</h2>
+    <p class="muted">{{ t('flashcards.browse_help') }}</p>
+  </div>
+  <p><a class="button secondary" href="/flashcards/new?course={{ course.slug }}">{{ t('flashcards.add') }}</a></p>
+  <form method="get" action="/flashcards" class="panel deck-filters">
+    <input type="hidden" name="course" value="{{ course.slug }}">
+    <div class="field">
+      <label for="deck-unit">{{ t('flashcards.unit') }}</label>
+      <select id="deck-unit" name="unit">
+        <option value="all" {% if unit_key == 'all' %}selected{% endif %}>{{ t('flashcards.all_units') }}</option>
+        {% if custom_count or unit_key == 'custom' %}<option value="custom" {% if unit_key == 'custom' %}selected{% endif %}>{{ t('flashcards.yours') }} ({{ num(custom_count) }})</option>{% endif %}
+        {% for level, units in course.units | groupby('cefr') %}
+        <optgroup label="{{ level }} · {{ t('cefr.' ~ level) }}">
+          {% for u in units %}<option value="{{ u.key }}" lang="{{ course.base_lang }}" {% if unit and u.id == unit.id %}selected{% endif %}>{{ u.title }}</option>{% endfor %}
+        </optgroup>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="deck-show">{{ t('flashcards.words') }}</label>
+      <select id="deck-show" name="show">
+        {% for value in shows %}<option value="{{ value }}" {% if value == show %}selected{% endif %}>{{ t('flashcards.show.' ~ value) }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="deck-side">{{ t('flashcards.front') }}</label>
+      <select id="deck-side" name="side">
+        {% for value in sides %}<option value="{{ value }}" {% if value == side %}selected{% endif %}>{{ t('side.mixed') if value == 'mixed' else lang_title(t, course.target_lang if value == 'term' else course.base_lang) }}</option>{% endfor %}
+      </select>
+    </div>
+    <button class="button" type="submit">{{ t('flashcards.apply') }}</button>
+  </form>
+
+  {% if deck.cards %}
+  <div class="row deck-tools">
+    <p>{{ count('flashcards.count', deck.total) }}</p>
+    <button class="button secondary" type="button" data-deck="flip" aria-pressed="false" hidden>{{ t('flashcards.turn_all') }}</button>
+    <button class="button secondary" type="button" data-deck="shuffle" data-done="{{ t('flashcards.shuffled') }}" hidden>{{ t('flashcards.shuffle') }}</button>
+    {% if unit or unit_key == 'custom' %}<a href="/c/{{ course.slug }}/study?mode=flip&amp;unit={{ unit_key }}&amp;side={{ side }}">{{ t('course.practice_unit') if unit else t('flashcards.practice_yours') }}</a>{% endif %}
+    <span role="status" class="visually-hidden" id="deck-status"></span>
+  </div>
+  <ul class="deck" id="deck">
+    {% for card in deck.cards %}<li>{{ flashcard(card) }}</li>{% endfor %}
+  </ul>
+  {% if deck.pages > 1 %}
+  <nav class="row pager" aria-label="{{ t('flashcards.pager') }}">
+    {% if deck.page > 1 %}<a href="{{ page_url(deck.page - 1) }}">← {{ t('flashcards.previous') }}</a>{% else %}<span></span>{% endif %}
+    <span class="muted">{{ t('study.counter', done=deck.page, total=deck.pages) }}</span>
+    {% if deck.page < deck.pages %}<a href="{{ page_url(deck.page + 1) }}">{{ t('study.next') }} →</a>{% else %}<span></span>{% endif %}
+  </nav>
+  {% endif %}
+  {% else %}
+  <p class="muted">{{ t('flashcards.no_custom') if unit_key == 'custom' and not custom_count else t('flashcards.no_cards') }}</p>
+  {% endif %}
+</section>
+{% endif %}
+{% endblock %}
+{% block scripts %}
+{% if enrollments %}<script type="module" src="{{ static_url('js/flashcards.js') }}" nonce="{{ nonce }}"></script>{% endif %}
+{% endblock %}

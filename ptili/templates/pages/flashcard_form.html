@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import flag, lang_title %}
+{% set title = t('flashcards.edit_title') if item else t('flashcards.add_title') %}
+{% block title %}{{ title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+
+{% macro error(name) %}{% if errors[name] %}<span id="{{ name }}-error" class="small field-error">{{ t('flashcards.error.' ~ errors[name], texts=limits.MAX_TEXTS) }}</span>{% endif %}{% endmacro %}
+{% macro described(name, help=False) %}{% if errors[name] %}aria-invalid="true" {% if errors | first == name %}autofocus{% endif %}{% endif %} {% if help or errors[name] %}aria-describedby="{{ 'sides-help' if help }} {{ name ~ '-error' if errors[name] }}"{% endif %}{% endmacro %}
+
+{# One side of the card: an accepted text per line, the main one first. #}
+{% macro side(name, lang, value) %}
+<div class="field">
+  <label for="{{ name }}">{{ flag(lang, 'flag small') }} {{ lang_title(t, lang) }}</label>
+  <textarea id="{{ name }}" name="{{ name }}" lang="{{ lang }}" rows="2" required {{ described(name, True) }}
+    maxlength="{{ limits.MAX_TEXTS * (limits.MAX_TEXT + 2) }}" autocapitalize="none">{{ value }}</textarea>
+  {{ error(name) }}
+</div>
+{% endmacro %}
+
+{% macro extra(name, label, value, max, lang=None) %}
+<div class="field">
+  <label for="{{ name }}">{{ label }}</label>
+  <input type="text" id="{{ name }}" name="{{ name }}" value="{{ value }}" maxlength="{{ max }}" {% if lang %}lang="{{ lang }}"{% endif %} autocomplete="off" {{ described(name) }}>
+  {{ error(name) }}
+</div>
+{% endmacro %}
+
+{% block content %}
+{% set target, base = course.target_lang, course.base_lang %}
+<div class="page-head">
+  <nav aria-label="{{ t('nav.breadcrumb') }}" class="small"><a href="/flashcards?course={{ course.slug }}">{{ t('flashcards.title') }}</a></nav>
+  <h1 id="form-title">{{ title }}</h1>
+  <p class="muted">{{ t('flashcards.form_help') }}</p>
+</div>
+{% if not item and enrollments | length > 1 %}
+<nav aria-label="{{ t('dashboard.your_courses') }}">
+  <ul class="deck-tabs">
+    {% for e in enrollments %}
+    <li><a class="chip" href="/flashcards/new?course={{ e.course.slug }}" {% if e.course_id == course.id %}aria-current="true"{% endif %}>{{ flag(e.course.target_lang, 'flag small') }} {{ lang_title(t, e.course.target_lang) }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}
+
+{% if duplicate %}
+<p class="notice bad" role="alert">{{ t('flashcards.error.duplicate') }} <strong><span lang="{{ target }}">{{ duplicate.term }}</span> = <span lang="{{ base }}">{{ duplicate.translations | join(', ') }}</span></strong></p>
+{% endif %}
+<form method="post" action="{{ '/flashcards/' ~ item.id ~ '/edit' if item else '/flashcards/new' }}" class="panel card-form" aria-labelledby="form-title">
+  {% if not item %}<input type="hidden" name="course" value="{{ course.slug }}">{% endif %}
+  <p id="sides-help" class="small muted">{{ t('flashcards.sides_help') }}</p>
+  {{ side('term', target, form.term) }}
+  {{ side('translation', base, form.translation) }}
+  {% if with_reading or form.reading %}{{ extra('reading', t('flashcards.reading'), form.reading, limits.MAX_READING, target) }}{% endif %}
+  <details {% if form.example or form.example_translation or form.notes %}open{% endif %}>
+    <summary>{{ t('flashcards.more_fields') }}</summary>
+    <div class="stack">
+      {{ extra('example', t('flashcards.example', lang=t('lang.' ~ target)), form.example, limits.MAX_LONG_TEXT, target) }}
+      {{ extra('example_translation', t('flashcards.example', lang=t('lang.' ~ base)), form.example_translation, limits.MAX_LONG_TEXT, base) }}
+      {{ extra('notes', t('flashcards.notes'), form.notes, limits.MAX_LONG_TEXT) }}
+    </div>
+  </details>
+  <div class="row">
+    <button class="button" type="submit">{{ t('flashcards.save') if item else t('flashcards.add') }}</button>
+    <a href="/flashcards?course={{ course.slug }}{% if item %}&amp;unit=custom{% endif %}">{{ t('settings.cancel') }}</a>
+    {% if item %}<button class="button danger" type="button" commandfor="delete-card" command="show-modal">{{ t('flashcards.delete') }}</button>{% endif %}
+  </div>
+</form>
+{% if item %}
+<dialog id="delete-card" closedby="any" aria-labelledby="delete-title">
+  <form method="post" action="/flashcards/{{ item.id }}/delete" class="stack">
+    <h2 id="delete-title">{{ t('flashcards.delete_title', card=item.term) }}</h2>
+    <p>{{ t('flashcards.delete_body') }}</p>
+    <div class="row">
+      <button class="button danger" type="submit">{{ t('flashcards.delete') }}</button>
+      <button class="button secondary" type="button" commandfor="delete-card" command="close" autofocus>{{ t('settings.cancel') }}</button>
+    </div>
+  </form>
+</dialog>
+{% endif %}
+{% endblock %}

@@ -47,7 +47,7 @@ def clear_prefetched(response: Response) -> Response:
     return response
 
 
-def _active_enrollments(ctx) -> list[Enrollment]:  # noqa: ANN001
+def active_enrollments(ctx) -> list[Enrollment]:  # noqa: ANN001
     return list(
         ctx.session.scalars(
             select(Enrollment)
@@ -107,7 +107,7 @@ def save_theme(ctx: CtxDep, theme: Annotated[str, Form()]):
 @router.get("/")
 def dashboard(ctx: CtxDep):
     now = utcnow()
-    enrollments = _active_enrollments(ctx)
+    enrollments = active_enrollments(ctx)
     courses = [progress.course_progress(ctx.session, e, now) for e in enrollments]
     return ctx.render(
         "pages/dashboard.html",
@@ -250,7 +250,7 @@ def _settings(ctx, *, saved: bool = False, username: str | None = None, status_c
     return ctx.render(
         "pages/settings.html",
         status_code=status_code,
-        enrollments=_active_enrollments(ctx),
+        enrollments=active_enrollments(ctx),
         other_locales=[code for code in LOCALES if code != DEFAULT_LOCALE],
         default_locale=DEFAULT_LOCALE,
         stored_locale=get_setting(ctx.session, "ui_locale"),

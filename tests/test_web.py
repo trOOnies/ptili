@@ -15,7 +15,7 @@ def _session_start(html: str) -> int:
 
 
 def test_pages_render(client):
-    for url in ("/", "/courses", "/character", "/settings", "/c/it-en"):
+    for url in ("/", "/courses", "/flashcards", "/character", "/settings", "/c/it-en"):
         response = client.get(url)
         assert response.status_code == 200, url
         assert "<!DOCTYPE html>" in response.text
@@ -388,7 +388,15 @@ def test_invalid_username_is_not_saved(client, username):
 
 
 def test_first_run_asks_for_a_username(new_client):
-    for url in ("/", "/courses", "/character", "/settings", "/c/it-en", "/c/it-en/study"):
+    for url in (
+        "/",
+        "/courses",
+        "/flashcards",
+        "/character",
+        "/settings",
+        "/c/it-en",
+        "/c/it-en/study",
+    ):
         response = new_client.get(url, follow_redirects=False)
         assert response.status_code == 303, url
         assert response.headers["location"] == "/welcome"
