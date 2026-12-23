@@ -1,0 +1,34 @@
+cefr: B1
+title: Opinions and advice
+description: "Say what you think, agree, disagree and give advice."
+items:
+  - {term: l'opinione, translations: [opinion], pos: noun, gender: f}
+  - {term: secondo me, translations: [in my opinion], alternatives: [a mio parere, per me], pos: phrase, notes: "Followed by the indicative: secondo me è vero."}
+  - {term: pensare, translations: [to think], pos: verb, notes: "Pensare a: to think about. Pensare di + infinitive: to plan to."}
+  - {term: credere, translations: [to believe, to think], pos: verb}
+  - {term: sembrare, translations: [to seem, to look like], pos: verb, example: "Mi sembra strano.", example_translation: "It seems strange to me."}
+  - {term: avere ragione, translations: [to be right], pos: phrase}
+  - {term: avere torto, translations: [to be wrong], pos: phrase}
+  - {term: essere d'accordo, translations: [to agree], pos: phrase, example: "Non sono d'accordo con te.", example_translation: "I don't agree with you."}
+  - {term: il vantaggio, translations: [advantage], pos: noun, gender: m}
+  - {term: lo svantaggio, translations: [disadvantage], pos: noun, gender: m}
+  - {term: discutere, translations: [to discuss, to argue], pos: verb, notes: "Participle: discusso."}
+  - {term: convincere, translations: [to convince, to persuade], pos: verb, notes: "Participle: convinto."}
+  - {term: spiegare, translations: [to explain], pos: verb}
+  - {term: il motivo, translations: [reason], alternatives: [la ragione], pos: noun, gender: m}
+  - {term: il problema, translations: [problem], pos: noun, gender: m, notes: "Masculine, although it ends in -a: i problemi."}
+  - {term: la soluzione, translations: [solution], pos: noun, gender: f}
+  - {term: risolvere, translations: [to solve, to resolve], pos: verb, notes: "Participle: risolto."}
+  - {term: il dubbio, translations: [doubt], pos: noun, gender: m}
+  - {term: dubitare, translations: [to doubt], pos: verb}
+  - {term: la verità, translations: [truth], pos: noun, gender: f}
+  - {term: la bugia, translations: [lie], pos: noun, gender: f}
+  - {term: mentire, translations: [to lie], alternatives: [dire bugie], pos: verb}
+  - {term: dipendere, translations: [to depend], pos: verb, notes: "Dipende da te: it depends on you."}
+  - {term: sicuro, translations: [sure, certain, safe], pos: adj}
+  - {term: probabilmente, translations: [probably], pos: adv}
+  - {term: il consiglio, translations: [piece of advice, advice], pos: noun, gender: m}
+  - {term: consigliare, translations: [to recommend, to advise], pos: verb, notes: "Ti consiglio di + infinitive."}
+  - {key: cloze-abbia-ragione, kind: cloze, term: "Credo che tu ___ ragione.", answer: abbia, translations: ["I think you're right."]}
+  - {key: cloze-dicano, kind: cloze, term: "Non penso che loro ___ la verità.", answer: dicano, translations: ["I don't think they're telling the truth."]}
+  - {key: cloze-direi, kind: cloze, term: "Al tuo posto, io ___ la verità.", answer: direi, translations: ["If I were you, I would tell the truth."]}

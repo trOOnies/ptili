@@ -1,0 +1,34 @@
+cefr: B1
+title: Nature and the environment
+description: "Animals, landscapes and protecting the planet."
+items:
+  - {term: la natura, translations: [nature], pos: noun, gender: f}
+  - {term: l'ambiente, translations: [environment], pos: noun, gender: m}
+  - {term: l'animale, translations: [animal], pos: noun, gender: m}
+  - {term: il cane, translations: [dog], pos: noun, gender: m}
+  - {term: il gatto, translations: [cat], pos: noun, gender: m}
+  - {term: l'uccello, translations: [bird], pos: noun, gender: m}
+  - {term: l'albero, translations: [tree], pos: noun, gender: m}
+  - {term: il fiore, translations: [flower], pos: noun, gender: m}
+  - {term: il bosco, translations: [wood, woods], pos: noun, gender: m, notes: "A large or tropical forest is una foresta."}
+  - {term: il fiume, translations: [river], pos: noun, gender: m}
+  - {term: il lago, translations: [lake], pos: noun, gender: m}
+  - {term: il cielo, translations: [sky, heaven], pos: noun, gender: m}
+  - {term: la terra, translations: [earth, land, ground], pos: noun, gender: f}
+  - {term: il clima, translations: [climate], pos: noun, gender: m, notes: "Masculine, although it ends in -a. The day's weather is il tempo."}
+  - {term: il riscaldamento globale, translations: [global warming], pos: noun, gender: m}
+  - {term: l'inquinamento, translations: [pollution], pos: noun, gender: m}
+  - {term: inquinare, translations: [to pollute], pos: verb}
+  - {term: i rifiuti, translations: [waste, rubbish], pos: noun, gender: m}
+  - {term: riciclare, translations: [to recycle], pos: verb}
+  - {term: la raccolta differenziata, translations: [separate waste collection, recycling, waste sorting], pos: noun, gender: f, notes: "Sorting paper, glass, plastic and food waste at home."}
+  - {term: l'energia, translations: [energy], pos: noun, gender: f}
+  - {term: sprecare, translations: [to waste], pos: verb}
+  - {term: risparmiare, translations: [to save (money or energy)], pos: verb}
+  - {term: proteggere, translations: [to protect], pos: verb, notes: "Participle: protetto."}
+  - {term: il terremoto, translations: [earthquake], pos: noun, gender: m}
+  - {term: l'alluvione, translations: [flood], pos: noun, gender: f}
+  - {term: la siccità, translations: [drought], pos: noun, gender: f}
+  - {key: cloze-ne-usiamo, kind: cloze, term: "Di bottiglie di plastica ___ usiamo troppe.", answer: ne, translations: ["We use too many plastic bottles."], notes: "Ne replaces di + noun, and any quantity: ne uso due."}
+  - {key: cloze-ci-vado, kind: cloze, term: "Al lago? ___ vado ogni estate.", answer: Ci, translations: ["To the lake? I go there every summer."], notes: "Ci replaces a place."}
+  - {key: cloze-riciclino, kind: cloze, term: "È importante che tutti ___ i rifiuti.", answer: riciclino, translations: ["It's important that everyone recycles their waste."], notes: "Tutti is plural: subjunctive in -ino for -are verbs."}

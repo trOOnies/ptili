@@ -1,0 +1,30 @@
+cefr: C1
+title: Colourful idioms
+description: Expressions that make native speakers smile.
+items:
+  - {term: vuotare il sacco, translations: [to spill the beans], pos: phrase, notes: "Literally \"to empty the sack\"."}
+  - {term: menare il can per l'aia, translations: [to beat about the bush, to beat around the bush], pos: phrase, notes: "Literally \"to lead the dog around the farmyard\"."}
+  - {term: cadere dalle nuvole, translations: [to be taken aback, to be astonished], pos: phrase, notes: "Literally \"to fall from the clouds\"."}
+  - {term: gettare la spugna, translations: [to throw in the towel], pos: phrase}
+  - {term: cogliere la palla al balzo, translations: [to seize the opportunity], pos: phrase, notes: "Literally \"to catch the ball on the bounce\"."}
+  - {term: avere il coltello dalla parte del manico, translations: [to have the upper hand], pos: phrase, notes: "Literally \"to hold the knife by the handle\"."}
+  - {term: mettere il dito nella piaga, translations: [to rub salt in the wound], alternatives: [girare il coltello nella piaga], pos: phrase}
+  - {term: farsi in quattro, translations: [to bend over backwards, to go out of your way], pos: phrase, notes: "Literally \"to split yourself into four\"."}
+  - {term: prendere con le pinze, translations: [to take with a pinch of salt, to take with a grain of salt], pos: phrase, notes: "Literally \"to handle with tongs\"."}
+  - {term: piantare in asso, translations: [to leave in the lurch, to walk out on], alternatives: [lasciare in asso], pos: phrase}
+  - {term: non avere peli sulla lingua, translations: [not to mince your words, to be outspoken], pos: phrase, notes: "Literally \"to have no hairs on your tongue\"."}
+  - {term: restare a bocca aperta, translations: [to be left speechless, to be amazed], alternatives: [rimanere a bocca aperta], pos: phrase}
+  - {term: mettere i puntini sulle i, translations: [to dot the i's, to be precise], pos: phrase}
+  - {term: alzare il gomito, translations: [to drink too much], pos: phrase, notes: "Literally \"to raise your elbow\"."}
+  - {term: fare il passo più lungo della gamba, translations: [to bite off more than you can chew], pos: phrase}
+  - {term: avere la coda di paglia, translations: [to have a guilty conscience], pos: phrase, notes: "Said of someone who gets defensive too quickly: literally \"to have a straw tail\"."}
+  - {term: essere in alto mare, translations: [to have a long way to go, to be nowhere near finished], pos: phrase}
+  - {term: salvare capra e cavoli, translations: [to have it both ways, to satisfy both sides], pos: phrase, notes: "From the riddle of the goat and the cabbages."}
+  - {term: tagliare la corda, translations: [to slip away, to do a runner], pos: phrase}
+  - {term: sudare sette camicie, translations: [to sweat blood, to work extremely hard], pos: phrase}
+  - {term: tirare acqua al proprio mulino, translations: [to look after your own interests], pos: phrase}
+  - {term: essere un pesce fuor d'acqua, translations: [to be a fish out of water], pos: phrase}
+  - {term: avere un diavolo per capello, translations: [to be in a foul mood, to be furious], pos: phrase}
+  - {key: cloze-dalle-nuvole, kind: cloze, term: "Quando glielo abbiamo detto, Paolo è ___ dalle nuvole.", answer: caduto, translations: ["When we told him, Paolo was completely taken aback."]}
+  - {key: cloze-peli-lingua, kind: cloze, term: "Mia nonna non ha peli sulla ___.", answer: lingua, translations: ["My grandmother doesn't mince her words."]}
+  - {key: cloze-in-asso, kind: cloze, term: "Il mio socio mi ha ___ in asso.", answer: piantato, alternatives: [lasciato, piantata, lasciata], translations: ["My business partner left me in the lurch."]}

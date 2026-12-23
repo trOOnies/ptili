@@ -1,0 +1,31 @@
+cefr: C2
+title: The exact verb
+description: Formal verbs that say in one word what others say in five.
+items:
+  - {term: ribadire, translations: [to reiterate, to reaffirm], pos: verb, notes: "Adds -isc-: ribadisco."}
+  - {term: sancire, translations: [to sanction (by law), to ratify, to enshrine], pos: verb, notes: "Adds -isc-. I diritti sanciti dalla Costituzione."}
+  - {term: avallare, translations: [to endorse, to back up], pos: verb}
+  - {term: inficiare, translations: [to invalidate, to undermine], pos: verb}
+  - {term: ledere, translations: [to harm (rights or interests), to infringe], pos: verb, notes: "Participle: leso."}
+  - {term: eludere, translations: [to evade, to elude, to dodge], pos: verb, notes: "Participle: eluso."}
+  - {term: dirimere, translations: [to settle (a dispute)], pos: verb, notes: "Defective: it has no past participle."}
+  - {term: esimersi, translations: [to get out of (a duty), to shirk], pos: verb, notes: "Esimersi da. Defective: it has no past participle."}
+  - {term: ottemperare, translations: [to comply with], pos: verb, notes: "Takes a: ottemperare agli obblighi."}
+  - {term: desistere, translations: [to desist, to give up], pos: verb, notes: "Desistere da. Participle: desistito."}
+  - {term: addurre, translations: [to put forward (as a reason), to adduce], pos: verb, notes: "Like produrre: adduco, adotto."}
+  - {term: vagliare, translations: [to weigh up, to sift through], pos: verb, notes: "From il vaglio, a sieve."}
+  - {term: sviscerare, translations: [to examine exhaustively, to dissect], pos: verb}
+  - {term: travisare, translations: [to misrepresent, to distort], pos: verb}
+  - {term: sminuire, translations: [to belittle, to play down], pos: verb, notes: "Adds -isc-: sminuisco."}
+  - {term: millantare, translations: [to boast falsely of], pos: verb, notes: "Millantato credito: claiming influence you don't have."}
+  - {term: ostentare, translations: [to flaunt, to show off], pos: verb}
+  - {term: blandire, translations: [to cajole, to flatter], alternatives: [lusingare], pos: verb}
+  - {term: redarguire, translations: [to reprimand, to rebuke], pos: verb, notes: "Adds -isc-. Everyday: rimproverare."}
+  - {term: paventare, translations: [to fear (formal), to dread], pos: verb, notes: "Often misused in the press to mean \"to threaten\"."}
+  - {term: lesinare, translations: [to skimp, to be stingy with], pos: verb, notes: "Non lesinare elogi: to be generous with praise."}
+  - {term: arginare, translations: [to stem, to contain], pos: verb, notes: "From l'argine, a river bank."}
+  - {term: scongiurare, translations: [to avert, to beg, to implore], pos: verb}
+  - {term: esulare, translations: [to be outside (the scope of)], pos: verb, notes: "Esulare da: ciò esula dalle mie competenze (that is outside my remit)."}
+  - {key: cloze-esimermi-dal, kind: cloze, term: "Non posso esimermi ___ dirvi la verità.", answer: dal, translations: ["I cannot avoid telling you the truth."], notes: "Esimersi da + article + infinitive."}
+  - {key: cloze-ottemperare-agli, kind: cloze, term: "L'azienda deve ottemperare ___ obblighi di legge.", answer: agli, translations: ["The company must comply with its legal obligations."]}
+  - {key: cloze-esula-dalle, kind: cloze, term: "La questione esula ___ mie competenze.", answer: dalle, translations: ["The matter is outside my remit."]}

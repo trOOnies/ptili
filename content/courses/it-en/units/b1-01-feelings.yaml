@@ -1,0 +1,32 @@
+cefr: B1
+title: Feelings and relationships
+description: "Describe emotions, friendships and arguments."
+items:
+  - {term: l'amore, translations: [love], pos: noun, gender: m}
+  - {term: l'amicizia, translations: [friendship], pos: noun, gender: f}
+  - {term: il sentimento, translations: [feeling], pos: noun, gender: m}
+  - {term: la fiducia, translations: [trust, confidence], pos: noun, gender: f}
+  - {term: la gelosia, translations: [jealousy], pos: noun, gender: f}
+  - {term: geloso, translations: [jealous], pos: adj}
+  - {term: arrabbiato, translations: [angry], pos: adj}
+  - {term: arrabbiarsi, translations: [to get angry], pos: verb}
+  - {term: preoccupato, translations: [worried], pos: adj}
+  - {term: preoccuparsi, translations: [to worry], pos: verb, example: "Non ti preoccupare!", example_translation: "Don't worry!"}
+  - {term: deluso, translations: [disappointed], pos: adj, notes: "Not deluded! Delusione is disappointment."}
+  - {term: orgoglioso, translations: [proud], pos: adj, notes: "Orgoglioso di te: proud of you."}
+  - {term: emozionato, translations: [excited, moved], pos: adj, notes: "Eccitato often sounds sexual, so use emozionato."}
+  - {term: annoiarsi, translations: [to get bored, to be bored], pos: verb}
+  - {term: vergognarsi, translations: [to be ashamed, to be embarrassed], pos: verb}
+  - {term: innamorarsi, translations: [to fall in love], pos: verb, notes: "Innamorarsi di: to fall in love with."}
+  - {term: il fidanzato, translations: [fiancé, boyfriend], pos: noun, gender: m, notes: "Il ragazzo is also used for a boyfriend, la ragazza for a girlfriend."}
+  - {term: lasciarsi, translations: [to break up, to split up], pos: verb}
+  - {term: litigare, translations: [to argue, to quarrel], pos: verb}
+  - {term: fare pace, translations: [to make up, to make peace], pos: phrase}
+  - {term: andare d'accordo, translations: [to get along, to get on well], pos: phrase, example: "Vado d'accordo con mia suocera.", example_translation: "I get along with my mother-in-law."}
+  - {term: fidarsi, translations: [to trust], pos: verb, notes: "Fidarsi di qualcuno: to trust someone."}
+  - {term: mancare, translations: [to be missing, to miss], pos: verb, notes: "Works like piacere: mi manchi (I miss you, literally \"you are missing to me\")."}
+  - {term: timido, translations: [shy], pos: adj}
+  - {term: sincero, translations: [honest, sincere], pos: adj}
+  - {key: cloze-mancano, kind: cloze, term: "Mi ___ molto i miei amici.", answer: mancano, translations: ["I miss my friends a lot."], notes: "The friends are the subject, so the verb is plural."}
+  - {key: cloze-fido-di, kind: cloze, term: "Mi fido ___ te.", answer: di, translations: ["I trust you."]}
+  - {key: cloze-sia-arrabbiata, kind: cloze, term: "Penso che Anna ___ arrabbiata con me.", answer: sia, translations: ["I think Anna is angry with me."], notes: "Pensare che takes the subjunctive."}

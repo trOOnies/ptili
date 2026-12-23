@@ -1,0 +1,30 @@
+cefr: A2
+title: Eating out
+description: "Book a table, order a meal and ask for the bill."
+items:
+  - {term: il ristorante, translations: [restaurant], pos: noun, gender: m}
+  - {term: il menù, translations: [menu], alternatives: [il menu], pos: noun, gender: m}
+  - {term: prenotare, translations: [to book, to reserve], pos: verb, example: "Vorrei prenotare un tavolo per due.", example_translation: "I'd like to book a table for two."}
+  - {term: ordinare, translations: [to order], pos: verb}
+  - {term: l'antipasto, translations: [starter, appetizer], pos: noun, gender: m}
+  - {term: il primo, translations: [first course], pos: noun, gender: m, notes: "Usually pasta, rice or soup."}
+  - {term: il secondo, translations: [main course, second course], pos: noun, gender: m, notes: "Usually meat or fish; vegetables are ordered separately."}
+  - {term: il contorno, translations: [side dish], pos: noun, gender: m}
+  - {term: il dolce, translations: [dessert, sweet, cake], pos: noun, gender: m}
+  - {term: il conto, translations: [bill, check], pos: noun, gender: m, example: "Il conto, per favore.", example_translation: "The bill, please."}
+  - {term: la mancia, translations: [tip], pos: noun, gender: f, notes: "Not expected in Italy, but welcome. Many places add il coperto (a cover charge)."}
+  - {term: il piatto, translations: [plate, dish], pos: noun, gender: m}
+  - {term: il bicchiere, translations: [glass], pos: noun, gender: m}
+  - {term: la bottiglia, translations: [bottle], pos: noun, gender: f}
+  - {term: la forchetta, translations: [fork], pos: noun, gender: f}
+  - {term: il coltello, translations: [knife], pos: noun, gender: m}
+  - {term: il cucchiaio, translations: [spoon], pos: noun, gender: m}
+  - {term: la verdura, translations: [vegetables, vegetable], pos: noun, gender: f, notes: "Usually singular, even for vegetables in general."}
+  - {term: la frutta, translations: [fruit], pos: noun, gender: f, notes: "Fruit in general. One piece of fruit is un frutto."}
+  - {term: il pollo, translations: [chicken], pos: noun, gender: m}
+  - {term: assaggiare, translations: [to taste, to try], pos: verb, notes: "For food only. To try on clothes: provare."}
+  - {term: vegetariano, translations: [vegetarian], pos: adj}
+  - {term: buon appetito, translations: [enjoy your meal], pos: phrase}
+  - {key: cloze-pron-lo, kind: cloze, term: "Il vino bianco? ___ prendo io.", answer: Lo, translations: ["The white wine? I'll have it."], notes: "Il vino is masculine singular, so \"it\" is lo."}
+  - {key: cloze-pron-le, kind: cloze, term: "Le lasagne? ___ mangio spesso.", answer: Le, translations: ["Lasagne? I often eat it."], notes: "Le lasagne is feminine plural in Italian, so the pronoun is le."}
+  - {key: cloze-pron-mi-porta, kind: cloze, term: "Scusi, ___ porta il menù?", answer: mi, translations: ["Excuse me, could you bring me the menu?"], notes: "Mi means both \"me\" and \"to me\"."}

@@ -1,0 +1,33 @@
+cefr: B1
+title: "Books, films and the news"
+description: "Talk about what you read, watch and go to see."
+items:
+  - {term: il giornale, translations: [newspaper], pos: noun, gender: m}
+  - {term: la notizia, translations: [piece of news, news], pos: noun, gender: f, notes: "Una notizia is one piece of news; le notizie is the news."}
+  - {term: il giornalista, translations: [journalist, reporter], pos: noun, gender: mf, notes: "For a woman: la giornalista."}
+  - {term: la rivista, translations: [magazine], pos: noun, gender: f}
+  - {term: la trasmissione, translations: [programme, program, broadcast], pos: noun, gender: f, notes: "On TV or radio. A computer program is un programma."}
+  - {term: la pubblicità, translations: [advertising, advertisement, ad], pos: noun, gender: f}
+  - {term: il romanzo, translations: [novel], pos: noun, gender: m}
+  - {term: lo scrittore, translations: [writer], pos: noun, gender: m, notes: "A female writer is la scrittrice."}
+  - {term: il personaggio, translations: [character (in a story)], pos: noun, gender: m}
+  - {term: la trama, translations: [plot], pos: noun, gender: f}
+  - {term: il regista, translations: [director (of a film), film director], pos: noun, gender: mf}
+  - {term: l'attore, translations: [actor], pos: noun, gender: m, notes: "An actress is l'attrice."}
+  - {term: recitare, translations: [to act, to recite], pos: verb}
+  - {term: il cantante, translations: [singer], pos: noun, gender: mf}
+  - {term: lo spettacolo, translations: [show, performance], pos: noun, gender: m}
+  - {term: il pubblico, translations: [audience, public], pos: noun, gender: m}
+  - {term: la mostra, translations: [exhibition, exhibit], pos: noun, gender: f}
+  - {term: il quadro, translations: [painting, picture], pos: noun, gender: m}
+  - {term: il pittore, translations: [painter], pos: noun, gender: m, notes: "A female painter is la pittrice."}
+  - {term: il museo, translations: [museum], pos: noun, gender: m}
+  - {term: la recensione, translations: [review], pos: noun, gender: f}
+  - {term: il premio, translations: [prize, award], pos: noun, gender: m}
+  - {term: interessante, translations: [interesting], pos: adj}
+  - {term: noioso, translations: [boring], pos: adj}
+  - {term: commovente, translations: [moving, touching], pos: adj}
+  - {term: divertente, translations: [funny, fun, entertaining], pos: adj}
+  - {key: cloze-rel-che, kind: cloze, term: "Il libro ___ sto leggendo è bellissimo.", answer: che, translations: ["The book I'm reading is wonderful."], notes: "English can drop \"that\"; Italian can't drop che."}
+  - {key: cloze-rel-cui, kind: cloze, term: "Il regista di ___ ti ho parlato ha vinto un premio.", answer: cui, translations: ["The director I told you about has won a prize."], notes: "After a preposition, use cui."}
+  - {key: cloze-rel-chi, kind: cloze, term: "___ legge molto scrive meglio.", answer: Chi, translations: ["People who read a lot write better."], notes: "Chi = the person who, people who. Always singular."}

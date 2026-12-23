@@ -36,7 +36,7 @@ def test_seeded_courses(session):
     courses = {c.slug: c for c in session.scalars(select(Course))}
     assert courses["it-en"].target_lang == "it"
     assert courses["en-es"].base_lang == "es"
-    assert session.scalar(select(func.count()).select_from(Lesson)) == 78
+    assert session.scalar(select(func.count()).select_from(Lesson)) == 102
 
 
 def test_lesson_markdown_is_rendered_without_raw_html(session):

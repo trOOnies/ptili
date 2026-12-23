@@ -18,9 +18,10 @@ account, no cloud, and your progress stays in a single SQLite file.
 | `es-419-en` | Spanish (Latin America) | English |
 | `en-es` | English | Spanish |
 
-The courses taught in English cover CEFR levels A1 and A2, with 13 units each; `en-es`
-covers A1. Enroll in as many as you like; each course keeps its own progress. The Courses tab lists
-the courses taught in your interface language.
+The courses taught in English cover CEFR levels A1 and A2, with 13 units each, except
+`it-en`, which goes all the way to C2 with 44 units; `en-es` covers A1. Enroll in as many
+as you like; each course keeps its own progress. The Courses tab lists the courses taught
+in your interface language.
 
 **What you can do:**
 

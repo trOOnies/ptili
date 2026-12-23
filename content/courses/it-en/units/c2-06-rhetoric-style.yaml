@@ -1,0 +1,31 @@
+cefr: C2
+title: "Style, irony and rhetoric"
+description: "Talk about how something is said, and say it with style."
+items:
+  - {term: la sfumatura, translations: [nuance, shade], pos: noun, gender: f}
+  - {term: il registro, translations: [register], pos: noun, gender: m}
+  - {term: il luogo comune, translations: [cliché, commonplace], pos: noun, gender: m, notes: "Plural: i luoghi comuni."}
+  - {term: il sottinteso, translations: [implied meaning, implication], pos: noun, gender: m}
+  - {term: sottintendere, translations: [to imply], pos: verb, notes: "Participle: sottinteso."}
+  - {term: la metafora, translations: [metaphor], pos: noun, gender: f}
+  - {term: l'eufemismo, translations: [euphemism, understatement], pos: noun, gender: m}
+  - {term: l'iperbole, translations: [hyperbole, exaggeration], pos: noun, gender: f, notes: "Stress on the second syllable: ipèrbole."}
+  - {term: l'ossimoro, translations: [oxymoron], pos: noun, gender: m}
+  - {term: il giro di parole, translations: [circumlocution, roundabout expression], alternatives: [la perifrasi], pos: noun, gender: m, example: "Dimmelo senza giri di parole.", example_translation: "Tell me straight."}
+  - {term: il doppio senso, translations: [double entendre, double meaning], pos: noun, gender: m}
+  - {term: il gergo, translations: [jargon, slang], pos: noun, gender: m}
+  - {term: il neologismo, translations: [neologism, new word], pos: noun, gender: m}
+  - {term: la battuta, translations: [joke, quip, line], pos: noun, gender: f, notes: "Fare una battuta: to crack a joke. In the theatre, a line."}
+  - {term: la frecciata, translations: [barbed remark, dig], alternatives: [la frecciatina, la stoccata], pos: noun, gender: f, notes: "Literally \"an arrow shot\"."}
+  - {term: la stroncatura, translations: [scathing review, panning], pos: noun, gender: f}
+  - {term: l'elogio, translations: [praise, eulogy], pos: noun, gender: m}
+  - {term: l'arringa, translations: [closing argument, harangue], pos: noun, gender: f, notes: "Not l'aringa, which is a herring!"}
+  - {term: la cadenza, translations: [lilt, regional accent, cadence], pos: noun, gender: f}
+  - {term: calzante, translations: [fitting, apt], pos: adj, notes: "Un esempio calzante: a fitting example."}
+  - {term: stemperare, translations: [to defuse, to dilute, to soften], pos: verb, notes: "Stemperare la tensione."}
+  - {term: tacciare, translations: [to brand (as), to accuse], pos: verb, notes: "Tacciare qualcuno di qualcosa: è stato tacciato di ipocrisia."}
+  - {term: sdrammatizzare, translations: [to play down, to make light of], pos: verb}
+  - {key: cloze-che-riposi, kind: cloze, term: "Che ___ in pace.", answer: riposi, translations: ["May he rest in peace."], notes: "Che + present subjunctive on its own: a wish."}
+  - {key: cloze-avesse-chiesto, kind: cloze, term: "Avesse almeno ___ scusa!", answer: chiesto, translations: ["If only he had at least apologised!"], notes: "Pluperfect subjunctive on its own: a regret or reproach."}
+  - {key: cloze-ne-voglio-sentire, kind: cloze, term: "Di scuse, non ___ voglio più sentire.", answer: ne, translations: ["I don't want to hear any more excuses."], notes: "The topic comes first and ne picks it up."}
+  - {key: cloze-chi-me-lha, kind: cloze, term: "Ma chi ___ l'ha fatto fare!", answer: me, translations: ["Why on earth did I do it!"], notes: "Literally \"who made me do it?\": a set phrase of regret."}

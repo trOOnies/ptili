@@ -1,0 +1,32 @@
+cefr: B2
+title: Personality and behaviour
+description: "Describe character, good qualities and flaws."
+items:
+  - {term: il carattere, translations: [character, personality, temper], pos: noun, gender: m, notes: "A character in a story is il personaggio."}
+  - {term: l'atteggiamento, translations: [attitude], pos: noun, gender: m}
+  - {term: comportarsi, translations: [to behave], pos: verb}
+  - {term: il pregio, translations: [good quality, merit, strength], pos: noun, gender: m}
+  - {term: il difetto, translations: [flaw, fault, defect], pos: noun, gender: m}
+  - {term: affidabile, translations: [reliable, trustworthy], pos: adj}
+  - {term: testardo, translations: [stubborn], alternatives: [ostinato, cocciuto], pos: adj}
+  - {term: pigro, translations: [lazy], pos: adj}
+  - {term: generoso, translations: [generous], pos: adj}
+  - {term: avaro, translations: [stingy, mean], alternatives: [tirchio], pos: adj}
+  - {term: egoista, translations: [selfish], pos: adj, notes: "Same form for men and women; plural egoisti, egoiste."}
+  - {term: permaloso, translations: [touchy, easily offended], pos: adj}
+  - {term: ambizioso, translations: [ambitious], pos: adj}
+  - {term: presuntuoso, translations: [conceited, arrogant], pos: adj}
+  - {term: furbo, translations: [cunning, crafty, clever], pos: adj}
+  - {term: ingenuo, translations: [naive], pos: adj, notes: "Not ingenious, which is ingegnoso."}
+  - {term: coraggioso, translations: [brave, courageous], pos: adj}
+  - {term: vigliacco, translations: [cowardly], alternatives: [codardo], pos: adj}
+  - {term: educato, translations: [polite, well-mannered], pos: adj, notes: "False friend: educated is istruito or colto."}
+  - {term: maleducato, translations: [rude, impolite, bad-mannered], pos: adj}
+  - {term: sensibile, translations: [sensitive], pos: adj, notes: "False friend: sensible is ragionevole or assennato."}
+  - {term: affettuoso, translations: [affectionate, loving], pos: adj}
+  - {term: saggio, translations: [wise], pos: adj}
+  - {term: sopportare, translations: [to stand, to bear, to put up with], pos: verb, notes: "False friend: to support is sostenere or appoggiare."}
+  - {term: rimproverare, translations: [to tell off, to scold], alternatives: [sgridare], pos: verb}
+  - {key: cloze-fosse-generoso, kind: cloze, term: "Pensavo che lui ___ più generoso.", answer: fosse, translations: ["I thought he was more generous."], notes: "Past main verb: imperfect subjunctive."}
+  - {key: cloze-comportassi, kind: cloze, term: "Vorrei che tu ti ___ meglio.", answer: comportassi, translations: ["I'd like you to behave better."], notes: "After vorrei che, use the imperfect subjunctive."}
+  - {key: cloze-come-se-sapesse, kind: cloze, term: "Si comporta come se ___ tutto.", answer: sapesse, translations: ["He behaves as if he knew everything."], notes: "Come se always takes the imperfect or pluperfect subjunctive."}

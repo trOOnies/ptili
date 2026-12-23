@@ -1,0 +1,31 @@
+cefr: C2
+title: Precise adjectives
+description: "Judge people, texts and ideas with exactly the right word."
+items:
+  - {term: conciso, translations: [concise], pos: adj}
+  - {term: prolisso, translations: [long-winded, verbose], pos: adj}
+  - {term: lapidario, translations: [terse, lapidary], pos: adj, notes: "As brief and final as an inscription on stone."}
+  - {term: laconico, translations: [laconic], pos: adj}
+  - {term: logorroico, translations: [unable to stop talking, long-winded (speaker), garrulous], pos: adj}
+  - {term: arguto, translations: [witty, sharp], pos: adj}
+  - {term: sagace, translations: [shrewd, astute], pos: adj}
+  - {term: ottuso, translations: [obtuse, slow-witted], pos: adj}
+  - {term: mordace, translations: [biting, scathing], alternatives: [caustico, pungente], pos: adj}
+  - {term: pacato, translations: [calm, measured], pos: adj, notes: "For people and tones of voice, not for the sea."}
+  - {term: subdolo, translations: [underhand, sneaky, devious], pos: adj, notes: "Stress on the first syllable."}
+  - {term: meschino, translations: [petty, mean-spirited], pos: adj}
+  - {term: magnanimo, translations: [magnanimous], pos: adj}
+  - {term: pusillanime, translations: [faint-hearted, pusillanimous], pos: adj}
+  - {term: spregiudicato, translations: [unscrupulous, unprejudiced, open-minded], pos: adj, notes: "Once positive (\"free of prejudice\"), now usually negative."}
+  - {term: fazioso, translations: [partisan, biased], pos: adj}
+  - {term: pretestuoso, translations: [specious, used as a pretext], pos: adj}
+  - {term: velleitario, translations: [unrealistic, overambitious], pos: adj, notes: "Of plans that go beyond the person's real ability."}
+  - {term: astruso, translations: [abstruse], pos: adj}
+  - {term: fatiscente, translations: [dilapidated, crumbling], pos: adj}
+  - {term: nefasto, translations: [disastrous, ill-fated], alternatives: [funesto], pos: adj}
+  - {term: imprescindibile, translations: [essential, indispensable], pos: adj, notes: "From prescindere da: to leave aside."}
+  - {term: ineccepibile, translations: [impeccable, beyond reproach], alternatives: [impeccabile], pos: adj}
+  - {term: sibillino, translations: [cryptic, enigmatic], pos: adj, notes: "Like the prophecies of the Sibyl."}
+  - {key: cloze-integerrimo, kind: cloze, term: "È un magistrato integro, anzi ___.", answer: integerrimo, translations: ["He's an honest judge; in fact, a supremely honest one."], notes: "Integro has a learned superlative in -errimo."}
+  - {key: cloze-acerrimi, kind: cloze, term: "I due sono sempre stati ___ nemici.", answer: acerrimi, translations: ["The two have always been the bitterest of enemies."], notes: "Superlative of acre, now mostly in this set phrase."}
+  - {key: cloze-celeberrima, kind: cloze, term: "È un'opera celebre, anzi ___.", answer: celeberrima, translations: ["It's a famous work; in fact, an extremely famous one."], notes: "Celebre, celeberrimo."}

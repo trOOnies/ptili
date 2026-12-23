@@ -1,0 +1,33 @@
+cefr: B1
+title: In the kitchen
+description: Follow a recipe and give instructions.
+items:
+  - {term: la ricetta, translations: [recipe, prescription], pos: noun, gender: f}
+  - {term: l'ingrediente, translations: [ingredient], pos: noun, gender: m}
+  - {term: la farina, translations: [flour], pos: noun, gender: f}
+  - {term: il burro, translations: [butter], pos: noun, gender: m}
+  - {term: l'olio, translations: [oil], pos: noun, gender: m}
+  - {term: il sale, translations: [salt], pos: noun, gender: m}
+  - {term: il pepe, translations: [pepper (spice)], pos: noun, gender: m, notes: "The vegetable is il peperone; the hot kind is il peperoncino."}
+  - {term: l'aglio, translations: [garlic], pos: noun, gender: m}
+  - {term: la cipolla, translations: [onion], pos: noun, gender: f}
+  - {term: il pomodoro, translations: [tomato], pos: noun, gender: m}
+  - {term: la patata, translations: [potato], pos: noun, gender: f}
+  - {term: il riso, translations: [rice], pos: noun, gender: m}
+  - {term: la pentola, translations: [pot, saucepan], pos: noun, gender: f}
+  - {term: la padella, translations: [frying pan, pan], pos: noun, gender: f}
+  - {term: il forno, translations: [oven], pos: noun, gender: m}
+  - {term: bollire, translations: [to boil], pos: verb}
+  - {term: friggere, translations: [to fry], pos: verb, notes: "Participle: fritto."}
+  - {term: tagliare, translations: [to cut], pos: verb}
+  - {term: mescolare, translations: [to stir, to mix], pos: verb}
+  - {term: aggiungere, translations: [to add], pos: verb, notes: "Participle: aggiunto."}
+  - {term: versare, translations: [to pour], pos: verb}
+  - {term: la fetta, translations: [slice], pos: noun, gender: f}
+  - {term: crudo, translations: [raw], pos: adj, notes: "Prosciutto crudo is cured ham."}
+  - {term: cotto, translations: [cooked], pos: adj}
+  - {term: salato, translations: [salty, savoury], pos: adj}
+  - {term: piccante, translations: [spicy, hot], pos: adj}
+  - {key: cloze-aggiunga, kind: cloze, term: "Signora, ___ un pizzico di sale.", answer: aggiunga, translations: ["Madam, add a pinch of salt."], notes: "The formal imperative is the same as the subjunctive."}
+  - {key: cloze-mettila, kind: cloze, term: "Taglia la cipolla e ___ in padella.", answer: mettila, translations: ["Chop the onion and put it in the pan. (to a friend)"], notes: "Pronouns are attached to the end of the tu imperative."}
+  - {key: cloze-non-aprire, kind: cloze, term: "Marco, non ___ il forno!", answer: aprire, translations: ["Marco, don't open the oven!"], notes: "Negative tu imperative: non + infinitive."}

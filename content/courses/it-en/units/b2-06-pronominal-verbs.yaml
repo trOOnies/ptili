@@ -1,0 +1,28 @@
+cefr: B2
+title: "Verbs with -cela, -sene and -la"
+description: "Short, very common verbs whose meaning you can't guess from the parts."
+items:
+  - {term: farcela, translations: [to make it, to manage, to cope], pos: verb, notes: "Ce la faccio, ce la fai... Past: ce l'ho fatta.", example: "Non ce la faccio più!", example_translation: "I can't take it any more!"}
+  - {term: cavarsela, translations: [to get by, to manage all right], pos: verb, notes: "Me la cavo con l'inglese: I get by in English."}
+  - {term: andarsene, translations: [to go away, to leave], pos: verb, notes: "Me ne vado, te ne vai...", example: "Vattene!", example_translation: "Go away!"}
+  - {term: prendersela, translations: [to take offence, to get upset], pos: verb, example: "Non te la prendere!", example_translation: "Don't take it personally!"}
+  - {term: smetterla, translations: [to stop it, to cut it out], alternatives: [piantarla, finirla], pos: verb, example: "Smettila!", example_translation: "Stop it!"}
+  - {term: avercela con, translations: [to be mad at, to have it in for], pos: verb, example: "Ce l'hai con me?", example_translation: "Are you mad at me?"}
+  - {term: sentirsela, translations: [to feel up to it], pos: verb, example: "Non me la sento di guidare.", example_translation: "I don't feel up to driving."}
+  - {term: fregarsene, translations: [not to give a damn, not to care], alternatives: [infischiarsene], pos: verb, notes: "Informal and rude. Neutral: non m'importa."}
+  - {term: metterci, translations: ["to take (time, of a person)"], pos: verb, notes: "The person is the subject: ci metto un'ora (it takes me an hour)."}
+  - {term: volerci, translations: ["to take (time, in general)", to be needed], pos: verb, notes: "The time is the subject: ci vuole un'ora, ci vogliono due ore."}
+  - {term: entrarci, translations: [to have to do with], pos: verb, example: "Io non c'entro niente.", example_translation: "I have nothing to do with it."}
+  - {term: cascarci, translations: [to fall for it], pos: verb, example: "Ci sono cascato!", example_translation: "I fell for it!"}
+  - {term: tenerci, translations: [to care about it, to care], pos: verb, notes: "Ci tengo a dirti che...: I really want to tell you that..."}
+  - {term: intendersene, translations: [to know a lot about, to be an expert], pos: verb, example: "Te ne intendi di vini?", example_translation: "Do you know about wine?"}
+  - {term: approfittarne, translations: [to take advantage of it, to make the most of it], pos: verb}
+  - {term: accorgersi, translations: [to notice], pos: verb, notes: "Accorgersi di. Participle: accorto."}
+  - {term: rendersi conto, translations: [to realize, to realise], pos: verb, notes: "False friend: realizzare is mainly to carry out or achieve."}
+  - {term: pentirsi, translations: [to regret, to repent], pos: verb, notes: "Pentirsi di: me ne pento (I regret it)."}
+  - {term: lamentarsi, translations: [to complain], pos: verb}
+  - {term: godersi, translations: [to enjoy], pos: verb, example: "Goditi la vacanza!", example_translation: "Enjoy your holiday!"}
+  - {key: cloze-ce-la, kind: cloze, term: "Sono stanchissimo, non ___ faccio più.", answer: ce la, translations: ["I'm exhausted, I can't go on."]}
+  - {key: cloze-vogliono-due-ore, kind: cloze, term: "Da qui a Firenze ci ___ due ore.", answer: vogliono, translations: ["It takes two hours from here to Florence."], notes: "Due ore is the subject, so the verb is plural."}
+  - {key: cloze-me-ne-vado, kind: cloze, term: "È tardi, me ne ___.", answer: vado, translations: ["It's late, I'm leaving."]}
+  - {key: cloze-non-te-la-prendere, kind: cloze, term: "Non te la ___: stavo scherzando!", answer: prendere, translations: ["Don't take offence: I was joking!"]}

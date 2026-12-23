@@ -1,0 +1,27 @@
+cefr: C2
+title: Latin in modern Italian
+description: Latin phrases that educated Italians use without thinking.
+items:
+  - {term: in primis, translations: [first and foremost, first of all], pos: phrase}
+  - {term: in extremis, translations: [at the last minute, at the very last moment], pos: phrase}
+  - {term: una tantum, translations: [one-off, one-time], pos: phrase, notes: "Un pagamento una tantum: a one-off payment."}
+  - {term: pro capite, translations: [per capita, per person, each], pos: phrase}
+  - {term: ex aequo, translations: [tied, joint (in a ranking)], pos: phrase, notes: "Primi ex aequo: joint winners."}
+  - {term: sui generis, translations: [in a class of its own, unique, of its own kind], pos: phrase}
+  - {term: super partes, translations: [impartial, above the parties], pos: phrase}
+  - {term: in itinere, translations: [in progress, along the way, ongoing], pos: phrase, notes: "Un infortunio in itinere: an accident on the way to work."}
+  - {term: in fieri, translations: [in the making], pos: phrase}
+  - {term: ad personam, translations: [tailored to one person], pos: phrase, notes: "Una legge ad personam: a law made to suit one individual."}
+  - {term: motu proprio, translations: [of one's own accord, on one's own initiative], pos: phrase, notes: "Originally a decree issued by the Pope on his own initiative."}
+  - {term: sine die, translations: [indefinitely, with no date set], pos: phrase, notes: "Rinviare sine die: to postpone indefinitely."}
+  - {term: ipso facto, translations: [by that very fact, automatically], pos: phrase}
+  - {term: obtorto collo, translations: [reluctantly, unwillingly], alternatives: [controvoglia], pos: phrase, notes: "Literally \"with a twisted neck\"."}
+  - {term: l'iter, translations: [procedure, process], pos: noun, gender: m, notes: "L'iter burocratico. Usually unchanged in the plural."}
+  - {term: il lapsus, translations: [slip of the tongue, slip], pos: noun, gender: m, notes: "In writing: lapsus calami."}
+  - {term: l'excursus, translations: [digression, overview], pos: noun, gender: m}
+  - {term: l'aut aut, translations: [ultimatum, either-or choice], pos: noun, gender: m, notes: "Dare un aut aut a qualcuno."}
+  - {term: il placet, translations: [approval, go-ahead], pos: noun, gender: m, notes: "Literally \"it pleases\": the official yes."}
+  - {term: il factotum, translations: [jack of all trades, factotum], pos: noun, gender: mf, notes: "As in Figaro's aria: Largo al factotum."}
+  - {key: cloze-conditio, kind: cloze, term: "La fiducia è la conditio sine qua ___ di ogni accordo.", answer: non, translations: ["Trust is the indispensable condition of every agreement."]}
+  - {key: cloze-ex-aequo, kind: cloze, term: "Le due squadre sono arrivate prime ___ aequo.", answer: ex, translations: ["The two teams came joint first."]}
+  - {key: cloze-una-tantum, kind: cloze, term: "Il bonus verrà pagato una ___.", answer: tantum, translations: ["The bonus will be paid as a one-off."]}

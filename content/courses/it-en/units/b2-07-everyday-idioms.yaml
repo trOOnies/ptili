@@ -1,0 +1,30 @@
+cefr: B2
+title: Sounding natural
+description: Idioms and reactions you'll hear every day.
+items:
+  - {term: in bocca al lupo, translations: [good luck, break a leg], pos: phrase, notes: "Literally \"in the wolf's mouth\". Reply: Crepi! (or Grazie!)"}
+  - {term: non vedere l'ora, translations: [to look forward to, can't wait], pos: phrase, example: "Non vedo l'ora di partire!", example_translation: "I can't wait to leave!"}
+  - {term: costare un occhio della testa, translations: [to cost an arm and a leg], pos: phrase}
+  - {term: essere al verde, translations: [to be broke], pos: phrase, notes: "Literally \"to be at the green\"."}
+  - {term: prendere in giro, translations: [to make fun of, to tease], pos: phrase}
+  - {term: avere le mani bucate, translations: [to spend money like water, to be a spendthrift], pos: phrase, notes: "Literally \"to have hands with holes in them\"."}
+  - {term: avere la testa fra le nuvole, translations: [to have your head in the clouds], alternatives: [avere la testa tra le nuvole], pos: phrase}
+  - {term: dare un'occhiata, translations: [to take a look, to have a look], pos: phrase}
+  - {term: chiudere un occhio, translations: [to turn a blind eye], pos: phrase}
+  - {term: fare finta, translations: [to pretend], alternatives: [fingere], pos: phrase, notes: "Fare finta di + infinitive."}
+  - {term: avere voglia, translations: [to feel like], pos: phrase, example: "Ho voglia di un gelato.", example_translation: "I feel like an ice cream."}
+  - {term: fare bella figura, translations: [to make a good impression], pos: phrase, notes: "The opposite: fare brutta figura."}
+  - {term: in gamba, translations: [on the ball, capable], pos: phrase, example: "Tua sorella è proprio in gamba.", example_translation: "Your sister is really on the ball."}
+  - {term: alla mano, translations: [easy-going, down-to-earth], pos: phrase}
+  - {term: toccare ferro, translations: [to touch wood, to knock on wood], pos: phrase, notes: "Italians touch iron, not wood."}
+  - {term: acqua in bocca, translations: [keep it to yourself, mum's the word], pos: phrase}
+  - {term: tutto fa brodo, translations: [every little helps], pos: phrase, notes: "Literally \"everything makes broth\"."}
+  - {term: meno male, translations: [thank goodness, just as well], pos: phrase, notes: "Followed by che: meno male che ci sei."}
+  - {term: figurati, translations: [don't mention it, not at all], pos: interj, notes: "Informal. Formal: si figuri. Also \"imagine that!\""}
+  - {term: boh, translations: [I don't know, no idea], pos: interj, notes: "Very informal, usually with a shrug."}
+  - {term: mica, translations: [not at all, not], pos: adv, example: "Non è mica facile!", example_translation: "It's not easy at all!"}
+  - {term: magari no, translations: [maybe not], pos: phrase}
+  - {term: "che ne dici?", translations: ["what do you think?", "how about it?"], pos: phrase, notes: "Che ne dici di uscire?: How about going out?"}
+  - {key: cloze-ora-di, kind: cloze, term: "Non vedo l'ora ___ rivederti!", answer: di, translations: ["I can't wait to see you again!"]}
+  - {key: cloze-prendendo-in-giro, kind: cloze, term: "Mi stai ___ in giro?", answer: prendendo, translations: ["Are you making fun of me?"]}
+  - {key: cloze-occhio-testa, kind: cloze, term: "Quel ristorante ci è costato un ___ della testa.", answer: occhio, translations: ["That restaurant cost us an arm and a leg."]}

@@ -1,0 +1,33 @@
+cefr: C1
+title: The economy and current affairs
+description: Read a serious newspaper with confidence.
+items:
+  - {term: la crisi, translations: [crisis], pos: noun, gender: f, notes: "Never changes in the plural: le crisi."}
+  - {term: la ripresa, translations: [recovery, upturn, resumption], pos: noun, gender: f}
+  - {term: l'inflazione, translations: [inflation], pos: noun, gender: f}
+  - {term: il tasso, translations: [rate], pos: noun, gender: m, notes: "Il tasso d'interesse: interest rate. Il tasso is also a badger."}
+  - {term: il prestito, translations: [loan], pos: noun, gender: m}
+  - {term: i risparmi, translations: [savings], pos: noun, gender: m}
+  - {term: il commercio, translations: [trade, commerce], pos: noun, gender: m}
+  - {term: lo scambio, translations: [exchange], pos: noun, gender: m}
+  - {term: il potere d'acquisto, translations: [purchasing power, buying power], pos: noun, gender: m}
+  - {term: il ceto medio, translations: [middle class], pos: noun, gender: m}
+  - {term: lo stato sociale, translations: [welfare state], pos: noun, gender: m}
+  - {term: l'evasione fiscale, translations: [tax evasion], pos: noun, gender: f}
+  - {term: la sfida, translations: [challenge], pos: noun, gender: f}
+  - {term: il dibattito, translations: [debate], pos: noun, gender: m}
+  - {term: lo scandalo, translations: [scandal], pos: noun, gender: m}
+  - {term: le dimissioni, translations: [resignation], pos: noun, gender: f, notes: "Plural: dare le dimissioni."}
+  - {term: il disegno di legge, translations: [bill (in parliament)], pos: noun, gender: m}
+  - {term: varare, translations: [to pass (a law), to launch], pos: verb, notes: "Also to launch a ship."}
+  - {term: la gara d'appalto, translations: [call for tenders, tender], pos: noun, gender: f}
+  - {term: incentivare, translations: [to encourage, to incentivize], pos: verb}
+  - {term: ridurre, translations: [to reduce, to cut], pos: verb, notes: "Irregular: riduco. Participle: ridotto."}
+  - {term: il calo, translations: [drop, fall, decline], pos: noun, gender: m}
+  - {term: impennarsi, translations: [to soar, to surge], pos: verb, notes: "Also what a horse does: to rear up."}
+  - {term: la bozza, translations: [draft], pos: noun, gender: f}
+  - {term: schierarsi, translations: [to take sides, to side], pos: verb, notes: "Schierarsi con: to side with."}
+  - {term: stando a, translations: [according to (reports), going by], alternatives: [secondo, in base a], pos: phrase}
+  - {key: cloze-si-sarebbe-dimesso, kind: cloze, term: "Secondo la stampa, il ministro si ___ dimesso.", answer: sarebbe, translations: ["According to the press, the minister has resigned."], notes: "Journalists use the conditional for unconfirmed news."}
+  - {key: cloze-a-pagare, kind: cloze, term: "Sono i giovani ___ pagare il prezzo più alto.", answer: a, translations: ["It's young people who pay the highest price."], notes: "Essere + subject + a + infinitive puts the focus on the subject."}
+  - {key: cloze-lo-sanno-tutti, kind: cloze, term: "Che i prezzi siano aumentati, ___ sanno tutti.", answer: lo, translations: ["Everyone knows that prices have gone up."], notes: "A clause moved to the front is picked up by lo."}

@@ -1,0 +1,31 @@
+cefr: C1
+title: Advanced linking words
+description: "Concede, restrict and refine what you say."
+items:
+  - {term: tuttavia, translations: [however, nevertheless], alternatives: [però, ciononostante], pos: conj}
+  - {term: sebbene, translations: [although, even though], alternatives: [benché, nonostante, malgrado], pos: conj, notes: "With the subjunctive: sebbene sia tardi."}
+  - {term: affinché, translations: [so that, in order that], alternatives: [perché], pos: conj, notes: "With the subjunctive."}
+  - {term: purché, translations: [provided that, as long as], alternatives: [a patto che, a condizione che], pos: conj, notes: "With the subjunctive."}
+  - {term: a meno che, translations: [unless], pos: conj, notes: "Usually a meno che non + subjunctive. That non is not a negative."}
+  - {term: in quanto, translations: [inasmuch as, because, as], pos: conj}
+  - {term: nonché, translations: [as well as], pos: conj}
+  - {term: anziché, translations: [rather than, instead of], alternatives: [invece di, piuttosto che], pos: conj}
+  - {term: bensì, translations: [but rather], pos: conj, notes: "Only after a negative: non rosso, bensì arancione."}
+  - {term: laddove, translations: [whereas, where], pos: conj}
+  - {term: ossia, translations: [that is, in other words, namely], alternatives: [cioè, ovvero, vale a dire], pos: conj}
+  - {term: dunque, translations: [therefore, so, thus], alternatives: [quindi, pertanto], pos: conj}
+  - {term: di conseguenza, translations: [as a result, consequently], pos: phrase}
+  - {term: peraltro, translations: [what is more, moreover], alternatives: [per di più, inoltre], pos: adv}
+  - {term: d'altronde, translations: [after all, besides], alternatives: [del resto], pos: adv}
+  - {term: a prescindere da, translations: [regardless of, irrespective of], alternatives: [indipendentemente da], pos: phrase}
+  - {term: per quanto, translations: [however much, as far as], pos: conj, notes: "Per quanto ne so io: as far as I know."}
+  - {term: pur di, translations: [(just) in order to, for the sake of], pos: phrase, notes: "Farebbe di tutto pur di vincere: he'd do anything to win."}
+  - {term: nel frattempo, translations: [in the meantime, meanwhile], alternatives: [intanto], pos: phrase}
+  - {term: in fin dei conti, translations: [at the end of the day, all things considered], alternatives: [tutto sommato], pos: phrase}
+  - {term: al di là di, translations: [beyond], pos: phrase}
+  - {term: man mano, translations: [gradually, little by little], alternatives: [a mano a mano, mano a mano], pos: adv, notes: "Man mano che: as (something progresses)."}
+  - {term: quantomeno, translations: [at the very least], alternatives: [perlomeno, almeno], pos: adv}
+  - {term: altrimenti, translations: [otherwise, or else], alternatives: [sennò], pos: adv}
+  - {key: cloze-purche-guidi, kind: cloze, term: "Ti presto la macchina, ___ tu guidi piano.", answer: purché, alternatives: [a patto che, a condizione che, basta che], translations: ["I'll lend you the car, provided that you drive slowly."]}
+  - {key: cloze-a-meno-che-non-piova, kind: cloze, term: "Andiamo al mare, a meno che non ___.", answer: piova, translations: ["We're going to the seaside, unless it rains."]}
+  - {key: cloze-affinche-chiaro, kind: cloze, term: "Lo ripeto ___ sia chiaro a tutti.", answer: affinché, alternatives: [perché, in modo che], translations: ["I'm repeating it so that it is clear to everyone."]}

@@ -1,0 +1,35 @@
+cefr: B1
+title: Linking your ideas
+description: The small words that turn sentences into a conversation.
+items:
+  - {term: ma, translations: [but], alternatives: [però], pos: conj}
+  - {term: però, translations: [but, however], alternatives: [ma], pos: conj, notes: "Can go at the start or the end of a sentence, unlike ma."}
+  - {term: quindi, translations: [so, therefore], alternatives: [perciò, dunque], pos: conj}
+  - {term: perché, translations: [because, why], pos: conj}
+  - {term: siccome, translations: [since (because), as], alternatives: [poiché, dato che, visto che], pos: conj, notes: "Goes at the start of the sentence."}
+  - {term: anche, translations: [also, too, as well], pos: adv, notes: "Goes before the word it refers to: anche io, anch'io."}
+  - {term: neanche, translations: [not even, neither], alternatives: [nemmeno, neppure], pos: adv}
+  - {term: invece, translations: [instead, on the other hand], pos: adv}
+  - {term: inoltre, translations: [besides, moreover, furthermore], pos: adv}
+  - {term: infatti, translations: [in fact, indeed], pos: conj, notes: "Confirms what was just said. To contradict it, use in realtà."}
+  - {term: anche se, translations: [even though, even if, although], pos: conj}
+  - {term: nonostante, translations: [despite, in spite of], alternatives: [malgrado], pos: prep}
+  - {term: prima di, translations: [before], pos: prep, notes: "Prima di + infinitive: prima di uscire (before going out)."}
+  - {term: dopo, translations: [after, later], pos: prep}
+  - {term: durante, translations: [during], pos: prep}
+  - {term: finché, translations: [until, as long as], pos: conj}
+  - {term: appena, translations: [as soon as, just], pos: adv, example: "Ho appena mangiato.", example_translation: "I've just eaten."}
+  - {term: tra, translations: [between, in], alternatives: [fra], pos: prep, notes: "Tra due giorni: in two days' time."}
+  - {term: almeno, translations: [at least], pos: adv}
+  - {term: soltanto, translations: [only], alternatives: [solo, solamente], pos: adv}
+  - {term: soprattutto, translations: [above all, especially], pos: adv}
+  - {term: ormai, translations: [by now, by then], pos: adv}
+  - {term: magari, translations: [if only, maybe], pos: adv, notes: "Alone, as a reply: Magari! (I wish!)"}
+  - {term: allora, translations: [so (then), then], pos: adv}
+  - {term: cioè, translations: [that is, I mean], pos: adv}
+  - {term: comunque, translations: [anyway, in any case, however], pos: adv}
+  - {term: già, translations: [already], pos: adv}
+  - {term: ancora, translations: [still, again, yet], pos: adv, notes: "Non ancora: not yet."}
+  - {key: cloze-era-partito, kind: cloze, term: "Quando sono arrivato in stazione, il treno ___ già partito.", answer: era, translations: ["When I got to the station, the train had already left."], notes: "Trapassato prossimo: imperfect of avere or essere + participle."}
+  - {key: cloze-siccome-tardi, kind: cloze, term: "___ era tardi, ho preso un taxi.", answer: Siccome, alternatives: [Dato che, Visto che, Poiché], translations: ["Since it was late, I took a taxi."]}
+  - {key: cloze-prima-uscire, kind: cloze, term: "Chiudi la finestra prima di ___.", answer: uscire, translations: ["Close the window before going out."]}

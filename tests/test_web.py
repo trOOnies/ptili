@@ -250,6 +250,13 @@ def test_units_are_grouped_by_cefr_level(client):
     assert page.count('<span class="badge">A1</span>') == 1
 
 
+def test_italian_covers_every_cefr_level(client):
+    levels = ["A1", "A2", "B1", "B2", "C1", "C2"]
+    assert _level_headings(client.get("/c/it-en").text) == levels
+    client.post("/courses/it-en/enroll")
+    assert _level_headings(client.get("/c/it-en").text) == levels
+
+
 def test_exit_asks_for_confirmation(client):
     page = client.get("/").text
     button = re.search(r'<div class="exit">\s*<button([^>]*)>', page).group(1)

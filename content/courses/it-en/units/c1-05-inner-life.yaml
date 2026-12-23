@@ -1,0 +1,33 @@
+cefr: C1
+title: Shades of feeling
+description: Talk about emotions with precision.
+items:
+  - {term: la consapevolezza, translations: [awareness], pos: noun, gender: f}
+  - {term: il rimpianto, translations: [regret (for something lost or missed)], pos: noun, gender: m, notes: "For what you didn't do. Guilt for what you did is il rimorso."}
+  - {term: il rimorso, translations: [remorse], pos: noun, gender: m}
+  - {term: il rancore, translations: [grudge, resentment], pos: noun, gender: m, notes: "Portare or serbare rancore: to bear a grudge."}
+  - {term: la malinconia, translations: [melancholy], pos: noun, gender: f}
+  - {term: la nostalgia, translations: [nostalgia, homesickness], pos: noun, gender: f, notes: "Ho nostalgia di casa: I'm homesick."}
+  - {term: lo stupore, translations: [amazement, astonishment], pos: noun, gender: m}
+  - {term: il disagio, translations: [unease, discomfort], pos: noun, gender: m, notes: "Sentirsi a disagio: to feel ill at ease."}
+  - {term: la soggezione, translations: [awe, feeling intimidated], pos: noun, gender: f, notes: "Mi mette in soggezione: he intimidates me."}
+  - {term: lo sgomento, translations: [dismay], pos: noun, gender: m}
+  - {term: il sollievo, translations: [relief], pos: noun, gender: m}
+  - {term: l'invidia, translations: [envy], pos: noun, gender: f}
+  - {term: la tenerezza, translations: [tenderness], pos: noun, gender: f}
+  - {term: l'indole, translations: [temperament, nature, disposition], pos: noun, gender: f}
+  - {term: il pregiudizio, translations: [prejudice], pos: noun, gender: m}
+  - {term: commuoversi, translations: [to be moved (to tears)], pos: verb, notes: "Participle: commosso."}
+  - {term: turbare, translations: [to upset, to disturb, to trouble], pos: verb}
+  - {term: sconvolgere, translations: [to devastate, to shake deeply, to shock], pos: verb, notes: "Participle: sconvolto."}
+  - {term: esitare, translations: [to hesitate], pos: verb}
+  - {term: suscitare, translations: [to arouse, to provoke, to give rise to], pos: verb}
+  - {term: rassegnarsi, translations: [to resign oneself, to give up], pos: verb}
+  - {term: sfogarsi, translations: [to let off steam, to vent], pos: verb}
+  - {term: rinfacciare, translations: [to throw in someone's face, to hold against], pos: verb}
+  - {term: spensierato, translations: [carefree], pos: adj}
+  - {term: inquieto, translations: [restless, uneasy], pos: adj}
+  - {term: disincantato, translations: [disenchanted, disillusioned], pos: adj}
+  - {key: cloze-temevo-fosse, kind: cloze, term: "Temevo che si ___ già offeso.", answer: fosse, translations: ["I was afraid he had already taken offence."], notes: "Earlier action: pluperfect subjunctive."}
+  - {key: cloze-avessi-detto-tu, kind: cloze, term: "Avrei preferito che me lo ___ detto tu.", answer: avessi, translations: ["I would have preferred you to tell me."]}
+  - {key: cloze-magari-fosse, kind: cloze, term: "Magari ___ vero!", answer: fosse, translations: ["If only it were true!"], notes: "Magari + imperfect subjunctive: a wish."}

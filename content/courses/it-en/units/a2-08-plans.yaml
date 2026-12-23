@@ -1,0 +1,31 @@
+cefr: A2
+title: Plans and celebrations
+description: "Talk about the future, invite people and celebrate."
+items:
+  - {term: il futuro, translations: [future], pos: noun, gender: m}
+  - {term: il progetto, translations: [plan, project], pos: noun, gender: m}
+  - {term: il sogno, translations: [dream], pos: noun, gender: m}
+  - {term: sperare, translations: [to hope], pos: verb, notes: "Sperare di + infinitive: spero di venire."}
+  - {term: dovere, translations: [to have to, must], pos: verb, notes: "Irregular: devo, devi, deve, dobbiamo, dovete, devono. Followed by an infinitive: devo partire."}
+  - {term: decidere, translations: [to decide], pos: verb, notes: "Decidere di + infinitive. Participle: deciso."}
+  - {term: scegliere, translations: [to choose], pos: verb, notes: "Irregular: scelgo, scegli, sceglie. Participle: scelto."}
+  - {term: cambiare, translations: [to change], pos: verb}
+  - {term: trasferirsi, translations: [to move (to a new place), to relocate], pos: verb, notes: "Adds -isc-: mi trasferisco a Roma."}
+  - {term: sposarsi, translations: [to get married, to marry], pos: verb}
+  - {term: laurearsi, translations: [to graduate (from university)], pos: verb}
+  - {term: invitare, translations: [to invite], pos: verb}
+  - {term: l'invito, translations: [invitation], pos: noun, gender: m}
+  - {term: la festa, translations: [party, holiday], pos: noun, gender: f}
+  - {term: il compleanno, translations: [birthday], pos: noun, gender: m, example: "Buon compleanno!", example_translation: "Happy birthday!"}
+  - {term: il regalo, translations: [present, gift], pos: noun, gender: m}
+  - {term: il matrimonio, translations: [wedding, marriage], pos: noun, gender: m}
+  - {term: gli auguri, translations: [best wishes], pos: noun, gender: m, notes: "Tanti auguri! works for birthdays, weddings and holidays."}
+  - {term: forse, translations: [maybe, perhaps], pos: adv}
+  - {term: prossimo, translations: [next], pos: adj, example: "Ci vediamo la prossima settimana.", example_translation: "See you next week."}
+  - {term: presto, translations: [soon, early], pos: adv, notes: "A presto! (See you soon!)"}
+  - {term: tardi, translations: [late (not early)], pos: adv, notes: "È tardi: it's late. A person or a train that is late is in ritardo."}
+  - {term: insieme, translations: [together], pos: adv}
+  - {term: d'accordo, translations: [OK, all right, agreed], alternatives: [va bene], pos: phrase}
+  - {key: cloze-saro, kind: cloze, term: "Quando ___ grande, farò il medico.", answer: sarò, translations: ["When I grow up, I'll be a doctor."], notes: "After quando, Italian uses the future where English uses the present."}
+  - {key: cloze-chiamero, kind: cloze, term: "Ti ___ io domani mattina.", answer: chiamerò, alternatives: [chiamo, telefonerò], translations: ["I'll call you tomorrow morning."], notes: "-are verbs change the a to e: chiamare, chiamerò."}
+  - {key: cloze-verranno, kind: cloze, term: "I miei amici ___ alla festa sabato prossimo.", answer: verranno, alternatives: [vengono], translations: ["My friends will come to the party next Saturday."], notes: "Venire has a short future stem: verr-."}

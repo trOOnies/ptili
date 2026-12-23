@@ -1,0 +1,32 @@
+cefr: C1
+title: Building an argument
+description: "The language of essays, theses and lectures."
+items:
+  - {term: il saggio, translations: [essay], pos: noun, gender: m, notes: "As an adjective, saggio means wise."}
+  - {term: la tesi, translations: [thesis, dissertation], pos: noun, gender: f, notes: "Never changes in the plural: le tesi."}
+  - {term: la premessa, translations: [introduction, premise], pos: noun, gender: f}
+  - {term: il presupposto, translations: [assumption, precondition], pos: noun, gender: m}
+  - {term: il concetto, translations: [concept], pos: noun, gender: m}
+  - {term: l'ambito, translations: [field, sphere, area], pos: noun, gender: m, notes: "Stress on the first syllable. In ambito medico: in the medical field."}
+  - {term: la fonte, translations: [source], pos: noun, gender: f}
+  - {term: il divario, translations: [gap], pos: noun, gender: m, notes: "Il divario tra Nord e Sud."}
+  - {term: la tendenza, translations: [trend, tendency], pos: noun, gender: f}
+  - {term: sostenere, translations: [to maintain, to argue, to support], pos: verb, notes: "Sostenere un esame: to take an exam."}
+  - {term: affermare, translations: [to state, to claim, to assert], pos: verb}
+  - {term: ipotizzare, translations: [to hypothesize, to suppose], pos: verb}
+  - {term: confutare, translations: [to refute], pos: verb}
+  - {term: approfondire, translations: [to look into in depth, to examine in depth, to go deeper into], pos: verb}
+  - {term: accennare, translations: [to mention briefly, to hint], pos: verb, notes: "Accennare a qualcosa."}
+  - {term: evidenziare, translations: [to highlight, to point out], pos: verb}
+  - {term: sottolineare, translations: [to underline, to stress, to emphasize], pos: verb}
+  - {term: trarre, translations: [to draw (a conclusion), to derive], pos: verb, notes: "Irregular: traggo, trai, trae. Participle: tratto."}
+  - {term: dedurre, translations: [to deduce, to infer], pos: verb, notes: "Like produrre: deduco. Participle: dedotto."}
+  - {term: desumere, translations: [to infer, to gather], alternatives: [dedurre], pos: verb, notes: "Formal. Participle: desunto."}
+  - {term: attendibile, translations: [credible, reliable (of a source)], pos: adj, notes: "For sources and data. For people and cars: affidabile."}
+  - {term: esaustivo, translations: [exhaustive, comprehensive], alternatives: [esauriente], pos: adj}
+  - {term: coerente, translations: [consistent, coherent], pos: adj, notes: "Consistente means substantial."}
+  - {term: presunto, translations: [alleged, supposed], pos: adj}
+  - {term: ovvio, translations: [obvious], pos: adj}
+  - {key: cloze-analizzati, kind: cloze, term: "___ i dati, possiamo trarre le conclusioni.", answer: Analizzati, alternatives: [Avendo analizzato, Dopo aver analizzato], translations: ["Having analysed the data, we can draw our conclusions."], notes: "Absolute participle: it agrees with i dati."}
+  - {key: cloze-pur-avendo, kind: cloze, term: "Pur ___ ragione, non è riuscito a convincere nessuno.", answer: avendo, translations: ["Although he was right, he didn't manage to convince anyone."], notes: "Pur + gerund: although."}
+  - {key: cloze-dopo-aver, kind: cloze, term: "Dopo ___ letto il saggio, ho cambiato idea.", answer: aver, alternatives: [avere], translations: ["After reading the essay, I changed my mind."], notes: "Dopo + past infinitive. The final -e is usually dropped."}

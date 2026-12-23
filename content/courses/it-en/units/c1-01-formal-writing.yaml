@@ -1,0 +1,31 @@
+cefr: C1
+title: Offices and formal letters
+description: "Deal with paperwork, complaints and official emails."
+items:
+  - {term: la pratica, translations: [file, paperwork, practice], pos: noun, gender: f, notes: "In an office, one case and its papers: aprire una pratica."}
+  - {term: il modulo, translations: [form], pos: noun, gender: m}
+  - {term: compilare, translations: [to fill in, to fill out, to complete], pos: verb}
+  - {term: allegare, translations: [to attach, to enclose], pos: verb, notes: "In allegato: attached."}
+  - {term: lo sportello, translations: [counter, window, desk], pos: noun, gender: m, notes: "In a bank or office. In a shop: il banco."}
+  - {term: la ricevuta, translations: [receipt], pos: noun, gender: f, notes: "In a shop you usually get lo scontrino."}
+  - {term: il rimborso, translations: [refund, reimbursement], pos: noun, gender: m}
+  - {term: il reclamo, translations: [complaint], pos: noun, gender: m, notes: "Presentare un reclamo: to make a complaint."}
+  - {term: il permesso di soggiorno, translations: [residence permit], pos: noun, gender: m}
+  - {term: la marca da bollo, translations: [revenue stamp, tax stamp], pos: noun, gender: f, notes: "Bought at a tobacconist's and stuck on official documents."}
+  - {term: la delega, translations: [authorization, proxy, authorisation], pos: noun, gender: f}
+  - {term: rilasciare, translations: [to issue, to release], pos: verb}
+  - {term: sottoscrivere, translations: [to sign (formal), to subscribe to], pos: verb, notes: "Il sottoscritto: the undersigned."}
+  - {term: il mittente, translations: [sender], pos: noun, gender: m}
+  - {term: il destinatario, translations: [recipient, addressee], pos: noun, gender: m}
+  - {term: sollecitare, translations: [to chase up, to urge], pos: verb, example: "Vi scrivo per sollecitare una risposta.", example_translation: "I am writing to chase up a reply."}
+  - {term: usufruire, translations: [to make use of, to benefit from], pos: verb, notes: "Usufruire di uno sconto."}
+  - {term: avvalersi, translations: [to make use of (a right), to avail oneself of], pos: verb, notes: "Avvalersi di. Participle: avvalso."}
+  - {term: gentile, translations: [dear (formal), kind], pos: adj, notes: "Opens most formal letters: Gentile Dottoressa Rossi. Egregio is stiffer, and for men."}
+  - {term: in merito a, translations: [regarding, with regard to, concerning], alternatives: [riguardo a, in relazione a], pos: phrase}
+  - {term: ai sensi di, translations: [pursuant to, under], pos: phrase, notes: "Legal: ai sensi dell'articolo 5."}
+  - {term: in attesa di un riscontro, translations: [awaiting your reply, looking forward to your reply], pos: phrase}
+  - {term: cordiali saluti, translations: [kind regards, best regards, yours sincerely], alternatives: [distinti saluti], pos: phrase}
+  - {term: qualora, translations: [should, in the event that, if], pos: conj, notes: "Formal \"if\", always with the subjunctive."}
+  - {key: cloze-qualora-avesse, kind: cloze, term: "___ avesse bisogno di chiarimenti, non esiti a contattarci.", answer: Qualora, alternatives: [Se, Nel caso, Nel caso in cui, Ove], translations: ["Should you need any clarification, do not hesitate to contact us."]}
+  - {key: cloze-porgo, kind: cloze, term: "In attesa di un Suo riscontro, Le ___ cordiali saluti.", answer: porgo, alternatives: [invio], translations: ["I look forward to your reply and send you my kind regards."], notes: "Porgere saluti: a set phrase for closing a letter."}
+  - {key: cloze-avvalersi-del, kind: cloze, term: "Il cliente può avvalersi ___ diritto di recesso.", answer: del, translations: ["The customer may exercise the right of withdrawal."]}

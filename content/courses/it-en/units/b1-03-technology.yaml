@@ -1,0 +1,32 @@
+cefr: B1
+title: Technology and communication
+description: "Phones, computers and staying in touch."
+items:
+  - {term: il telefono, translations: [phone, telephone], pos: noun, gender: m}
+  - {term: il cellulare, translations: [mobile phone, cell phone, mobile], alternatives: [il telefonino], pos: noun, gender: m}
+  - {term: il computer, translations: [computer], pos: noun, gender: m}
+  - {term: lo schermo, translations: [screen], pos: noun, gender: m}
+  - {term: la tastiera, translations: [keyboard], pos: noun, gender: f}
+  - {term: la batteria, translations: [battery, drums], pos: noun, gender: f}
+  - {term: il caricabatterie, translations: [charger], pos: noun, gender: m, notes: "Never changes in the plural."}
+  - {term: la rete, translations: [network, net], pos: noun, gender: f}
+  - {term: il sito, translations: [website, site], pos: noun, gender: m}
+  - {term: il motore di ricerca, translations: [search engine], pos: noun, gender: m}
+  - {term: cercare, translations: [to look for, to search], pos: verb, notes: "No preposition: cerco le chiavi. Cercare di + infinitive: to try to."}
+  - {term: il messaggio, translations: [message], pos: noun, gender: m}
+  - {term: inviare, translations: [to send], alternatives: [mandare, spedire], pos: verb}
+  - {term: ricevere, translations: [to receive, to get], pos: verb}
+  - {term: l'allegato, translations: [attachment], pos: noun, gender: m}
+  - {term: la chiamata, translations: [call, phone call], alternatives: [la telefonata], pos: noun, gender: f}
+  - {term: richiamare, translations: [to call back], pos: verb}
+  - {term: squillare, translations: [to ring], pos: verb}
+  - {term: collegarsi, translations: [to connect, to log in], alternatives: [connettersi], pos: verb}
+  - {term: scaricare, translations: [to download], pos: verb, notes: "A phone with no battery is scarico."}
+  - {term: caricare, translations: [to upload, to charge, to load], pos: verb}
+  - {term: salvare, translations: [to save], pos: verb, notes: "A file or a life. To save money or time: risparmiare."}
+  - {term: cancellare, translations: [to delete, to erase, to cancel], pos: verb}
+  - {term: aggiornare, translations: [to update], pos: verb}
+  - {term: condividere, translations: [to share], pos: verb, notes: "Participle: condiviso."}
+  - {key: cloze-scrivendo, kind: cloze, term: "Sto ___ un messaggio a mia madre.", answer: scrivendo, translations: ["I'm writing a message to my mother."], notes: "Stare + gerund: what is happening right now."}
+  - {key: cloze-te-lo-mando, kind: cloze, term: "Il documento? Te ___ mando subito.", answer: lo, translations: ["The document? I'll send it to you right away."], notes: "Before lo, la, li, le and ne, ti becomes te."}
+  - {key: cloze-glielo-do, kind: cloze, term: "Se Marco vuole il mio numero, ___ do io.", answer: glielo, translations: ["If Marco wants my number, I'll give it to him."], notes: "Gli + lo is written as one word: glielo."}

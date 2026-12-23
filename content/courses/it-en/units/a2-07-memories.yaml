@@ -1,0 +1,32 @@
+cefr: A2
+title: Childhood and memories
+description: Say what life used to be like and tell a simple story.
+items:
+  - {term: l'infanzia, translations: [childhood], pos: noun, gender: f}
+  - {term: il ricordo, translations: [memory, souvenir], pos: noun, gender: m}
+  - {term: ricordare, translations: [to remember, to remind], alternatives: [ricordarsi], pos: verb, notes: "Also ricordarsi di: mi ricordo di te (I remember you)."}
+  - {term: dimenticare, translations: [to forget], alternatives: [dimenticarsi], pos: verb}
+  - {term: raccontare, translations: [to tell], pos: verb, notes: "To tell a story or what happened. To tell someone something: dire."}
+  - {term: la storia, translations: [story, history], pos: noun, gender: f}
+  - {term: nascere, translations: [to be born], pos: verb, notes: "Takes essere: sono nato/nata nel 1990."}
+  - {term: crescere, translations: [to grow up, to grow], pos: verb, notes: "Takes essere: sono cresciuto a Bari."}
+  - {term: succedere, translations: [to happen], alternatives: [accadere], pos: verb, example: "Che cosa è successo?", example_translation: "What happened?"}
+  - {term: il gioco, translations: [game], pos: noun, gender: m}
+  - {term: il giocattolo, translations: [toy], pos: noun, gender: m}
+  - {term: il compagno di classe, translations: [classmate], pos: noun, gender: m, notes: "A female classmate is la compagna di classe."}
+  - {term: la campagna, translations: [countryside, country], pos: noun, gender: f, notes: "In campagna: in the countryside."}
+  - {term: felice, translations: [happy], pos: adj}
+  - {term: triste, translations: [sad], pos: adj}
+  - {term: giovane, translations: [young], pos: adj}
+  - {term: da bambino, translations: [as a child], pos: phrase, notes: "A woman says da bambina."}
+  - {term: una volta, translations: [once, one time], pos: phrase, notes: "C'era una volta... (Once upon a time...)"}
+  - {term: di solito, translations: [usually], pos: phrase}
+  - {term: spesso, translations: [often], pos: adv}
+  - {term: sempre, translations: [always], pos: adv}
+  - {term: mai, translations: [never, ever], pos: adv, notes: "Usually with non: non bevo mai (I never drink)."}
+  - {term: ogni, translations: [every, each], pos: adj, notes: "Always followed by a singular noun: ogni giorno."}
+  - {term: mentre, translations: [while], pos: conj, notes: "Often followed by the imperfect."}
+  - {term: all'improvviso, translations: [suddenly], alternatives: [improvvisamente], pos: phrase}
+  - {key: cloze-abitavo, kind: cloze, term: "Da bambina io ___ in campagna.", answer: abitavo, alternatives: [vivevo], translations: ["As a child I used to live in the countryside."], notes: "The imperfect describes how things used to be."}
+  - {key: cloze-avevo, kind: cloze, term: "Quando ero piccola, ___ i capelli lunghi.", answer: avevo, translations: ["When I was little, I had long hair."]}
+  - {key: cloze-mangiavamo, kind: cloze, term: "Mentre noi ___, è arrivato Luca.", answer: mangiavamo, translations: ["While we were eating, Luca arrived."], notes: "Imperfect for the background, passato prossimo for the event."}

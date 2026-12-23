@@ -1,0 +1,33 @@
+cefr: B2
+title: Politics and society
+description: "Rights, elections and the issues of the day."
+items:
+  - {term: il governo, translations: [government], pos: noun, gender: m}
+  - {term: il parlamento, translations: [parliament], pos: noun, gender: m}
+  - {term: la legge, translations: [law], pos: noun, gender: f}
+  - {term: il diritto, translations: [right, law], pos: noun, gender: m, notes: "Il diritto di voto: the right to vote. As a subject, law."}
+  - {term: il dovere, translations: [duty], pos: noun, gender: m}
+  - {term: il cittadino, translations: [citizen], pos: noun, gender: m}
+  - {term: la cittadinanza, translations: [citizenship], pos: noun, gender: f}
+  - {term: votare, translations: [to vote], pos: verb}
+  - {term: le elezioni, translations: [elections, election], pos: noun, gender: f}
+  - {term: il partito, translations: [party (political)], pos: noun, gender: m, notes: "A party with cake is una festa."}
+  - {term: la maggioranza, translations: [majority], pos: noun, gender: f}
+  - {term: la minoranza, translations: [minority], pos: noun, gender: f}
+  - {term: la democrazia, translations: [democracy], pos: noun, gender: f}
+  - {term: il sindaco, translations: [mayor], pos: noun, gender: m, notes: "La sindaca for a woman."}
+  - {term: la libertà, translations: [freedom, liberty], pos: noun, gender: f}
+  - {term: l'uguaglianza, translations: [equality], pos: noun, gender: f}
+  - {term: la povertà, translations: [poverty], pos: noun, gender: f}
+  - {term: la ricchezza, translations: [wealth], pos: noun, gender: f}
+  - {term: l'immigrazione, translations: [immigration], pos: noun, gender: f}
+  - {term: il rifugiato, translations: [refugee], alternatives: [il profugo], pos: noun, gender: m}
+  - {term: la guerra, translations: [war], pos: noun, gender: f}
+  - {term: la pace, translations: [peace], pos: noun, gender: f}
+  - {term: la manifestazione, translations: [demonstration, protest, event], pos: noun, gender: f}
+  - {term: appoggiare, translations: [to support, to back, to lean], alternatives: [sostenere], pos: verb}
+  - {term: promettere, translations: [to promise], pos: verb, notes: "Participle: promesso."}
+  - {term: la campagna elettorale, translations: [election campaign], pos: noun, gender: f}
+  - {key: cloze-se-votassero, kind: cloze, term: "Se tutti ___, il risultato sarebbe diverso.", answer: votassero, translations: ["If everyone voted, the result would be different."], notes: "Se + imperfect subjunctive, then conditional."}
+  - {key: cloze-costruirei, kind: cloze, term: "Se fossi sindaco, ___ più parchi.", answer: costruirei, alternatives: [farei], translations: ["If I were mayor, I would build more parks."]}
+  - {key: cloze-se-avessi-saputo, kind: cloze, term: "Se ___ saputo la verità, non avrei votato per lui.", answer: avessi, translations: ["If I had known the truth, I wouldn't have voted for him."], notes: "Unreal past: pluperfect subjunctive, then past conditional."}

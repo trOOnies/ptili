@@ -1,0 +1,32 @@
+cefr: C1
+title: History and literature
+description: "Kings, battles and poets, in the past tense of books."
+items:
+  - {term: il secolo, translations: [century], pos: noun, gender: m, notes: "Il Novecento: the 20th century (the 1900s)."}
+  - {term: l'epoca, translations: [era, age, period], pos: noun, gender: f}
+  - {term: il Medioevo, translations: [the Middle Ages, Middle Ages], pos: noun, gender: m}
+  - {term: il Rinascimento, translations: [the Renaissance, Renaissance], pos: noun, gender: m}
+  - {term: il Risorgimento, translations: [Italian unification, the Risorgimento], pos: noun, gender: m, notes: "The 19th-century movement that united Italy in 1861."}
+  - {term: l'impero, translations: [empire], pos: noun, gender: m}
+  - {term: il regno, translations: [kingdom, reign], pos: noun, gender: m}
+  - {term: il re, translations: [king], pos: noun, gender: m}
+  - {term: la regina, translations: [queen], pos: noun, gender: f}
+  - {term: il popolo, translations: [people (of a country), the people], pos: noun, gender: m, notes: "People in general is la gente."}
+  - {term: la battaglia, translations: [battle], pos: noun, gender: f}
+  - {term: la rivolta, translations: [revolt, uprising], pos: noun, gender: f}
+  - {term: l'esilio, translations: [exile], pos: noun, gender: m}
+  - {term: sconfiggere, translations: [to defeat], pos: verb, notes: "Participle: sconfitto."}
+  - {term: conquistare, translations: [to conquer, to win over], pos: verb}
+  - {term: fondare, translations: [to found], pos: verb}
+  - {term: tramandare, translations: [to hand down, to pass down], pos: verb}
+  - {term: il poeta, translations: [poet], pos: noun, gender: m, notes: "Masculine in -a: i poeti. A female poet: la poetessa or la poeta."}
+  - {term: la poesia, translations: [poem, poetry], pos: noun, gender: f}
+  - {term: il verso, translations: [line (of poetry), verse], pos: noun, gender: m}
+  - {term: la rima, translations: [rhyme], pos: noun, gender: f}
+  - {term: il capolavoro, translations: [masterpiece], pos: noun, gender: m}
+  - {term: l'opera, translations: [work (of art), opera], pos: noun, gender: f}
+  - {term: l'eredità, translations: [inheritance, legacy, heritage], pos: noun, gender: f}
+  - {term: la novella, translations: [short story], pos: noun, gender: f, notes: "False friend: a novel is un romanzo."}
+  - {key: cloze-nacque, kind: cloze, term: "Dante ___ a Firenze nel 1265.", answer: nacque, translations: ["Dante was born in Florence in 1265."], notes: "Passato remoto of nascere."}
+  - {key: cloze-scrisse, kind: cloze, term: "Manzoni ___ «I promessi sposi» nell'Ottocento.", answer: scrisse, translations: ["Manzoni wrote \"The Betrothed\" in the 19th century."], notes: "Passato remoto of scrivere."}
+  - {key: cloze-vinsero, kind: cloze, term: "I Romani ___ la guerra contro Cartagine.", answer: vinsero, translations: ["The Romans won the war against Carthage."], notes: "Vincere: vinsi, vincesti, vinse... vinsero."}

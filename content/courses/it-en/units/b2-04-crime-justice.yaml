@@ -1,0 +1,34 @@
+cefr: B2
+title: Crime and justice
+description: Follow a crime story and report what people said.
+items:
+  - {term: il reato, translations: [crime, offence, offense], pos: noun, gender: m, notes: "Il crimine is usually a very serious crime."}
+  - {term: il furto, translations: [theft, burglary], pos: noun, gender: m}
+  - {term: il ladro, translations: [thief, burglar], pos: noun, gender: m}
+  - {term: rubare, translations: [to steal], pos: verb}
+  - {term: la rapina, translations: [robbery], pos: noun, gender: f, notes: "With force or threats; il furto is without."}
+  - {term: l'omicidio, translations: [murder, homicide], pos: noun, gender: m}
+  - {term: uccidere, translations: [to kill], alternatives: [ammazzare], pos: verb, notes: "Participle: ucciso."}
+  - {term: la polizia, translations: [police], pos: noun, gender: f, notes: "Singular in Italian: la polizia è arrivata."}
+  - {term: arrestare, translations: [to arrest], pos: verb}
+  - {term: l'indagine, translations: [investigation, inquiry], pos: noun, gender: f}
+  - {term: la prova, translations: [evidence, proof, test], pos: noun, gender: f}
+  - {term: il testimone, translations: [witness], pos: noun, gender: mf}
+  - {term: sospettare, translations: [to suspect], pos: verb, notes: "Sospettare di qualcuno."}
+  - {term: il processo, translations: [trial, process], pos: noun, gender: m}
+  - {term: il giudice, translations: [judge], pos: noun, gender: mf}
+  - {term: l'avvocato, translations: [lawyer, attorney], pos: noun, gender: m, notes: "Also l'avvocata for a woman."}
+  - {term: l'imputato, translations: [defendant, the accused], pos: noun, gender: m}
+  - {term: colpevole, translations: [guilty], pos: adj}
+  - {term: innocente, translations: [innocent], pos: adj}
+  - {term: condannare, translations: [to sentence, to convict, to condemn], pos: verb}
+  - {term: il carcere, translations: [prison, jail], alternatives: [la prigione], pos: noun, gender: m, notes: "Irregular plural: le carceri."}
+  - {term: la multa, translations: [fine, ticket], pos: noun, gender: f}
+  - {term: denunciare, translations: [to report (to the police)], pos: verb}
+  - {term: la vittima, translations: [victim], pos: noun, gender: f, notes: "Always feminine, even for a man."}
+  - {term: la truffa, translations: [scam, fraud], pos: noun, gender: f}
+  - {term: minacciare, translations: [to threaten], pos: verb}
+  - {term: scappare, translations: [to escape, to run away], alternatives: [fuggire], pos: verb}
+  - {key: cloze-aveva-visto, kind: cloze, term: "Il testimone ha detto che ___ visto il ladro il giorno prima.", answer: aveva, translations: ["The witness said he had seen the thief the day before."], notes: "\"Ho visto il ladro ieri\" becomes aveva visto... il giorno prima."}
+  - {key: cloze-se-conoscessi, kind: cloze, term: "La polizia mi ha chiesto se ___ quell'uomo.", answer: conoscessi, alternatives: [conoscevo], translations: ["The police asked me if I knew that man."], notes: "Conoscevo is common in speech."}
+  - {key: cloze-avrebbe-detto, kind: cloze, term: "L'imputato ha promesso che ___ detto la verità.", answer: avrebbe, translations: ["The defendant promised that he would tell the truth."], notes: "Future in the past: Italian uses the past conditional."}

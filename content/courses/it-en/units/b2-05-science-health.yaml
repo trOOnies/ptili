@@ -1,0 +1,36 @@
+cefr: B2
+title: Science and medicine
+description: "Discoveries, research and treatment."
+items:
+  - {term: la ricerca, translations: [research, search], pos: noun, gender: f, notes: "Singular in Italian: la ricerca."}
+  - {term: il ricercatore, translations: [researcher], pos: noun, gender: m}
+  - {term: la scoperta, translations: [discovery], pos: noun, gender: f}
+  - {term: scoprire, translations: [to discover, to find out], pos: verb, notes: "Participle: scoperto."}
+  - {term: l'esperimento, translations: [experiment], pos: noun, gender: m}
+  - {term: il laboratorio, translations: [laboratory, lab, workshop], pos: noun, gender: m}
+  - {term: la teoria, translations: [theory], pos: noun, gender: f}
+  - {term: l'ipotesi, translations: [hypothesis], pos: noun, gender: f, notes: "Never changes in the plural: le ipotesi."}
+  - {term: dimostrare, translations: [to demonstrate, to prove, to show], pos: verb}
+  - {term: il risultato, translations: [result], pos: noun, gender: m}
+  - {term: i dati, translations: [data], pos: noun, gender: m}
+  - {term: lo sviluppo, translations: [development], pos: noun, gender: m}
+  - {term: sviluppare, translations: [to develop], pos: verb}
+  - {term: la conoscenza, translations: [knowledge, acquaintance], pos: noun, gender: f}
+  - {term: misurare, translations: [to measure], pos: verb}
+  - {term: aumentare, translations: [to increase], pos: verb}
+  - {term: diminuire, translations: [to decrease], pos: verb, notes: "Adds -isc-: diminuisco."}
+  - {term: la malattia, translations: [illness, disease], pos: noun, gender: f}
+  - {term: il vaccino, translations: [vaccine], pos: noun, gender: m}
+  - {term: la cura, translations: [treatment, cure, care], pos: noun, gender: f}
+  - {term: curare, translations: [to treat (an illness), to cure], pos: verb}
+  - {term: guarire, translations: [to recover, to get well, to heal], pos: verb, notes: "Adds -isc-: guarisco. Takes essere: sono guarito."}
+  - {term: il chirurgo, translations: [surgeon], pos: noun, gender: m}
+  - {term: l'intervento, translations: [operation, surgery, intervention], alternatives: [l'operazione], pos: noun, gender: m}
+  - {term: il cervello, translations: [brain], pos: noun, gender: m}
+  - {term: il cuore, translations: [heart], pos: noun, gender: m}
+  - {term: il sangue, translations: [blood], pos: noun, gender: m}
+  - {term: la cellula, translations: [cell], pos: noun, gender: f, notes: "A prison cell is una cella."}
+  - {term: l'intelligenza artificiale, translations: [artificial intelligence, AI], pos: noun, gender: f, notes: "In Italian it's abbreviated to IA."}
+  - {key: cloze-scoperto-da, kind: cloze, term: "Il vaccino è stato scoperto ___ due ricercatrici.", answer: da, translations: ["The vaccine was discovered by two (women) researchers."], notes: "\"By\" in the passive is da."}
+  - {key: cloze-vengono-pubblicati, kind: cloze, term: "I risultati ___ pubblicati ogni anno.", answer: vengono, alternatives: [sono], translations: ["The results are published every year."], notes: "Venire can replace essere in simple tenses."}
+  - {key: cloze-nonostante-sia, kind: cloze, term: "Nonostante l'esperimento ___ fallito, la ricerca continua.", answer: sia, translations: ["Although the experiment has failed, the research continues."], notes: "Nonostante + verb takes the subjunctive."}
