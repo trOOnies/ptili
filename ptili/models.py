@@ -2,14 +2,15 @@
 
 Content tables (languages, courses, units, words, items, lessons) are filled by the content
 loader from the files in ``content``; words the learner adds are marked as custom. Learner
-tables (enrollments, cards, review_log, lesson_progress, settings) hold progress, always
-scoped by enrollment.
+tables (enrollments, cards, review_log, lesson_progress, placements, settings) hold progress,
+always scoped by enrollment, except for exercise_results, which are scoped by course.
 """
 
 from datetime import UTC, datetime
 
 from sqlalchemy import (
     JSON,
+    Boolean,
     DateTime,
     Float,
     ForeignKey,
@@ -18,6 +19,7 @@ from sqlalchemy import (
     Text,
     TypeDecorator,
     UniqueConstraint,
+    false,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -263,6 +265,8 @@ class Card(Base):
     reps: Mapped[int] = mapped_column(Integer, default=0)
     lapses: Mapped[int] = mapped_column(Integer, default=0)
     introduced_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
+    # Added as already known when the learner chose where to start, not by studying it.
+    placed: Mapped[bool] = mapped_column(Boolean, default=False, server_default=false())
 
     item: Mapped[Item] = relationship()
 
@@ -294,6 +298,39 @@ class LessonProgress(Base):
         ForeignKey("lessons.id", ondelete="CASCADE"), primary_key=True
     )
     completed_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
+    # Completed by choosing where to start (see Card.placed).
+    placed: Mapped[bool] = mapped_column(Boolean, default=False, server_default=false())
+
+
+class Placement(Base):
+    """A placement test, being taken or waiting for the learner to accept its result."""
+
+    __tablename__ = "placements"
+
+    enrollment_id: Mapped[int] = mapped_column(
+        ForeignKey("enrollments.id", ondelete="CASCADE"), primary_key=True
+    )
+    started_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
+    finished_at: Mapped[datetime | None] = mapped_column(UTCDateTime, nullable=True)
+    # [{item, unit (key), direction, mode, right, given}], in the order they were asked.
+    answers: Mapped[list[dict]] = mapped_column(JSON, default=list)
+    # The question on screen: {item, direction, mode, options}. Reloading doesn't change it.
+    question: Mapped[dict | None] = mapped_column(JSON, nullable=True)
+
+
+class ExerciseResult(Base):
+    """The learner's best round of an exercise, for a pair of languages."""
+
+    __tablename__ = "exercise_results"
+
+    course_id: Mapped[int] = mapped_column(
+        ForeignKey("courses.id", ondelete="CASCADE"), primary_key=True
+    )
+    topic: Mapped[str] = mapped_column(String(32), primary_key=True)
+    activity: Mapped[str] = mapped_column(String(16), primary_key=True)
+    best: Mapped[int] = mapped_column(Integer)  # percentage of right answers
+    rounds: Mapped[int] = mapped_column(Integer, default=0)
+    played_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
 
 
 class Setting(Base):

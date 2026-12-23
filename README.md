@@ -27,6 +27,12 @@ lists the courses taught in your interface language.
 
 - **Flashcards** with spaced repetition ([FSRS](https://github.com/open-spaced-repetition/py-fsrs)):
   you see each word again right before you'd forget it.
+- **Start where you are**: when you enroll, begin with the first words, take an optional
+  placement test, or choose a unit yourself. What comes before counts as done: its lessons are
+  completed, and its words become familiar (not mastered), with their reviews spread over the
+  following days. You can change your starting point later, from the course page.
+- **Placement test** that adapts to your answers: about 25 to 45 questions, fewer if you're a
+  beginner. You can stop and continue later, and adjust the result before accepting it.
 - **Either direction**: any exercise can go from the language you're learning to yours, the
   other way round, or mixed. Each side of a card shows its language's flag.
 - **Flashcards tab**: start a session in any of your languages, or browse a unit's cards and
@@ -72,7 +78,8 @@ Run `make seed` again whenever the content files change; your progress is kept.
 ```
 ptili/            the app
   models.py       database tables
-  services/       spaced repetition, grading, study queue, progress, content loader
+  services/       spaced repetition, grading, study queue, placement test, progress,
+                  content loader
   routes/         pages and study sessions
   templates/      Jinja2 templates
   static/         CSS and JS

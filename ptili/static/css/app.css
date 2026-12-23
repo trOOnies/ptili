@@ -280,7 +280,7 @@
 
   .stats {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
     gap: 0.75rem;
     > div {
       padding: 0.75rem;
@@ -289,6 +289,7 @@
     }
     dt { font-size: 0.8rem; color: var(--muted); }
     dd { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .stat-total { font-size: 0.95rem; }
   }
 
   .level-title { display: flex; align-items: center; gap: 0.5rem; }
@@ -1026,4 +1027,18 @@
     .flashcard-inner { transition: transform 0.35s ease; }
     .flashcard-face { transition: visibility 0.35s, border-color 0.15s; }
   }
+}
+
+/* ------------------------------------------------------------- start and placement test */
+@layer components {
+  .placement-unit { font-size: 1.35rem; font-weight: 700; }
+  .button.quiet { border-color: transparent; }
+  .field select { max-inline-size: 100%; text-overflow: ellipsis; }
+  .answers {
+    inline-size: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    th, td { padding: 0.4rem 0.6rem; text-align: start; border-block-end: 1px solid var(--border); overflow-wrap: anywhere; }
+  }
+  details > summary { cursor: pointer; padding-block: 0.25rem; }
 }

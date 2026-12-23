@@ -28,7 +28,6 @@ class Option:
 
 @dataclass
 class Question:
-    card: Card
     item: Item
     mode: Mode
     prompt: str
@@ -40,6 +39,8 @@ class Question:
     hint: str = ""
     options: list[Option] = field(default_factory=list)
     is_new: bool = False
+    # Unset in the placement test, which doesn't touch the learner's cards.
+    card: Card | None = None
 
     @property
     def answer(self) -> str:
@@ -60,22 +61,25 @@ class StudyError(ValueError):
     pass
 
 
-def _primary(item: Item, direction: str) -> str:
+def primary_text(item: Item, direction: str) -> str:
     """The main answer text of an item, as shown in multiple-choice options."""
     if item.kind == "cloze":
         return item.answer
     return item.translations[0] if direction == queue.RECOGNIZE else item.term
 
 
-def build_question(
-    session: Session, course: Course, card: Card, mode: Mode, rng: random.Random | None = None
+def make_question(
+    session: Session,
+    course: Course,
+    item: Item,
+    direction: str,
+    mode: Mode,
+    rng: random.Random | None = None,
 ) -> Question:
-    item = card.item
+    """Ask about an item, whether the learner has a card for it or not."""
     target, base = course.target_lang, course.base_lang
-    is_new = card.reps == 0
     if item.kind == "cloze":
         q = Question(
-            card=card,
             item=item,
             mode=mode,
             prompt=item.term,
@@ -83,22 +87,18 @@ def build_question(
             answer_lang=target,
             accepted=[item.answer, *item.alternatives],
             hint=item.translations[0],
-            is_new=is_new,
         )
-    elif card.direction == queue.RECOGNIZE:
+    elif direction == queue.RECOGNIZE:
         q = Question(
-            card=card,
             item=item,
             mode=mode,
             prompt=item.term,
             prompt_lang=target,
             answer_lang=base,
             accepted=list(item.translations),
-            is_new=is_new,
         )
     else:
         q = Question(
-            card=card,
             item=item,
             mode=mode,
             prompt=item.translations[0],
@@ -106,10 +106,18 @@ def build_question(
             answer_lang=target,
             accepted=[item.term, *item.alternatives],
             hint=item.pos,
-            is_new=is_new,
         )
     if mode == Mode.CHOICE:
-        q.options = build_options(session, item, card.direction, rng or random.Random())
+        q.options = build_options(session, item, direction, rng or random.Random())
+    return q
+
+
+def build_question(
+    session: Session, course: Course, card: Card, mode: Mode, rng: random.Random | None = None
+) -> Question:
+    q = make_question(session, course, card.item, card.direction, mode, rng)
+    q.card = card
+    q.is_new = card.reps == 0
     return q
 
 
@@ -117,7 +125,7 @@ def build_options(
     session: Session, item: Item, direction: str, rng: random.Random, count: int = 4
 ) -> list[Option]:
     """The right answer plus distractors, preferring the same unit and part of speech."""
-    correct = _primary(item, direction)
+    correct = primary_text(item, direction)
     accepted = item.translations if direction == queue.RECOGNIZE else item.terms
     pool = session.scalars(
         select(Item).where(Item.course_id == item.course_id, Item.id != item.id)
@@ -135,8 +143,12 @@ def build_options(
     options = [Option(item.id, correct)]
     # Other right answers would be unfair distractors.
     taken = {text.casefold() for text in (correct, *(accepted if item.kind != "cloze" else ()))}
+    meanings = {text.casefold() for text in item.translations}
     for other in sorted(pool, key=closeness):
-        text = _primary(other, direction)
+        # Neither would be another word for the same thing.
+        if item.kind != "cloze" and meanings & {text.casefold() for text in other.translations}:
+            continue
+        text = primary_text(other, direction)
         if text.casefold() not in taken:
             options.append(Option(other.id, text))
             taken.add(text.casefold())
@@ -184,7 +196,7 @@ def submit_answer(
         if choice is None:
             raise StudyError("choose an option")
         chosen = session.get(Item, choice)
-        given = _primary(chosen, card.direction) if chosen is not None else ""
+        given = primary_text(chosen, card.direction) if chosen is not None else ""
         right = choice == card.item_id
         grade = Grade(
             Verdict.CORRECT if right else Verdict.WRONG,

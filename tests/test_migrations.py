@@ -144,3 +144,41 @@ def test_downgrade_restores_the_items(tmp_path):
         k: v for k, v in items.items() if "(" not in old[k][1]
     }
     engine.dispose()
+
+
+def test_progress_survives_the_placement_migration(tmp_path):
+    url = f"sqlite:///{tmp_path / 'old.db'}"
+    command.upgrade(alembic_config(url), "c4d7e2a91f35")
+    engine = create_engine(url)
+    with engine.begin() as conn:
+        for statement in (
+            "INSERT INTO languages VALUES ('it', 'Italian', 'Italiano')",
+            "INSERT INTO languages VALUES ('en', 'English', 'English')",
+            "INSERT INTO courses VALUES (1, 'it-en', 'it', 'en', 'Italian', '')",
+            "INSERT INTO units VALUES (1, 1, 'u', 'A1', 0, 'U', '')",
+            "INSERT INTO lessons VALUES (1, 1, 1, 'l', 0, 'L', '', '')",
+            "INSERT INTO words (id, source, kind, texts, readings, pos, gender, examples, notes, "
+            "answers) VALUES (1, 'ptili', 'word', '{}', '{}', '', '', '{}', '{}', '[]')",
+            "INSERT INTO items (id, course_id, unit_id, word_id, key, position) "
+            "VALUES (1, 1, 1, 1, 'ciao', 0)",
+            "INSERT INTO enrollments (id, course_id, enrolled_at, new_per_day) "
+            "VALUES (1, 1, '2026-12-01', 10)",
+            "INSERT INTO cards (id, enrollment_id, item_id, direction, state, due, reps, lapses, "
+            "introduced_at) VALUES (1, 1, 1, 'recognize', 2, '2026-12-20', 4, 0, '2026-12-01')",
+            "INSERT INTO review_log (id, card_id, enrollment_id, mode, rating, answer, correct, "
+            "reviewed_at) VALUES (1, 1, 1, 'flip', 3, '', 1, '2026-12-02')",
+            "INSERT INTO lesson_progress VALUES (1, 1, '2026-12-02')",
+        ):
+            conn.execute(text(statement))
+
+    def rows(query):
+        with engine.connect() as conn:
+            return [tuple(row) for row in conn.execute(text(query))]
+
+    command.upgrade(alembic_config(url), "head")
+    assert rows("SELECT reps, placed FROM cards") == [(4, 0)]
+    assert rows("SELECT lesson_id, placed FROM lesson_progress") == [(1, 0)]
+    command.downgrade(alembic_config(url), "c4d7e2a91f35")
+    assert rows("SELECT reps FROM cards") == [(4,)]
+    assert len(rows("SELECT * FROM review_log")) == 1
+    engine.dispose()

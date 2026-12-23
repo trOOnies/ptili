@@ -58,3 +58,37 @@
 
 {# A language name as a title: "italiano" -> "Italiano" (keeps "(Brasil)" as is). #}
 {% macro lang_title(t, code) %}{% set name = t('lang.' ~ code) %}{{ name[:1]|upper }}{{ name[1:] }}{% endmacro %}
+
+{# The field for a typed answer, with buttons for the language's accented letters. #}
+{% macro typed_field(t, lang) %}
+<div class="typed-field">
+  <label for="typed">{{ flag(lang, 'flag small') }} {{ t('study.your_answer', lang=t('lang.' ~ lang)) }}</label>
+  <input type="text" id="typed" name="typed" lang="{{ lang }}" required autofocus
+    autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="256">
+  {% set accents = {
+    'it': 'à è é ì ò ù',
+    'es': 'á é í ó ú ñ ü ¿ ¡',
+    'fr': 'é è ê à â ç ë î ï ô û ù œ',
+    'de': 'ä ö ü ß',
+    'pt': 'á â ã à é ê í ó ô õ ú ç',
+    'zh': 'ā á ǎ à ē é ě è ī í ǐ ì ō ó ǒ ò ū ú ǔ ù ǖ ǘ ǚ ǜ ü',
+  }.get(lang.split('-')[0]) %}
+  {% if accents %}
+  <div class="accent-keys" role="group" aria-label="{{ t('study.accents') }}" hidden data-for="typed">
+    {% for ch in accents.split() %}<button type="button" tabindex="-1" data-insert="{{ ch }}">{{ ch }}</button>{% endfor %}
+  </div>
+  {% endif %}
+</div>
+{% endmacro %}
+
+{# A list of the course's units to start from. ``level``: how many are already known. #}
+{% macro unit_select(t, course, level) %}
+<select id="start-unit" name="unit" aria-describedby="start-help">
+  {% for cefr, units in course.units | groupby('cefr') %}
+  <optgroup label="{{ cefr }} · {{ t('cefr.' ~ cefr) }}">
+    {% for u in units %}<option value="{{ u.key }}" lang="{{ course.base_lang }}" {% if u.position == level %}selected{% endif %}>{{ u.title }}</option>{% endfor %}
+  </optgroup>
+  {% endfor %}
+  <option value="all" {% if level >= course.units | length %}selected{% endif %}>{{ t('start.all') }}</option>
+</select>
+{% endmacro %}

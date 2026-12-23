@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import progress_bar, unit_select %}
+{% block title %}{{ t('placement.result') }} · {{ course.title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+{% set total = course.units | length %}
+<div class="page-head">
+  <nav aria-label="{{ t('nav.breadcrumb') }}" class="small"><a href="/c/{{ course.slug }}">{{ course.title }}</a> · <a href="/c/{{ course.slug }}/start">{{ t('start.title') }}</a></nav>
+  <h1>{{ t('placement.result') }}</h1>
+</div>
+
+<section class="panel" aria-labelledby="level-title">
+  <h2 id="level-title">{{ t('placement.start_at') }}</h2>
+  {% if result.level >= total %}
+  <p class="placement-unit">🏆 {{ t('start.all') }}</p>
+  {% else %}
+  {% set unit = course.units[result.level] %}
+  <p class="placement-unit"><span class="badge">{{ unit.cefr }}</span> <span lang="{{ course.base_lang }}">{{ unit.title }}</span></p>
+  {% endif %}
+  <p id="start-help">{{ t('placement.none_known') if result.level == 0 else count('placement.known', result.level, total=total) }}</p>
+  <form method="post" action="/c/{{ course.slug }}/start" class="stack" aria-labelledby="level-title">
+    <div class="field">
+      <label for="start-unit">{{ t('placement.adjust') }}</label>
+      {{ unit_select(t, course, result.level) }}
+    </div>
+    <p><button class="button" type="submit">{{ t('start.go') }}</button></p>
+  </form>
+  <p class="small muted">{{ t('start.kept') }}</p>
+</section>
+
+<section class="panel" aria-labelledby="answers-title">
+  <h2 id="answers-title">{{ t('placement.answers') }}</h2>
+  <p>{{ t('study.summary', done=result.asked, correct=result.right) }}</p>
+  {% for score in result.scores %}
+  {{ progress_bar('score-' ~ score.cefr, score.cefr ~ ' · ' ~ t('cefr.' ~ score.cefr), score.right, score.asked, t('study.counter', done=score.right, total=score.asked)) }}
+  {% endfor %}
+  {% if result.missed %}
+  <details>
+    <summary>{{ t('placement.missed') }} ({{ result.missed | length }})</summary>
+    <div class="table-wrap">
+      <table class="answers">
+        <thead><tr><th scope="col">{{ t('lang.' ~ course.target_lang) }}</th><th scope="col">{{ t('lang.' ~ course.base_lang) }}</th><th scope="col">{{ t('placement.given') }}</th></tr></thead>
+        <tbody>
+          {% for m in result.missed %}
+          <tr>
+            <td lang="{{ course.target_lang }}">{{ m.item.term.replace('___', m.item.answer) }}{% if m.item.reading and m.item.kind != 'cloze' %} <span class="muted">{{ m.item.reading }}</span>{% endif %}</td>
+            <td lang="{{ course.base_lang }}">{{ m.item.translations[0] }}</td>
+            <td>{{ m.given or '–' }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+  {% endif %}
+</section>
+{% endblock %}

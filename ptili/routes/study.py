@@ -102,7 +102,8 @@ def _scope(ctx: Ctx, course: Course, params: SessionParams) -> tuple[queue.Scope
     return scope, unit
 
 
-def _active(ctx: Ctx, slug: str):  # noqa: ANN202
+def get_active(ctx: Ctx, slug: str):  # noqa: ANN202
+    """The course and the learner's enrollment in it."""
     course = get_course(ctx, slug)
     enrollment = get_enrollment(ctx, course)
     if enrollment is None:
@@ -122,7 +123,7 @@ def study(
     done: Annotated[int, Query(ge=0)] = 0,
     ok: Annotated[int, Query(ge=0)] = 0,
 ):
-    course, enrollment = _active(ctx, slug)
+    course, enrollment = get_active(ctx, slug)
     params = _params(mode, unit, focus, side, s, done, ok)
     scope, unit_row = _scope(ctx, course, params)
     session_size = get_settings().session_size
@@ -179,7 +180,7 @@ def answer(
     choice: Annotated[int | None, Form()] = None,
     duration_ms: Annotated[int | None, Form(ge=0)] = None,
 ):
-    course, enrollment = _active(ctx, slug)
+    course, enrollment = get_active(ctx, slug)
     params = _params(mode, unit, focus, side, s, done, ok)
     try:
         card = get_card(ctx.session, enrollment, card_id)
@@ -225,7 +226,7 @@ def review_feedback(
     ok: Annotated[int, Query(ge=0)] = 0,
 ):
     """Feedback page for an answered question (the no-JS path)."""
-    course, enrollment = _active(ctx, slug)
+    course, enrollment = get_active(ctx, slug)
     log = ctx.session.get(ReviewLog, log_id)
     if log is None or log.enrollment_id != enrollment.id:
         raise HTTPException(404)

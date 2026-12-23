@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import lang_flag, typed_field %}
+{% block title %}{{ t('placement.title') }} · {{ course.title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+{% set q = question %}
+<div class="page-head">
+  <nav aria-label="{{ t('nav.breadcrumb') }}" class="small"><a href="/c/{{ course.slug }}">{{ course.title }}</a> · <a href="/c/{{ course.slug }}/start">{{ t('start.title') }}</a></nav>
+  <h1>{{ t('placement.title') }}</h1>
+  <p class="muted">{{ t('placement.help') }}</p>
+  <div class="progress-label">
+    <label for="test-progress">{{ t('placement.question', n=number) }}</label>
+    <span>{{ t('placement.at_most', max=limits.MAX_QUESTIONS) }}</span>
+  </div>
+  <progress id="test-progress" value="{{ number - 1 }}" max="{{ limits.MAX_QUESTIONS }}"></progress>
+</div>
+
+<section class="panel study-card" aria-labelledby="prompt" data-mode="test">
+  {% include "partials/prompt.html" %}
+  <form method="post" action="/c/{{ course.slug }}/placement/answer" class="stack answer-form" id="answer-form">
+    <input type="hidden" name="number" value="{{ number }}">
+    {% if q.mode == 'typed' %}
+    {{ typed_field(t, q.answer_lang) }}
+    <button class="button" type="submit">{{ t('study.next') }}</button>
+    {% else %}
+    <fieldset class="choices">
+      <legend>{{ lang_flag(t, q.answer_lang) }} {{ t('study.choose') }}</legend>
+      {% for option in q.options %}
+      <button class="button secondary" type="submit" name="choice" value="{{ option.item_id }}" data-key="{{ loop.index }}" lang="{{ q.answer_lang }}">
+        <span class="key-hint" aria-hidden="true">{{ loop.index }}</span> {{ option.text }}
+      </button>
+      {% endfor %}
+    </fieldset>
+    {% endif %}
+    {# No answer is sent: a wrong guess would tell the test less. #}
+    <button class="button secondary quiet" type="submit" formnovalidate form="skip-form">{{ t('placement.skip') }}</button>
+  </form>
+  <form method="post" action="/c/{{ course.slug }}/placement/answer" id="skip-form">
+    <input type="hidden" name="number" value="{{ number }}">
+  </form>
+</section>
+
+<form method="post" action="/c/{{ course.slug }}/placement/finish" class="stack">
+  <p class="small muted">{{ t('placement.pause') }}</p>
+  {% if number > 1 %}<p><button class="button secondary" type="submit">{{ t('placement.finish') }}</button></p>{% endif %}
+</form>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ static_url('js/study.js') }}" nonce="{{ nonce }}"></script>
+{% endblock %}

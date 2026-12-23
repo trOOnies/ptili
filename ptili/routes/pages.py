@@ -161,8 +161,9 @@ def enroll(ctx: CtxDep, slug: str):
     enrollment = get_enrollment(ctx, course, active=False)
     if enrollment is None:
         ctx.session.add(Enrollment(course_id=course.id))
-    else:
-        enrollment.archived_at = None
+        ctx.session.commit()
+        return redirect(f"/c/{slug}/start")
+    enrollment.archived_at = None
     ctx.session.commit()
     return redirect(f"/c/{slug}")
 
@@ -178,7 +179,8 @@ def unenroll(ctx: CtxDep, slug: str):
 
 
 @router.get("/c/{slug}")
-def course_page(ctx: CtxDep, slug: str):
+def course_page(ctx: CtxDep, slug: str, started: int | None = None):
+    """``started``: the learner just chose to start after that many units."""
     course = get_course(ctx, slug)
     enrollment = get_enrollment(ctx, course)
     if enrollment is None:
@@ -189,6 +191,7 @@ def course_page(ctx: CtxDep, slug: str):
         course=course,
         stats=stats,
         done_lessons=progress.completed_lesson_ids(ctx.session, enrollment),
+        started=started,
     )
 
 

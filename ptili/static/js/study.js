@@ -1,4 +1,4 @@
-// Progressive enhancement for study pages. Without JS, the forms post normally and the
+// Progressive enhancement for study pages, exercises and the placement test. Without JS, the forms post normally and the
 // server redirects to the next card or to a feedback page.
 import { setupAccentKeys } from "./accent-keys.js";
 
@@ -47,8 +47,10 @@ function showFeedback(data) {
 }
 
 form?.addEventListener("submit", async (event) => {
-  form.elements.duration_ms.value = String(Math.round(performance.now() - shownAt));
-  if (mode === "flip" || fallback) return; // flip mode goes straight to the next card
+  const duration = form.elements.duration_ms;
+  if (duration) duration.value = String(Math.round(performance.now() - shownAt));
+  // Flip mode and the placement test go straight to the next question.
+  if (mode === "flip" || mode === "test" || fallback) return;
   event.preventDefault();
   const submitter = event.submitter;
   const body = new FormData(form, submitter);

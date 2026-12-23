@@ -7,13 +7,23 @@
   <p class="muted">{{ t('catalog.learn', lang=t('lang.' ~ course.target_lang)) }} · {{ t('catalog.taught_in', lang=t('lang.' ~ course.base_lang)) }}</p>
 </div>
 
+{% if started is not none %}
+<p class="notice" role="status">
+  {% if started == 0 %}{{ t('start.done_beginning') }}
+  {% elif started >= course.units | length %}{{ t('start.done_all') }}
+  {% else %}{{ t('start.done') }} <strong lang="{{ course.base_lang }}">{{ course.units[started].title }}</strong>{% endif %}
+</p>
+{% elif not stats.seen and not stats.lessons_done %}
+<p class="notice">{{ t('start.offer', lang=t('lang.' ~ course.target_lang)) }} <a href="/c/{{ course.slug }}/start">{{ t('start.offer_link') }}</a></p>
+{% endif %}
+
 <section class="panel" aria-labelledby="today-title">
   <h2 id="today-title">{{ t('course.today') }}</h2>
   {{ progress_bar('course-progress', t('course.progress'), stats.known + stats.lessons_done, stats.items + stats.lessons, stats.percent ~ '%') }}
   <dl class="stats">
     <div><dt>{{ t('stats.due') }}</dt><dd>{{ stats.due_now }}</dd></div>
     <div><dt>{{ t('stats.new') }}</dt><dd>{{ stats.new_today }}</dd></div>
-    <div><dt>{{ t('stats.known') }}</dt><dd>{{ stats.known }}/{{ stats.items }}</dd></div>
+    <div><dt>{{ t('stats.known') }}</dt><dd>{{ stats.known }}<span class="stat-total">/{{ stats.items }}</span></dd></div>
     <div><dt>{{ t('stats.mature') }}</dt><dd>{{ stats.mature }}</dd></div>
     <div><dt>{{ t('stats.streak') }}</dt><dd>{{ stats.streak }}</dd></div>
     <div><dt>{{ t('stats.accuracy') }}</dt><dd>{{ stats.accuracy_7d ~ '%' if stats.accuracy_7d is not none else '–' }}</dd></div>
@@ -31,7 +41,10 @@
 </section>
 
 <section aria-labelledby="units-title" class="stack">
-  <h2 id="units-title">{{ t('course.units') }}</h2>
+  <div class="page-head">
+    <h2 id="units-title">{{ t('course.units') }}</h2>
+    <p><a href="/c/{{ course.slug }}/start">{{ t('start.change') }}</a></p>
+  </div>
   {# Units are ordered by position; groupby's sort is stable, and A1 < A2 < B1... #}
   {% for level, level_units in stats.units | groupby('unit.cefr') %}
   <section class="level stack" aria-labelledby="level-{{ level }}">

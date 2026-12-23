@@ -79,10 +79,11 @@ def _in_scope(query: Select, scope: Scope) -> Select:
 
 
 def introduced_today(session: Session, enrollment: Enrollment, now: datetime) -> int:
-    """Items seen for the first time today, in either direction."""
+    """Items seen for the first time today, in either direction. Words that were already
+    known when the learner chose where to start don't use up the day's new words."""
     first = (
         select(func.min(Card.introduced_at).label("at"))
-        .where(Card.enrollment_id == enrollment.id)
+        .where(Card.enrollment_id == enrollment.id, Card.placed.is_(False))
         .group_by(Card.item_id)
         .subquery()
     )

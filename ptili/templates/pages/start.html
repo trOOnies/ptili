@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import flag, unit_select %}
+{% block title %}{{ t('start.title') }} · {{ course.title }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+<div class="page-head">
+  <nav aria-label="{{ t('nav.breadcrumb') }}" class="small"><a href="/c/{{ course.slug }}">{{ course.title }}</a></nav>
+  <h1 class="title-with-flag">{{ flag(course.target_lang) }} {{ t('start.title') }}</h1>
+  <p class="muted">{{ t('start.subtitle', lang=t('lang.' ~ course.target_lang)) }}</p>
+</div>
+
+<section class="panel" aria-labelledby="beginning-title">
+  <h2 id="beginning-title">🌱 {{ t('start.beginning') }}</h2>
+  <p>{{ t('start.beginning_body') }}</p>
+  <p><a class="button" href="/c/{{ course.slug }}">{{ t('start.beginning_go') }}</a></p>
+</section>
+
+<section class="panel" aria-labelledby="test-title">
+  <h2 id="test-title">🎯 {{ t('start.test') }}</h2>
+  <p>{{ t('start.test_body', min=limits.MIN_QUESTIONS, max=limits.MAX_QUESTIONS) }}</p>
+  <form method="post" action="/c/{{ course.slug }}/placement" class="row" aria-labelledby="test-title">
+    {% if placement %}
+    <a class="button" href="/c/{{ course.slug }}/placement">{{ t('start.test_result') if placement.finished_at else t('start.test_resume', n=placement.answers | length + 1) }}</a>
+    {% endif %}
+    <button class="button secondary" type="submit">{{ t('start.test_again') if placement else t('start.test_go') }}</button>
+  </form>
+</section>
+
+<section class="panel" aria-labelledby="choose-title">
+  <h2 id="choose-title">📍 {{ t('start.choose') }}</h2>
+  <p id="start-help">{{ t('start.choose_body') }}</p>
+  <form method="post" action="/c/{{ course.slug }}/start" class="stack" aria-labelledby="choose-title">
+    <div class="field">
+      <label for="start-unit">{{ t('start.unit') }}</label>
+      {{ unit_select(t, course, level) }}
+    </div>
+    <p><button class="button secondary" type="submit">{{ t('start.go') }}</button></p>
+  </form>
+  <p class="small muted">{{ t('start.kept') }}</p>
+</section>
+{% endblock %}
