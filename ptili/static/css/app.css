@@ -3,7 +3,7 @@
 /* ---------------------------------------------------------------- reset */
 @layer reset {
   *, *::before, *::after { box-sizing: border-box; }
-  body, h1, h2, h3, p, ul, ol, figure, blockquote, dl, dd { margin: 0; }
+  body, h1, h2, h3, h4, p, ul, ol, figure, blockquote, dl, dd { margin: 0; }
   img, svg { display: block; max-inline-size: 100%; }
   input, button, select, textarea { font: inherit; font-size: max(1rem, 1em); color: inherit; }
 }
@@ -90,10 +90,11 @@
     text-size-adjust: none;
   }
   body { min-block-size: 100dvb; display: flex; flex-direction: column; }
-  h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+  h1, h2, h3, h4 { line-height: 1.2; text-wrap: balance; }
   h1 { font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.2rem); }
   h2 { font-size: 1.35rem; }
   h3 { font-size: 1.1rem; }
+  h4 { font-size: 1.05rem; }
   p { text-wrap: pretty; }
   a { color: var(--brand); text-underline-offset: 0.15em; }
   :focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
@@ -271,6 +272,8 @@
     dd { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
   }
 
+  .level-title { display: flex; align-items: center; gap: 0.5rem; }
+  .level ~ .level { margin-block-start: var(--space); }
   .units { display: flex; flex-direction: column; gap: var(--space); padding: 0; list-style: none; }
   .unit-lessons { padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.25rem; }
   .unit-lessons a { display: inline-flex; min-block-size: 2.75rem; align-items: center; gap: 0.5rem; }

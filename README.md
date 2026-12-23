@@ -14,10 +14,12 @@ account, no cloud, and your progress stays in a single SQLite file.
 | `ja-en` | Japanese (with kana and romaji) | English |
 | `ko-en` | Korean (with romanization) | English |
 | `pt-en` | Portuguese (Brazil) | English |
-| `es-en` | Spanish | English |
+| `es-es-en` | Spanish (Spain) | English |
+| `es-419-en` | Spanish (Latin America) | English |
 | `en-es` | English | Spanish |
 
-Enroll in as many as you like; each course keeps its own progress. The Courses tab lists
+The courses taught in English cover CEFR levels A1 and A2, with 13 units each; `en-es`
+covers A1. Enroll in as many as you like; each course keeps its own progress. The Courses tab lists
 the courses taught in your interface language.
 
 **What you can do:**
@@ -76,7 +78,7 @@ Each course lives in `content/courses/<target>-<teaching language>/`:
 
 ```
 course.yaml                     # target, base, title, description
-units/a1-01-greetings.yaml      # one file per unit, ordered by file name
+units/a1-01-greetings.yaml      # one file per unit, ordered by file name, grouped by level
 lessons/a1-01-essere-avere.md   # front matter + Markdown
 ```
 
@@ -122,8 +124,10 @@ Markdown here. Tables are supported; raw HTML is not.
 
 Check your changes with `make check-content`, then load them with `make seed`.
 
-To add a language, add it to `content/languages.yaml`, add its interface name
-(`lang.<code>`) to `ptili/locales/*.json`, and add its flag as `ptili/static/flags/<code>.svg`.
+To add a language, add it to `content/languages.yaml`, add its interface name (`lang.<code>`)
+to `ptili/locales/*.json`, and add its flag as `ptili/static/flags/<code>.svg`. A regional
+variant takes a BCP 47 code such as `es-ES` or `es-419`, and shares its language's answer
+checking.
 
 ## License
 

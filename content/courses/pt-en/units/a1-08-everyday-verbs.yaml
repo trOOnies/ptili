@@ -1,0 +1,28 @@
+cefr: A1
+title: Everyday actions
+description: Say what you do every day, what you want and what you can do.
+items:
+  - {term: ir, translations: [to go], pos: verb, notes: "Irregular: eu vou, você vai, nós vamos, eles vão.", example: "Eu vou à estação.", example_translation: "I'm going to the station."}
+  - {term: vir, translations: [to come], pos: verb, notes: "Irregular: eu venho, você vem, nós vimos, eles vêm."}
+  - {term: fazer, translations: [to do, to make], pos: verb, notes: "Eu faço, você faz."}
+  - {term: ver, translations: [to see], pos: verb, notes: "Eu vejo, você vê."}
+  - {term: ler, translations: [to read], pos: verb, notes: "Eu leio, você lê."}
+  - {term: escrever, translations: [to write], pos: verb}
+  - {term: ouvir, translations: [to hear, to listen, to listen to], pos: verb, alternatives: [escutar], notes: "Eu ouço. No preposition: ouço música."}
+  - {term: assistir, translations: [to watch], pos: verb, notes: "Assistir TV, assistir a um filme. To look at: olhar."}
+  - {term: dormir, translations: [to sleep], pos: verb, notes: "Eu durmo, but você dorme."}
+  - {term: comprar, translations: [to buy], pos: verb}
+  - {term: querer, translations: [to want], pos: verb, notes: "Eu quero. More polite: eu queria (I would like)."}
+  - {term: poder, translations: [can, to be able to], pos: verb, notes: "Eu posso, você pode. Followed by an infinitive: posso ir."}
+  - {term: gostar, translations: [to like], pos: verb, notes: "Always with de: gosto de café, gosto do Rio (de + o = do)."}
+  - {term: tomar, translations: [to take, to have, to drink], pos: verb, notes: "Tomar café: to have coffee (or breakfast). Tomar banho: to take a shower."}
+  - {term: acordar, translations: [to wake up], pos: verb, notes: "Eu acordo às sete."}
+  - {term: abrir, translations: [to open], pos: verb}
+  - {term: fechar, translations: [to close, to shut], pos: verb}
+  - {term: entender, translations: [to understand], pos: verb, example: "Não entendo.", example_translation: "I don't understand."}
+  - {term: saber, translations: [to know], pos: verb, notes: "Eu sei. Know a fact or how to do something. To know a person or place: conhecer."}
+  - {term: esperar, translations: [to wait, to wait for, to hope], pos: verb, notes: "No preposition: espero o ônibus."}
+  - {key: cloze-vou, kind: cloze, term: "Hoje à noite eu ___ ao cinema.", answer: vou, translations: ["I'm going to the cinema tonight."], notes: "A + o becomes ao."}
+  - {key: cloze-pode, kind: cloze, term: "Você ___ vir com a gente?", answer: pode, translations: ["Can you come with us?"], notes: "A gente is an informal \"we\" or \"us\"."}
+  - {key: cloze-fazemos, kind: cloze, term: "Nós ___ um bolo.", answer: fazemos, translations: ["We're making a cake."]}
+  - {key: cloze-gosto-de, kind: cloze, term: "Eu gosto ___ chocolate.", answer: de, translations: [I like chocolate.]}

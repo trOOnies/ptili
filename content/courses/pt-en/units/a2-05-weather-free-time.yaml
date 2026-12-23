@@ -1,0 +1,28 @@
+cefr: A2
+title: Weather and free time
+description: Talk about the weather and the seasons, and make plans for the weekend.
+items:
+  - {term: o tempo, translations: [weather, time], pos: noun, gender: m, example: "Como está o tempo?", example_translation: "What's the weather like?"}
+  - {term: faz sol, translations: ["it's sunny", the sun is shining], pos: phrase, alternatives: [está fazendo sol]}
+  - {term: está chovendo, translations: ["it's raining"], pos: phrase, notes: "It rains (in general): chove."}
+  - {term: está nevando, translations: ["it's snowing"], pos: phrase, notes: "Rare in Brazil, but it does happen in the far south."}
+  - {term: o sol, translations: [sun], pos: noun, gender: m}
+  - {term: a chuva, translations: [rain], pos: noun, gender: f}
+  - {term: o vento, translations: [wind], pos: noun, gender: m, notes: "Está ventando: it's windy."}
+  - {term: a nuvem, translations: [cloud], pos: noun, gender: f, notes: "Plural: as nuvens."}
+  - {term: a primavera, translations: [spring], pos: noun, gender: f}
+  - {term: o verão, translations: [summer], pos: noun, gender: m, notes: "In Brazil, summer is December to March."}
+  - {term: o outono, translations: [autumn, fall], pos: noun, gender: m}
+  - {term: o inverno, translations: [winter], pos: noun, gender: m}
+  - {term: o fim de semana, translations: [weekend], pos: noun, gender: m}
+  - {term: o tempo livre, translations: [free time, spare time, leisure], pos: noun, gender: m}
+  - {term: o esporte, translations: [sport, sports], pos: noun, gender: m, notes: "Fazer esporte: to do sport, to exercise."}
+  - {term: jogar, translations: [to play], pos: verb, notes: "For games: jogar futebol. For music: tocar violão."}
+  - {term: nadar, translations: [to swim], pos: verb}
+  - {term: a música, translations: [music, song], pos: noun, gender: f}
+  - {term: o livro, translations: [book], pos: noun, gender: m}
+  - {term: o filme, translations: [film, movie], pos: noun, gender: m}
+  - {term: o passeio, translations: [walk, stroll, outing], pos: noun, gender: m, notes: "Dar um passeio: to go for a walk."}
+  - {key: cloze-faz-calor, kind: cloze, term: "Hoje ___ calor.", answer: faz, translations: ["It's hot today."], notes: "Weather uses fazer: faz calor, faz frio, faz sol."}
+  - {key: cloze-vamos, kind: cloze, term: "Neste fim de semana, nós ___ dar um passeio.", answer: vamos, translations: ["This weekend we're going to go for a walk."], notes: "Ir + infinitive: the near future."}
+  - {key: cloze-aos, kind: cloze, term: "Você joga futebol ___ sábados?", answer: aos, translations: ["Do you play football on Saturdays?"], notes: "A + os becomes aos."}

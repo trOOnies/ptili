@@ -12,7 +12,17 @@ from ptili.services.loader import ContentError, load_content, parse_all
 
 def test_real_content_is_valid():
     _, courses = parse_all(ROOT_DIR / "content")
-    taught_in_english = {"it-en", "es-en", "fr-en", "de-en", "pt-en", "zh-en", "ja-en", "ko-en"}
+    taught_in_english = {
+        "it-en",
+        "es-es-en",
+        "es-419-en",
+        "fr-en",
+        "de-en",
+        "pt-en",
+        "zh-en",
+        "ja-en",
+        "ko-en",
+    }
     assert {c.slug for c in courses} == taught_in_english | {"en-es"}
 
 
@@ -26,7 +36,7 @@ def test_seeded_courses(session):
     courses = {c.slug: c for c in session.scalars(select(Course))}
     assert courses["it-en"].target_lang == "it"
     assert courses["en-es"].base_lang == "es"
-    assert session.scalar(select(func.count()).select_from(Lesson)) == 45
+    assert session.scalar(select(func.count()).select_from(Lesson)) == 78
 
 
 def test_lesson_markdown_is_rendered_without_raw_html(session):

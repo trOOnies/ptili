@@ -1,0 +1,29 @@
+cefr: A2
+title: Weather and free time
+description: Talk about the weather and the seasons, and make plans for the weekend.
+items:
+  - {term: 天気, reading: てんき (tenki), alternatives: [てんき, tenki], translations: [weather], pos: noun, example: "いい天気ですね。", example_translation: "Nice weather, isn't it?"}
+  - {term: 晴れ, reading: はれ (hare), alternatives: [はれ, hare], translations: [sunny, clear, fine weather], pos: noun}
+  - {term: 雨, reading: あめ (ame), alternatives: [あめ, ame], translations: [rain], pos: noun, notes: "It's raining: 雨が降っています (ame ga futte imasu)."}
+  - {term: 雪, reading: ゆき (yuki), alternatives: [ゆき, yuki], translations: [snow], pos: noun}
+  - {term: 降る, reading: ふる (furu), alternatives: [ふる, furu], translations: [to fall, to rain, to snow], pos: verb, notes: "For rain and snow: 雪が降る (it snows)."}
+  - {term: 太陽, reading: たいよう (taiyō), alternatives: [たいよう, taiyou, taiyo], translations: [sun], pos: noun}
+  - {key: kaze-wind, term: 風, reading: かぜ (kaze), alternatives: [かぜ, kaze], translations: [wind], pos: noun, notes: "風が強い: it's windy."}
+  - {term: 雲, reading: くも (kumo), alternatives: [くも, kumo], translations: [cloud], pos: noun, notes: "A cloudy day is 曇り (kumori)."}
+  - {term: 季節, reading: きせつ (kisetsu), alternatives: [きせつ, kisetsu], translations: [season], pos: noun}
+  - {term: 春, reading: はる (haru), alternatives: [はる, haru], translations: [spring], pos: noun}
+  - {term: 夏, reading: なつ (natsu), alternatives: [なつ, natsu], translations: [summer], pos: noun}
+  - {term: 秋, reading: あき (aki), alternatives: [あき, aki], translations: [autumn, fall], pos: noun}
+  - {term: 冬, reading: ふゆ (fuyu), alternatives: [ふゆ, fuyu], translations: [winter], pos: noun}
+  - {term: 趣味, reading: しゅみ (shumi), alternatives: [しゅみ, shumi], translations: [hobby, interest], pos: noun, example: "趣味は何ですか。", example_translation: "What are your hobbies?"}
+  - {term: スポーツ, reading: supōtsu, alternatives: [supootsu, supōtsu, supotsu], translations: [sport, sports], pos: noun}
+  - {term: サッカー, reading: sakkā, alternatives: [sakkaa, sakkā, sakka], translations: [football, soccer], pos: noun, notes: "To play: サッカーをする."}
+  - {term: 泳ぐ, reading: およぐ (oyogu), alternatives: [およぐ, oyogu], translations: [to swim], pos: verb}
+  - {term: 音楽, reading: おんがく (ongaku), alternatives: [おんがく, ongaku], translations: [music], pos: noun}
+  - {term: 本, reading: ほん (hon), alternatives: [ほん, hon], translations: [book], pos: noun}
+  - {term: 映画, reading: えいが (eiga), alternatives: [えいが, eiga], translations: [film, movie], pos: noun}
+  - {term: 散歩, reading: さんぽ (sanpo), alternatives: [さんぽ, sanpo], translations: [walk, stroll], pos: noun, notes: "散歩する: to go for a walk."}
+  - {term: 遊ぶ, reading: あそぶ (asobu), alternatives: [あそぶ, asobu], translations: [to play, to hang out, to have fun], pos: verb, notes: "Children play, and adults go out with friends: 友達と遊ぶ."}
+  - {key: cloze-desu-ne, kind: cloze, term: "今日はいい天気___ね。", reading: "きょうはいいてんき___ね。(kyō wa ii tenki ___ ne.)", answer: です, alternatives: [desu], translations: ["The weather's nice today, isn't it?"], notes: "ね at the end asks for agreement, like \"isn't it?\"."}
+  - {key: cloze-futte, kind: cloze, term: "雨が___います。", reading: "あめが___います。(ame ga ___ imasu.)", answer: 降って, alternatives: [ふって, futte], translations: ["It's raining."]}
+  - {key: cloze-masho, kind: cloze, term: "週末、一緒に散歩し___。", reading: "しゅうまつ、いっしょにさんぽし___。(shūmatsu, issho ni sanpo shi___.)", answer: ましょう, alternatives: [mashou, masho, mashō], translations: ["Let's go for a walk together at the weekend."], notes: "ます → ましょう: let's..."}

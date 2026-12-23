@@ -1,0 +1,29 @@
+cefr: A2
+title: Weather and free time
+description: Talk about the weather and the seasons, and make plans for the weekend.
+items:
+  - {term: le temps, translations: [weather, time], pos: noun, gender: m, example: "Quel temps fait-il ?", example_translation: "What's the weather like?"}
+  - {term: il fait beau, translations: ["the weather's nice", "it's nice out", it's sunny], pos: phrase, notes: "Il fait mauvais: the weather's bad."}
+  - {term: il pleut, translations: ["it's raining", it rains], pos: phrase}
+  - {term: il neige, translations: ["it's snowing", it snows], pos: phrase}
+  - {term: le soleil, translations: [sun], pos: noun, gender: m}
+  - {term: la pluie, translations: [rain], pos: noun, gender: f}
+  - {term: le vent, translations: [wind], pos: noun, gender: m, notes: "Il y a du vent: it's windy."}
+  - {term: le nuage, translations: [cloud], pos: noun, gender: m}
+  - {term: la saison, translations: [season], pos: noun, gender: f}
+  - {term: le printemps, translations: [spring], pos: noun, gender: m, notes: "Au printemps: in spring. The other seasons take en: en été."}
+  - {term: l'été, translations: [summer], pos: noun, gender: m}
+  - {term: l'automne, translations: [autumn, fall], pos: noun, gender: m}
+  - {term: l'hiver, translations: [winter], pos: noun, gender: m}
+  - {term: le week-end, translations: [weekend], pos: noun, gender: m, alternatives: [le weekend]}
+  - {term: les loisirs, translations: [free time, leisure, hobbies], pos: noun, gender: m}
+  - {term: le sport, translations: [sport, sports], pos: noun, gender: m, notes: "Faire du sport: to do sport, to exercise."}
+  - {term: jouer, translations: [to play], pos: verb, notes: "Jouer au foot (a game), jouer du piano (an instrument)."}
+  - {term: nager, translations: [to swim], pos: verb}
+  - {term: la musique, translations: [music], pos: noun, gender: f}
+  - {term: le livre, translations: [book], pos: noun, gender: m}
+  - {term: le film, translations: [film, movie], pos: noun, gender: m}
+  - {term: la promenade, translations: [walk, stroll], pos: noun, gender: f, notes: "Faire une promenade: to go for a walk."}
+  - {key: cloze-fait, kind: cloze, term: "Aujourd'hui, il ___ chaud.", answer: fait, translations: ["It's hot today."], notes: "Weather uses il fait: il fait chaud, il fait froid, il fait beau."}
+  - {key: cloze-allons, kind: cloze, term: "Ce week-end, nous ___ faire une promenade.", answer: allons, translations: ["This weekend we're going to go for a walk."], notes: "Aller + infinitive: the near future."}
+  - {key: cloze-au-foot, kind: cloze, term: "Tu joues ___ foot le samedi ?", answer: au, translations: ["Do you play football on Saturdays?"]}

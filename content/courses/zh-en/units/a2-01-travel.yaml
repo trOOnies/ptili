@@ -1,0 +1,28 @@
+cefr: A2
+title: Travel and transport
+description: Get around by train, bus and plane, and talk about a trip you took.
+items:
+  - {term: 旅行, reading: lǚxíng, alternatives: [lǚxíng, 旅游, lǚyóu], translations: [to travel, trip, travel], pos: verb, notes: "旅游 (lǚyóu) is travel for fun: tourism."}
+  - {term: 火车, reading: huǒchē, alternatives: [huǒchē], translations: [train], pos: noun, notes: "A high-speed train is 高铁 (gāotiě)."}
+  - {term: 公共汽车, reading: gōnggòng qìchē, alternatives: [gōnggòng qìchē, 公交车, gōngjiāochē], translations: [bus], pos: noun, notes: "Most people say 公交车 (gōngjiāochē)."}
+  - {term: 飞机, reading: fēijī, alternatives: [fēijī], translations: [plane, airplane, aeroplane], pos: noun, notes: "Literally \"flying machine\"."}
+  - {term: 汽车, reading: qìchē, alternatives: [qìchē, 车, chē], translations: [car], pos: noun, notes: "Often just 车 (chē)."}
+  - {term: 自行车, reading: zìxíngchē, alternatives: [zìxíngchē], translations: [bike, bicycle], pos: noun}
+  - {term: 地铁, reading: dìtiě, alternatives: [dìtiě], translations: [underground, subway, metro], pos: noun, notes: "Literally \"ground iron\"."}
+  - {term: 票, reading: piào, alternatives: [piào], translations: [ticket], pos: noun, notes: "火车票 (train ticket), 机票 (plane ticket)."}
+  - {term: 机场, reading: jīchǎng, alternatives: [jīchǎng], translations: [airport], pos: noun}
+  - {term: 酒店, reading: jiǔdiàn, alternatives: [jiǔdiàn, 宾馆, bīnguǎn], translations: [hotel], pos: noun}
+  - {term: 行李箱, reading: xínglixiāng, alternatives: [xínglixiāng], translations: [suitcase], pos: noun, notes: "Luggage in general is 行李 (xíngli)."}
+  - {term: 护照, reading: hùzhào, alternatives: [hùzhào], translations: [passport], pos: noun}
+  - {term: 海, reading: hǎi, alternatives: [hǎi], translations: [sea], pos: noun, notes: "The seaside is 海边 (hǎibiān)."}
+  - {term: 海滩, reading: hǎitān, alternatives: [hǎitān], translations: [beach], pos: noun}
+  - {term: 山, reading: shān, alternatives: [shān], translations: [mountain, hill], pos: noun, notes: "爬山 (pá shān): to climb a mountain, to go hiking."}
+  - {term: 假期, reading: jiàqī, alternatives: [jiàqī], translations: [holiday, holidays, vacation], pos: noun, notes: "放假 (fàngjià): to be on holiday, to have a day off."}
+  - {term: 出发, reading: chūfā, alternatives: [chūfā], translations: [to set off, to leave, to depart], pos: verb}
+  - {term: 到, reading: dào, alternatives: [dào], translations: [to arrive, to reach, to], pos: verb, notes: "我到了: I've arrived. 从北京到上海: from Beijing to Shanghai."}
+  - {key: zuo-sit, term: 坐, reading: zuò, alternatives: [zuò], translations: [to sit, to take, to travel by], pos: verb, notes: "For transport you sit on: 坐火车 (take the train), 坐飞机 (fly). Bikes take 骑 (qí)."}
+  - {term: 走路, reading: zǒulù, alternatives: [zǒulù], translations: [to walk, on foot], pos: verb, example: "我走路去。", example_translation: "I'm walking there."}
+  - {term: 迟到, reading: chídào, alternatives: [chídào], translations: [to be late, late], pos: verb}
+  - {key: cloze-le, kind: cloze, term: "上个月我去___北京。", reading: "Shàng ge yuè wǒ qù ___ Běijīng.", answer: 了, alternatives: [le], translations: [Last month I went to Beijing.], notes: "了 after a verb shows the action is done."}
+  - {key: cloze-guo, kind: cloze, term: "你去___中国吗？", reading: "Nǐ qù ___ Zhōngguó ma?", answer: 过, alternatives: [guo, guò], translations: ["Have you ever been to China?"], notes: "过 after a verb means you've done it at some point in your life."}
+  - {key: cloze-zuo-feiji, kind: cloze, term: "我们___飞机去上海。", reading: "Wǒmen ___ fēijī qù Shànghǎi.", answer: 坐, alternatives: [zuò], translations: ["We're flying to Shanghai."], notes: "Literally \"we sit plane go Shanghai\": how comes before where."}

@@ -1,0 +1,28 @@
+cefr: A2
+title: Shopping and clothes
+description: Buy clothes, ask about prices and sizes, and compare things.
+items:
+  - {term: les vêtements, translations: [clothes, clothing], pos: noun, gender: m}
+  - {term: la chemise, translations: [shirt], pos: noun, gender: f, notes: "A woman's blouse is un chemisier."}
+  - {term: le t-shirt, translations: [T-shirt, tee shirt], pos: noun, gender: m, alternatives: [le tee-shirt]}
+  - {term: le pantalon, translations: [trousers, pants], pos: noun, gender: m, notes: "Singular in French: un pantalon (a pair of trousers)."}
+  - {term: la robe, translations: [dress], pos: noun, gender: f}
+  - {term: la jupe, translations: [skirt], pos: noun, gender: f}
+  - {term: la veste, translations: [jacket], pos: noun, gender: f, notes: "Not a vest! A vest (undershirt) is un maillot de corps."}
+  - {term: le manteau, translations: [coat], pos: noun, gender: m}
+  - {term: les chaussures, translations: [shoes], pos: noun, gender: f}
+  - {term: le chapeau, translations: [hat], pos: noun, gender: m}
+  - {term: la taille, translations: [size, waist], pos: noun, gender: f, notes: "For shoes, size is la pointure."}
+  - {term: le prix, translations: [price, prize], pos: noun, gender: m}
+  - {term: l'argent, translations: [money, silver], pos: noun, gender: m}
+  - {term: cher, translations: [expensive, dear], pos: adj, notes: "Feminine: chère."}
+  - {term: bon marché, translations: [cheap, inexpensive], pos: adj, notes: "Never changes: des chaussures bon marché."}
+  - {term: payer, translations: [to pay, to pay for], pos: verb, notes: "No preposition: je paie le café."}
+  - {term: essayer, translations: [to try on, to try], pos: verb}
+  - {term: porter, translations: [to wear, to carry], pos: verb}
+  - {term: "combien ça coûte ?", translations: ["how much is it?", "how much does it cost?"], alternatives: ["c'est combien ?"], pos: phrase}
+  - {term: la carte bancaire, translations: [bank card, card, debit card], pos: noun, gender: f, notes: "Often just la carte: je peux payer par carte ?"}
+  - {term: les soldes, translations: [sales, the sales], pos: noun, gender: m, notes: "En solde: on sale."}
+  - {key: cloze-plus, kind: cloze, term: "Cette robe est ___ chère que la jupe.", answer: plus, translations: [This dress is more expensive than the skirt.]}
+  - {key: cloze-que, kind: cloze, term: "Le manteau est moins cher ___ la veste.", answer: que, translations: [The coat is cheaper than the jacket.], notes: "Plus/moins/aussi ... que: more/less/as ... than."}
+  - {key: cloze-essayer, kind: cloze, term: "Je peux ___ cette veste ?", answer: essayer, translations: ["Can I try on this jacket?"]}

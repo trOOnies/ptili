@@ -1,0 +1,28 @@
+cefr: A1
+title: Everyday actions
+description: Say what you do every day, what you want and what you can do.
+items:
+  - {term: aller, translations: [to go], pos: verb, notes: "Irregular: je vais, tu vas, il va, nous allons, vous allez, ils vont.", example: "Je vais à la gare.", example_translation: "I'm going to the station."}
+  - {term: venir, translations: [to come], pos: verb, notes: "Irregular: je viens, nous venons, ils viennent."}
+  - {term: faire, translations: [to do, to make], pos: verb, notes: "Irregular: je fais, nous faisons, vous faites, ils font."}
+  - {term: voir, translations: [to see], pos: verb}
+  - {term: lire, translations: [to read], pos: verb}
+  - {term: écrire, translations: [to write], pos: verb}
+  - {term: écouter, translations: [to listen, to listen to], pos: verb, notes: "No preposition: j'écoute la radio (I listen to the radio)."}
+  - {term: regarder, translations: [to watch, to look at], pos: verb, notes: "No preposition: je regarde la télé."}
+  - {term: dormir, translations: [to sleep], pos: verb}
+  - {term: acheter, translations: [to buy], pos: verb, notes: "J'achète, but nous achetons: the accent comes and goes."}
+  - {term: vouloir, translations: [to want], pos: verb, notes: "Je veux (I want). More polite: je voudrais (I would like)."}
+  - {term: pouvoir, translations: [can, to be able to], pos: verb, notes: "Je peux, tu peux, il peut. Followed by an infinitive: je peux venir."}
+  - {term: aimer, translations: [to like, to love], pos: verb, notes: "With a person, it means \"to love\". To just like someone: aimer bien."}
+  - {term: prendre, translations: [to take, to have], pos: verb, notes: "For food and drink too: je prends un café (I'll have a coffee)."}
+  - {term: se lever, translations: [to get up], pos: verb, notes: "Reflexive: je me lève à sept heures."}
+  - {term: ouvrir, translations: [to open], pos: verb}
+  - {term: fermer, translations: [to close, to shut], pos: verb}
+  - {term: comprendre, translations: [to understand], pos: verb, example: "Je ne comprends pas.", example_translation: "I don't understand."}
+  - {term: savoir, translations: [to know], pos: verb, notes: "Know a fact or how to do something. To know a person or place: connaître."}
+  - {term: attendre, translations: [to wait, to wait for], pos: verb, notes: "No preposition: j'attends le bus."}
+  - {key: cloze-vais, kind: cloze, term: "Ce soir, je ___ au cinéma.", answer: vais, translations: ["I'm going to the cinema tonight."]}
+  - {key: cloze-peux, kind: cloze, term: "Tu ___ venir avec nous ?", answer: peux, translations: ["Can you come with us?"]}
+  - {key: cloze-faisons, kind: cloze, term: "Nous ___ un gâteau.", answer: faisons, translations: ["We're making a cake."]}
+  - {key: cloze-voudrais, kind: cloze, term: "Je ___ un café, s'il vous plaît.", answer: voudrais, translations: ["I'd like a coffee, please."], notes: "Je voudrais is the polite way to ask for something."}

@@ -1,0 +1,28 @@
+cefr: A2
+title: Body and health
+description: Name parts of the body, say what hurts and visit the doctor.
+items:
+  - {term: 身体, reading: shēntǐ, alternatives: [shēntǐ], translations: [body, health], pos: noun, notes: "身体好吗？ How's your health?"}
+  - {term: 头, reading: tóu, alternatives: [tóu], translations: [head], pos: noun}
+  - {term: 眼睛, reading: yǎnjing, alternatives: [yǎnjing], translations: [eyes, eye], pos: noun}
+  - {term: 耳朵, reading: ěrduo, alternatives: [ěrduo], translations: [ear, ears], pos: noun}
+  - {term: 鼻子, reading: bízi, alternatives: [bízi], translations: [nose], pos: noun}
+  - {term: 嘴, reading: zuǐ, alternatives: [zuǐ], translations: [mouth], pos: noun}
+  - {term: 牙, reading: yá, alternatives: [yá, 牙齿, yáchǐ], translations: [tooth, teeth], pos: noun}
+  - {term: 胳膊, reading: gēbo, alternatives: [gēbo], translations: [arm], pos: noun}
+  - {term: 手, reading: shǒu, alternatives: [shǒu], translations: [hand], pos: noun, notes: "手机 (shǒujī), \"hand machine\", is a mobile phone."}
+  - {term: 腿, reading: tuǐ, alternatives: [tuǐ], translations: [leg], pos: noun}
+  - {term: 脚, reading: jiǎo, alternatives: [jiǎo], translations: [foot, feet], pos: noun}
+  - {term: 肚子, reading: dùzi, alternatives: [dùzi], translations: [stomach, belly, tummy], pos: noun}
+  - {term: 健康, reading: jiànkāng, alternatives: [jiànkāng], translations: [healthy, health], pos: adj}
+  - {term: 生病, reading: shēngbìng, alternatives: [shēngbìng], translations: [to be ill, to get sick, ill], pos: verb, notes: "我生病了: I'm ill."}
+  - {term: 发烧, reading: fāshāo, alternatives: [fāshāo], translations: [to have a fever, fever], pos: verb}
+  - {term: 感冒, reading: gǎnmào, alternatives: [gǎnmào], translations: [cold, a cold, to catch a cold, flu], pos: noun}
+  - {key: yao-medicine, term: 药, reading: yào, alternatives: [yào], translations: [medicine, medication, drug], pos: noun, notes: "To take medicine is 吃药 (chī yào), literally \"eat medicine\"."}
+  - {term: 药店, reading: yàodiàn, alternatives: [yàodiàn], translations: [pharmacy, chemist's, drugstore], pos: noun}
+  - {term: 疼, reading: téng, alternatives: [téng], translations: [to hurt, to ache, painful, sore], pos: adj, notes: "Body part + 疼: 头疼 (headache), 肚子疼 (stomach ache)."}
+  - {term: 舒服, reading: shūfu, alternatives: [shūfu], translations: [comfortable, well], pos: adj, notes: "我不舒服: I don't feel well."}
+  - {term: 看病, reading: kànbìng, alternatives: [kànbìng], translations: [to see a doctor], pos: verb, notes: "Literally \"look at illness\"."}
+  - {key: cloze-teng, kind: cloze, term: "我头___。", reading: "Wǒ tóu ___.", answer: 疼, alternatives: [téng], translations: [I have a headache.]}
+  - {key: cloze-ganmao, kind: cloze, term: "我___了，今天不上班。", reading: "Wǒ ___ le, jīntiān bú shàngbān.", answer: 感冒, alternatives: [gǎnmào], translations: ["I've caught a cold, so I'm not working today."]}
+  - {key: cloze-shufu, kind: cloze, term: "我有点儿不___。", reading: "Wǒ yǒudiǎnr bù ___.", answer: 舒服, alternatives: [shūfu], translations: [I don't feel very well.], notes: "有点儿 (a bit) goes before unpleasant things."}

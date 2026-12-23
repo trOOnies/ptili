@@ -1,0 +1,27 @@
+cefr: A2
+title: Work and study
+description: Talk about jobs, the workplace and your studies.
+items:
+  - {term: 公司, reading: gōngsī, alternatives: [gōngsī], translations: [company, firm, business], pos: noun}
+  - {term: 办公室, reading: bàngōngshì, alternatives: [bàngōngshì], translations: [office], pos: noun}
+  - {term: 医生, reading: yīshēng, alternatives: [yīshēng], translations: [doctor], pos: noun}
+  - {term: 护士, reading: hùshi, alternatives: [hùshi], translations: [nurse], pos: noun}
+  - {term: 老师, reading: lǎoshī, alternatives: [lǎoshī], translations: [teacher], pos: noun, notes: "Also a polite way to address a teacher: 王老师 (Teacher Wang)."}
+  - {term: 学生, reading: xuésheng, alternatives: [xuésheng], translations: [student, pupil], pos: noun}
+  - {term: 工程师, reading: gōngchéngshī, alternatives: [gōngchéngshī], translations: [engineer], pos: noun}
+  - {term: 服务员, reading: fúwùyuán, alternatives: [fúwùyuán], translations: [waiter, waitress, server], pos: noun, notes: "Also how you call a waiter in a restaurant."}
+  - {term: 售货员, reading: shòuhuòyuán, alternatives: [shòuhuòyuán], translations: [shop assistant, salesperson], pos: noun}
+  - {term: 同事, reading: tóngshì, alternatives: [tóngshì], translations: [colleague, coworker], pos: noun}
+  - {term: 老板, reading: lǎobǎn, alternatives: [lǎobǎn], translations: [boss, owner], pos: noun}
+  - {term: 会议, reading: huìyì, alternatives: [huìyì], translations: [meeting, conference], pos: noun, notes: "To have a meeting: 开会 (kāihuì)."}
+  - {term: 工资, reading: gōngzī, alternatives: [gōngzī], translations: [salary, wages, pay], pos: noun}
+  - {term: 大学, reading: dàxué, alternatives: [dàxué], translations: [university, college], pos: noun, notes: "Literally \"big school\"."}
+  - {term: 课, reading: kè, alternatives: [kè], translations: [class, lesson, course], pos: noun, notes: "上课: to have class. 下课: class is over."}
+  - {term: 考试, reading: kǎoshì, alternatives: [kǎoshì], translations: [exam, test, to take an exam], pos: noun}
+  - {term: 学, reading: xué, alternatives: [xué], translations: [to learn, to study], pos: verb, example: "我学中文。", example_translation: "I'm learning Chinese."}
+  - {term: 学习, reading: xuéxí, alternatives: [xuéxí], translations: [to study, to learn, studies], pos: verb, notes: "A little more formal than 学."}
+  - {term: 上班, reading: shàngbān, alternatives: [shàngbān], translations: [to go to work, to be at work, to work], pos: verb, notes: "Leaving work is 下班 (xiàbān)."}
+  - {term: 挣钱, reading: zhèngqián, alternatives: [zhèngqián, 赚钱, zhuànqián], translations: [to earn money, to make money], pos: verb}
+  - {key: cloze-shi-yisheng, kind: cloze, term: "我妈妈___医生。", reading: "Wǒ māma ___ yīshēng.", answer: 是, alternatives: [shì], translations: [My mum is a doctor.], notes: "是 links two nouns, and there's no article."}
+  - {key: cloze-shangban, kind: cloze, term: "我在一家大公司___。", reading: "Wǒ zài yì jiā dà gōngsī ___.", answer: 上班, alternatives: [shàngbān, 工作, gōngzuò], translations: [I work at a big company.], notes: "家 is the measure word for companies, shops and restaurants."}
+  - {key: cloze-xue-zhongwen, kind: cloze, term: "我们在大学___中文。", reading: "Wǒmen zài dàxué ___ Zhōngwén.", answer: 学, alternatives: [xué, 学习, xuéxí], translations: [We're learning Chinese at university.]}

@@ -1,0 +1,28 @@
+cefr: A1
+title: Everyday actions
+description: Say what you do every day, what you want and what you can do.
+items:
+  - {term: 가다, reading: gada, alternatives: [gada], translations: [to go], pos: verb, notes: "Polite present: 가요 (gayo).", example: "역에 가요.", example_translation: "I'm going to the station."}
+  - {term: 오다, reading: oda, alternatives: [oda], translations: [to come], pos: verb, notes: "Polite present: 와요 (wayo)."}
+  - {term: 하다, reading: hada, alternatives: [hada], translations: [to do], pos: verb, notes: "Polite present: 해요 (haeyo). Many nouns become verbs with it: 공부하다 (to study)."}
+  - {term: 보다, reading: boda, alternatives: [boda], translations: [to see, to watch, to look at], pos: verb, notes: "Polite present: 봐요 (bwayo). 텔레비전을 봐요: I watch TV."}
+  - {term: 읽다, reading: ikda, alternatives: [ikda], translations: [to read], pos: verb, notes: "Polite present: 읽어요 (ilgeoyo)."}
+  - {term: 쓰다, reading: sseuda, alternatives: [sseuda], translations: [to write, to use], pos: verb, notes: "Polite present: 써요 (sseoyo)."}
+  - {term: 듣다, reading: deutda, alternatives: [deutda], translations: [to listen, to listen to, to hear], pos: verb, notes: "Irregular: ㄷ becomes ㄹ before a vowel, so 들어요 (deureoyo)."}
+  - {term: 자다, reading: jada, alternatives: [jada], translations: [to sleep], pos: verb, notes: "Polite present: 자요 (jayo)."}
+  - {term: 일어나다, reading: ireonada, alternatives: [ireonada], translations: [to get up, to wake up], pos: verb, notes: "Polite present: 일어나요 (ireonayo)."}
+  - {term: 사다, reading: sada, alternatives: [sada], translations: [to buy], pos: verb, notes: "Polite present: 사요 (sayo)."}
+  - {term: 팔다, reading: palda, alternatives: [palda], translations: [to sell], pos: verb, notes: "Polite present: 팔아요 (parayo)."}
+  - {term: 만들다, reading: mandeulda, alternatives: [mandeulda], translations: [to make], pos: verb, notes: "Polite present: 만들어요 (mandeureoyo)."}
+  - {term: 열다, reading: yeolda, alternatives: [yeolda], translations: [to open], pos: verb, notes: "Polite present: 열어요 (yeoreoyo)."}
+  - {term: 닫다, reading: datda, alternatives: [datda], translations: [to close, to shut], pos: verb, notes: "Polite present: 닫아요 (dadayo)."}
+  - {term: 기다리다, reading: gidarida, alternatives: [gidarida], translations: [to wait, to wait for], pos: verb, notes: "잠깐만 기다려 주세요: please wait a moment."}
+  - {term: 알다, reading: alda, alternatives: [alda], translations: [to know], pos: verb, notes: "Polite present: 알아요 (arayo). 알겠어요: I understand, got it."}
+  - {term: 모르다, reading: moreuda, alternatives: [moreuda], translations: [to not know, to not understand], pos: verb, notes: "Its own verb, not a negative: 몰라요 (mollayo), I don't know."}
+  - {term: 좋아하다, reading: joahada, alternatives: [joahada], translations: [to like], pos: verb, notes: "What you like takes 을/를: 고양이를 좋아해요 (I like cats)."}
+  - {term: 가고 싶어요, reading: gago sipeoyo, alternatives: [gago sipeoyo], translations: [I want to go, want to go], pos: phrase, notes: "Verb stem + 고 싶어요: I want to... 먹고 싶어요 (I want to eat)."}
+  - {term: 할 수 있어요, reading: hal su isseoyo, alternatives: [hal su isseoyo], translations: [I can do it, can do], pos: phrase, notes: "Verb stem + ㄹ/을 수 있어요: can... The negative is 할 수 없어요 (I can't)."}
+  - {key: cloze-gayo, kind: cloze, term: "오늘 밤에 영화관에 ___.", reading: "oneul bame yeonghwagwane ___.", answer: 가요, alternatives: [gayo], translations: ["I'm going to the cinema tonight."]}
+  - {key: cloze-sipeoyo, kind: cloze, term: "커피를 마시고 ___.", reading: "keopireul masigo ___.", answer: 싶어요, alternatives: [sipeoyo], translations: [I want to drink coffee.]}
+  - {key: cloze-su-isseoyo, kind: cloze, term: "한국어를 조금 할 수 ___.", reading: "hangugeoreul jogeum hal su ___.", answer: 있어요, alternatives: [isseoyo], translations: [I can speak a little Korean.]}
+  - {key: cloze-joahaeyo, kind: cloze, term: "저는 고양이를 ___.", reading: "jeoneun goyangireul ___.", answer: 좋아해요, alternatives: [joahaeyo], translations: [I like cats.]}

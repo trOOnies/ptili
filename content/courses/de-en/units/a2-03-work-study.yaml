@@ -1,0 +1,28 @@
+cefr: A2
+title: Work and study
+description: Talk about jobs, the workplace and your studies.
+items:
+  - {term: die Arbeit, translations: [work, job], pos: noun, gender: f}
+  - {term: der Beruf, translations: [job, profession, occupation], pos: noun, gender: m, example: "Was sind Sie von Beruf?", example_translation: "What do you do for a living?"}
+  - {term: das Büro, translations: [office], pos: noun, gender: n}
+  - {term: der Arzt, translations: [doctor], pos: noun, gender: m, notes: "A female doctor is die Ärztin."}
+  - {term: der Krankenpfleger, translations: [nurse], pos: noun, gender: m, notes: "A female nurse is die Krankenpflegerin."}
+  - {term: der Lehrer, translations: [teacher], pos: noun, gender: m, notes: "Add -in for a woman: die Lehrerin. This works for most jobs."}
+  - {term: der Student, translations: [student, university student], pos: noun, gender: m, notes: "A female student is die Studentin. A school pupil is der Schüler."}
+  - {term: der Ingenieur, translations: [engineer], pos: noun, gender: m}
+  - {term: der Kellner, translations: [waiter, server], pos: noun, gender: m, notes: "A waitress is die Kellnerin."}
+  - {term: der Verkäufer, translations: [shop assistant, salesperson, seller], pos: noun, gender: m, notes: "A saleswoman is die Verkäuferin."}
+  - {term: die Firma, translations: [company, firm, business], pos: noun, gender: f}
+  - {term: der Kollege, translations: [colleague, coworker], pos: noun, gender: m, notes: "A female colleague is die Kollegin."}
+  - {term: der Chef, translations: [boss], pos: noun, gender: m, notes: "Not a cook! A chef is der Koch."}
+  - {term: die Besprechung, translations: [meeting], pos: noun, gender: f, alternatives: [das Meeting]}
+  - {term: das Gehalt, translations: [salary, pay], pos: noun, gender: n}
+  - {term: die Universität, translations: [university, college], pos: noun, gender: f, alternatives: [die Uni]}
+  - {term: der Kurs, translations: [course, class], pos: noun, gender: m}
+  - {term: die Prüfung, translations: [exam, examination, test], pos: noun, gender: f}
+  - {term: lernen, translations: [to learn, to study], pos: verb, notes: "To revise or study for a test: lernen."}
+  - {term: studieren, translations: [to study], pos: verb, notes: "At university: Ich studiere Medizin."}
+  - {term: verdienen, translations: [to earn], pos: verb}
+  - {key: cloze-bin-lehrerin, kind: cloze, term: "Ich ___ Lehrerin.", answer: bin, translations: [I'm a teacher.], notes: "No article before a job: Ich bin Lehrerin."}
+  - {key: cloze-bei, kind: cloze, term: "Ich arbeite ___ einer großen Firma.", answer: bei, translations: [I work for a big company.]}
+  - {key: cloze-studieren, kind: cloze, term: "Wir ___ Deutsch an der Uni.", answer: studieren, alternatives: [lernen], translations: [We study German at university.]}

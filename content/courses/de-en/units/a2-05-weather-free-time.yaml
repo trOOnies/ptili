@@ -1,0 +1,29 @@
+cefr: A2
+title: Weather and free time
+description: Talk about the weather and the seasons, and make plans for the weekend.
+items:
+  - {term: das Wetter, translations: [weather], pos: noun, gender: n, example: "Wie ist das Wetter?", example_translation: "What's the weather like?"}
+  - {term: die Sonne scheint, translations: ["the sun is shining", "it's sunny"], pos: phrase}
+  - {term: es regnet, translations: ["it's raining", it rains], pos: phrase}
+  - {term: es schneit, translations: ["it's snowing", it snows], pos: phrase}
+  - {term: die Sonne, translations: [sun], pos: noun, gender: f}
+  - {term: der Regen, translations: [rain], pos: noun, gender: m, notes: "An umbrella is der Regenschirm."}
+  - {term: der Wind, translations: [wind], pos: noun, gender: m, notes: "Es ist windig: it's windy."}
+  - {term: die Wolke, translations: [cloud], pos: noun, gender: f}
+  - {term: die Jahreszeit, translations: [season], pos: noun, gender: f, notes: "Literally \"time of the year\"."}
+  - {term: der Frühling, translations: [spring], pos: noun, gender: m, notes: "All seasons are masculine: im Frühling, im Sommer..."}
+  - {term: der Sommer, translations: [summer], pos: noun, gender: m}
+  - {term: der Herbst, translations: [autumn, fall], pos: noun, gender: m}
+  - {term: der Winter, translations: [winter], pos: noun, gender: m}
+  - {term: das Wochenende, translations: [weekend], pos: noun, gender: n, notes: "Am Wochenende: at the weekend."}
+  - {term: die Freizeit, translations: [free time, spare time, leisure], pos: noun, gender: f}
+  - {term: der Sport, translations: [sport, sports, exercise], pos: noun, gender: m, notes: "Sport machen: to do sport, to exercise."}
+  - {term: spielen, translations: [to play], pos: verb, notes: "Fußball spielen, Gitarre spielen: no article needed."}
+  - {term: schwimmen, translations: [to swim], pos: verb}
+  - {term: die Musik, translations: [music], pos: noun, gender: f}
+  - {term: das Buch, translations: [book], pos: noun, gender: n}
+  - {term: der Film, translations: [film, movie], pos: noun, gender: m}
+  - {term: spazieren gehen, translations: [to go for a walk, to take a walk], pos: phrase, notes: "Wir gehen spazieren: we're going for a walk."}
+  - {key: cloze-ist-warm, kind: cloze, term: "Heute ___ es warm.", answer: ist, translations: ["It's warm today."], notes: "Weather uses es ist: es ist kalt, es ist sonnig."}
+  - {key: cloze-gehen-spazieren, kind: cloze, term: "Am Wochenende ___ wir spazieren.", answer: gehen, translations: ["At the weekend we're going for a walk."], notes: "German often uses the present for future plans."}
+  - {key: cloze-gern, kind: cloze, term: "Ich spiele ___ Fußball.", answer: gern, alternatives: [gerne], translations: [I like playing football.], notes: "Verb + gern: to like doing something. Ich lese gern: I like reading."}

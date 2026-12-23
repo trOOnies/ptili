@@ -1,0 +1,28 @@
+cefr: A1
+title: Everyday actions
+description: Say what you do every day, what you want and what you can do.
+items:
+  - {term: gehen, translations: [to go, to walk], pos: verb, notes: "On foot. To go by car or train: fahren.", example: "Ich gehe zum Bahnhof.", example_translation: "I'm walking to the station."}
+  - {term: kommen, translations: [to come], pos: verb, example: "Woher kommst du?", example_translation: "Where are you from?"}
+  - {term: machen, translations: [to do, to make], pos: verb}
+  - {term: sehen, translations: [to see], pos: verb, notes: "Vowel change: du siehst, er sieht."}
+  - {term: lesen, translations: [to read], pos: verb, notes: "Vowel change: du liest, er liest."}
+  - {term: schreiben, translations: [to write], pos: verb}
+  - {term: hören, translations: [to hear, to listen, to listen to], pos: verb, notes: "No preposition: ich höre Musik (I listen to music)."}
+  - {term: fernsehen, translations: [to watch TV, to watch television], pos: verb, notes: "Separable: ich sehe fern."}
+  - {term: schlafen, translations: [to sleep], pos: verb, notes: "Vowel change: du schläfst, er schläft."}
+  - {term: kaufen, translations: [to buy], pos: verb}
+  - {term: wollen, translations: [to want], pos: verb, notes: "Ich will, du willst. Careful: ich will means \"I want\", not \"I will\"."}
+  - {term: können, translations: [can, to be able to], pos: verb, notes: "Ich kann, du kannst, er kann. The second verb goes to the end: Ich kann gut kochen."}
+  - {term: mögen, translations: [to like], pos: verb, notes: "Ich mag Käse. More polite for asking: ich möchte (I would like)."}
+  - {term: nehmen, translations: [to take, to have], pos: verb, notes: "Ich nehme, du nimmst, er nimmt. In a café: Ich nehme einen Kaffee."}
+  - {term: aufstehen, translations: [to get up, to stand up], pos: verb, notes: "Separable: ich stehe um sieben Uhr auf."}
+  - {term: öffnen, translations: [to open], pos: verb, alternatives: [aufmachen]}
+  - {term: schließen, translations: [to close, to shut], pos: verb, alternatives: [zumachen, schliessen]}
+  - {term: verstehen, translations: [to understand], pos: verb, example: "Ich verstehe das nicht.", example_translation: "I don't understand that."}
+  - {term: wissen, translations: [to know], pos: verb, notes: "Ich weiß, du weißt, er weiß. A fact. To know a person or place: kennen."}
+  - {term: warten, translations: [to wait], pos: verb, notes: "To wait for: warten auf. Ich warte auf den Bus."}
+  - {key: cloze-gehe, kind: cloze, term: "Heute Abend ___ ich ins Kino.", answer: gehe, translations: ["I'm going to the cinema tonight."], notes: "The verb is always second: Heute Abend gehe ich..."}
+  - {key: cloze-kann, kind: cloze, term: "Morgen ___ ich nicht kommen.", answer: kann, translations: ["I can't come tomorrow."]}
+  - {key: cloze-moechte, kind: cloze, term: "Ich ___ einen Kaffee, bitte.", answer: möchte, translations: ["I'd like a coffee, please."]}
+  - {key: cloze-auf, kind: cloze, term: "Ich stehe um sieben Uhr ___.", answer: auf, translations: [I get up at seven o'clock.], notes: "Separable verbs send their first part to the end."}

@@ -1,0 +1,28 @@
+cefr: A1
+title: Days and time
+description: Name the days of the week, tell the time and make plans.
+items:
+  - {term: lunes, translations: [Monday], pos: noun, gender: m, notes: "Days of the week are not capitalised in Spanish."}
+  - {term: martes, translations: [Tuesday], pos: noun, gender: m}
+  - {term: miércoles, translations: [Wednesday], pos: noun, gender: m}
+  - {term: jueves, translations: [Thursday], pos: noun, gender: m}
+  - {term: viernes, translations: [Friday], pos: noun, gender: m}
+  - {term: sábado, translations: [Saturday], pos: noun, gender: m}
+  - {term: domingo, translations: [Sunday], pos: noun, gender: m}
+  - {term: el día, translations: [day], pos: noun, gender: m, notes: "Masculine, even though it ends in -a."}
+  - {term: la semana, translations: [week], pos: noun, gender: f}
+  - {term: el mes, translations: [month], pos: noun, gender: m}
+  - {term: el año, translations: [year], pos: noun, gender: m, notes: "Don't drop the tilde: ano means something else entirely."}
+  - {term: la hora, translations: [hour, time], pos: noun, gender: f, notes: "Time on the clock. Time in general is el tiempo."}
+  - {term: hoy, translations: [today], pos: adv}
+  - {term: mañana, translations: [tomorrow, morning], pos: adv, example: "¡Hasta mañana!", example_translation: "See you tomorrow!", notes: "La mañana is the morning: mañana por la mañana, tomorrow morning."}
+  - {term: ayer, translations: [yesterday], pos: adv}
+  - {term: ahora, translations: [now], pos: adv}
+  - {term: la tarde, translations: [afternoon, evening], pos: noun, gender: f}
+  - {term: la noche, translations: [night, evening], pos: noun, gender: f}
+  - {term: "¿qué hora es?", translations: ["what time is it?"], pos: phrase}
+  - {term: son las tres, translations: ["it's three o'clock", it is three o'clock], pos: phrase}
+  - {term: y media, translations: [half past, thirty], pos: phrase, example: "Son las cuatro y media.", example_translation: "It's half past four."}
+  - {key: cloze-son-las-dos, kind: cloze, term: "___ las dos.", answer: son, translations: ["It's two o'clock."]}
+  - {key: cloze-es-la-una, kind: cloze, term: "___ la una.", answer: es, translations: ["It's one o'clock."], notes: "One o'clock is singular: es la una."}
+  - {key: cloze-los-sabados, kind: cloze, term: "___ sábados voy a la playa.", answer: los, translations: [On Saturdays I go to the beach.], notes: "With los, a day means \"every\": los sábados, on Saturdays."}

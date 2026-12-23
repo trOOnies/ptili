@@ -1,0 +1,29 @@
+cefr: A2
+title: Travel and transport
+description: Get around by train, bus and plane, and talk about a trip you took.
+items:
+  - {term: le voyage, translations: [trip, journey, travel], pos: noun, gender: m, example: "Bon voyage !", example_translation: "Have a good trip!"}
+  - {term: voyager, translations: [to travel], pos: verb}
+  - {term: le train, translations: [train], pos: noun, gender: m}
+  - {term: le bus, translations: [bus], pos: noun, gender: m, notes: "A long-distance coach is un car."}
+  - {term: l'avion, translations: [plane, airplane, aeroplane], pos: noun, gender: m, notes: "En avion: by plane."}
+  - {term: la voiture, translations: [car], pos: noun, gender: f}
+  - {term: le vélo, translations: [bike, bicycle], pos: noun, gender: m, notes: "By bike: à vélo."}
+  - {term: le métro, translations: [underground, subway, metro], pos: noun, gender: m}
+  - {term: le billet, translations: [ticket, banknote], pos: noun, gender: m}
+  - {term: l'aller-retour, translations: [return ticket, round trip], pos: noun, gender: m, notes: "A one-way ticket is un aller simple."}
+  - {term: l'aéroport, translations: [airport], pos: noun, gender: m}
+  - {term: l'hôtel, translations: [hotel], pos: noun, gender: m}
+  - {term: la valise, translations: [suitcase], pos: noun, gender: f, notes: "Faire sa valise: to pack."}
+  - {term: le passeport, translations: [passport], pos: noun, gender: m}
+  - {term: la plage, translations: [beach], pos: noun, gender: f}
+  - {term: la mer, translations: [sea], pos: noun, gender: f}
+  - {term: la montagne, translations: [mountain, mountains], pos: noun, gender: f, notes: "À la montagne: in the mountains."}
+  - {term: les vacances, translations: [holidays, holiday, vacation], pos: noun, gender: f, notes: "Always plural: en vacances (on holiday)."}
+  - {term: partir, translations: [to leave, to go away], pos: verb, notes: "Takes être in the past: je suis parti."}
+  - {term: arriver, translations: [to arrive, to happen], pos: verb, notes: "Takes être in the past: elle est arrivée."}
+  - {term: à pied, translations: [on foot], pos: phrase, example: "J'y vais à pied.", example_translation: "I'm walking there."}
+  - {term: en retard, translations: [late], pos: phrase, notes: "Early is en avance; on time is à l'heure."}
+  - {key: cloze-ai-pris, kind: cloze, term: "Hier, j'___ pris le train.", answer: ai, translations: [I took the train yesterday.], notes: "Most verbs form the past with avoir: j'ai pris."}
+  - {key: cloze-alles, kind: cloze, term: "L'été dernier, nous sommes ___ à Nice.", answer: allés, translations: [Last summer we went to Nice.], notes: "Aller takes être, and the participle agrees: nous sommes allés."}
+  - {key: cloze-arrivee, kind: cloze, term: "Elle est ___ à huit heures.", answer: arrivée, translations: [She arrived at eight o'clock.], notes: "With être, add -e for a woman."}

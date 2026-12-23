@@ -1,0 +1,28 @@
+cefr: A2
+title: Travel and transport
+description: Get around by train, bus and plane, and talk about a trip you took.
+items:
+  - {term: 여행, reading: yeohaeng, alternatives: [yeohaeng], translations: [trip, travel, journey], pos: noun, notes: "여행하다: to travel. 여행 가다: to go on a trip."}
+  - {term: 기차, reading: gicha, alternatives: [gicha], translations: [train], pos: noun, notes: "The high-speed train is the KTX."}
+  - {term: 버스, reading: beoseu, alternatives: [beoseu], translations: [bus], pos: noun}
+  - {term: 비행기, reading: bihaenggi, alternatives: [bihaenggi], translations: [plane, airplane, aeroplane], pos: noun}
+  - {term: 자동차, reading: jadongcha, alternatives: [jadongcha, 차], translations: [car], pos: noun, notes: "Usually just 차 (cha), which also means tea."}
+  - {term: 자전거, reading: jajeongeo, alternatives: [jajeongeo], translations: [bike, bicycle], pos: noun}
+  - {term: 지하철, reading: jihacheol, alternatives: [jihacheol], translations: [underground, subway, metro], pos: noun}
+  - {term: 표, reading: pyo, alternatives: [pyo], translations: [ticket], pos: noun, notes: "기차표 (train ticket), 비행기표 (plane ticket)."}
+  - {term: 공항, reading: gonghang, alternatives: [gonghang], translations: [airport], pos: noun}
+  - {term: 호텔, reading: hotel, alternatives: [hotel], translations: [hotel], pos: noun}
+  - {term: 여행 가방, reading: yeohaeng gabang, alternatives: [yeohaeng gabang, 캐리어, kaerieo], translations: [suitcase, travel bag], pos: noun, notes: "A wheeled suitcase is often called 캐리어 (kaerieo), from \"carrier\"."}
+  - {term: 여권, reading: yeogwon, alternatives: [yeogwon], translations: [passport], pos: noun}
+  - {term: 바다, reading: bada, alternatives: [bada], translations: [sea, ocean], pos: noun}
+  - {term: 해변, reading: haebyeon, alternatives: [haebyeon], translations: [beach], pos: noun}
+  - {term: 산, reading: san, alternatives: [san], translations: [mountain], pos: noun, notes: "Hiking is hugely popular: 등산 (deungsan)."}
+  - {term: 휴가, reading: hyuga, alternatives: [hyuga], translations: [holiday, vacation, time off], pos: noun, notes: "휴가 가다: to go on holiday."}
+  - {term: 출발하다, reading: chulbalhada, alternatives: [chulbalhada], translations: [to depart, to leave, to set off], pos: verb}
+  - {term: 도착하다, reading: dochakhada, alternatives: [dochakhada, dochakada], translations: [to arrive], pos: verb, notes: "The place takes 에: 서울에 도착했어요 (I arrived in Seoul)."}
+  - {term: 타다, reading: tada, alternatives: [tada], translations: [to ride, to take, to get on], pos: verb, notes: "The vehicle takes 을/를: 버스를 타요 (I take the bus)."}
+  - {term: 걸어서, reading: georeoseo, alternatives: [georeoseo], translations: [on foot, walking], pos: phrase, example: "역까지 걸어서 가요.", example_translation: "I walk to the station."}
+  - {term: 늦다, reading: neutda, alternatives: [neutda], translations: [to be late, late], pos: verb, notes: "늦어서 죄송합니다: sorry I'm late."}
+  - {key: cloze-gasseoyo, kind: cloze, term: "어제 부산에 ___.", reading: "eoje busane ___.", answer: 갔어요, alternatives: [gasseoyo], translations: [I went to Busan yesterday.], notes: "가요 becomes 갔어요 in the past."}
+  - {key: cloze-ro, kind: cloze, term: "기차___ 갔어요.", reading: "gicha___ gasseoyo.", answer: 로, alternatives: [ro], translations: [I went by train.], notes: "로 (after a vowel) or 으로 (after a consonant) marks how: by train."}
+  - {key: cloze-tasseoyo, kind: cloze, term: "버스를 ___.", reading: "beoseureul ___.", answer: 탔어요, alternatives: [tasseoyo], translations: [I took the bus.]}

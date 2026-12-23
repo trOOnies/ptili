@@ -1,0 +1,28 @@
+cefr: A2
+title: Work and study
+description: Talk about jobs, the workplace and your studies.
+items:
+  - {term: 직업, reading: jigeop, alternatives: [jigeop], translations: [job, occupation, profession], pos: noun, example: "직업이 뭐예요?", example_translation: "What do you do for a living?"}
+  - {term: 회사, reading: hoesa, alternatives: [hoesa], translations: [company, firm, office], pos: noun}
+  - {term: 회사원, reading: hoesawon, alternatives: [hoesawon], translations: [office worker, company employee], pos: noun}
+  - {term: 사무실, reading: samusil, alternatives: [samusil], translations: [office], pos: noun}
+  - {term: 의사, reading: uisa, alternatives: [uisa], translations: [doctor], pos: noun, notes: "Address a doctor as 선생님 (seonsaengnim)."}
+  - {term: 간호사, reading: ganhosa, alternatives: [ganhosa], translations: [nurse], pos: noun}
+  - {term: 선생님, reading: seonsaengnim, alternatives: [seonsaengnim], translations: [teacher], pos: noun, notes: "님 is an honorific. Don't use it for yourself: say 선생 or 교사 (gyosa)."}
+  - {term: 학생, reading: haksaeng, alternatives: [haksaeng], translations: [student, pupil], pos: noun}
+  - {term: 엔지니어, reading: enjinieo, alternatives: [enjinieo, 기술자, gisulja], translations: [engineer], pos: noun}
+  - {term: 직원, reading: jigwon, alternatives: [jigwon, 점원, jeomwon], translations: [employee, staff, shop assistant], pos: noun, notes: "In a shop, 점원 (jeomwon) or just 직원."}
+  - {term: 동료, reading: dongnyo, alternatives: [dongnyo], translations: [colleague, coworker], pos: noun, notes: "Spelled dongryo, but pronounced dongnyo."}
+  - {term: 상사, reading: sangsa, alternatives: [sangsa], translations: [boss, superior, manager], pos: noun, notes: "The owner or company president is 사장님 (sajangnim)."}
+  - {term: 회의, reading: hoeui, alternatives: [hoeui], translations: [meeting, conference], pos: noun}
+  - {term: 월급, reading: wolgeup, alternatives: [wolgeup], translations: [salary, monthly pay, wages], pos: noun}
+  - {term: 대학교, reading: daehakgyo, alternatives: [daehakgyo], translations: [university, college], pos: noun}
+  - {term: 수업, reading: sueop, alternatives: [sueop], translations: [class, lesson], pos: noun}
+  - {term: 시험, reading: siheom, alternatives: [siheom], translations: [exam, examination, test], pos: noun, notes: "시험을 보다: to take an exam."}
+  - {term: 공부하다, reading: gongbuhada, alternatives: [gongbuhada], translations: [to study], pos: verb}
+  - {term: 배우다, reading: baeuda, alternatives: [baeuda], translations: [to learn], pos: verb, notes: "배워요 (baewoyo): I learn."}
+  - {term: 가르치다, reading: gareuchida, alternatives: [gareuchida], translations: [to teach], pos: verb}
+  - {term: 돈을 벌다, reading: doneul beolda, alternatives: [doneul beolda], translations: [to earn money, to make money], pos: phrase}
+  - {key: cloze-ieyo-hoesawon, kind: cloze, term: "저는 회사원___.", reading: "jeoneun hoesawon___.", answer: 이에요, alternatives: [ieyo], translations: [I'm an office worker.], notes: "이에요 after a consonant, 예요 after a vowel: 의사예요."}
+  - {key: cloze-eseo, kind: cloze, term: "회사___ 일해요.", reading: "hoesa___ ilhaeyo.", answer: 에서, alternatives: [eseo], translations: [I work at a company.], notes: "에서 marks where an action happens; 에 marks where something is or goes."}
+  - {key: cloze-go-isseoyo, kind: cloze, term: "대학교에서 한국어를 공부하고 ___.", reading: "daehakgyoeseo hangugeoreul gongbuhago ___.", answer: 있어요, alternatives: [isseoyo], translations: ["I'm studying Korean at university."], notes: "Verb stem + 고 있어요: an action in progress."}

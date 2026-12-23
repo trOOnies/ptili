@@ -1,0 +1,29 @@
+cefr: A2
+title: Body and health
+description: Name parts of the body, say what hurts and visit the doctor.
+items:
+  - {term: o corpo, translations: [body], pos: noun, gender: m}
+  - {term: a cabeça, translations: [head], pos: noun, gender: f}
+  - {term: os olhos, translations: [eyes], pos: noun, gender: m, notes: "One eye: o olho."}
+  - {term: a orelha, translations: [ear], pos: noun, gender: f, notes: "The inner ear, and hearing, is o ouvido."}
+  - {term: o nariz, translations: [nose], pos: noun, gender: m}
+  - {term: a boca, translations: [mouth], pos: noun, gender: f}
+  - {term: o dente, translations: [tooth], pos: noun, gender: m}
+  - {term: o braço, translations: [arm], pos: noun, gender: m}
+  - {term: a mão, translations: [hand], pos: noun, gender: f, notes: "Plural: as mãos."}
+  - {term: a perna, translations: [leg], pos: noun, gender: f}
+  - {term: o pé, translations: [foot], pos: noun, gender: m}
+  - {term: as costas, translations: [back], pos: noun, gender: f, notes: "Always plural: minhas costas doem (my back hurts)."}
+  - {term: a barriga, translations: [stomach, belly, tummy], pos: noun, gender: f, alternatives: [o estômago]}
+  - {term: a saúde, translations: [health], pos: noun, gender: f, example: "Saúde!", example_translation: "Cheers! / Bless you!"}
+  - {term: doente, translations: [ill, sick], pos: adj, notes: "With estar: estou doente."}
+  - {term: a febre, translations: [fever, temperature], pos: noun, gender: f}
+  - {term: o resfriado, translations: [cold, a cold], pos: noun, gender: m, notes: "Estou resfriado: I have a cold."}
+  - {term: o remédio, translations: [medicine, medication], pos: noun, gender: m}
+  - {term: a farmácia, translations: [pharmacy, chemist's, drugstore], pos: noun, gender: f}
+  - {term: a consulta, translations: [appointment, consultation], pos: noun, gender: f, notes: "Marcar uma consulta: to make an appointment."}
+  - {term: a dor, translations: [pain, ache], pos: noun, gender: f, notes: "Estou com dor de cabeça: I have a headache."}
+  - {term: sentir-se, translations: [to feel], pos: verb, alternatives: [se sentir], notes: "In Brazil the se usually comes first: eu me sinto.", example: "Não me sinto bem.", example_translation: "I don't feel well."}
+  - {key: cloze-dor-de, kind: cloze, term: "Estou com dor ___ cabeça.", answer: de, translations: [I have a headache.]}
+  - {key: cloze-doi, kind: cloze, term: "Minha perna ___.", answer: dói, translations: [My leg hurts.], notes: "Doer (to hurt): dói for one thing, doem for several."}
+  - {key: cloze-doem, kind: cloze, term: "Meus pés ___.", answer: doem, translations: [My feet hurt.]}

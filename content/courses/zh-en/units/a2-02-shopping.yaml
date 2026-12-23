@@ -1,0 +1,26 @@
+cefr: A2
+title: Shopping and clothes
+description: Buy clothes, ask about prices and sizes, and compare things.
+items:
+  - {term: 衣服, reading: yīfu, alternatives: [yīfu], translations: [clothes, clothing], pos: noun, notes: "Measure word 件 (jiàn): 一件衣服."}
+  - {term: 衬衫, reading: chènshān, alternatives: [chènshān], translations: [shirt], pos: noun}
+  - {key: t-xu, term: T恤, reading: T xù, alternatives: [T xù, txù], translations: [T-shirt, tee shirt], pos: noun}
+  - {term: 裤子, reading: kùzi, alternatives: [kùzi], translations: [trousers, pants], pos: noun, notes: "Measure word 条 (tiáo), for long things."}
+  - {term: 裙子, reading: qúnzi, alternatives: [qúnzi], translations: [skirt, dress], pos: noun, notes: "A dress is also 连衣裙 (liányīqún)."}
+  - {term: 外套, reading: wàitào, alternatives: [wàitào], translations: [jacket, coat], pos: noun}
+  - {key: xie-shoes, term: 鞋, reading: xié, alternatives: [xié, 鞋子, xiézi], translations: [shoes, shoe], pos: noun, notes: "A pair: 一双鞋 (yì shuāng xié)."}
+  - {term: 帽子, reading: màozi, alternatives: [màozi], translations: [hat, cap], pos: noun}
+  - {term: 大小, reading: dàxiǎo, alternatives: [dàxiǎo], translations: [size], pos: noun, notes: "Literally \"big-small\". 大小合适: the size is right."}
+  - {term: 钱, reading: qián, alternatives: [qián], translations: [money], pos: noun}
+  - {term: 块, reading: kuài, alternatives: [kuài], translations: [yuan, kuai, piece], pos: noun, notes: "The everyday word for 元 (yuán): 十块钱 (ten yuan)."}
+  - {term: 贵, reading: guì, alternatives: [guì], translations: [expensive], pos: adj, notes: "Also polite: 您贵姓？ (What is your surname?)"}
+  - {term: 便宜, reading: piányi, alternatives: [piányi], translations: [cheap, inexpensive], pos: adj, notes: "Bargaining: 便宜一点儿吧！ (Make it a bit cheaper!)"}
+  - {term: 付钱, reading: fù qián, alternatives: [fù qián], translations: [to pay], pos: verb}
+  - {key: shi-try, term: 试, reading: shì, alternatives: [shì], translations: [to try, to try on], pos: verb, notes: "试一下: try it (on) for a moment."}
+  - {term: 穿, reading: chuān, alternatives: [chuān], translations: [to wear, to put on], pos: verb, notes: "For clothes and shoes. Hats take 戴 (dài)."}
+  - {term: 多少钱？, reading: "duōshao qián?", alternatives: [duōshao qián], translations: ["how much is it?", "how much does it cost?"], pos: phrase, example: "这件衬衫多少钱？", example_translation: "How much is this shirt?"}
+  - {term: 打折, reading: dǎzhé, alternatives: [dǎzhé], translations: [discount, on sale, to give a discount], pos: verb, notes: "打八折 means 20% off: you pay eight tenths."}
+  - {term: 刷卡, reading: shuākǎ, alternatives: [shuākǎ], translations: [to pay by card, to swipe a card], pos: verb, notes: "Most people pay by phone: 手机支付 (shǒujī zhīfù)."}
+  - {key: cloze-bi, kind: cloze, term: "这条裙子___那条贵。", reading: "Zhè tiáo qúnzi ___ nà tiáo guì.", answer: 比, alternatives: [bǐ], translations: [This skirt is more expensive than that one.], notes: "A 比 B + adjective: A is more ... than B."}
+  - {key: cloze-tai-gui, kind: cloze, term: "太___了！", reading: "Tài ___ le!", answer: 贵, alternatives: [guì], translations: ["It's too expensive!"]}
+  - {key: cloze-shi-yixia, kind: cloze, term: "我可以___一下吗？", reading: "Wǒ kěyǐ ___ yíxià ma?", answer: 试, alternatives: [shì], translations: ["Can I try it on?"]}

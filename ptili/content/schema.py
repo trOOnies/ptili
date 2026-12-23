@@ -29,7 +29,8 @@ class _Strict(BaseModel):
 
 
 class LanguageFile(_Strict):
-    code: str = Field(pattern=r"^[a-z]{2,3}$")
+    # A language, optionally with a region (BCP 47): "es", "es-ES", "es-419".
+    code: str = Field(pattern=r"^[a-z]{2,3}(-([A-Z]{2}|[0-9]{3}))?$")
     english_name: str
     native_name: str
 

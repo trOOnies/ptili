@@ -1,0 +1,30 @@
+cefr: A2
+title: Work and study
+description: Talk about jobs, the workplace and your studies.
+items:
+  - {term: el trabajo, translations: [work, job], pos: noun, gender: m}
+  - {term: la profesión, translations: [profession, job, occupation], pos: noun, gender: f, example: "¿A qué te dedicas?", example_translation: "What do you do for a living?"}
+  - {term: la oficina, translations: [office], pos: noun, gender: f}
+  - {term: el médico, translations: [doctor], pos: noun, gender: m, notes: "A female doctor is la médica."}
+  - {term: el enfermero, translations: [nurse], pos: noun, gender: m, notes: "A female nurse is la enfermera."}
+  - {term: el profesor, translations: [teacher, professor], pos: noun, gender: m, notes: "A female teacher is la profesora."}
+  - {term: el estudiante, translations: [student], pos: noun, gender: mf, notes: "Same word for women: la estudiante."}
+  - {term: el ingeniero, translations: [engineer], pos: noun, gender: m}
+  - {term: el camarero, translations: [waiter, server], pos: noun, gender: m, notes: "In Latin America, el mesero."}
+  - {term: el dependiente, translations: [shop assistant, salesperson, clerk], pos: noun, gender: m, alternatives: [el vendedor]}
+  - {term: el ordenador, translations: [computer], pos: noun, gender: m, notes: "In Latin America, la computadora."}
+  - {term: el móvil, translations: [mobile phone, cell phone, mobile, phone], pos: noun, gender: m, notes: "In Latin America, el celular."}
+  - {term: la empresa, translations: [company, business, firm], pos: noun, gender: f}
+  - {term: el compañero, translations: [colleague, classmate, partner], pos: noun, gender: m, notes: "Compañero de trabajo: coworker. A woman is la compañera."}
+  - {term: el jefe, translations: [boss], pos: noun, gender: m, notes: "A female boss is la jefa."}
+  - {term: la reunión, translations: [meeting], pos: noun, gender: f}
+  - {term: el sueldo, translations: [salary, wages, pay], pos: noun, gender: m, alternatives: [el salario]}
+  - {term: la universidad, translations: [university, college], pos: noun, gender: f}
+  - {term: la clase, translations: [class, lesson, classroom], pos: noun, gender: f}
+  - {term: el examen, translations: [exam, examination, test], pos: noun, gender: m, notes: "Plural: los exámenes."}
+  - {term: aprender, translations: [to learn], pos: verb, notes: "Aprender a + infinitive: aprendo a nadar."}
+  - {term: estudiar, translations: [to study], pos: verb}
+  - {term: ganar, translations: [to earn, to win], pos: verb}
+  - {key: cloze-soy-enfermera, kind: cloze, term: "Yo ___ enfermera.", answer: soy, translations: [I'm a nurse.], notes: "Jobs use ser and no article: soy enfermera, not soy una enfermera."}
+  - {key: cloze-en-empresa, kind: cloze, term: "Trabajo ___ una empresa grande.", answer: en, translations: [I work for a big company.]}
+  - {key: cloze-aprendemos, kind: cloze, term: "Nosotros ___ español en la universidad.", answer: aprendemos, translations: [We're learning Spanish at university.]}

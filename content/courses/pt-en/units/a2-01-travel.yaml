@@ -1,0 +1,28 @@
+cefr: A2
+title: Travel and transport
+description: Get around by train, bus and plane, and talk about a trip you took.
+items:
+  - {term: a viagem, translations: [trip, journey, travel], pos: noun, gender: f, example: "Boa viagem!", example_translation: "Have a good trip!", notes: "Feminine, like most nouns in -agem."}
+  - {term: viajar, translations: [to travel], pos: verb}
+  - {term: o trem, translations: [train], pos: noun, gender: m}
+  - {term: o ônibus, translations: [bus], pos: noun, gender: m, notes: "Same in the plural: os ônibus."}
+  - {term: o avião, translations: [plane, airplane, aeroplane], pos: noun, gender: m, notes: "De avião: by plane."}
+  - {term: o carro, translations: [car], pos: noun, gender: m}
+  - {term: a bicicleta, translations: [bike, bicycle], pos: noun, gender: f, alternatives: [a bike]}
+  - {term: o metrô, translations: [underground, subway, metro], pos: noun, gender: m}
+  - {term: a passagem, translations: [ticket, fare], pos: noun, gender: f, alternatives: [o bilhete], notes: "A travel ticket. For a show, o ingresso."}
+  - {term: o aeroporto, translations: [airport], pos: noun, gender: m}
+  - {term: o hotel, translations: [hotel], pos: noun, gender: m}
+  - {term: a mala, translations: [suitcase, bag], pos: noun, gender: f, notes: "Fazer a mala: to pack."}
+  - {term: o passaporte, translations: [passport], pos: noun, gender: m}
+  - {term: a praia, translations: [beach], pos: noun, gender: f}
+  - {term: o mar, translations: [sea], pos: noun, gender: m}
+  - {term: a montanha, translations: [mountain, mountains], pos: noun, gender: f}
+  - {term: as férias, translations: [holidays, holiday, vacation], pos: noun, gender: f, notes: "Always plural: estar de férias (to be on holiday)."}
+  - {term: sair, translations: [to leave, to go out], pos: verb, notes: "Eu saio. O trem sai às três: the train leaves at three."}
+  - {term: chegar, translations: [to arrive, to get to], pos: verb}
+  - {term: a pé, translations: [on foot], pos: phrase, example: "Eu vou a pé.", example_translation: "I'm walking."}
+  - {term: atrasado, translations: [late, delayed], pos: adj, notes: "Estou atrasado: I'm late. Early is adiantado; on time is na hora."}
+  - {key: cloze-peguei, kind: cloze, term: "Ontem eu ___ o trem.", answer: peguei, alternatives: [tomei], translations: [I took the train yesterday.], notes: "In Brazil you pegar (catch) a train or bus. -ar verbs in the past: eu peguei, você pegou."}
+  - {key: cloze-fomos, kind: cloze, term: "No verão passado, nós ___ para Salvador.", answer: fomos, translations: [Last summer we went to Salvador.], notes: "Ir is irregular in the past: fui, foi, fomos, foram."}
+  - {key: cloze-chegou, kind: cloze, term: "Ela ___ às oito.", answer: chegou, translations: [She arrived at eight o'clock.]}

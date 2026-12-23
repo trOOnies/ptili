@@ -1,0 +1,29 @@
+cefr: A2
+title: Body and health
+description: Name parts of the body, say what hurts and visit the doctor.
+items:
+  - {term: der Körper, translations: [body], pos: noun, gender: m}
+  - {term: der Kopf, translations: [head], pos: noun, gender: m}
+  - {term: die Augen, translations: [eyes], pos: noun, gender: n, notes: "One eye: das Auge."}
+  - {term: das Ohr, translations: [ear], pos: noun, gender: n}
+  - {term: die Nase, translations: [nose], pos: noun, gender: f}
+  - {term: der Mund, translations: [mouth], pos: noun, gender: m}
+  - {term: der Zahn, translations: [tooth], pos: noun, gender: m, notes: "Plural: die Zähne."}
+  - {term: der Arm, translations: [arm], pos: noun, gender: m}
+  - {term: die Hand, translations: [hand], pos: noun, gender: f}
+  - {term: das Bein, translations: [leg], pos: noun, gender: n}
+  - {term: der Fuß, translations: [foot], pos: noun, gender: m, alternatives: [der Fuss], notes: "Plural: die Füße."}
+  - {term: der Rücken, translations: [back], pos: noun, gender: m}
+  - {term: der Bauch, translations: [stomach, belly, tummy], pos: noun, gender: m}
+  - {term: die Gesundheit, translations: [health], pos: noun, gender: f, example: "Gesundheit!", example_translation: "Bless you!"}
+  - {term: krank, translations: [ill, sick], pos: adj}
+  - {term: das Fieber, translations: [fever, temperature], pos: noun, gender: n}
+  - {term: die Erkältung, translations: [cold, a cold], pos: noun, gender: f, notes: "Ich habe eine Erkältung: I have a cold."}
+  - {term: das Medikament, translations: [medicine, medication, drug], pos: noun, gender: n}
+  - {term: die Apotheke, translations: [pharmacy, chemist's, drugstore], pos: noun, gender: f, notes: "A drugstore for toiletries is die Drogerie."}
+  - {term: der Termin, translations: [appointment], pos: noun, gender: m}
+  - {term: wehtun, translations: [to hurt], pos: verb, notes: "Separable: Mein Kopf tut weh (my head hurts). Plural: Meine Füße tun weh."}
+  - {term: sich fühlen, translations: [to feel], pos: verb, alternatives: [fühlen], example: "Ich fühle mich nicht gut.", example_translation: "I don't feel well."}
+  - {key: cloze-weh, kind: cloze, term: "Mein Rücken tut ___.", answer: weh, translations: [My back hurts.]}
+  - {key: cloze-fuehle, kind: cloze, term: "Ich ___ mich nicht gut.", answer: fühle, translations: [I don't feel well.]}
+  - {key: cloze-schmerzen, kind: cloze, term: "Ich habe Kopf___.", answer: schmerzen, translations: [I have a headache.], notes: "Body part + Schmerzen: Kopfschmerzen, Bauchschmerzen, Zahnschmerzen."}

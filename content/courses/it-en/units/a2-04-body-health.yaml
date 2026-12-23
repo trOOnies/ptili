@@ -1,0 +1,29 @@
+cefr: A2
+title: Body and health
+description: Name parts of the body, say what hurts and visit the doctor.
+items:
+  - {term: il corpo, translations: [body], pos: noun, gender: m}
+  - {term: la testa, translations: [head], pos: noun, gender: f}
+  - {term: gli occhi, translations: [eyes], pos: noun, gender: m, notes: "One eye: l'occhio."}
+  - {term: l'orecchio, translations: [ear], pos: noun, gender: m, notes: "Irregular plural: le orecchie."}
+  - {term: il naso, translations: [nose], pos: noun, gender: m}
+  - {term: la bocca, translations: [mouth], pos: noun, gender: f}
+  - {term: il dente, translations: [tooth], pos: noun, gender: m}
+  - {term: il braccio, translations: [arm], pos: noun, gender: m, notes: "Irregular plural: le braccia."}
+  - {term: la mano, translations: [hand], pos: noun, gender: f, notes: "Feminine, even though it ends in -o. Plural: le mani."}
+  - {term: la gamba, translations: [leg], pos: noun, gender: f}
+  - {term: il piede, translations: [foot], pos: noun, gender: m}
+  - {term: la schiena, translations: [back], pos: noun, gender: f}
+  - {term: la pancia, translations: [stomach, belly, tummy], pos: noun, gender: f, alternatives: [lo stomaco]}
+  - {term: la salute, translations: [health], pos: noun, gender: f, example: "Salute!", example_translation: "Cheers! / Bless you!"}
+  - {term: malato, translations: [ill, sick], pos: adj}
+  - {term: la febbre, translations: [fever, temperature], pos: noun, gender: f}
+  - {term: il raffreddore, translations: [cold, a cold], pos: noun, gender: m, notes: "Ho il raffreddore: I have a cold."}
+  - {term: la medicina, translations: [medicine, medication], pos: noun, gender: f, alternatives: [il farmaco]}
+  - {term: la farmacia, translations: [pharmacy, chemist's, drugstore], pos: noun, gender: f}
+  - {term: l'appuntamento, translations: [appointment, date], pos: noun, gender: m}
+  - {term: mi fa male, translations: [it hurts, my ... hurts], pos: phrase, notes: "Mi fa male la testa (my head hurts); plural: mi fanno male i piedi."}
+  - {term: sentirsi, translations: [to feel], pos: verb, example: "Non mi sento bene.", example_translation: "I don't feel well."}
+  - {key: cloze-fa-male, kind: cloze, term: "Mi ___ male la testa.", answer: fa, translations: [My head hurts.]}
+  - {key: cloze-fanno-male, kind: cloze, term: "Mi ___ male i piedi.", answer: fanno, translations: [My feet hurt.], notes: "Plural body part, plural verb."}
+  - {key: cloze-mal-di, kind: cloze, term: "Ho mal ___ testa.", answer: di, translations: [I have a headache.], notes: "Avere mal di + body part, with no article."}

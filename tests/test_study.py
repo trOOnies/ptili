@@ -137,7 +137,7 @@ def test_weak_focus_only_returns_lapsed_cards(session, enroll):
 
 def test_progress_is_separate_per_course(session, enroll):
     italian = enroll("it-en")
-    spanish = enroll("es-en")
+    spanish = enroll("es-es-en")
     now = utcnow()
     card = queue.next_card(session, italian, now)
     submit_answer(session, italian, card, Mode.FLIP, now=now, rating=Rating.EASY)

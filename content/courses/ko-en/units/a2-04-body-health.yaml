@@ -1,0 +1,28 @@
+cefr: A2
+title: Body and health
+description: Name parts of the body, say what hurts and visit the doctor.
+items:
+  - {term: 몸, reading: mom, alternatives: [mom], translations: [body], pos: noun, example: "몸조심하세요.", example_translation: "Take care of yourself."}
+  - {term: 머리, reading: meori, alternatives: [meori], translations: [head, hair], pos: noun}
+  - {key: nun-eye, term: 눈, reading: nun, alternatives: [nun], translations: [eye, eyes], pos: noun, notes: "Also means snow. Context tells you which."}
+  - {term: 귀, reading: gwi, alternatives: [gwi], translations: [ear, ears], pos: noun}
+  - {term: 코, reading: ko, alternatives: [ko], translations: [nose], pos: noun}
+  - {term: 입, reading: ip, alternatives: [ip], translations: [mouth], pos: noun}
+  - {key: i-tooth, term: 이, reading: i, alternatives: [i, 치아, chia], translations: [tooth, teeth], pos: noun, notes: "Same spelling as 이 (two, this). 치아 (chia) is the formal word."}
+  - {term: 손, reading: son, alternatives: [son], translations: [hand], pos: noun}
+  - {key: pal-arm, term: 팔, reading: pal, alternatives: [pal], translations: [arm], pos: noun, notes: "Same word as 팔 (eight)."}
+  - {term: 다리, reading: dari, alternatives: [dari], translations: [leg], pos: noun, notes: "Also means bridge."}
+  - {term: 발, reading: bal, alternatives: [bal], translations: [foot, feet], pos: noun}
+  - {term: 등, reading: deung, alternatives: [deung], translations: [back], pos: noun}
+  - {term: 배, reading: bae, alternatives: [bae], translations: [stomach, belly], pos: noun, notes: "Also means pear and boat. 배고파요: I'm hungry."}
+  - {term: 건강, reading: geongang, alternatives: [geongang], translations: [health], pos: noun, notes: "건강하다: to be healthy."}
+  - {term: 아프다, reading: apeuda, alternatives: [apeuda], translations: [to hurt, to be sick, to be ill, painful], pos: adj, notes: "Polite present: 아파요 (apayo). 어디가 아파요? Where does it hurt?"}
+  - {term: 열, reading: yeol, alternatives: [yeol], translations: [fever, temperature, heat], pos: noun, notes: "열이 나요: I have a fever."}
+  - {term: 감기, reading: gamgi, alternatives: [gamgi], translations: [cold, a cold, flu], pos: noun}
+  - {term: 약, reading: yak, alternatives: [yak], translations: [medicine, medication, drug], pos: noun, notes: "To take medicine is 약을 먹다, literally \"eat medicine\"."}
+  - {term: 약국, reading: yakguk, alternatives: [yakguk], translations: [pharmacy, chemist's, drugstore], pos: noun}
+  - {term: 예약, reading: yeyak, alternatives: [yeyak], translations: [appointment, reservation, booking], pos: noun}
+  - {term: 괜찮아요, reading: gwaenchanayo, alternatives: [gwaenchanayo], translations: ["I'm fine", "it's okay", "are you okay?"], pos: phrase, example: "괜찮아요?", example_translation: "Are you okay?"}
+  - {key: cloze-apayo, kind: cloze, term: "머리가 ___.", reading: "meoriga ___.", answer: 아파요, alternatives: [apayo], translations: [I have a headache.], notes: "Body part + 이/가 아파요: my ... hurts."}
+  - {key: cloze-geollyeosseoyo, kind: cloze, term: "감기에 ___.", reading: "gamgie ___.", answer: 걸렸어요, alternatives: [geollyeosseoyo], translations: [I caught a cold.], notes: "Literally \"I got caught in a cold\"."}
+  - {key: cloze-meogeosseoyo, kind: cloze, term: "약을 ___.", reading: "yageul ___.", answer: 먹었어요, alternatives: [meogeosseoyo], translations: [I took some medicine.]}

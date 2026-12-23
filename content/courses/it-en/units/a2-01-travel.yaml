@@ -1,0 +1,28 @@
+cefr: A2
+title: Travel and transport
+description: Get around by train, bus and plane, and talk about a trip you took.
+items:
+  - {term: il viaggio, translations: [trip, journey, travel], pos: noun, gender: m, example: "Buon viaggio!", example_translation: "Have a good trip!"}
+  - {term: viaggiare, translations: [to travel], pos: verb}
+  - {term: il treno, translations: [train], pos: noun, gender: m}
+  - {term: l'autobus, translations: [bus], pos: noun, gender: m, notes: "Never changes in the plural: gli autobus."}
+  - {term: l'aereo, translations: [plane, airplane, aeroplane], pos: noun, gender: m, notes: "In aereo: by plane."}
+  - {term: la macchina, translations: [car], pos: noun, gender: f, alternatives: [l'auto, la auto], notes: "Also l'auto (feminine)."}
+  - {term: la bicicletta, translations: [bike, bicycle], pos: noun, gender: f, alternatives: [la bici]}
+  - {term: la metropolitana, translations: [underground, subway, metro], pos: noun, gender: f, alternatives: [la metro]}
+  - {term: il biglietto, translations: [ticket], pos: noun, gender: m, notes: "Validate (timbrare) train and bus tickets before you get on."}
+  - {term: l'aeroporto, translations: [airport], pos: noun, gender: m}
+  - {term: l'albergo, translations: [hotel], pos: noun, gender: m, alternatives: [l'hotel]}
+  - {term: la valigia, translations: [suitcase], pos: noun, gender: f, notes: "Fare la valigia: to pack."}
+  - {term: il passaporto, translations: [passport], pos: noun, gender: m}
+  - {term: la spiaggia, translations: [beach], pos: noun, gender: f}
+  - {term: il mare, translations: [sea, seaside], pos: noun, gender: m, notes: "Andare al mare: to go to the seaside."}
+  - {term: la montagna, translations: [mountain, mountains], pos: noun, gender: f, notes: "In montagna: in the mountains."}
+  - {term: le vacanze, translations: [holidays, holiday, vacation], pos: noun, gender: f, notes: "Usually plural: in vacanza (on holiday)."}
+  - {term: partire, translations: [to leave, to depart], pos: verb, notes: "Takes essere in the past: sono partito."}
+  - {term: arrivare, translations: [to arrive], pos: verb, notes: "Takes essere in the past: è arrivata."}
+  - {term: a piedi, translations: [on foot], pos: phrase, example: "Vado a piedi.", example_translation: "I'm walking."}
+  - {term: in ritardo, translations: [late], pos: phrase, notes: "Early is in anticipo; on time is in orario."}
+  - {key: cloze-ho-preso, kind: cloze, term: "Ieri ___ preso il treno.", answer: ho, translations: [I took the train yesterday.], notes: "Most verbs form the past with avere: ho preso."}
+  - {key: cloze-andati, kind: cloze, term: "L'estate scorsa siamo ___ a Napoli.", answer: andati, translations: [Last summer we went to Naples.], notes: "Andare takes essere, and the participle agrees: siamo andati."}
+  - {key: cloze-arrivata, kind: cloze, term: "Lei è ___ alle otto.", answer: arrivata, translations: [She arrived at eight o'clock.], notes: "With essere, -o becomes -a for a woman."}

@@ -1,0 +1,28 @@
+cefr: A2
+title: Shopping and clothes
+description: Buy clothes, ask about prices and sizes, and compare things.
+items:
+  - {term: die Kleidung, translations: [clothes, clothing], pos: noun, gender: f, notes: "Singular. Also die Klamotten (informal, plural)."}
+  - {term: das Hemd, translations: [shirt], pos: noun, gender: n, notes: "A woman's blouse is die Bluse."}
+  - {term: das T-Shirt, translations: [T-shirt, tee shirt], pos: noun, gender: n}
+  - {term: die Hose, translations: [trousers, pants], pos: noun, gender: f, notes: "Singular in German: eine Hose (a pair of trousers)."}
+  - {term: das Kleid, translations: [dress], pos: noun, gender: n}
+  - {term: der Rock, translations: [skirt], pos: noun, gender: m}
+  - {term: die Jacke, translations: [jacket], pos: noun, gender: f}
+  - {term: der Mantel, translations: [coat], pos: noun, gender: m}
+  - {term: die Schuhe, translations: [shoes], pos: noun, gender: f, notes: "Plural. One shoe: der Schuh."}
+  - {term: der Hut, translations: [hat], pos: noun, gender: m, notes: "A woolly hat is die Mütze."}
+  - {term: die Größe, translations: [size], pos: noun, gender: f, alternatives: [die Grösse]}
+  - {term: der Preis, translations: [price, prize], pos: noun, gender: m}
+  - {term: das Geld, translations: [money], pos: noun, gender: n}
+  - {term: teuer, translations: [expensive], pos: adj, notes: "Loses an e before endings: ein teures Kleid, teurer."}
+  - {term: billig, translations: [cheap, inexpensive], pos: adj, alternatives: [günstig], notes: "Günstig (good value) sounds nicer."}
+  - {term: bezahlen, translations: [to pay, to pay for], pos: verb, alternatives: [zahlen], example: "Zahlen, bitte!", example_translation: "The bill, please!"}
+  - {term: anprobieren, translations: [to try on], pos: verb, notes: "Separable: ich probiere die Jacke an."}
+  - {term: tragen, translations: [to wear, to carry], pos: verb, notes: "Vowel change: du trägst, er trägt."}
+  - {term: "was kostet das?", translations: ["how much is it?", "how much does it cost?"], alternatives: ["wie viel kostet das?"], pos: phrase, notes: "For plurals: Was kosten die Schuhe?"}
+  - {term: die Karte, translations: [card, ticket, map, menu], pos: noun, gender: f, example: "Kann ich mit Karte zahlen?", example_translation: "Can I pay by card?"}
+  - {term: das Angebot, translations: [offer, special offer], pos: noun, gender: n, notes: "Im Angebot: on sale."}
+  - {key: cloze-teurer, kind: cloze, term: "Das Kleid ist ___ als der Rock.", answer: teurer, translations: [The dress is more expensive than the skirt.], notes: "Add -er to make a comparative: billig → billiger."}
+  - {key: cloze-als, kind: cloze, term: "Der Mantel ist billiger ___ die Jacke.", answer: als, translations: [The coat is cheaper than the jacket.]}
+  - {key: cloze-anprobieren, kind: cloze, term: "Kann ich die Jacke ___?", answer: anprobieren, translations: ["Can I try on the jacket?"]}

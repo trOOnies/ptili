@@ -1,0 +1,28 @@
+cefr: A2
+title: Shopping and clothes
+description: Buy clothes, ask about prices and sizes, and compare things.
+items:
+  - {term: 服, reading: ふく (fuku), alternatives: [ふく, fuku], translations: [clothes, clothing], pos: noun}
+  - {term: シャツ, reading: shatsu, alternatives: [shatsu], translations: [shirt], pos: noun}
+  - {key: tishatsu, term: Tシャツ, reading: tīshatsu, alternatives: [tiishatsu, tīshatsu, tishatsu], translations: [T-shirt, tee shirt], pos: noun}
+  - {term: ズボン, reading: zubon, alternatives: [zubon, パンツ, pantsu], translations: [trousers, pants], pos: noun}
+  - {term: スカート, reading: sukāto, alternatives: [sukaato, sukāto, sukato], translations: [skirt], pos: noun}
+  - {term: ワンピース, reading: wanpīsu, alternatives: [wanpiisu, wanpīsu, wanpisu], translations: [dress], pos: noun, notes: "From \"one-piece\"."}
+  - {term: ジャケット, reading: jaketto, alternatives: [jaketto], translations: [jacket], pos: noun}
+  - {term: コート, reading: kōto, alternatives: [kooto, kōto, koto], translations: [coat], pos: noun}
+  - {term: 靴, reading: くつ (kutsu), alternatives: [くつ, kutsu], translations: [shoes, shoe], pos: noun, notes: "Take them off at the door when you enter a home."}
+  - {term: 帽子, reading: ぼうし (bōshi), alternatives: [ぼうし, boushi, boshi], translations: [hat, cap], pos: noun}
+  - {term: サイズ, reading: saizu, alternatives: [saizu], translations: [size], pos: noun}
+  - {term: 値段, reading: ねだん (nedan), alternatives: [ねだん, nedan], translations: [price], pos: noun}
+  - {term: お金, reading: おかね (okane), alternatives: [おかね, okane], translations: [money], pos: noun}
+  - {term: 高い, reading: たかい (takai), alternatives: [たかい, takai], translations: [expensive, high, tall], pos: adj}
+  - {term: 安い, reading: やすい (yasui), alternatives: [やすい, yasui], translations: [cheap, inexpensive], pos: adj}
+  - {term: 払う, reading: はらう (harau), alternatives: [はらう, harau], translations: [to pay], pos: verb}
+  - {term: 着る, reading: きる (kiru), alternatives: [きる, kiru], translations: [to wear, to put on], pos: verb, notes: "For shirts, coats and dresses. Shoes, trousers and skirts take はく (haku)."}
+  - {term: はく, reading: haku, alternatives: [haku], translations: [to wear, to put on], pos: verb, notes: "For shoes, socks, trousers and skirts: 靴をはく."}
+  - {term: いくらですか, reading: ikura desu ka, alternatives: [ikura desu ka, ikuradesuka, いくら, ikura], translations: ["how much is it?", "how much does it cost?"], pos: phrase, example: "このシャツはいくらですか。", example_translation: "How much is this shirt?"}
+  - {term: カード, reading: kādo, alternatives: [kaado, kādo, kado], translations: [card, credit card], pos: noun, example: "カードで払えますか。", example_translation: "Can I pay by card?"}
+  - {term: 試着, reading: しちゃく (shichaku), alternatives: [しちゃく, shichaku], translations: [trying on, fitting], pos: noun, notes: "試着室 (shichakushitsu): the fitting room."}
+  - {key: cloze-yori, kind: cloze, term: "このスカートはあのスカート___高いです。", reading: "このスカートはあのスカート___たかいです。(kono sukāto wa ano sukāto ___ takai desu.)", answer: より, alternatives: [yori], translations: [This skirt is more expensive than that skirt.], notes: "A は B より + adjective: A is more ... than B."}
+  - {key: cloze-ikura, kind: cloze, term: "これは___ですか。", reading: "これは___ですか。(kore wa ___ desu ka.)", answer: いくら, alternatives: [ikura], translations: ["How much is this?"]}
+  - {key: cloze-temo, kind: cloze, term: "試着して___いいですか。", reading: "しちゃくして___いいですか。(shichaku shite ___ ii desu ka.)", answer: も, alternatives: [mo], translations: ["May I try it on?"], notes: "て-form + もいいですか: may I...?"}

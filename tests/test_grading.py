@@ -11,6 +11,8 @@ from ptili.services.srs import Rating
         ("l'acqua", "it", "acqua"),
         ("l’acqua", "it", "acqua"),
         ("el agua", "es", "agua"),
+        ("el agua", "es-419", "agua"),  # regional variants share the rules
+        ("la casa", "es-ES", "casa"),
         ("¿Cómo estás?", "es", "cómo estás"),
         ("to eat", "en", "eat"),
         ("you (formal)", "en", "you"),

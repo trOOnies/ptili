@@ -1,0 +1,28 @@
+cefr: A2
+title: Body and health
+description: Name parts of the body, say what hurts and visit the doctor.
+items:
+  - {term: 体, reading: からだ (karada), alternatives: [からだ, karada], translations: [body, health], pos: noun, example: "お体に気をつけて。", example_translation: "Take care of yourself."}
+  - {term: 頭, reading: あたま (atama), alternatives: [あたま, atama], translations: [head], pos: noun}
+  - {term: 目, reading: め (me), alternatives: [め, me], translations: [eye, eyes], pos: noun}
+  - {term: 耳, reading: みみ (mimi), alternatives: [みみ, mimi], translations: [ear, ears], pos: noun}
+  - {term: 鼻, reading: はな (hana), alternatives: [はな, hana], translations: [nose], pos: noun, notes: "Same sound as 花 (flower)."}
+  - {term: 口, reading: くち (kuchi), alternatives: [くち, kuchi], translations: [mouth], pos: noun}
+  - {term: 歯, reading: は (ha), alternatives: [は, ha], translations: [tooth, teeth], pos: noun, notes: "A dentist is 歯医者 (haisha)."}
+  - {term: 手, reading: て (te), alternatives: [て, te], translations: [hand], pos: noun}
+  - {term: 腕, reading: うで (ude), alternatives: [うで, ude], translations: [arm], pos: noun}
+  - {term: 足, reading: あし (ashi), alternatives: [あし, ashi], translations: [leg, foot], pos: noun, notes: "One word for both leg and foot."}
+  - {term: 背中, reading: せなか (senaka), alternatives: [せなか, senaka], translations: [back], pos: noun}
+  - {term: お腹, reading: おなか (onaka), alternatives: [おなか, onaka], translations: [stomach, belly, tummy], pos: noun}
+  - {term: 病気, reading: びょうき (byōki), alternatives: [びょうき, byouki, byoki], translations: [illness, sickness, ill, sick], pos: noun, notes: "病気です: I'm ill."}
+  - {term: 熱, reading: ねつ (netsu), alternatives: [ねつ, netsu], translations: [fever, temperature, heat], pos: noun, notes: "熱があります: I have a fever."}
+  - {key: kaze-cold, term: 風邪, reading: かぜ (kaze), alternatives: [かぜ, kaze], translations: [cold, a cold], pos: noun, notes: "風邪をひきました: I caught a cold. Same sound as 風 (wind)."}
+  - {term: 薬, reading: くすり (kusuri), alternatives: [くすり, kusuri], translations: [medicine, medication, drug], pos: noun, notes: "To take medicine is 薬を飲む, literally \"drink medicine\"."}
+  - {term: 薬局, reading: やっきょく (yakkyoku), alternatives: [やっきょく, yakkyoku], translations: [pharmacy, chemist's, drugstore], pos: noun}
+  - {term: 痛い, reading: いたい (itai), alternatives: [いたい, itai], translations: [painful, sore, it hurts], pos: adj, notes: "Said on its own when you hurt yourself: 痛い! (Ouch!)"}
+  - {term: 大丈夫, reading: だいじょうぶ (daijōbu), alternatives: [だいじょうぶ, daijoubu, daijobu], translations: [all right, okay, fine], pos: adj, example: "大丈夫ですか。", example_translation: "Are you all right?"}
+  - {term: 予約, reading: よやく (yoyaku), alternatives: [よやく, yoyaku], translations: [appointment, reservation, booking], pos: noun}
+  - {term: 病院に行く, reading: びょういんにいく (byōin ni iku), alternatives: [びょういんにいく, byouin ni iku, byoin ni iku], translations: [to go to the doctor, to go to hospital], pos: phrase, notes: "Japanese people go to a 病院 even for a small clinic visit."}
+  - {key: cloze-ga-itai, kind: cloze, term: "頭___痛いです。", reading: "あたま___いたいです。(atama ___ itai desu.)", answer: が, alternatives: [ga], translations: [I have a headache.], notes: "Body part + が痛い: my ... hurts."}
+  - {key: cloze-itai, kind: cloze, term: "お腹が___です。", reading: "おなかが___です。(onaka ga ___ desu.)", answer: 痛い, alternatives: [いたい, itai], translations: [My stomach hurts.]}
+  - {key: cloze-hiki, kind: cloze, term: "風邪を___ました。", reading: "かぜを___ました。(kaze o ___mashita.)", answer: ひき, alternatives: [hiki, 引き], translations: [I caught a cold.]}

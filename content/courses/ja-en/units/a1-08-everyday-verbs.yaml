@@ -1,0 +1,28 @@
+cefr: A1
+title: Everyday actions
+description: Say what you do every day, what you want and what you can do.
+items:
+  - {term: 行く, reading: いく (iku), alternatives: [いく, iku], translations: [to go], pos: verb, notes: "ます form: 行きます (ikimasu).", example: "駅に行きます。", example_translation: "I'm going to the station."}
+  - {term: 来る, reading: くる (kuru), alternatives: [くる, kuru], translations: [to come], pos: verb, notes: "Irregular. ます form: 来ます (kimasu)."}
+  - {term: する, reading: suru, alternatives: [suru], translations: [to do], pos: verb, notes: "Irregular. ます form: します (shimasu). Many nouns become verbs with it: 勉強する (to study)."}
+  - {term: 見る, reading: みる (miru), alternatives: [みる, miru], translations: [to see, to watch, to look at], pos: verb, notes: "ます form: 見ます (mimasu). テレビを見ます: I watch TV."}
+  - {term: 読む, reading: よむ (yomu), alternatives: [よむ, yomu], translations: [to read], pos: verb}
+  - {term: 書く, reading: かく (kaku), alternatives: [かく, kaku], translations: [to write], pos: verb}
+  - {term: 聞く, reading: きく (kiku), alternatives: [きく, kiku], translations: [to listen, to listen to, to hear, to ask], pos: verb, notes: "音楽を聞きます: I listen to music."}
+  - {term: 寝る, reading: ねる (neru), alternatives: [ねる, neru], translations: [to sleep, to go to bed], pos: verb}
+  - {term: 起きる, reading: おきる (okiru), alternatives: [おきる, okiru], translations: [to get up, to wake up], pos: verb}
+  - {term: 買う, reading: かう (kau), alternatives: [かう, kau], translations: [to buy], pos: verb, notes: "ます form: 買います (kaimasu)."}
+  - {term: 作る, reading: つくる (tsukuru), alternatives: [つくる, tsukuru], translations: [to make, to cook], pos: verb}
+  - {term: 帰る, reading: かえる (kaeru), alternatives: [かえる, kaeru], translations: [to go home, to return], pos: verb, notes: "ます form: 帰ります (kaerimasu)."}
+  - {term: 開ける, reading: あける (akeru), alternatives: [あける, akeru], translations: [to open], pos: verb}
+  - {term: 閉める, reading: しめる (shimeru), alternatives: [しめる, shimeru], translations: [to close, to shut], pos: verb}
+  - {term: 待つ, reading: まつ (matsu), alternatives: [まつ, matsu], translations: [to wait, to wait for], pos: verb, notes: "ちょっと待ってください: please wait a moment."}
+  - {term: 分かる, reading: わかる (wakaru), alternatives: [わかる, wakaru], translations: [to understand], pos: verb, notes: "What you understand takes が.", example: "分かりません。", example_translation: "I don't understand."}
+  - {term: 知る, reading: しる (shiru), alternatives: [しる, shiru], translations: [to know, to get to know], pos: verb, notes: "\"I know\" is 知っています (shitte imasu); \"I don't know\" is 知りません (shirimasen)."}
+  - {term: できる, reading: dekiru, alternatives: [dekiru], translations: [can, to be able to], pos: verb, notes: "What you can do takes が: 日本語ができます (I can speak Japanese)."}
+  - {term: 好き, reading: すき (suki), alternatives: [すき, suki], translations: [like, liked, favourite], pos: adj, notes: "A な-adjective, not a verb: 猫が好きです (I like cats)."}
+  - {term: 行きたい, reading: いきたい (ikitai), alternatives: [いきたい, ikitai], translations: [I want to go, want to go], pos: phrase, notes: "Replace ます with たい to say you want to do something: 食べます → 食べたい."}
+  - {key: cloze-iki, kind: cloze, term: "今晩、映画館に___ます。", reading: "こんばん、えいがかんに___ます。(konban, eigakan ni ___masu.)", answer: 行き, alternatives: [いき, iki], translations: ["I'm going to the cinema tonight."], notes: "に marks where you're going."}
+  - {key: cloze-deki, kind: cloze, term: "日本語が少し___ます。", reading: "にほんごがすこし___ます。(nihongo ga sukoshi ___masu.)", answer: でき, alternatives: [deki], translations: [I can speak a little Japanese.]}
+  - {key: cloze-tai, kind: cloze, term: "コーヒーが飲み___です。", reading: "コーヒーがのみ___です。(kōhī ga nomi___ desu.)", answer: たい, alternatives: [tai], translations: [I want to drink coffee.], notes: "With たい, the object can take が or を."}
+  - {key: cloze-suki, kind: cloze, term: "猫が___です。", reading: "ねこが___です。(neko ga ___ desu.)", answer: 好き, alternatives: [すき, suki], translations: [I like cats.]}

@@ -1,0 +1,28 @@
+cefr: A2
+title: Work and study
+description: Talk about jobs, the workplace and your studies.
+items:
+  - {term: le travail, translations: [work, job], pos: noun, gender: m}
+  - {term: le métier, translations: [job, profession, trade], pos: noun, gender: m, example: "Quel est ton métier ?", example_translation: "What do you do for a living?"}
+  - {term: le bureau, translations: [office, desk], pos: noun, gender: m}
+  - {term: le médecin, translations: [doctor], pos: noun, gender: m, notes: "Used for women too: elle est médecin."}
+  - {term: l'infirmier, translations: [nurse], pos: noun, gender: m, notes: "A female nurse is l'infirmière."}
+  - {term: le professeur, translations: [teacher, professor], pos: noun, gender: m, alternatives: [le prof], notes: "Informally le prof or la prof."}
+  - {term: l'étudiant, translations: [student], pos: noun, gender: m, notes: "A female student is l'étudiante."}
+  - {term: l'ingénieur, translations: [engineer], pos: noun, gender: m}
+  - {term: le serveur, translations: [waiter, server], pos: noun, gender: m, notes: "A waitress is la serveuse."}
+  - {term: le vendeur, translations: [shop assistant, salesperson, seller], pos: noun, gender: m, notes: "A saleswoman is la vendeuse."}
+  - {term: l'entreprise, translations: [company, business, firm], pos: noun, gender: f}
+  - {term: le collègue, translations: [colleague, coworker], pos: noun, gender: mf, notes: "Same word for women: la collègue."}
+  - {term: le patron, translations: [boss], pos: noun, gender: m}
+  - {term: la réunion, translations: [meeting], pos: noun, gender: f}
+  - {term: le salaire, translations: [salary, wages, pay], pos: noun, gender: m}
+  - {term: l'université, translations: [university, college], pos: noun, gender: f, alternatives: [la fac], notes: "Students say la fac."}
+  - {term: le cours, translations: [class, lesson, course], pos: noun, gender: m, notes: "Always ends in s, even in the singular."}
+  - {term: l'examen, translations: [exam, examination, test], pos: noun, gender: m}
+  - {term: apprendre, translations: [to learn, to teach], pos: verb, notes: "Conjugated like prendre: j'apprends, nous apprenons."}
+  - {term: étudier, translations: [to study], pos: verb}
+  - {term: gagner, translations: [to earn, to win], pos: verb}
+  - {key: cloze-suis-infirmiere, kind: cloze, term: "Je ___ infirmière.", answer: suis, translations: [I'm a nurse.], notes: "No article before a job in French: je suis infirmière, not une infirmière."}
+  - {key: cloze-dans, kind: cloze, term: "Je travaille ___ une grande entreprise.", answer: dans, translations: [I work for a big company.]}
+  - {key: cloze-apprenons, kind: cloze, term: "Nous ___ le français à l'université.", answer: apprenons, translations: [We're learning French at university.]}

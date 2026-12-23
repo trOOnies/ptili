@@ -1,0 +1,29 @@
+cefr: A2
+title: Body and health
+description: Name parts of the body, say what hurts and visit the doctor.
+items:
+  - {term: le corps, translations: [body], pos: noun, gender: m}
+  - {term: la tête, translations: [head], pos: noun, gender: f}
+  - {term: les yeux, translations: [eyes], pos: noun, gender: m, notes: "One eye is l'œil. Very irregular!"}
+  - {term: l'oreille, translations: [ear], pos: noun, gender: f}
+  - {term: le nez, translations: [nose], pos: noun, gender: m}
+  - {term: la bouche, translations: [mouth], pos: noun, gender: f}
+  - {term: la dent, translations: [tooth], pos: noun, gender: f}
+  - {term: le bras, translations: [arm], pos: noun, gender: m}
+  - {term: la main, translations: [hand], pos: noun, gender: f}
+  - {term: la jambe, translations: [leg], pos: noun, gender: f}
+  - {term: le pied, translations: [foot], pos: noun, gender: m}
+  - {term: le dos, translations: [back], pos: noun, gender: m}
+  - {term: le ventre, translations: [stomach, belly, tummy], pos: noun, gender: m}
+  - {term: la santé, translations: [health], pos: noun, gender: f, example: "À votre santé !", example_translation: "Cheers! (To your health!)"}
+  - {term: malade, translations: [ill, sick], pos: adj}
+  - {term: la fièvre, translations: [fever, temperature], pos: noun, gender: f}
+  - {term: le rhume, translations: [cold, a cold], pos: noun, gender: m, notes: "J'ai un rhume: I have a cold."}
+  - {term: le médicament, translations: [medicine, medication, drug], pos: noun, gender: m}
+  - {term: la pharmacie, translations: [pharmacy, chemist's, drugstore], pos: noun, gender: f, notes: "Look for the green cross."}
+  - {term: le rendez-vous, translations: [appointment, date, meeting], pos: noun, gender: m}
+  - {term: avoir mal, translations: [to hurt, to be in pain], pos: phrase, notes: "Avoir mal à + body part: j'ai mal à la tête (I have a headache)."}
+  - {term: se sentir, translations: [to feel], pos: verb, example: "Je ne me sens pas bien.", example_translation: "I don't feel well."}
+  - {key: cloze-mal-a-la-tete, kind: cloze, term: "J'ai mal ___ la tête.", answer: à, translations: [I have a headache.]}
+  - {key: cloze-mal-au-dos, kind: cloze, term: "J'ai mal ___ dos.", answer: au, translations: [My back hurts.], notes: "À + le becomes au."}
+  - {key: cloze-mal-aux-dents, kind: cloze, term: "J'ai mal ___ dents.", answer: aux, translations: [I have toothache.], notes: "À + les becomes aux."}

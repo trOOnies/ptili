@@ -29,11 +29,15 @@
 
 <section aria-labelledby="units-title" class="stack">
   <h2 id="units-title">{{ t('course.units') }}</h2>
+  {# Units are ordered by position; groupby's sort is stable, and A1 < A2 < B1... #}
+  {% for level, level_units in stats.units | groupby('unit.cefr') %}
+  <section class="level stack" aria-labelledby="level-{{ level }}">
+  <h3 id="level-{{ level }}" class="level-title"><span class="badge">{{ level }}</span> {{ t('cefr.' ~ level) }}</h3>
   <ol class="units">
-    {% for up in stats.units %}
+    {% for up in level_units %}
     {% set unit = up.unit %}
     <li class="panel">
-      <h3><span class="badge">{{ unit.cefr }}</span> <span lang="{{ course.base_lang }}">{{ unit.title }}</span></h3>
+      <h4 lang="{{ course.base_lang }}">{{ unit.title }}</h4>
       {% if unit.description %}<p class="muted" lang="{{ course.base_lang }}">{{ unit.description }}</p>{% endif %}
       {{ progress_bar('unit-' ~ unit.key, t('course.unit_progress'), up.known + up.lessons_done, up.items + up.lessons,
          t('course.unit_counts', known=up.known, items=up.items)) }}
@@ -56,5 +60,7 @@
     </li>
     {% endfor %}
   </ol>
+  </section>
+  {% endfor %}
 </section>
 {% endblock %}

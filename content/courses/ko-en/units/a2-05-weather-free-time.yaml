@@ -1,0 +1,28 @@
+cefr: A2
+title: Weather and free time
+description: Talk about the weather and the seasons, and make plans for the weekend.
+items:
+  - {term: 날씨, reading: nalssi, alternatives: [nalssi], translations: [weather], pos: noun, example: "날씨가 어때요?", example_translation: "What's the weather like?"}
+  - {term: 맑다, reading: makda, alternatives: [makda], translations: [to be clear, sunny, clear], pos: adj, notes: "Polite present: 맑아요 (malgayo)."}
+  - {term: 비, reading: bi, alternatives: [bi], translations: [rain], pos: noun, notes: "비가 와요: it's raining (literally \"rain comes\")."}
+  - {key: nun-snow, term: 눈, reading: nun, alternatives: [nun], translations: [snow], pos: noun, notes: "Also means eye. 눈이 와요: it's snowing."}
+  - {term: 바람, reading: baram, alternatives: [baram], translations: [wind], pos: noun, notes: "바람이 불어요: it's windy."}
+  - {term: 구름, reading: gureum, alternatives: [gureum], translations: [cloud], pos: noun, notes: "흐려요 (heuryeoyo): it's cloudy."}
+  - {term: 계절, reading: gyejeol, alternatives: [gyejeol], translations: [season], pos: noun}
+  - {term: 봄, reading: bom, alternatives: [bom], translations: [spring], pos: noun}
+  - {term: 여름, reading: yeoreum, alternatives: [yeoreum], translations: [summer], pos: noun}
+  - {term: 가을, reading: gaeul, alternatives: [gaeul], translations: [autumn, fall], pos: noun}
+  - {term: 겨울, reading: gyeoul, alternatives: [gyeoul], translations: [winter], pos: noun}
+  - {term: 취미, reading: chwimi, alternatives: [chwimi], translations: [hobby, interest], pos: noun, example: "취미가 뭐예요?", example_translation: "What are your hobbies?"}
+  - {term: 운동, reading: undong, alternatives: [undong], translations: [exercise, sport, sports], pos: noun, notes: "운동하다: to exercise, to work out."}
+  - {term: 축구, reading: chukgu, alternatives: [chukgu], translations: [football, soccer], pos: noun, notes: "To play: 축구를 하다."}
+  - {term: 수영하다, reading: suyeonghada, alternatives: [suyeonghada], translations: [to swim], pos: verb}
+  - {term: 음악, reading: eumak, alternatives: [eumak], translations: [music], pos: noun}
+  - {term: 책, reading: chaek, alternatives: [chaek], translations: [book], pos: noun}
+  - {term: 영화, reading: yeonghwa, alternatives: [yeonghwa], translations: [film, movie], pos: noun}
+  - {term: 산책, reading: sanchaek, alternatives: [sanchaek], translations: [walk, stroll], pos: noun, notes: "산책하다: to go for a walk."}
+  - {term: 놀다, reading: nolda, alternatives: [nolda], translations: [to play, to hang out, to have fun], pos: verb, notes: "Polite present: 놀아요 (norayo). 친구랑 놀아요: I hang out with friends."}
+  - {term: 주말에, reading: jumare, alternatives: [jumare], translations: [at the weekend, on the weekend], pos: phrase}
+  - {key: cloze-nalssi-joayo, kind: cloze, term: "오늘 날씨가 ___.", reading: "oneul nalssiga ___.", answer: 좋아요, alternatives: [joayo], translations: ["The weather's nice today."]}
+  - {key: cloze-wayo, kind: cloze, term: "비가 ___.", reading: "biga ___.", answer: 와요, alternatives: [wayo], translations: ["It's raining."]}
+  - {key: cloze-halkkayo, kind: cloze, term: "주말에 같이 산책___?", reading: "jumare gachi sanchaek___?", answer: 할까요, alternatives: [halkkayo], translations: ["Shall we go for a walk together at the weekend?"], notes: "Verb stem + ㄹ/을까요?: shall we...?"}

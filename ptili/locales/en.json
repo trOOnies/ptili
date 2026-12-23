@@ -14,6 +14,8 @@
 
   "lang.en": "English",
   "lang.es": "Spanish",
+  "lang.es-ES": "Spanish (Spain)",
+  "lang.es-419": "Spanish (Latin America)",
   "lang.it": "Italian",
   "lang.fr": "French",
   "lang.de": "German",
@@ -56,6 +58,13 @@
   "course.unit_progress": "Unit progress",
   "course.unit_counts": "{known}/{items} words",
   "course.practice_unit": "Practice this unit",
+
+  "cefr.A1": "Beginner",
+  "cefr.A2": "Elementary",
+  "cefr.B1": "Intermediate",
+  "cefr.B2": "Upper intermediate",
+  "cefr.C1": "Advanced",
+  "cefr.C2": "Proficient",
 
   "stats.due": "Due now",
   "stats.new": "New today",

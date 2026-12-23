@@ -1,0 +1,29 @@
+cefr: A2
+title: Weather and free time
+description: Talk about the weather and the seasons, and make plans for the weekend.
+items:
+  - {term: il tempo, translations: [weather, time], pos: noun, gender: m, example: "Che tempo fa?", example_translation: "What's the weather like?"}
+  - {term: fa bel tempo, translations: ["the weather's nice", "it's nice out"], pos: phrase, notes: "Fa brutto tempo: the weather's bad."}
+  - {term: piove, translations: ["it's raining", it rains], pos: verb}
+  - {term: nevica, translations: ["it's snowing", it snows], pos: verb}
+  - {term: il sole, translations: [sun], pos: noun, gender: m, notes: "C'è il sole: it's sunny."}
+  - {term: la pioggia, translations: [rain], pos: noun, gender: f}
+  - {term: il vento, translations: [wind], pos: noun, gender: m, notes: "C'è vento: it's windy."}
+  - {term: la nuvola, translations: [cloud], pos: noun, gender: f}
+  - {term: la stagione, translations: [season], pos: noun, gender: f}
+  - {term: la primavera, translations: [spring], pos: noun, gender: f}
+  - {term: l'estate, translations: [summer], pos: noun, gender: f}
+  - {term: l'autunno, translations: [autumn, fall], pos: noun, gender: m}
+  - {term: l'inverno, translations: [winter], pos: noun, gender: m}
+  - {term: il fine settimana, translations: [weekend], pos: noun, gender: m, alternatives: [il weekend]}
+  - {term: il tempo libero, translations: [free time, spare time, leisure], pos: noun, gender: m}
+  - {term: lo sport, translations: [sport, sports], pos: noun, gender: m, notes: "Fare sport: to do sport, to exercise."}
+  - {term: giocare, translations: [to play], pos: verb, notes: "For games: giocare a calcio. For music: suonare la chitarra."}
+  - {term: nuotare, translations: [to swim], pos: verb}
+  - {term: la musica, translations: [music], pos: noun, gender: f}
+  - {term: il libro, translations: [book], pos: noun, gender: m}
+  - {term: il film, translations: [film, movie], pos: noun, gender: m}
+  - {term: la passeggiata, translations: [walk, stroll], pos: noun, gender: f, notes: "Fare una passeggiata: to go for a walk."}
+  - {key: cloze-fa-caldo, kind: cloze, term: "Oggi ___ caldo.", answer: fa, translations: ["It's hot today."], notes: "Weather uses fare: fa caldo, fa freddo, fa bel tempo."}
+  - {key: cloze-andremo, kind: cloze, term: "Domani ___ al mare.", answer: andremo, alternatives: [andiamo], translations: ["Tomorrow we'll go to the seaside."], notes: "The future of andare: andrò, andrai, andrà, andremo... The present (andiamo) works too."}
+  - {key: cloze-a-calcio, kind: cloze, term: "Giochi ___ calcio il sabato?", answer: a, translations: ["Do you play football on Saturdays?"]}

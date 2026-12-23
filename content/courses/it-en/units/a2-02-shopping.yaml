@@ -1,0 +1,28 @@
+cefr: A2
+title: Shopping and clothes
+description: Buy clothes, ask about prices and sizes, and compare things.
+items:
+  - {term: i vestiti, translations: [clothes, clothing], pos: noun, gender: m, notes: "In the singular, il vestito is a dress or a suit."}
+  - {term: la camicia, translations: [shirt], pos: noun, gender: f}
+  - {term: la maglietta, translations: [T-shirt, tee shirt], pos: noun, gender: f}
+  - {term: i pantaloni, translations: [trousers, pants], pos: noun, gender: m}
+  - {term: il vestito, translations: [dress, suit], pos: noun, gender: m}
+  - {term: la gonna, translations: [skirt], pos: noun, gender: f}
+  - {term: la giacca, translations: [jacket], pos: noun, gender: f}
+  - {term: il cappotto, translations: [coat], pos: noun, gender: m}
+  - {term: le scarpe, translations: [shoes], pos: noun, gender: f}
+  - {term: il cappello, translations: [hat], pos: noun, gender: m, notes: "Not capello (one hair)!"}
+  - {term: la taglia, translations: [size], pos: noun, gender: f, notes: "For shoes, il numero."}
+  - {term: il prezzo, translations: [price], pos: noun, gender: m}
+  - {term: i soldi, translations: [money], pos: noun, gender: m, notes: "Always plural."}
+  - {term: caro, translations: [expensive, dear], pos: adj}
+  - {term: economico, translations: [cheap, inexpensive, economical], pos: adj}
+  - {term: pagare, translations: [to pay, to pay for], pos: verb, notes: "No preposition: pago il caffè."}
+  - {term: provare, translations: [to try on, to try], pos: verb}
+  - {term: portare, translations: [to wear, to carry, to bring], pos: verb}
+  - {term: "quanto costa?", translations: ["how much is it?", "how much does it cost?"], alternatives: ["quant'è?"], pos: phrase, notes: "For plurals: quanto costano?"}
+  - {term: la carta, translations: [card, paper], pos: noun, gender: f, example: "Posso pagare con la carta?", example_translation: "Can I pay by card?"}
+  - {term: i saldi, translations: [sales, the sales], pos: noun, gender: m, notes: "In saldo: on sale."}
+  - {key: cloze-piu, kind: cloze, term: "Questo vestito è ___ caro della gonna.", answer: più, translations: [This dress is more expensive than the skirt.]}
+  - {key: cloze-della, kind: cloze, term: "Il cappotto è meno caro ___ giacca.", answer: della, translations: [The coat is cheaper than the jacket.], notes: "\"Than\" is di, which joins the article: di + la = della."}
+  - {key: cloze-provare, kind: cloze, term: "Posso ___ questa giacca?", answer: provare, translations: ["Can I try on this jacket?"]}

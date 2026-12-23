@@ -1,0 +1,28 @@
+cefr: A1
+title: Everyday actions
+description: Say what you do every day, what you want and what you can do.
+items:
+  - {term: andare, translations: [to go], pos: verb, notes: "Irregular: vado, vai, va, andiamo, andate, vanno.", example: "Vado alla stazione.", example_translation: "I'm going to the station."}
+  - {term: venire, translations: [to come], pos: verb, notes: "Irregular: vengo, vieni, viene, veniamo, venite, vengono."}
+  - {term: fare, translations: [to do, to make], pos: verb, notes: "Irregular: faccio, fai, fa, facciamo, fate, fanno."}
+  - {term: vedere, translations: [to see], pos: verb}
+  - {term: leggere, translations: [to read], pos: verb}
+  - {term: scrivere, translations: [to write], pos: verb}
+  - {term: ascoltare, translations: [to listen, to listen to], pos: verb, notes: "No preposition: ascolto la radio (I listen to the radio)."}
+  - {term: guardare, translations: [to watch, to look at], pos: verb, notes: "No preposition: guardo la TV."}
+  - {term: dormire, translations: [to sleep], pos: verb}
+  - {term: comprare, translations: [to buy], pos: verb}
+  - {term: volere, translations: [to want], pos: verb, notes: "Voglio (I want). More polite: vorrei (I would like)."}
+  - {term: potere, translations: [can, to be able to], pos: verb, notes: "Posso, puoi, può. Followed by an infinitive: posso venire."}
+  - {key: piacere-verb, term: piacere, translations: [to like, to please], pos: verb, notes: "As a greeting, piacere! means \"nice to meet you\". Works backwards: mi piace il caffè (coffee pleases me). With plurals: mi piacciono i gatti."}
+  - {term: prendere, translations: [to take, to have], pos: verb, notes: "For food and drink too: prendo un caffè (I'll have a coffee)."}
+  - {term: alzarsi, translations: [to get up], pos: verb, notes: "Reflexive: mi alzo alle sette."}
+  - {term: aprire, translations: [to open], pos: verb}
+  - {term: chiudere, translations: [to close, to shut], pos: verb}
+  - {term: capire, translations: [to understand], pos: verb, notes: "Adds -isc-: capisco, capisci, capisce, but capiamo.", example: "Non capisco.", example_translation: "I don't understand."}
+  - {term: sapere, translations: [to know], pos: verb, notes: "Know a fact or how to do something; io so. To know a person or place: conoscere."}
+  - {term: aspettare, translations: [to wait, to wait for], pos: verb, notes: "No preposition: aspetto l'autobus."}
+  - {key: cloze-vado, kind: cloze, term: "Stasera ___ al cinema.", answer: vado, translations: ["I'm going to the cinema tonight."]}
+  - {key: cloze-puoi, kind: cloze, term: "Tu ___ venire con noi?", answer: puoi, translations: ["Can you come with us?"]}
+  - {key: cloze-facciamo, kind: cloze, term: "Noi ___ una torta.", answer: facciamo, translations: ["We're making a cake."]}
+  - {key: cloze-piace, kind: cloze, term: "Mi ___ il cioccolato.", answer: piace, translations: [I like chocolate.]}

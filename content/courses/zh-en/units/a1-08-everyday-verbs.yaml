@@ -1,0 +1,28 @@
+cefr: A1
+title: Everyday actions
+description: Say what you do every day, what you want and what you can do.
+items:
+  - {term: 去, reading: qù, alternatives: [qù], translations: [to go], pos: verb, example: "我去火车站。", example_translation: "I'm going to the train station."}
+  - {term: 来, reading: lái, alternatives: [lái], translations: [to come], pos: verb}
+  - {term: 做, reading: zuò, alternatives: [zuò], translations: [to do, to make], pos: verb, notes: "你做什么工作？ What do you do for a living?"}
+  - {term: 看, reading: kàn, alternatives: [kàn], translations: [to look, to look at, to watch, to see, to read], pos: verb, notes: "看电视 (watch TV), 看书 (read a book)."}
+  - {term: 写, reading: xiě, alternatives: [xiě], translations: [to write], pos: verb}
+  - {term: 听, reading: tīng, alternatives: [tīng], translations: [to listen, to listen to, to hear], pos: verb, notes: "听音乐: to listen to music."}
+  - {term: 睡觉, reading: shuìjiào, alternatives: [shuìjiào], translations: [to sleep, to go to bed], pos: verb}
+  - {term: 买, reading: mǎi, alternatives: [mǎi], translations: [to buy], pos: verb, notes: "Third tone. With a fourth tone, 卖 (mài) means \"to sell\"."}
+  - {key: mai-sell, term: 卖, reading: mài, alternatives: [mài], translations: [to sell], pos: verb}
+  - {term: 想, reading: xiǎng, alternatives: [xiǎng], translations: [to want to, would like to, to think, to miss], pos: verb, notes: "Before a verb: 我想喝茶 (I'd like to drink tea). 我想你: I miss you."}
+  - {term: 要, reading: yào, alternatives: [yào], translations: [to want, will, to need], pos: verb, notes: "Firmer than 想. Also for ordering: 我要一杯咖啡 (I'll have a coffee)."}
+  - {term: 会, reading: huì, alternatives: [huì], translations: [can, to know how to, will], pos: verb, notes: "For learned skills: 我会游泳 (I can swim)."}
+  - {term: 能, reading: néng, alternatives: [néng], translations: [can, to be able to], pos: verb, notes: "When something is possible or allowed: 你明天能来吗？ (Can you come tomorrow?)"}
+  - {term: 喜欢, reading: xǐhuan, alternatives: [xǐhuan], translations: [to like], pos: verb, notes: "Works with nouns and verbs: 我喜欢茶, 我喜欢看书."}
+  - {term: 起床, reading: qǐchuáng, alternatives: [qǐchuáng], translations: [to get up], pos: verb, notes: "Literally \"rise from bed\"."}
+  - {term: 开, reading: kāi, alternatives: [kāi], translations: [to open, to turn on, to drive], pos: verb, notes: "开门 (open the door), 开车 (drive a car)."}
+  - {term: 关, reading: guān, alternatives: [guān], translations: [to close, to shut, to turn off], pos: verb}
+  - {term: 懂, reading: dǒng, alternatives: [dǒng], translations: [to understand], pos: verb, example: "我不懂。", example_translation: "I don't understand."}
+  - {term: 知道, reading: zhīdào, alternatives: [zhīdào], translations: [to know], pos: verb, notes: "Know a fact. To know a person: 认识 (rènshi)."}
+  - {term: 等, reading: děng, alternatives: [děng], translations: [to wait, to wait for], pos: verb, notes: "等一下: wait a moment."}
+  - {key: cloze-qu, kind: cloze, term: "我今天晚上___电影院。", reading: "Wǒ jīntiān wǎnshang ___ diànyǐngyuàn.", answer: 去, alternatives: [qù], translations: ["I'm going to the cinema tonight."], notes: "Time words go before the verb."}
+  - {key: cloze-neng, kind: cloze, term: "你明天___来吗？", reading: "Nǐ míngtiān ___ lái ma?", answer: 能, alternatives: [néng], translations: ["Can you come tomorrow?"]}
+  - {key: cloze-xiang, kind: cloze, term: "我___喝咖啡。", reading: "Wǒ ___ hē kāfēi.", answer: 想, alternatives: [xiǎng, 要, yào], translations: ["I'd like to drink coffee."]}
+  - {key: cloze-hui, kind: cloze, term: "我___说一点儿中文。", reading: "Wǒ ___ shuō yìdiǎnr Zhōngwén.", answer: 会, alternatives: [huì], translations: [I can speak a little Chinese.], notes: "Speaking a language is a learned skill, so 会."}

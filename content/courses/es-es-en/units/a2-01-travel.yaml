@@ -1,0 +1,30 @@
+cefr: A2
+title: Travel and transport
+description: Get around by train, bus and plane, and talk about a trip you took.
+items:
+  - {term: el viaje, translations: [trip, journey, travel], pos: noun, gender: m, example: "¡Buen viaje!", example_translation: "Have a good trip!"}
+  - {term: viajar, translations: [to travel], pos: verb}
+  - {term: el tren, translations: [train], pos: noun, gender: m}
+  - {term: el autobús, translations: [bus], pos: noun, gender: m, notes: "Also el bus. A long-distance coach is also el autocar."}
+  - {term: el avión, translations: [plane, airplane, aeroplane], pos: noun, gender: m, notes: "En avión: by plane."}
+  - {term: el coche, translations: [car], pos: noun, gender: m, notes: "In Latin America, el carro or el auto."}
+  - {term: la bicicleta, translations: [bike, bicycle], pos: noun, gender: f, alternatives: [la bici]}
+  - {term: el metro, translations: [underground, subway, metro], pos: noun, gender: m}
+  - {term: el billete, translations: [ticket, banknote], pos: noun, gender: m, notes: "Also a banknote: un billete de diez euros. In Latin America, a ticket is el boleto."}
+  - {term: el aeropuerto, translations: [airport], pos: noun, gender: m}
+  - {term: el hotel, translations: [hotel], pos: noun, gender: m, notes: "The h is silent."}
+  - {term: la maleta, translations: [suitcase], pos: noun, gender: f, notes: "Hacer la maleta: to pack."}
+  - {term: el pasaporte, translations: [passport], pos: noun, gender: m}
+  - {term: la playa, translations: [beach], pos: noun, gender: f}
+  - {term: el mar, translations: [sea], pos: noun, gender: m}
+  - {term: la montaña, translations: [mountain, mountains], pos: noun, gender: f}
+  - {term: las vacaciones, translations: [holidays, holiday, vacation], pos: noun, gender: f, notes: "Always plural: estar de vacaciones (to be on holiday)."}
+  - {term: salir, translations: [to leave, to go out], pos: verb, notes: "Yo salgo. El tren sale a las tres: the train leaves at three."}
+  - {term: llegar, translations: [to arrive, to get to], pos: verb}
+  - {term: conducir, translations: [to drive], pos: verb, notes: "Yo conduzco. In Latin America, manejar."}
+  - {term: a pie, translations: [on foot], pos: phrase, example: "Voy a pie.", example_translation: "I'm walking."}
+  - {term: tarde, translations: [late], pos: adv, notes: "Llegar tarde: to be late. Early is temprano. La tarde is the afternoon."}
+  - {key: cloze-tome, kind: cloze, term: "Ayer ___ el tren.", answer: tomé, translations: [I took the train yesterday.], notes: "-ar verbs in the preterite: tomé, tomaste, tomó..."}
+  - {key: cloze-fuimos, kind: cloze, term: "El verano pasado ___ a Málaga.", answer: fuimos, translations: [Last summer we went to Málaga.], notes: "Ir is irregular in the past: fui, fuiste, fue, fuimos..."}
+  - {key: cloze-he-comido, kind: cloze, term: "Hoy ___ comido paella.", answer: he, translations: ["I've had paella today."], notes: "In Spain, things that happened today use the perfect: he comido, has ido, ha llegado."}
+  - {key: cloze-llego, kind: cloze, term: "Ella ___ a las ocho.", answer: llegó, translations: [She arrived at eight o'clock.]}

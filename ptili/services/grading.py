@@ -39,8 +39,14 @@ class Grade:
     expected: str
 
 
+def base_language(code: str) -> str:
+    """'es-419' -> 'es': regional variants share their language's rules."""
+    return code.split("-", 1)[0]
+
+
 def normalize(text: str, lang: str) -> str:
     """Lowercase, drop parentheses, punctuation and an optional leading article."""
+    lang = base_language(lang)
     text = unicodedata.normalize("NFKC", text).casefold()
     text = text.replace("’", "'").replace("`", "'")
     text = _PARENS.sub("", text)

@@ -1,0 +1,28 @@
+cefr: A2
+title: Work and study
+description: Talk about jobs, the workplace and your studies.
+items:
+  - {term: il lavoro, translations: [work, job], pos: noun, gender: m, example: "Che lavoro fai?", example_translation: "What do you do for a living?"}
+  - {term: il mestiere, translations: [job, trade, profession], pos: noun, gender: m}
+  - {term: l'ufficio, translations: [office], pos: noun, gender: m}
+  - {term: il medico, translations: [doctor], pos: noun, gender: m, notes: "Used for women too: lei è medico."}
+  - {term: l'infermiere, translations: [nurse], pos: noun, gender: m, notes: "A female nurse is l'infermiera."}
+  - {term: l'insegnante, translations: [teacher], pos: noun, gender: mf, notes: "Same word for men and women."}
+  - {term: lo studente, translations: [student], pos: noun, gender: m, notes: "A female student is la studentessa."}
+  - {term: l'ingegnere, translations: [engineer], pos: noun, gender: m}
+  - {term: il cameriere, translations: [waiter, server], pos: noun, gender: m, notes: "A waitress is la cameriera."}
+  - {term: il commesso, translations: [shop assistant, salesperson, clerk], pos: noun, gender: m, notes: "A saleswoman is la commessa."}
+  - {term: l'azienda, translations: [company, business, firm], pos: noun, gender: f}
+  - {term: il collega, translations: [colleague, coworker], pos: noun, gender: mf, notes: "Plural: i colleghi, le colleghe."}
+  - {term: il capo, translations: [boss, head], pos: noun, gender: m}
+  - {term: la riunione, translations: [meeting], pos: noun, gender: f}
+  - {term: lo stipendio, translations: [salary, wages, pay], pos: noun, gender: m}
+  - {term: l'università, translations: [university, college], pos: noun, gender: f}
+  - {term: la lezione, translations: [lesson, class, lecture], pos: noun, gender: f}
+  - {term: l'esame, translations: [exam, examination, test], pos: noun, gender: m}
+  - {term: imparare, translations: [to learn], pos: verb, notes: "Imparare a + infinitive: imparo a nuotare."}
+  - {term: studiare, translations: [to study], pos: verb}
+  - {term: guadagnare, translations: [to earn], pos: verb}
+  - {key: cloze-faccio-infermiera, kind: cloze, term: "Io ___ l'infermiera.", answer: faccio, translations: [I'm a nurse.], notes: "Two ways to give your job: faccio l'infermiera, or sono infermiera (no article)."}
+  - {key: cloze-in-azienda, kind: cloze, term: "Lavoro ___ una grande azienda.", answer: in, translations: [I work for a big company.]}
+  - {key: cloze-impariamo, kind: cloze, term: "Noi ___ l'italiano all'università.", answer: impariamo, translations: [We're learning Italian at university.]}

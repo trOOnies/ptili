@@ -1,0 +1,29 @@
+cefr: A2
+title: Travel and transport
+description: Get around by train, bus and plane, and talk about a trip you took.
+items:
+  - {term: 旅行, reading: りょこう (ryokō), alternatives: [りょこう, ryokou, ryoko], translations: [trip, travel, journey], pos: noun, notes: "旅行する: to travel."}
+  - {term: 電車, reading: でんしゃ (densha), alternatives: [でんしゃ, densha], translations: [train], pos: noun, notes: "An electric train: the everyday word for trains in towns."}
+  - {term: 新幹線, reading: しんかんせん (shinkansen), alternatives: [しんかんせん, shinkansen], translations: [bullet train, shinkansen], pos: noun}
+  - {term: バス, reading: basu, alternatives: [basu], translations: [bus, coach], pos: noun}
+  - {term: 飛行機, reading: ひこうき (hikōki), alternatives: [ひこうき, hikouki, hikoki], translations: [plane, airplane, aeroplane], pos: noun}
+  - {term: 車, reading: くるま (kuruma), alternatives: [くるま, kuruma], translations: [car], pos: noun}
+  - {term: 自転車, reading: じてんしゃ (jitensha), alternatives: [じてんしゃ, jitensha], translations: [bike, bicycle], pos: noun}
+  - {term: 地下鉄, reading: ちかてつ (chikatetsu), alternatives: [ちかてつ, chikatetsu], translations: [underground, subway, metro], pos: noun}
+  - {term: 切符, reading: きっぷ (kippu), alternatives: [きっぷ, kippu], translations: [ticket], pos: noun}
+  - {term: 空港, reading: くうこう (kūkō), alternatives: [くうこう, kuukou, kuko], translations: [airport], pos: noun}
+  - {term: ホテル, reading: hoteru, alternatives: [hoteru], translations: [hotel], pos: noun}
+  - {term: 旅館, reading: りょかん (ryokan), alternatives: [りょかん, ryokan], translations: [Japanese inn, ryokan, inn], pos: noun, notes: "A traditional inn with tatami rooms, often with a hot spring bath."}
+  - {term: スーツケース, reading: sūtsukēsu, alternatives: [suutsukeesu, sūtsukēsu, sutsukesu], translations: [suitcase], pos: noun}
+  - {term: パスポート, reading: pasupōto, alternatives: [pasupooto, pasupōto, pasupoto], translations: [passport], pos: noun}
+  - {term: 海, reading: うみ (umi), alternatives: [うみ, umi], translations: [sea, ocean, seaside, beach], pos: noun, notes: "海に行く: to go to the beach."}
+  - {term: 山, reading: やま (yama), alternatives: [やま, yama], translations: [mountain], pos: noun, notes: "After a name it's read さん: 富士山 (Fujisan), Mount Fuji."}
+  - {term: 休み, reading: やすみ (yasumi), alternatives: [やすみ, yasumi], translations: [holiday, day off, break, vacation], pos: noun, notes: "夏休み (natsuyasumi): the summer holidays."}
+  - {term: 出発する, reading: しゅっぱつする (shuppatsu suru), alternatives: [しゅっぱつする, shuppatsu suru, shuppatsusuru], translations: [to depart, to leave, to set off], pos: verb}
+  - {term: 着く, reading: つく (tsuku), alternatives: [つく, tsuku], translations: [to arrive, to reach], pos: verb, notes: "The place takes に: 東京に着きました (I arrived in Tokyo)."}
+  - {term: 乗る, reading: のる (noru), alternatives: [のる, noru], translations: [to ride, to get on, to take], pos: verb, notes: "The vehicle takes に: 電車に乗ります (I take the train)."}
+  - {term: 歩いて, reading: あるいて (aruite), alternatives: [あるいて, aruite], translations: [on foot, walking], pos: phrase, example: "駅まで歩いて行きます。", example_translation: "I walk to the station."}
+  - {term: 遅れる, reading: おくれる (okureru), alternatives: [おくれる, okureru], translations: [to be late, to be delayed], pos: verb, notes: "電車が遅れています: the train is delayed."}
+  - {key: cloze-mashita, kind: cloze, term: "昨日、京都に行き___。", reading: "きのう、きょうとにいき___。(kinō, Kyōto ni iki___.)", answer: ました, alternatives: [mashita], translations: [I went to Kyoto yesterday.], notes: "ます becomes ました in the past."}
+  - {key: cloze-de-densha, kind: cloze, term: "電車___大阪に行きました。", reading: "でんしゃ___おおさかにいきました。(densha ___ Ōsaka ni ikimashita.)", answer: で, alternatives: [de], translations: [I went to Osaka by train.], notes: "で marks how you do something: by train, by bus."}
+  - {key: cloze-noru, kind: cloze, term: "バス___乗りました。", reading: "バス___のりました。(basu ___ norimashita.)", answer: に, alternatives: [ni], translations: [I got on the bus.]}

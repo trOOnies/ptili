@@ -1,0 +1,29 @@
+cefr: A2
+title: Shopping and clothes
+description: Buy clothes, ask about prices and sizes, and compare things.
+items:
+  - {term: 옷, reading: ot, alternatives: [ot], translations: [clothes, clothing], pos: noun}
+  - {term: 셔츠, reading: syeocheu, alternatives: [syeocheu], translations: [shirt], pos: noun}
+  - {term: 티셔츠, reading: tisyeocheu, alternatives: [tisyeocheu], translations: [T-shirt, tee shirt], pos: noun}
+  - {term: 바지, reading: baji, alternatives: [baji], translations: [trousers, pants], pos: noun}
+  - {term: 치마, reading: chima, alternatives: [chima], translations: [skirt], pos: noun}
+  - {term: 원피스, reading: wonpiseu, alternatives: [wonpiseu], translations: [dress], pos: noun, notes: "From \"one-piece\"."}
+  - {term: 재킷, reading: jaekit, alternatives: [jaekit], translations: [jacket], pos: noun}
+  - {term: 코트, reading: koteu, alternatives: [koteu], translations: [coat], pos: noun}
+  - {term: 신발, reading: sinbal, alternatives: [sinbal], translations: [shoes, footwear], pos: noun, notes: "Take them off at the door when you enter a home."}
+  - {term: 모자, reading: moja, alternatives: [moja], translations: [hat, cap], pos: noun}
+  - {term: 사이즈, reading: saijeu, alternatives: [saijeu, 크기, keugi], translations: [size], pos: noun}
+  - {term: 가격, reading: gagyeok, alternatives: [gagyeok], translations: [price], pos: noun}
+  - {term: 돈, reading: don, alternatives: [don], translations: [money], pos: noun}
+  - {term: 비싸다, reading: bissada, alternatives: [bissada], translations: [to be expensive, expensive], pos: adj, notes: "Polite present: 비싸요 (bissayo)."}
+  - {term: 싸다, reading: ssada, alternatives: [ssada], translations: [to be cheap, cheap], pos: adj, notes: "Polite present: 싸요 (ssayo)."}
+  - {term: 계산하다, reading: gyesanhada, alternatives: [gyesanhada], translations: [to pay, to pay the bill], pos: verb, notes: "Literally \"to calculate\". At the till: 계산해 주세요 (the bill, please)."}
+  - {term: 입다, reading: ipda, alternatives: [ipda], translations: [to wear, to put on], pos: verb, notes: "For clothes. Shoes and socks take 신다 (sinda); hats take 쓰다 (sseuda)."}
+  - {term: 신다, reading: sinda, alternatives: [sinda], translations: [to wear, to put on], pos: verb, notes: "For shoes and socks: 신발을 신어요."}
+  - {term: "얼마예요?", reading: "eolmayeyo?", alternatives: [eolmayeyo, 얼마에요], translations: ["how much is it?", "how much does it cost?"], pos: phrase, example: "이 셔츠 얼마예요?", example_translation: "How much is this shirt?"}
+  - {term: 카드, reading: kadeu, alternatives: [kadeu], translations: [card, credit card], pos: noun}
+  - {term: 세일, reading: seil, alternatives: [seil, 할인, harin], translations: [sale, discount], pos: noun, notes: "할인 (harin) is a discount."}
+  - {term: "입어 봐도 돼요?", reading: "ibeo bwado dwaeyo?", alternatives: [ibeo bwado dwaeyo], translations: ["can I try it on?", "may I try it on?"], pos: phrase, notes: "Verb + 아/어 보다: to try doing. + 도 돼요?: may I?"}
+  - {key: cloze-boda, kind: cloze, term: "이 치마가 저 치마___ 비싸요.", reading: "i chimaga jeo chima___ bissayo.", answer: 보다, alternatives: [boda], translations: [This skirt is more expensive than that skirt.], notes: "B보다: than B. Often with 더 (more): 더 비싸요."}
+  - {key: cloze-eolma, kind: cloze, term: "이거 ___예요?", reading: "igeo ___yeyo?", answer: 얼마, alternatives: [eolma], translations: ["How much is this?"]}
+  - {key: cloze-ro-card, kind: cloze, term: "카드___ 계산해도 돼요?", reading: "kadeu___ gyesanhaedo dwaeyo?", answer: 로, alternatives: [ro], translations: ["Can I pay by card?"]}

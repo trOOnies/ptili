@@ -1,0 +1,28 @@
+cefr: A2
+title: Shopping and clothes
+description: Buy clothes, ask about prices and sizes, and compare things.
+items:
+  - {term: a roupa, translations: [clothes, clothing], pos: noun, gender: f, notes: "Often singular: comprar roupa (to buy clothes)."}
+  - {term: a camisa, translations: [shirt], pos: noun, gender: f}
+  - {term: a camiseta, translations: [T-shirt, tee shirt], pos: noun, gender: f}
+  - {term: a calça, translations: [trousers, pants], pos: noun, gender: f, notes: "Singular in Brazil: uma calça (a pair of trousers)."}
+  - {term: o vestido, translations: [dress], pos: noun, gender: m}
+  - {term: a saia, translations: [skirt], pos: noun, gender: f}
+  - {term: a jaqueta, translations: [jacket], pos: noun, gender: f}
+  - {term: o casaco, translations: [coat], pos: noun, gender: m}
+  - {term: os sapatos, translations: [shoes], pos: noun, gender: m, notes: "Trainers or sneakers are os tênis."}
+  - {term: o chapéu, translations: [hat], pos: noun, gender: m, notes: "A cap is o boné."}
+  - {term: o tamanho, translations: [size], pos: noun, gender: m, notes: "For shoes, o número."}
+  - {term: o preço, translations: [price], pos: noun, gender: m}
+  - {term: o dinheiro, translations: [money, cash], pos: noun, gender: m}
+  - {term: caro, translations: [expensive, dear], pos: adj}
+  - {term: barato, translations: [cheap, inexpensive], pos: adj}
+  - {term: pagar, translations: [to pay, to pay for], pos: verb, notes: "No preposition: eu pago o café."}
+  - {term: experimentar, translations: [to try on, to try], pos: verb}
+  - {term: usar, translations: [to wear, to use], pos: verb}
+  - {term: "quanto custa?", translations: ["how much is it?", "how much does it cost?"], alternatives: ["quanto é?"], pos: phrase, notes: "For plurals: quanto custam?"}
+  - {term: o cartão, translations: [card, bank card], pos: noun, gender: m, example: "Posso pagar com cartão?", example_translation: "Can I pay by card?"}
+  - {term: a liquidação, translations: [sale, the sales, clearance], pos: noun, gender: f, notes: "Em promoção: on special offer."}
+  - {key: cloze-mais, kind: cloze, term: "Este vestido é ___ caro que a saia.", answer: mais, translations: [This dress is more expensive than the skirt.]}
+  - {key: cloze-que, kind: cloze, term: "O casaco é menos caro do ___ a jaqueta.", answer: que, translations: [The coat is cheaper than the jacket.], notes: "\"Than\" is que or do que."}
+  - {key: cloze-experimentar, kind: cloze, term: "Posso ___ esta jaqueta?", answer: experimentar, translations: ["Can I try on this jacket?"]}

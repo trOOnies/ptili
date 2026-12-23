@@ -1,0 +1,22 @@
+cefr: A1
+title: Numbers
+description: Count from zero to a thousand and say your age.
+items:
+  - {term: cero, translations: [zero], pos: num}
+  - {term: uno, translations: [one], pos: num, notes: "Before a masculine noun it becomes \"un\": un libro."}
+  - {term: dos, translations: [two], pos: num}
+  - {term: tres, translations: [three], pos: num}
+  - {term: cuatro, translations: [four], pos: num}
+  - {term: cinco, translations: [five], pos: num}
+  - {term: seis, translations: [six], pos: num}
+  - {term: siete, translations: [seven], pos: num}
+  - {term: ocho, translations: [eight], pos: num}
+  - {term: nueve, translations: [nine], pos: num}
+  - {term: diez, translations: [ten], pos: num}
+  - {term: once, translations: [eleven], pos: num}
+  - {term: doce, translations: [twelve], pos: num}
+  - {term: veinte, translations: [twenty], pos: num}
+  - {term: cien, translations: [one hundred, a hundred, hundred], pos: num, notes: "From 101 it becomes \"ciento\": ciento uno."}
+  - {term: mil, translations: [one thousand, a thousand, thousand], pos: num}
+  - {term: "¿cuántos años tienes?", translations: ["how old are you?"], pos: phrase, notes: "Literally \"how many years do you have?\"."}
+  - {key: cloze-anos, kind: cloze, term: "Tengo veinte ___.", answer: años, translations: [I am twenty years old.]}

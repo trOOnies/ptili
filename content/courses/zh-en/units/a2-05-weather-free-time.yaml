@@ -1,0 +1,29 @@
+cefr: A2
+title: Weather and free time
+description: Talk about the weather and the seasons, and make plans for the weekend.
+items:
+  - {term: 天气, reading: tiānqì, alternatives: [tiānqì], translations: [weather], pos: noun, example: "今天天气怎么样？", example_translation: "What's the weather like today?"}
+  - {term: 晴天, reading: qíngtiān, alternatives: [qíngtiān], translations: [sunny day, sunny, clear day], pos: noun}
+  - {term: 下雨, reading: xià yǔ, alternatives: [xià yǔ], translations: [to rain, "it's raining"], pos: verb, notes: "Literally \"rain falls\". 下雨了: it's started raining."}
+  - {term: 下雪, reading: xià xuě, alternatives: [xià xuě], translations: [to snow, "it's snowing"], pos: verb}
+  - {term: 太阳, reading: tàiyáng, alternatives: [tàiyáng], translations: [sun], pos: noun}
+  - {key: yu-rain, term: 雨, reading: yǔ, alternatives: [yǔ], translations: [rain], pos: noun, notes: "Third tone. 鱼 (yú, fish) has a second tone."}
+  - {term: 风, reading: fēng, alternatives: [fēng], translations: [wind], pos: noun, notes: "刮风 (guā fēng): it's windy."}
+  - {term: 云, reading: yún, alternatives: [yún], translations: [cloud], pos: noun}
+  - {term: 季节, reading: jìjié, alternatives: [jìjié], translations: [season], pos: noun}
+  - {term: 春天, reading: chūntiān, alternatives: [chūntiān], translations: [spring], pos: noun}
+  - {term: 夏天, reading: xiàtiān, alternatives: [xiàtiān], translations: [summer], pos: noun}
+  - {term: 秋天, reading: qiūtiān, alternatives: [qiūtiān], translations: [autumn, fall], pos: noun}
+  - {term: 冬天, reading: dōngtiān, alternatives: [dōngtiān], translations: [winter], pos: noun}
+  - {term: 周末, reading: zhōumò, alternatives: [zhōumò], translations: [weekend], pos: noun}
+  - {term: 爱好, reading: àihào, alternatives: [àihào], translations: [hobby, interest], pos: noun, example: "你有什么爱好？", example_translation: "What are your hobbies?"}
+  - {term: 运动, reading: yùndòng, alternatives: [yùndòng], translations: [sport, sports, exercise, to exercise], pos: noun}
+  - {term: 踢足球, reading: tī zúqiú, alternatives: [tī zúqiú], translations: [to play football, to play soccer], pos: phrase, notes: "Literally \"kick football\". Other ball games take 打: 打篮球 (play basketball)."}
+  - {term: 游泳, reading: yóuyǒng, alternatives: [yóuyǒng], translations: [to swim, swimming], pos: verb}
+  - {term: 音乐, reading: yīnyuè, alternatives: [yīnyuè], translations: [music], pos: noun}
+  - {term: 书, reading: shū, alternatives: [shū], translations: [book], pos: noun, notes: "Measure word 本 (běn): 一本书."}
+  - {term: 电影, reading: diànyǐng, alternatives: [diànyǐng], translations: [film, movie], pos: noun, notes: "Literally \"electric shadow\". A cinema is 电影院."}
+  - {term: 散步, reading: sànbù, alternatives: [sànbù], translations: [to go for a walk, to take a walk, to stroll], pos: verb}
+  - {key: cloze-xia-yu, kind: cloze, term: "外面___雨了。", reading: "Wàimiàn ___ yǔ le.", answer: 下, alternatives: [xià], translations: ["It's started raining outside."]}
+  - {key: cloze-tianqi-hao, kind: cloze, term: "今天天气很___。", reading: "Jīntiān tiānqì hěn ___.", answer: 好, alternatives: [hǎo], translations: ["The weather is nice today."]}
+  - {key: cloze-sanbu, kind: cloze, term: "周末我们去公园___吧。", reading: "Zhōumò wǒmen qù gōngyuán ___ ba.", answer: 散步, alternatives: [sànbù], translations: ["Let's go for a walk in the park at the weekend."], notes: "吧 at the end makes a suggestion: let's..."}

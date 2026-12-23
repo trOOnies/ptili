@@ -1,0 +1,28 @@
+cefr: A2
+title: Work and study
+description: Talk about jobs, the workplace and your studies.
+items:
+  - {term: o trabalho, translations: [work, job], pos: noun, gender: m, example: "O que você faz?", example_translation: "What do you do for a living?"}
+  - {term: a profissão, translations: [profession, job, occupation], pos: noun, gender: f}
+  - {term: o escritório, translations: [office], pos: noun, gender: m}
+  - {term: o médico, translations: [doctor], pos: noun, gender: m, notes: "A female doctor is a médica."}
+  - {term: o enfermeiro, translations: [nurse], pos: noun, gender: m, notes: "A female nurse is a enfermeira."}
+  - {term: o professor, translations: [teacher, professor], pos: noun, gender: m, notes: "A female teacher is a professora."}
+  - {term: o estudante, translations: [student], pos: noun, gender: mf, alternatives: [o aluno], notes: "Same word for women: a estudante. A pupil is o aluno / a aluna."}
+  - {term: o engenheiro, translations: [engineer], pos: noun, gender: m}
+  - {term: o garçom, translations: [waiter, server], pos: noun, gender: m, notes: "A waitress is a garçonete."}
+  - {term: o vendedor, translations: [shop assistant, salesperson, seller], pos: noun, gender: m, notes: "A saleswoman is a vendedora."}
+  - {term: a empresa, translations: [company, business, firm], pos: noun, gender: f}
+  - {term: o colega, translations: [colleague, coworker, classmate], pos: noun, gender: mf, notes: "Same word for women: a colega."}
+  - {term: o chefe, translations: [boss], pos: noun, gender: m, notes: "Not a cook! A chef is o cozinheiro (or o chef)."}
+  - {term: a reunião, translations: [meeting], pos: noun, gender: f}
+  - {term: o salário, translations: [salary, wages, pay], pos: noun, gender: m}
+  - {term: a universidade, translations: [university, college], pos: noun, gender: f, alternatives: [a faculdade]}
+  - {term: a aula, translations: [class, lesson], pos: noun, gender: f}
+  - {term: a prova, translations: [exam, test], pos: noun, gender: f, alternatives: [o exame], notes: "O exame is also a medical test."}
+  - {term: aprender, translations: [to learn], pos: verb, notes: "Aprender a + infinitive: aprendo a nadar."}
+  - {term: estudar, translations: [to study], pos: verb}
+  - {term: ganhar, translations: [to earn, to win, to get], pos: verb}
+  - {key: cloze-sou-enfermeira, kind: cloze, term: "Eu ___ enfermeira.", answer: sou, translations: [I'm a nurse.], notes: "Jobs use ser and no article: sou enfermeira, not sou uma enfermeira."}
+  - {key: cloze-em-empresa, kind: cloze, term: "Eu trabalho ___ uma empresa grande.", answer: em, translations: [I work for a big company.]}
+  - {key: cloze-aprendemos, kind: cloze, term: "Nós ___ português na universidade.", answer: aprendemos, translations: [We're learning Portuguese at university.]}

@@ -1,0 +1,30 @@
+cefr: A2
+title: Travel and transport
+description: Get around by train, bus and plane, and talk about a trip you took.
+items:
+  - {term: el viaje, translations: [trip, journey, travel], pos: noun, gender: m, example: "¡Buen viaje!", example_translation: "Have a good trip!"}
+  - {term: viajar, translations: [to travel], pos: verb}
+  - {term: el tren, translations: [train], pos: noun, gender: m}
+  - {term: el autobús, translations: [bus], pos: noun, gender: m, alternatives: [el bus, el camión, el colectivo], notes: "Many local words: el camión in Mexico, el colectivo in Argentina, la guagua in the Caribbean. El autobús is understood everywhere."}
+  - {term: el avión, translations: [plane, airplane, aeroplane], pos: noun, gender: m, notes: "En avión: by plane."}
+  - {term: el carro, translations: [car], pos: noun, gender: m, alternatives: [el auto], notes: "El auto in Argentina, Chile and Uruguay. In Spain, el coche."}
+  - {term: la bicicleta, translations: [bike, bicycle], pos: noun, gender: f, alternatives: [la bici]}
+  - {term: el metro, translations: [underground, subway, metro], pos: noun, gender: m}
+  - {term: el boleto, translations: [ticket], pos: noun, gender: m, alternatives: [el pasaje], notes: "For travel, el pasaje is also common. El billete is a banknote."}
+  - {term: el aeropuerto, translations: [airport], pos: noun, gender: m}
+  - {term: el hotel, translations: [hotel], pos: noun, gender: m, notes: "The h is silent."}
+  - {term: la maleta, translations: [suitcase], pos: noun, gender: f, alternatives: [la valija], notes: "Hacer la maleta: to pack. La valija in Argentina and Uruguay."}
+  - {term: el pasaporte, translations: [passport], pos: noun, gender: m}
+  - {term: la playa, translations: [beach], pos: noun, gender: f}
+  - {term: el mar, translations: [sea], pos: noun, gender: m}
+  - {term: la montaña, translations: [mountain, mountains], pos: noun, gender: f}
+  - {term: las vacaciones, translations: [holidays, holiday, vacation], pos: noun, gender: f, notes: "Always plural: estar de vacaciones (to be on holiday)."}
+  - {term: salir, translations: [to leave, to go out], pos: verb, notes: "Yo salgo. El tren sale a las tres: the train leaves at three."}
+  - {term: llegar, translations: [to arrive, to get to], pos: verb}
+  - {term: manejar, translations: [to drive], pos: verb, notes: "In Spain, conducir."}
+  - {term: a pie, translations: [on foot], pos: phrase, example: "Voy a pie.", example_translation: "I'm walking."}
+  - {term: tarde, translations: [late], pos: adv, notes: "Llegar tarde: to be late. Early is temprano. La tarde is the afternoon."}
+  - {key: cloze-tome, kind: cloze, term: "Ayer ___ el tren.", answer: tomé, translations: [I took the train yesterday.], notes: "-ar verbs in the preterite: tomé, tomaste, tomó..."}
+  - {key: cloze-fuimos, kind: cloze, term: "El verano pasado ___ a Cartagena.", answer: fuimos, translations: [Last summer we went to Cartagena.], notes: "Ir is irregular in the past: fui, fuiste, fue, fuimos..."}
+  - {key: cloze-comi-hoy, kind: cloze, term: "Hoy ___ arroz con pollo.", answer: comí, translations: [I had chicken and rice today.], notes: "Latin America uses the preterite for things that happened today, too."}
+  - {key: cloze-llego, kind: cloze, term: "Ella ___ a las ocho.", answer: llegó, translations: [She arrived at eight o'clock.]}

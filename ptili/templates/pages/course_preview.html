@@ -13,10 +13,13 @@
 </form>
 <section class="panel" aria-labelledby="units-title">
   <h2 id="units-title">{{ t('course.units') }}</h2>
+  {% for level, level_units in course.units | groupby('cefr') %}
+  <h3 class="level-title"><span class="badge">{{ level }}</span> {{ t('cefr.' ~ level) }}</h3>
   <ul>
-    {% for unit in course.units %}
-    <li lang="{{ course.base_lang }}"><span class="badge">{{ unit.cefr }}</span> {{ unit.title }}</li>
+    {% for unit in level_units %}
+    <li lang="{{ course.base_lang }}">{{ unit.title }}</li>
     {% endfor %}
   </ul>
+  {% endfor %}
 </section>
 {% endblock %}

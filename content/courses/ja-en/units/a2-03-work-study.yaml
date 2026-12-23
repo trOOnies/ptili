@@ -1,0 +1,27 @@
+cefr: A2
+title: Work and study
+description: Talk about jobs, the workplace and your studies.
+items:
+  - {term: 仕事, reading: しごと (shigoto), alternatives: [しごと, shigoto], translations: [work, job], pos: noun, example: "お仕事は何ですか。", example_translation: "What do you do for a living?"}
+  - {term: 会社, reading: かいしゃ (kaisha), alternatives: [かいしゃ, kaisha], translations: [company, firm, office], pos: noun}
+  - {term: 会社員, reading: かいしゃいん (kaishain), alternatives: [かいしゃいん, kaishain], translations: [office worker, company employee], pos: noun}
+  - {term: 事務所, reading: じむしょ (jimusho), alternatives: [じむしょ, jimusho, オフィス, ofisu], translations: [office], pos: noun}
+  - {term: 医者, reading: いしゃ (isha), alternatives: [いしゃ, isha], translations: [doctor], pos: noun, notes: "Addressing a doctor, say 先生 (sensei)."}
+  - {term: 看護師, reading: かんごし (kangoshi), alternatives: [かんごし, kangoshi], translations: [nurse], pos: noun}
+  - {term: 先生, reading: せんせい (sensei), alternatives: [せんせい, sensei], translations: [teacher, doctor], pos: noun, notes: "Used for teachers, doctors and other experts. Never for yourself: say 教師 (kyōshi)."}
+  - {term: 学生, reading: がくせい (gakusei), alternatives: [がくせい, gakusei], translations: [student], pos: noun}
+  - {term: エンジニア, reading: enjinia, alternatives: [enjinia], translations: [engineer], pos: noun}
+  - {term: 店員, reading: てんいん (ten'in), alternatives: [てんいん, tenin, ten'in], translations: [shop assistant, salesperson, clerk], pos: noun}
+  - {term: 同僚, reading: どうりょう (dōryō), alternatives: [どうりょう, douryou, doryo], translations: [colleague, coworker], pos: noun}
+  - {term: 上司, reading: じょうし (jōshi), alternatives: [じょうし, joushi, joshi], translations: [boss, superior, manager], pos: noun}
+  - {term: 会議, reading: かいぎ (kaigi), alternatives: [かいぎ, kaigi], translations: [meeting, conference], pos: noun}
+  - {term: 給料, reading: きゅうりょう (kyūryō), alternatives: [きゅうりょう, kyuuryou, kyuryo], translations: [salary, wages, pay], pos: noun}
+  - {term: 大学, reading: だいがく (daigaku), alternatives: [だいがく, daigaku], translations: [university, college], pos: noun}
+  - {term: 授業, reading: じゅぎょう (jugyō), alternatives: [じゅぎょう, jugyou, jugyo], translations: [class, lesson], pos: noun}
+  - {term: 試験, reading: しけん (shiken), alternatives: [しけん, shiken, テスト, tesuto], translations: [exam, examination, test], pos: noun}
+  - {term: 勉強する, reading: べんきょうする (benkyō suru), alternatives: [べんきょうする, benkyou suru, benkyousuru, benkyo suru], translations: [to study], pos: verb}
+  - {term: 習う, reading: ならう (narau), alternatives: [ならう, narau], translations: [to learn, to take lessons], pos: verb, notes: "Learning from a teacher: ピアノを習っています (I take piano lessons)."}
+  - {term: 教える, reading: おしえる (oshieru), alternatives: [おしえる, oshieru], translations: [to teach, to tell], pos: verb, notes: "Also \"to tell\": 道を教えてください (please tell me the way)."}
+  - {key: cloze-desu-kaishain, kind: cloze, term: "私は会社員___。", reading: "わたしはかいしゃいん___。(watashi wa kaishain ___.)", answer: です, alternatives: [desu], translations: [I'm an office worker.]}
+  - {key: cloze-de-ginko, kind: cloze, term: "銀行___働いています。", reading: "ぎんこう___はたらいています。(ginkō ___ hataraite imasu.)", answer: で, alternatives: [de], translations: [I work at a bank.], notes: "で marks the place where an action happens."}
+  - {key: cloze-te-imasu, kind: cloze, term: "大学で日本語を勉強して___。", reading: "だいがくでにほんごをべんきょうして___。(daigaku de nihongo o benkyō shite ___.)", answer: います, alternatives: [imasu], translations: ["I'm studying Japanese at university."], notes: "て-form + います: an ongoing action, or a regular one."}

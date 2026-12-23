@@ -43,11 +43,10 @@ def test_cross_site_post_is_blocked(client):
 
 def test_enroll_two_courses_and_study_one(client, session):
     assert client.post("/courses/it-en/enroll").status_code == 200
-    assert client.post("/courses/es-en/enroll").status_code == 200
+    assert client.post("/courses/es-es-en/enroll").status_code == 200
     dashboard = client.get("/").text
-    assert (
-        "Italian for English speakers" in dashboard and "Spanish for English speakers" in dashboard
-    )
+    assert "Italian for English speakers" in dashboard
+    assert "Spanish (Spain) for English speakers" in dashboard
 
     page = client.get("/c/it-en/study?mode=flip")
     assert page.status_code == 200
@@ -71,7 +70,7 @@ def test_enroll_two_courses_and_study_one(client, session):
         select(Card).where(Card.enrollment_id == enrollments[slug].id)
     ).all()
     assert len(cards("it-en")) == 1 and cards("it-en")[0].reps == 1
-    assert cards("es-en") == []
+    assert cards("es-es-en") == []
 
 
 def test_typed_answer_without_js_shows_feedback_page(client):
@@ -87,10 +86,10 @@ def test_typed_answer_without_js_shows_feedback_page(client):
 
 
 def test_answer_with_json(client):
-    client.post("/courses/es-en/enroll")
-    page = client.get("/c/es-en/study?mode=typed").text
+    client.post("/courses/es-es-en/enroll")
+    page = client.get("/c/es-es-en/study?mode=typed").text
     response = client.post(
-        "/c/es-en/study",
+        "/c/es-es-en/study",
         data={
             "card_id": _card_id(page),
             "mode": "typed",
@@ -102,7 +101,7 @@ def test_answer_with_json(client):
     data = response.json()
     assert data["verdict"] == "close"
     assert data["expected"] == "hello"
-    assert data["next_url"].startswith("/c/es-en/study?mode=typed")
+    assert data["next_url"].startswith("/c/es-es-en/study?mode=typed")
 
 
 def test_choice_mode(client):
@@ -182,7 +181,11 @@ def test_static_caching(client):
 
 def test_catalog_shows_courses_taught_in_interface_language(client):
     page = client.get("/courses").text
-    for slug in ("it-en", "es-en", "fr-en", "de-en", "pt-en", "zh-en", "ja-en", "ko-en"):
+    taught_in_english = (
+        *("it-en", "es-es-en", "es-419-en", "fr-en", "de-en"),
+        *("pt-en", "zh-en", "ja-en", "ko-en"),
+    )
+    for slug in taught_in_english:
         assert f'href="/c/{slug}"' in page, slug
     assert 'href="/c/en-es"' not in page
     assert "Taught in English" in page and 'href="/settings"' in page
@@ -192,6 +195,24 @@ def test_catalog_shows_courses_taught_in_interface_language(client):
     page = client.get("/courses").text
     assert 'href="/c/en-es"' in page and 'href="/c/it-en"' not in page
     assert "Enseñado en español" in page
+
+
+def test_two_spanish_courses_have_their_own_name_and_flag(client):
+    page = client.get("/courses").text
+    for slug, code, name in (
+        ("es-es-en", "es-ES", "Spanish (Spain)"),
+        ("es-419-en", "es-419", "Spanish (Latin America)"),
+    ):
+        tile = re.search(rf'<a class="course-tile" href="/c/{slug}">(.*?)</a>', page, re.S).group(1)
+        assert f"/static/flags/{code}.svg?v=" in tile and name in tile
+        assert client.get(f"/static/flags/{code}.svg").status_code == 200
+    client.post("/courses/es-419-en/enroll")
+    course = client.get("/c/es-419-en").text
+    assert "Learn Spanish (Latin America)" in course
+    lesson = client.get("/c/es-419-en/lessons/a1-03-present-ar").text
+    assert (
+        "ustedes" in lesson and "vosotros | **" not in lesson and "habláis</strong>" not in lesson
+    )
 
 
 def test_catalog_tiles_show_flag_and_language(client):
@@ -207,6 +228,26 @@ def test_catalog_tiles_show_flag_and_language(client):
 def test_course_preview_has_flag_and_enroll_button(client):
     page = client.get("/c/ja-en").text
     assert "/static/flags/ja.svg" in page and 'action="/courses/ja-en/enroll"' in page
+
+
+def _level_headings(page: str) -> list[str]:
+    return re.findall(r'<h3[^>]*class="level-title"><span class="badge">(\w\d)</span>', page)
+
+
+def test_units_are_grouped_by_cefr_level(client):
+    preview = client.get("/c/fr-en").text
+    assert _level_headings(preview) == ["A1", "A2"]
+    assert "Beginner" in preview and "Elementary" in preview
+    a2 = preview.index('<span class="badge">A2</span>')
+    assert preview.index("Greetings and basics") < a2 < preview.index("Travel and transport")
+
+    client.post("/courses/fr-en/enroll")
+    page = client.get("/c/fr-en").text
+    assert _level_headings(page) == ["A1", "A2"]
+    a2 = page.index('id="level-A2"')
+    assert page.index("Everyday actions") < a2 < page.index("Weather and free time")
+    # The level is shown once per group, not on every unit.
+    assert page.count('<span class="badge">A1</span>') == 1
 
 
 def test_exit_asks_for_confirmation(client):
@@ -380,7 +421,7 @@ def test_choice_answer_without_js_shows_feedback_page(client, session):
 
 def test_review_page_is_private_to_the_enrollment(client):
     client.post("/courses/it-en/enroll")
-    client.post("/courses/es-en/enroll")
+    client.post("/courses/es-es-en/enroll")
     page = client.get("/c/it-en/study?mode=typed").text
     response = client.post(
         "/c/it-en/study",
@@ -389,7 +430,7 @@ def test_review_page_is_private_to_the_enrollment(client):
     )
     location = response.headers["location"]
     assert client.get(location).status_code == 200
-    assert client.get(location.replace("/c/it-en/", "/c/es-en/")).status_code == 404
+    assert client.get(location.replace("/c/it-en/", "/c/es-es-en/")).status_code == 404
     assert client.get("/c/it-en/study/review/99999").status_code == 404
 
 
