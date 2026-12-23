@@ -1,0 +1,33 @@
+icon: 🚗
+title: {en: Transport, es: Transportes}
+words:
+  - {key: car, pic: 🚗, en: car, es: [el auto, el carro, el coche], es-ES: el coche, it: [la macchina, l'auto], fr: la voiture, de: das Auto, pt: o carro, zh: 汽车 / qìchē, ja: 車 / くるま (kuruma), ko: 자동차 / jadongcha}
+  - {key: bus, pic: 🚌, en: bus, es: [el autobús, el bus, el colectivo], es-ES: el autobús, it: l'autobus, fr: [le bus, l'autobus], de: der Bus, pt: o ônibus, zh: 公共汽车 / gōnggòng qìchē, ja: バス / basu, ko: 버스 / beoseu}
+  - {key: train, pic: 🚆, en: train, es: el tren, it: il treno, fr: le train, de: der Zug, pt: o trem, zh: 火车 / huǒchē, ja: 電車 / でんしゃ (densha), ko: 기차 / gicha}
+  - {key: plane, pic: ✈️, en: [plane, aeroplane, airplane], es: el avión, it: l'aereo, fr: l'avion, de: das Flugzeug, pt: o avião, zh: 飞机 / fēijī, ja: 飛行機 / ひこうき (hikōki), ko: 비행기 / bihaenggi}
+  - {key: bicycle, pic: 🚲, en: [bicycle, bike], es: [la bicicleta, la bici], it: [la bicicletta, la bici], fr: [le vélo, la bicyclette], de: das Fahrrad, pt: [a bicicleta, a bike], zh: 自行车 / zìxíngchē, ja: 自転車 / じてんしゃ (jitensha), ko: 자전거 / jajeongeo}
+  - {key: motorbike, pic: 🏍️, en: [motorbike, motorcycle], es: [la moto, la motocicleta], it: [la moto, la motocicletta], fr: [la moto, la motocyclette], de: das Motorrad, pt: [a moto, a motocicleta], zh: 摩托车 / mótuōchē, ja: バイク / baiku, ko: 오토바이 / otobai}
+  - {key: scooter, pic: 🛵, en: [scooter, moped], es: [el scooter, la motoneta], it: [il motorino, lo scooter], fr: le scooter, de: der Motorroller, pt: [a lambreta, a scooter], zh: 小型摩托车 / xiǎoxíng mótuōchē, ja: スクーター / sukūtā, ko: 스쿠터 / seukuteo}
+  - {key: ship, pic: 🚢, en: ship, es: [el barco, el buque], it: la nave, fr: le bateau, de: das Schiff, pt: o navio, zh: 轮船 / lúnchuán, ja: 船 / ふね (fune), ko: 배 / bae}
+  - {key: sailing-boat, pic: ⛵, en: [sailing boat, sailboat], es: [el velero, el barco de vela], it: la barca a vela, fr: le voilier, de: das Segelboot, pt: [o veleiro, o barco a vela], zh: 帆船 / fānchuán, ja: ヨット / yotto, ko: 요트 / yoteu}
+  - {key: taxi, pic: 🚕, en: [taxi, cab], es: el taxi, it: il taxi, fr: le taxi, de: das Taxi, pt: o táxi, zh: 出租车 / chūzūchē, ja: タクシー / takushī, ko: 택시 / taeksi}
+  - {key: lorry, pic: 🚚, en: [lorry, truck], es: [el camión, la camioneta], es-ES: el camión, it: il camion, fr: le camion, de: [der Lastwagen, der LKW], pt: o caminhão, zh: 卡车 / kǎchē, ja: トラック / torakku, ko: 트럭 / teureok}
+  - {key: tractor, pic: 🚜, en: tractor, es: el tractor, it: il trattore, fr: le tracteur, de: der Traktor, pt: o trator, zh: 拖拉机 / tuōlājī, ja: トラクター / torakutā, ko: 트랙터 / teuraekteo}
+  - {key: ambulance, pic: 🚑, en: ambulance, es: la ambulancia, it: l'ambulanza, fr: l'ambulance, de: der Krankenwagen, pt: a ambulância, zh: 救护车 / jiùhùchē, ja: 救急車 / きゅうきゅうしゃ (kyūkyūsha), ko: 구급차 / gugeupcha}
+  - {key: fire-engine, pic: 🚒, en: [fire engine, fire truck], es: [el camión de bomberos, el autobomba], es-ES: el camión de bomberos, it: l'autopompa, fr: le camion de pompiers, de: das Feuerwehrauto, pt: o caminhão de bombeiros, zh: 消防车 / xiāofángchē, ja: 消防車 / しょうぼうしゃ (shōbōsha), ko: 소방차 / sobangcha}
+  - {key: helicopter, pic: 🚁, en: helicopter, es: el helicóptero, it: l'elicottero, fr: l'hélicoptère, de: der Hubschrauber, pt: o helicóptero, zh: 直升机 / zhíshēngjī, ja: ヘリコプター / herikoputā, ko: 헬리콥터 / hellikopteo}
+  - {key: rocket, pic: 🚀, en: rocket, es: el cohete, it: il razzo, fr: la fusée, de: die Rakete, pt: o foguete, zh: 火箭 / huǒjiàn, ja: ロケット / roketto, ko: 로켓 / roket}
+riddles:
+  bus: 🎒 🏫 💛
+  train: 🛤️ 🎫
+  plane: 👨‍✈️ ☁️ 🧳
+  bicycle: 🦵 ⚙️ ⚙️
+  scooter: 🍕 🏠 💨
+  ship: 🌊 🧊 💥
+  sailing-boat: 🌬️ 🌊
+  taxi: 💛 💰 📍
+  lorry: 📦 📦 🛣️
+  tractor: 👨‍🌾 🌽
+  ambulance: 🤒 ➡️ 🏥
+  fire-engine: 🔥 🏠 💧
+  rocket: 👨‍🚀 🌕

@@ -1,0 +1,17 @@
+{# Shared header of an exercise's pages: links back, languages and progress. #}
+{% from "partials/pictures.html" import pair_flags %}
+{% set pair_query = 'from=' ~ pair.base ~ '&to=' ~ pair.target %}
+<div class="page-head">
+  <nav aria-label="{{ t('nav.breadcrumb') }}" class="small">
+    <a href="/exercises?{{ pair_query }}">{{ t('nav.exercises') }}</a> · <a href="/exercises/{{ name }}?{{ pair_query }}">{{ topic.icon }} {{ topic.title[locale] }}</a>
+  </nav>
+  <h1>{{ t('exercises.' ~ activity) }}</h1>
+  <p class="small">{{ pair_flags(t, pair) }}</p>
+  {% if activity != 'match' %}
+  <div class="progress-label">
+    <label for="round-progress">{{ t('exercises.progress') }}</label>
+    <span>{{ t('study.counter', done=round.done, total=questions | length) }}</span>
+  </div>
+  <progress id="round-progress" value="{{ round.done }}" max="{{ questions | length }}"></progress>
+  {% endif %}
+</div>

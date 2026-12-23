@@ -1,0 +1,32 @@
+icon: 😊
+title: {en: Moods and feelings, es: Estados de ánimo}
+related: [body, health]
+words:
+  - {key: happy, pic: 😀, en: happy, es: [feliz, contento, contenta], it: [felice, contento, contenta], fr: [heureux, heureuse, content, contente], de: glücklich, pt: feliz, zh: 高兴 / gāoxìng, ja: うれしい / ureshii, ko: 기쁘다 / gippeuda}
+  - {key: sad, pic: 😢, en: sad, es: triste, it: triste, fr: triste, de: traurig, pt: triste, zh: 难过 / nánguò, ja: 悲しい / かなしい (kanashii), ko: 슬프다 / seulpeuda}
+  - {key: angry, pic: 😡, en: angry, es: [enojado, enojada, enfadado, enfadada], es-ES: [enfadado, enfadada, enojado, enojada], it: [arrabbiato, arrabbiata], fr: "en colère", de: wütend, pt: "com raiva", zh: 生气 / shēngqì, ja: 怒っている / おこっている (okotte iru), ko: 화나다 / hwanada}
+  - {key: scared, pic: 😱, en: [scared, frightened, afraid], es: [asustado, asustada], it: [spaventato, spaventata], fr: [effrayé, effrayée], de: verängstigt, pt: [assustado, assustada], zh: 害怕 / hàipà, ja: 怖い / こわい (kowai), ko: 무섭다 / museopda}
+  - {key: tired, pic: 🥱, en: tired, es: [cansado, cansada], it: [stanco, stanca], fr: [fatigué, fatiguée], de: müde, pt: [cansado, cansada], zh: 累 / lèi, ja: 疲れた / つかれた (tsukareta), ko: 피곤하다 / pigonhada}
+  - {key: surprised, pic: 😮, en: surprised, es: [sorprendido, sorprendida], it: [sorpreso, sorpresa], fr: [surpris, surprise], de: überrascht, pt: [surpreso, surpresa], zh: 惊讶 / jīngyà, ja: 驚いた / おどろいた (odoroita), ko: 놀라다 / nollada}
+  - {key: in-love, pic: 😍, en: in love, es: [enamorado, enamorada], it: [innamorato, innamorata], fr: [amoureux, amoureuse], de: verliebt, pt: [apaixonado, apaixonada], zh: 恋爱 / liàn'ài, ja: 恋している / こいしている (koi shite iru), ko: 사랑에 빠지다 / sarange ppajida}
+  - {key: worried, pic: 😟, en: worried, es: [preocupado, preocupada], it: [preoccupato, preoccupata], fr: [inquiet, inquiète], de: besorgt, pt: [preocupado, preocupada], zh: 担心 / dānxīn, ja: 心配 / しんぱい (shinpai), ko: 걱정하다 / geokjeonghada}
+  - {key: embarrassed, pic: 😳, en: embarrassed, es: [avergonzado, avergonzada], it: [imbarazzato, imbarazzata], fr: [gêné, gênée], de: verlegen, pt: [envergonhado, envergonhada], zh: 尴尬 / gāngà, ja: 恥ずかしい / はずかしい (hazukashii), ko: 부끄럽다 / bukkeureopda}
+  - {key: calm, pic: 😌, en: [calm, relaxed], es: [tranquilo, tranquila], it: [tranquillo, tranquilla], fr: calme, de: ruhig, pt: [calmo, calma], zh: 平静 / píngjìng, ja: 落ち着いた / おちついた (ochitsuita), ko: 차분하다 / chabunhada}
+  - {key: excited, pic: 🤩, en: excited, es: [entusiasmado, entusiasmada, emocionado, emocionada], it: [entusiasta, emozionato, emozionata], fr: enthousiaste, de: begeistert, pt: [animado, animada], zh: 兴奋 / xīngfèn, ja: わくわくする / wakuwaku suru, ko: 신나다 / sinnada}
+  - {key: confused, pic: 😕, en: confused, es: [confundido, confundida], it: [confuso, confusa], fr: [confus, confuse, perdu, perdue], de: verwirrt, pt: [confuso, confusa], zh: 困惑 / kùnhuò, ja: 困っている / こまっている (komatte iru), ko: 혼란스럽다 / hollanseureopda}
+  - {key: bored, pic: 😑, en: bored, es: [aburrido, aburrida], it: [annoiato, annoiata], fr: [ennuyé, ennuyée], de: gelangweilt, pt: [entediado, entediada], zh: 无聊 / wúliáo, ja: 退屈 / たいくつ (taikutsu), ko: 심심하다 / simsimhada}
+  - {key: nervous, pic: 😬, en: nervous, es: [nervioso, nerviosa], it: [nervoso, nervosa], fr: [nerveux, nerveuse], de: nervös, pt: [nervoso, nervosa], zh: 紧张 / jǐnzhāng, ja: 緊張している / きんちょうしている (kinchō shite iru), ko: 긴장하다 / ginjanghada}
+riddles:
+  happy: 🎁 🎂 🥳
+  sad: 💔 🌧️ 🥀
+  angry: 🌋 👿
+  scared: 👻 🌃 🕷️
+  tired: 🌙 💼 🔋
+  surprised: 🎩 🐇 ❗
+  in-love: 💘 💌 🌹
+  embarrassed: 👖 💥 🙈
+  calm: 🧘 🌅 🍵
+  excited: 🎢 🎉 ✈️
+  confused: 🧩 ❓ 🗺️
+  bored: ⏳ ⏳ 🙄
+  nervous: 📝 ⏰ 💦

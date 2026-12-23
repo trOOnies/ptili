@@ -1,0 +1,31 @@
+icon: 👋
+title: {en: The body, es: El cuerpo}
+related: [health, moods]
+words:
+  - {key: eye, pic: 👁️, en: eye, es: el ojo, it: l'occhio, fr: l'œil, de: das Auge, pt: o olho, zh: 眼睛 / yǎnjing, ja: 目 / め (me), ko: 눈 / nun}
+  - {key: ear, pic: 👂, en: ear, es: la oreja, it: l'orecchio, fr: l'oreille, de: das Ohr, pt: a orelha, zh: 耳朵 / ěrduo, ja: 耳 / みみ (mimi), ko: 귀 / gwi}
+  - {key: nose, pic: 👃, en: nose, es: la nariz, it: il naso, fr: le nez, de: die Nase, pt: o nariz, zh: 鼻子 / bízi, ja: 鼻 / はな (hana), ko: 코 / ko}
+  - {key: mouth, pic: 👄, en: mouth, es: la boca, it: la bocca, fr: la bouche, de: der Mund, pt: a boca, zh: 嘴 / zuǐ, ja: 口 / くち (kuchi), ko: 입 / ip}
+  - {key: tooth, pic: 🦷, en: tooth, es: [el diente, la muela], it: il dente, fr: la dent, de: der Zahn, pt: o dente, zh: 牙齿 / yáchǐ, ja: 歯 / は (ha), ko: 이 / i}
+  - {key: tongue, pic: 👅, en: tongue, es: la lengua, it: la lingua, fr: la langue, de: die Zunge, pt: a língua, zh: 舌头 / shétou, ja: 舌 / した (shita), ko: 혀 / hyeo}
+  - {key: hand, pic: ✋, en: hand, es: la mano, it: la mano, fr: la main, de: die Hand, pt: a mão, zh: 手 / shǒu, ja: 手 / て (te), ko: 손 / son}
+  - {key: finger, pic: ☝️, en: finger, es: el dedo, it: il dito, fr: le doigt, de: der Finger, pt: o dedo, zh: 手指 / shǒuzhǐ, ja: 指 / ゆび (yubi), ko: 손가락 / songarak}
+  - {key: arm, pic: 💪, en: arm, es: el brazo, it: il braccio, fr: le bras, de: der Arm, pt: o braço, zh: 胳膊 / gēbo, ja: 腕 / うで (ude), ko: 팔 / pal}
+  - {key: leg, pic: 🦵, en: leg, es: la pierna, it: la gamba, fr: la jambe, de: das Bein, pt: a perna, zh: 腿 / tuǐ, ja: 脚 / あし (ashi), ko: 다리 / dari}
+  - {key: foot, pic: 🦶, en: foot, es: el pie, it: il piede, fr: le pied, de: der Fuß, pt: o pé, zh: 脚 / jiǎo, ja: 足 / あし (ashi), ko: 발 / bal}
+  - {key: brain, pic: 🧠, en: brain, es: el cerebro, it: il cervello, fr: le cerveau, de: das Gehirn, pt: o cérebro, zh: 大脑 / dànǎo, ja: 脳 / のう (nō), ko: 뇌 / noe}
+  - {key: heart, pic: ❤️, en: heart, es: el corazón, it: il cuore, fr: le cœur, de: das Herz, pt: o coração, zh: 心脏 / xīnzàng, ja: 心臓 / しんぞう (shinzō), ko: 심장 / simjang}
+  - {key: bone, pic: 🦴, en: bone, es: el hueso, it: l'osso, fr: l'os, de: der Knochen, pt: o osso, zh: 骨头 / gǔtou, ja: 骨 / ほね (hone), ko: 뼈 / ppyeo}
+riddles:
+  eye: 👓 🔍
+  ear: 🎧 🎶
+  nose: 🌹 💨 🤧
+  mouth: 💋 🍽️ 💬
+  tooth: 🧚 🍬 😬
+  tongue: 🍦 😛
+  hand: 🧤 👏
+  finger: 💍 ➡️
+  foot: 🧦 👟
+  brain: 💡 🤔 🧟
+  heart: 💘 💓
+  bone: 🐕 💀

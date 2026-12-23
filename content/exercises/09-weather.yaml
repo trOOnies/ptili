@@ -1,0 +1,28 @@
+icon: ⛅
+title: {en: Weather and sky, es: El tiempo y el cielo}
+words:
+  - {key: sun, pic: ☀️, en: sun, es: el sol, it: il sole, fr: le soleil, de: die Sonne, pt: o sol, zh: 太阳 / tàiyáng, ja: 太陽 / たいよう (taiyō), ko: 해 / hae}
+  - {key: cloud, pic: ☁️, en: cloud, es: la nube, it: la nuvola, fr: le nuage, de: die Wolke, pt: a nuvem, zh: 云 / yún, ja: 雲 / くも (kumo), ko: 구름 / gureum}
+  - {key: rain, pic: 🌧️, en: rain, es: la lluvia, it: la pioggia, fr: la pluie, de: der Regen, pt: a chuva, zh: 雨 / yǔ, ja: 雨 / あめ (ame), ko: 비 / bi}
+  - {key: snow, pic: ❄️, en: snow, es: la nieve, it: la neve, fr: la neige, de: der Schnee, pt: a neve, zh: 雪 / xuě, ja: 雪 / ゆき (yuki), ko: 눈 / nun}
+  - {key: storm, pic: ⛈️, en: [storm, thunderstorm], es: la tormenta, it: [il temporale, la tempesta], fr: l'orage, de: das Gewitter, pt: a tempestade, zh: 暴风雨 / bàofēngyǔ, ja: 嵐 / あらし (arashi), ko: 폭풍 / pokpung}
+  - {key: lightning, pic: ⚡, en: lightning, es: [el rayo, el relámpago], it: il fulmine, fr: l'éclair, de: der Blitz, pt: [o raio, o relâmpago], zh: 闪电 / shǎndiàn, ja: 稲妻 / いなずま (inazuma), ko: 번개 / beongae}
+  - {key: wind, pic: 🌬️, en: wind, es: el viento, it: il vento, fr: le vent, de: der Wind, pt: o vento, zh: 风 / fēng, ja: 風 / かぜ (kaze), ko: 바람 / baram}
+  - {key: fog, pic: 🌫️, en: fog, es: la niebla, it: la nebbia, fr: le brouillard, de: der Nebel, pt: [a neblina, o nevoeiro], zh: 雾 / wù, ja: 霧 / きり (kiri), ko: 안개 / angae}
+  - {key: rainbow, pic: 🌈, en: rainbow, es: el arcoíris, it: l'arcobaleno, fr: l'arc-en-ciel, de: der Regenbogen, pt: o arco-íris, zh: 彩虹 / cǎihóng, ja: 虹 / にじ (niji), ko: 무지개 / mujigae}
+  - {key: tornado, pic: 🌪️, en: tornado, es: el tornado, it: il tornado, fr: la tornade, de: der Tornado, pt: o tornado, zh: 龙卷风 / lóngjuǎnfēng, ja: 竜巻 / たつまき (tatsumaki), ko: 토네이도 / toneido}
+  - {key: ice, pic: 🧊, en: ice, es: el hielo, it: il ghiaccio, fr: la glace, de: das Eis, pt: o gelo, zh: 冰 / bīng, ja: 氷 / こおり (kōri), ko: 얼음 / eoreum}
+  - {key: moon, pic: 🌙, en: moon, es: la luna, it: la luna, fr: la lune, de: der Mond, pt: a lua, zh: 月亮 / yuèliang, ja: 月 / つき (tsuki), ko: 달 / dal}
+  - {key: star, pic: ⭐, en: star, es: la estrella, it: la stella, fr: l'étoile, de: der Stern, pt: a estrela, zh: 星星 / xīngxing, ja: 星 / ほし (hoshi), ko: 별 / byeol}
+riddles:
+  sun: 🏖️ 🧴 😎
+  rain: ☂️ 💧
+  snow: ⛄ 🎿
+  lightning: 🔌 💥 ⛈️
+  wind: 🪁 🍃
+  fog: 🚗 👀 ❓
+  rainbow: 🌧️ + ☀️
+  tornado: 🌀 🏠 😵
+  ice: ⛸️ 🍹 🐧
+  moon: 🐺 🌃 👨‍🚀
+  star: 🌠 🎄 🔝

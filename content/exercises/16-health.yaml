@@ -1,0 +1,37 @@
+icon: 🤒
+title: {en: Illnesses and aches, es: Enfermedades y dolores}
+related: [body, moods]
+words:
+  - {key: headache, pic: "drawing:headache", en: [headache, a headache], es: el dolor de cabeza, it: il mal di testa, fr: le mal de tête, de: die Kopfschmerzen, pt: a dor de cabeça, zh: 头疼 / tóuténg, ja: 頭痛 / ずつう (zutsū), ko: 두통 / dutong}
+  - {key: toothache, pic: 🦷 ⚡, en: toothache, es: [el dolor de muelas, el dolor de dientes], it: il mal di denti, fr: le mal de dents, de: die Zahnschmerzen, pt: a dor de dente, zh: 牙疼 / yáténg, ja: 歯痛 / しつう (shitsū), ko: 치통 / chitong}
+  - {key: earache, pic: 👂 ⚡, en: earache, es: [el dolor de oído, el dolor de oídos], it: il mal d'orecchie, fr: [le mal d'oreille, le mal d'oreilles], de: die Ohrenschmerzen, pt: a dor de ouvido, zh: 耳朵疼 / ěrduoténg, ja: 耳の痛み / みみのいたみ (mimi no itami), ko: 귀앓이 / gwiari}
+  - {key: sore-throat, pic: "drawing:sore-throat", en: [sore throat, a sore throat], es: el dolor de garganta, it: il mal di gola, fr: le mal de gorge, de: die Halsschmerzen, pt: a dor de garganta, zh: 嗓子疼 / sǎngziténg, ja: 喉の痛み / のどのいたみ (nodo no itami), ko: 인후통 / inhutong}
+  - {key: stomach-ache, pic: "drawing:stomach-ache", en: [stomach ache, stomachache, tummy ache], es: [el dolor de estómago, el dolor de panza, el dolor de barriga], it: [il mal di stomaco, il mal di pancia], fr: [le mal de ventre, le mal d'estomac], de: [die Bauchschmerzen, die Magenschmerzen], pt: [a dor de barriga, a dor de estômago], zh: 肚子疼 / dùziténg, ja: 腹痛 / ふくつう (fukutsū), ko: 복통 / boktong}
+  - {key: backache, pic: "drawing:backache", en: [backache, back pain], es: el dolor de espalda, it: il mal di schiena, fr: le mal de dos, de: die Rückenschmerzen, pt: a dor nas costas, zh: 背疼 / bèiténg, ja: 腰痛 / ようつう (yōtsū), ko: 요통 / yotong}
+  - {key: fever, pic: 🤒, en: [fever, temperature, a temperature], es: la fiebre, it: la febbre, fr: la fièvre, de: das Fieber, pt: a febre, zh: 发烧 / fāshāo, ja: 熱 / ねつ (netsu), ko: 열 / yeol}
+  - {key: cold, pic: 🤧, en: [cold, a cold], es: [el resfriado, el resfrío], es-ES: [el resfriado, el catarro], it: il raffreddore, fr: le rhume, de: [die Erkältung, der Schnupfen], pt: [o resfriado, a gripe], zh: 感冒 / gǎnmào, ja: 風邪 / かぜ (kaze), ko: 감기 / gamgi}
+  - {key: cough, pic: 🗣️ 💨, en: [cough, a cough], es: la tos, it: la tosse, fr: la toux, de: der Husten, pt: a tosse, zh: 咳嗽 / késou, ja: 咳 / せき (seki), ko: 기침 / gichim}
+  - {key: nausea, pic: 🤢, en: [nausea, sickness], es: [las náuseas, la náusea], it: la nausea, fr: [la nausée, les nausées], de: die Übelkeit, pt: [o enjoo, a náusea], zh: 恶心 / ěxin, ja: 吐き気 / はきけ (hakike), ko: 메스꺼움 / meseukkeoum}
+  - {key: dizziness, pic: 😵, en: dizziness, es: [el mareo, los mareos], it: [le vertigini, il capogiro], fr: [le vertige, les vertiges], de: der Schwindel, pt: a tontura, zh: 头晕 / tóuyūn, ja: めまい / memai, ko: 어지럼증 / eojireomjeung}
+  - {key: allergy, pic: 🌸 🤧, en: allergy, es: la alergia, it: l'allergia, fr: l'allergie, de: die Allergie, pt: a alergia, zh: 过敏 / guòmǐn, ja: アレルギー / arerugī, ko: 알레르기 / allereugi}
+  - {key: burn, pic: 🔥 ✋, en: burn, es: la quemadura, it: [la scottatura, l'ustione], fr: la brûlure, de: die Verbrennung, pt: a queimadura, zh: 烧伤 / shāoshāng, ja: やけど / yakedo, ko: 화상 / hwasang}
+  - {key: cut, pic: 🔪 ☝️, en: cut, es: [el corte, la cortadura], it: il taglio, fr: la coupure, de: [die Schnittwunde, der Schnitt], pt: o corte, zh: 割伤 / gēshāng, ja: 切り傷 / きりきず (kirikizu), ko: 베인 상처 / bein sangcheo}
+  - {key: broken-bone, pic: 🦴 💥, en: [broken bone, fracture], es: [la fractura, el hueso roto], it: [la frattura, l'osso rotto], fr: [la fracture, l'os cassé], de: [der Knochenbruch, die Fraktur], pt: [a fratura, o osso quebrado], zh: 骨折 / gǔzhé, ja: 骨折 / こっせつ (kossetsu), ko: 골절 / goljeol}
+  - {key: insect-bite, pic: 🦟 💢, en: [insect bite, mosquito bite], es: [la picadura, la picadura de insecto], it: [la puntura d'insetto, la puntura], fr: [la piqûre d'insecte, la piqûre], de: der Insektenstich, pt: [a picada de inseto, a picada], zh: 虫咬 / chóngyǎo, ja: 虫刺され / むしさされ (mushisasare), ko: 벌레 물림 / beolle mullim}
+  - {key: insomnia, pic: 🌙 😳, en: insomnia, es: el insomnio, it: l'insonnia, fr: l'insomnie, de: die Schlaflosigkeit, pt: a insônia, zh: 失眠 / shīmián, ja: 不眠症 / ふみんしょう (fuminshō), ko: 불면증 / bulmyeonjeung}
+riddles:
+  headache: 📢 🥁 😖
+  toothache: 🍬 🍭 😬
+  sore-throat: 🎤 🏟️ 🔇
+  stomach-ache: 🍔 🍟 🍰 😖
+  backache: 📦 📦 😩
+  fever: 🌡️ 📈
+  cold: ❄️ 👃 🧻
+  nausea: 🚢 🌊 😵
+  dizziness: 🎠 🌀
+  allergy: 🥜 🐱 🚫
+  burn: 🍳 🖐️ 😖
+  cut: 🥕 🔪 😮
+  broken-bone: 🎿 💥 🏥
+  insect-bite: 🏕️ 🐝
+  insomnia: ☕ ☕ 🌃 🐑

@@ -1,0 +1,32 @@
+icon: 🥕
+title: {en: Vegetables, es: Verduras}
+related: [fruits, colors]
+words:
+  - {key: carrot, pic: 🥕, en: carrot, es: la zanahoria, it: la carota, fr: la carotte, de: [die Karotte, die Möhre], pt: a cenoura, zh: 胡萝卜 / húluóbo, ja: にんじん / ninjin, ko: 당근 / danggeun}
+  - {key: potato, pic: 🥔, en: potato, es: la papa, es-ES: la patata, it: la patata, fr: la pomme de terre, de: die Kartoffel, pt: a batata, zh: 土豆 / tǔdòu, ja: じゃがいも / jagaimo, ko: 감자 / gamja}
+  - {key: tomato, pic: 🍅, en: tomato, es: [el tomate, el jitomate], es-ES: el tomate, it: il pomodoro, fr: la tomate, de: die Tomate, pt: o tomate, zh: 西红柿 / xīhóngshì, ja: トマト / tomato, ko: 토마토 / tomato}
+  - {key: onion, pic: 🧅, en: onion, es: la cebolla, it: la cipolla, fr: l'oignon, de: die Zwiebel, pt: a cebola, zh: 洋葱 / yángcōng, ja: 玉ねぎ / たまねぎ (tamanegi), ko: 양파 / yangpa}
+  - {key: garlic, pic: 🧄, en: garlic, es: el ajo, it: l'aglio, fr: l'ail, de: der Knoblauch, pt: o alho, zh: 大蒜 / dàsuàn, ja: にんにく / ninniku, ko: 마늘 / maneul}
+  - {key: corn, pic: 🌽, en: [corn, sweetcorn, maize], es: [el maíz, el choclo, el elote], es-ES: el maíz, it: il mais, fr: le maïs, de: der Mais, pt: o milho, zh: 玉米 / yùmǐ, ja: とうもろこし / tōmorokoshi, ko: 옥수수 / oksusu}
+  - {key: broccoli, pic: 🥦, en: broccoli, es: el brócoli, it: [i broccoli, il broccolo], fr: le brocoli, de: der Brokkoli, pt: o brócolis, zh: 西兰花 / xīlánhuā, ja: ブロッコリー / burokkorī, ko: 브로콜리 / beurokolli}
+  - {key: lettuce, pic: 🥬, en: lettuce, es: la lechuga, it: la lattuga, fr: la laitue, de: der Kopfsalat, pt: a alface, zh: 生菜 / shēngcài, ja: レタス / retasu, ko: 상추 / sangchu}
+  - {key: cucumber, pic: 🥒, en: cucumber, es: el pepino, it: il cetriolo, fr: le concombre, de: die Gurke, pt: o pepino, zh: 黄瓜 / huángguā, ja: きゅうり / kyūri, ko: 오이 / oi}
+  - {key: aubergine, pic: 🍆, en: [aubergine, eggplant], es: la berenjena, it: la melanzana, fr: l'aubergine, de: die Aubergine, pt: a berinjela, zh: 茄子 / qiézi, ja: なす / nasu, ko: 가지 / gaji}
+  - {key: chilli, pic: 🌶️, en: [chilli, chili, chilli pepper], es: [el chile, el ají], es-ES: la guindilla, it: il peperoncino, fr: le piment, de: die Chilischote, pt: a pimenta, zh: 辣椒 / làjiāo, ja: 唐辛子 / とうがらし (tōgarashi), ko: 고추 / gochu}
+  - {key: mushroom, pic: 🍄, en: mushroom, es: [el hongo, el champiñón], es-ES: [la seta, el champiñón], it: il fungo, fr: le champignon, de: der Pilz, pt: o cogumelo, zh: 蘑菇 / mógu, ja: きのこ / kinoko, ko: 버섯 / beoseot}
+  - {key: pumpkin, pic: 🎃, en: pumpkin, es: [la calabaza, el zapallo], es-ES: la calabaza, it: la zucca, fr: [la citrouille, le potiron], de: der Kürbis, pt: a abóbora, zh: 南瓜 / nánguā, ja: かぼちゃ / kabocha, ko: 호박 / hobak}
+  - {key: avocado, pic: 🥑, en: avocado, es: [el aguacate, la palta], es-ES: el aguacate, it: l'avocado, fr: l'avocat, de: die Avocado, pt: o abacate, zh: 牛油果 / niúyóuguǒ, ja: アボカド / abokado, ko: 아보카도 / abokado}
+riddles:
+  carrot: 🐰 🧡 ⛄
+  potato: 🍟 🟤
+  tomato: 🍝 🔴 🍕
+  onion: 🔪 😭
+  garlic: 🧛 🚫
+  corn: 🍿 💛
+  broccoli: 🌳 🤏 🟢
+  lettuce: 🥗 🍔 🟢
+  aubergine: 🥚 🟣
+  chilli: 🌮 🔥 🥵
+  mushroom: 🌲 🌧️ ☂️
+  pumpkin: 👻 🕯️ 🧡
+  avocado: 🍞 🟢 🥣

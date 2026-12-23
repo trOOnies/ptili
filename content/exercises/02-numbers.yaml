@@ -1,0 +1,25 @@
+icon: 🔢
+title: {en: Numbers, es: Números}
+words:
+  - {key: n0, pic: "0", en: zero, es: cero, it: zero, fr: zéro, de: "null", pt: zero, zh: 零 / líng, ja: ゼロ / zero, ko: 영 / yeong}
+  - {key: n1, pic: "1", en: one, es: uno, it: uno, fr: un, de: eins, pt: um, zh: 一 / yī, ja: 一 / いち (ichi), ko: 일 / il}
+  - {key: n2, pic: "2", en: two, es: dos, it: due, fr: deux, de: zwei, pt: dois, zh: 二 / èr, ja: 二 / に (ni), ko: 이 / i}
+  - {key: n3, pic: "3", en: three, es: tres, it: tre, fr: trois, de: drei, pt: três, zh: 三 / sān, ja: 三 / さん (san), ko: 삼 / sam}
+  - {key: n4, pic: "4", en: four, es: cuatro, it: quattro, fr: quatre, de: vier, pt: quatro, zh: 四 / sì, ja: 四 / よん (yon), ko: 사 / sa}
+  - {key: n5, pic: "5", en: five, es: cinco, it: cinque, fr: cinq, de: fünf, pt: cinco, zh: 五 / wǔ, ja: 五 / ご (go), ko: 오 / o}
+  - {key: n6, pic: "6", en: six, es: seis, it: sei, fr: six, de: sechs, pt: seis, zh: 六 / liù, ja: 六 / ろく (roku), ko: 육 / yuk}
+  - {key: n7, pic: "7", en: seven, es: siete, it: sette, fr: sept, de: sieben, pt: sete, zh: 七 / qī, ja: 七 / なな (nana), ko: 칠 / chil}
+  - {key: n8, pic: "8", en: eight, es: ocho, it: otto, fr: huit, de: acht, pt: oito, zh: 八 / bā, ja: 八 / はち (hachi), ko: 팔 / pal}
+  - {key: n9, pic: "9", en: nine, es: nueve, it: nove, fr: neuf, de: neun, pt: nove, zh: 九 / jiǔ, ja: 九 / きゅう (kyū), ko: 구 / gu}
+  - {key: n10, pic: "10", en: ten, es: diez, it: dieci, fr: dix, de: zehn, pt: dez, zh: 十 / shí, ja: 十 / じゅう (jū), ko: 십 / sip}
+  - {key: n11, pic: "11", en: eleven, es: once, it: undici, fr: onze, de: elf, pt: onze, zh: 十一 / shíyī, ja: 十一 / じゅういち (jūichi), ko: 십일 / sibil}
+  - {key: n12, pic: "12", en: twelve, es: doce, it: dodici, fr: douze, de: zwölf, pt: doze, zh: 十二 / shí'èr, ja: 十二 / じゅうに (jūni), ko: 십이 / sibi}
+  - {key: n13, pic: "13", en: thirteen, es: trece, it: tredici, fr: treize, de: dreizehn, pt: treze, zh: 十三 / shísān, ja: 十三 / じゅうさん (jūsan), ko: 십삼 / sipsam}
+  - {key: n14, pic: "14", en: fourteen, es: catorce, it: quattordici, fr: quatorze, de: vierzehn, pt: [catorze, quatorze], zh: 十四 / shísì, ja: 十四 / じゅうよん (jūyon), ko: 십사 / sipsa}
+  - {key: n15, pic: "15", en: fifteen, es: quince, it: quindici, fr: quinze, de: fünfzehn, pt: quinze, zh: 十五 / shíwǔ, ja: 十五 / じゅうご (jūgo), ko: 십오 / sibo}
+  - {key: n16, pic: "16", en: sixteen, es: dieciséis, it: sedici, fr: seize, de: sechzehn, pt: dezesseis, zh: 十六 / shíliù, ja: 十六 / じゅうろく (jūroku), ko: 십육 / simnyuk}
+  - {key: n17, pic: "17", en: seventeen, es: diecisiete, it: diciassette, fr: dix-sept, de: siebzehn, pt: dezessete, zh: 十七 / shíqī, ja: 十七 / じゅうなな (jūnana), ko: 십칠 / sipchil}
+  - {key: n18, pic: "18", en: eighteen, es: dieciocho, it: diciotto, fr: dix-huit, de: achtzehn, pt: dezoito, zh: 十八 / shíbā, ja: 十八 / じゅうはち (jūhachi), ko: 십팔 / sippal}
+  - {key: n19, pic: "19", en: nineteen, es: diecinueve, it: diciannove, fr: dix-neuf, de: neunzehn, pt: dezenove, zh: 十九 / shíjiǔ, ja: 十九 / じゅうきゅう (jūkyū), ko: 십구 / sipgu}
+  - {key: n20, pic: "20", en: twenty, es: veinte, it: venti, fr: vingt, de: zwanzig, pt: vinte, zh: 二十 / èrshí, ja: 二十 / にじゅう (nijū), ko: 이십 / isip}
+sums: true

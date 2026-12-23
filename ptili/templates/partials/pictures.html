@@ -1,0 +1,18 @@
+{# A picture of an exercise: an emoji or number, a color, a flag or a drawing. ``label`` says
+   what it is in the learner's language; empty when there is text next to it that does. #}
+{% macro picture(pic, label='', lang='') %}
+{% set kind, _, name = pic.partition(':') %}
+{% if kind == 'flag' %}<img class="picture flag" src="{{ static_url('flags/' ~ name ~ '.svg') }}" alt="{{ label }}" {% if lang %}lang="{{ lang }}"{% endif %} width="96" height="64">
+{%- elif kind == 'drawing' %}<svg class="picture drawing" viewBox="0 0 48 48" {% if label %}role="img" aria-label="{{ label }}"{% if lang %} lang="{{ lang }}"{% endif %}{% else %}aria-hidden="true"{% endif %}>{{ drawings[name] | safe }}</svg>
+{%- elif pic.startswith('#') %}<svg class="picture color" viewBox="0 0 48 48" {% if label %}role="img" aria-label="{{ label }}"{% if lang %} lang="{{ lang }}"{% endif %}{% else %}aria-hidden="true"{% endif %}><rect x="2" y="2" width="44" height="44" rx="10" fill="{{ pic }}"/></svg>
+{%- else %}<span class="picture emoji" {% if label %}role="img" aria-label="{{ label }}"{% if lang %} lang="{{ lang }}"{% endif %}{% else %}aria-hidden="true"{% endif %}>{{ pic }}</span>
+{%- endif %}
+{% endmacro %}
+
+{# A word in the language being learned, with how to read it. #}
+{% macro term(word, lang) %}<span lang="{{ lang }}">{{ word.term }}</span>{% if word.reading %} <span class="term-reading" lang="{{ lang }}">{{ word.reading }}</span>{% endif %}{% endmacro %}
+
+{# "🇬🇧 → 🇮🇹": from the language the learner speaks to the one they learn. #}
+{% macro pair_flags(t, pair) %}
+<span class="side-label"><img class="flag small" src="{{ static_url('flags/' ~ pair.base ~ '.svg') }}" alt="" width="48" height="32"><span aria-hidden="true">→</span><img class="flag small" src="{{ static_url('flags/' ~ pair.target ~ '.svg') }}" alt="" width="48" height="32"> <span>{{ t('exercises.pair', base=t('lang.' ~ pair.base), target=t('lang.' ~ pair.target)) }}</span></span>
+{% endmacro %}

@@ -1,0 +1,24 @@
+icon: 🎨
+title: {en: Colours, es: Colores}
+related: [fruits, vegetables]
+words:
+  - {key: red, pic: "#d92b2b", en: red, es: rojo, it: rosso, fr: rouge, de: rot, pt: vermelho, zh: 红色 / hóngsè, ja: 赤 / あか (aka), ko: 빨간색 / ppalgansaek}
+  - {key: orange, pic: "#f58a1f", en: orange, es: [naranja, anaranjado], it: arancione, fr: orange, de: orange, pt: laranja, zh: 橙色 / chéngsè, ja: オレンジ色 / おれんじいろ (orenjiiro), ko: 주황색 / juhwangsaek}
+  - {key: yellow, pic: "#f7d417", en: yellow, es: amarillo, it: giallo, fr: jaune, de: gelb, pt: amarelo, zh: 黄色 / huángsè, ja: 黄色 / きいろ (kiiro), ko: 노란색 / noransaek}
+  - {key: green, pic: "#2e9e44", en: green, es: verde, it: verde, fr: vert, de: grün, pt: verde, zh: 绿色 / lǜsè, ja: 緑 / みどり (midori), ko: 초록색 / choroksaek}
+  - {key: light-blue, pic: "#8fd3f7", en: light blue, es: [celeste, azul claro], it: azzurro, fr: bleu clair, de: hellblau, pt: azul-claro, zh: 浅蓝色 / qiǎnlánsè, ja: 水色 / みずいろ (mizuiro), ko: 하늘색 / haneulsaek}
+  - {key: blue, pic: "#1d4fd1", en: blue, es: azul, it: blu, fr: bleu, de: blau, pt: azul, zh: 蓝色 / lánsè, ja: 青 / あお (ao), ko: 파란색 / paransaek}
+  - {key: purple, pic: "#7a35b5", en: purple, es: [morado, violeta], it: viola, fr: violet, de: lila, pt: roxo, zh: 紫色 / zǐsè, ja: 紫 / むらさき (murasaki), ko: 보라색 / borasaek}
+  - {key: pink, pic: "#f79ac0", en: pink, es: [rosa, rosado], it: rosa, fr: rose, de: rosa, pt: rosa, zh: 粉色 / fěnsè, ja: ピンク / pinku, ko: 분홍색 / bunhongsaek}
+  - {key: brown, pic: "#7b4a22", en: brown, es: [marrón, café], es-ES: marrón, it: marrone, fr: marron, de: braun, pt: marrom, zh: 棕色 / zōngsè, ja: 茶色 / ちゃいろ (chairo), ko: 갈색 / galsaek}
+  - {key: black, pic: "#111111", en: black, es: negro, it: nero, fr: noir, de: schwarz, pt: preto, zh: 黑色 / hēisè, ja: 黒 / くろ (kuro), ko: 검은색 / geomeunsaek}
+  - {key: grey, pic: "#8d8d8d", en: [grey, gray], es: gris, it: grigio, fr: gris, de: grau, pt: cinza, zh: 灰色 / huīsè, ja: 灰色 / はいいろ (haiiro), ko: 회색 / hoesaek}
+  - {key: white, pic: "#ffffff", en: white, es: blanco, it: bianco, fr: blanc, de: weiß, pt: branco, zh: 白色 / báisè, ja: 白 / しろ (shiro), ko: 하얀색 / hayansaek}
+mixes:
+  green: [blue, yellow]
+  orange: [red, yellow]
+  purple: [red, blue]
+  pink: [red, white]
+  grey: [black, white]
+  brown: [red, green]
+  light-blue: [blue, white]

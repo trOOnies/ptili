@@ -1,0 +1,35 @@
+icon: 🐾
+title: {en: Animals, es: Animales}
+words:
+  - {key: dog, pic: 🐶, en: dog, es: el perro, it: il cane, fr: le chien, de: der Hund, pt: o cachorro, zh: 狗 / gǒu, ja: 犬 / いぬ (inu), ko: 개 / gae}
+  - {key: cat, pic: 🐱, en: cat, es: el gato, it: il gatto, fr: le chat, de: die Katze, pt: o gato, zh: 猫 / māo, ja: 猫 / ねこ (neko), ko: 고양이 / goyangi}
+  - {key: horse, pic: 🐴, en: horse, es: el caballo, it: il cavallo, fr: le cheval, de: das Pferd, pt: o cavalo, zh: 马 / mǎ, ja: 馬 / うま (uma), ko: 말 / mal}
+  - {key: cow, pic: 🐮, en: cow, es: la vaca, it: la mucca, fr: la vache, de: die Kuh, pt: a vaca, zh: 牛 / niú, ja: 牛 / うし (ushi), ko: 소 / so}
+  - {key: pig, pic: 🐷, en: pig, es: [el cerdo, el chancho], es-ES: el cerdo, it: il maiale, fr: le cochon, de: das Schwein, pt: o porco, zh: 猪 / zhū, ja: 豚 / ぶた (buta), ko: 돼지 / dwaeji}
+  - {key: hen, pic: 🐔, en: [hen, chicken], es: la gallina, it: la gallina, fr: la poule, de: [das Huhn, die Henne], pt: a galinha, zh: 鸡 / jī, ja: 鶏 / にわとり (niwatori), ko: 닭 / dak}
+  - {key: mouse, pic: 🐭, en: mouse, es: el ratón, it: il topo, fr: la souris, de: die Maus, pt: o rato, zh: 老鼠 / lǎoshǔ, ja: ねずみ / nezumi, ko: 쥐 / jwi}
+  - {key: rabbit, pic: 🐰, en: rabbit, es: el conejo, it: il coniglio, fr: le lapin, de: das Kaninchen, pt: o coelho, zh: 兔子 / tùzi, ja: うさぎ / usagi, ko: 토끼 / tokki}
+  - {key: bear, pic: 🐻, en: bear, es: el oso, it: l'orso, fr: l'ours, de: der Bär, pt: o urso, zh: 熊 / xióng, ja: 熊 / くま (kuma), ko: 곰 / gom}
+  - {key: lion, pic: 🦁, en: lion, es: el león, it: il leone, fr: le lion, de: der Löwe, pt: o leão, zh: 狮子 / shīzi, ja: ライオン / raion, ko: 사자 / saja}
+  - {key: monkey, pic: 🐵, en: monkey, es: el mono, it: la scimmia, fr: le singe, de: der Affe, pt: o macaco, zh: 猴子 / hóuzi, ja: 猿 / さる (saru), ko: 원숭이 / wonsungi}
+  - {key: elephant, pic: 🐘, en: elephant, es: el elefante, it: l'elefante, fr: l'éléphant, de: der Elefant, pt: o elefante, zh: 大象 / dàxiàng, ja: 象 / ぞう (zō), ko: 코끼리 / kokkiri}
+  - {key: fish, pic: 🐟, en: fish, es: el pez, it: il pesce, fr: le poisson, de: der Fisch, pt: o peixe, zh: 鱼 / yú, ja: 魚 / さかな (sakana), ko: 물고기 / mulgogi}
+  - {key: bird, pic: 🐦, en: bird, es: el pájaro, it: l'uccello, fr: l'oiseau, de: der Vogel, pt: o pássaro, zh: 鸟 / niǎo, ja: 鳥 / とり (tori), ko: 새 / sae}
+  - {key: snake, pic: 🐍, en: snake, es: [la serpiente, la víbora], it: il serpente, fr: le serpent, de: die Schlange, pt: a cobra, zh: 蛇 / shé, ja: 蛇 / へび (hebi), ko: 뱀 / baem}
+  - {key: frog, pic: 🐸, en: frog, es: la rana, it: la rana, fr: la grenouille, de: der Frosch, pt: [o sapo, a rã], zh: 青蛙 / qīngwā, ja: かえる / kaeru, ko: 개구리 / gaeguri}
+  - {key: butterfly, pic: 🦋, en: butterfly, es: la mariposa, it: la farfalla, fr: le papillon, de: der Schmetterling, pt: a borboleta, zh: 蝴蝶 / húdié, ja: 蝶 / ちょう (chō), ko: 나비 / nabi}
+riddles:
+  dog: 🦴 🏠 🎾
+  cat: 🧶 🥛 😼
+  horse: 🤠 🏇 🌾
+  cow: 🥛 🌱 🔔
+  hen: 🥚 🌽
+  mouse: 🧀 🕳️
+  rabbit: 🥕 🎩 🐣
+  bear: 🍯 🌲 💤
+  lion: 👑 🌍 🦓
+  monkey: 🍌 🌴
+  fish: 🎣 🌊
+  bird: 🎵 🌳 🥚
+  frog: 👑 💋 🟢
+  butterfly: 🐛 ➡️ 🌸

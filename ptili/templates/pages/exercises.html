@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import lang_title %}
+{% from "partials/pictures.html" import pair_flags %}
+{% block title %}{{ t('nav.exercises') }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>{{ t('exercises.title') }}</h1>
+  <p class="muted">{{ t('exercises.subtitle') }}</p>
+</div>
+
+{% if not exact %}<p class="notice bad" role="status">{{ t('exercises.other_pair') }}</p>{% endif %}
+
+<form method="get" action="/exercises" class="panel pair-form" id="pair-form" aria-label="{{ t('exercises.languages') }}">
+  <div class="field">
+    <label for="pair-from">{{ t('exercises.from') }}</label>
+    <select id="pair-from" name="from">
+      {% for code in bases %}<option value="{{ code }}" {% if code == pair.base %}selected{% endif %}>{{ lang_title(t, code) }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="field">
+    <label for="pair-to">{{ t('exercises.to') }}</label>
+    {# data-from: the languages it can be learned from. pair.js hides the ones that don't fit. #}
+    <select id="pair-to" name="to">
+      {% for target, group in courses | groupby('target_lang') %}<option value="{{ target }}" data-from="{{ group | map(attribute='base_lang') | join(' ') }}" {% if target == pair.target %}selected{% endif %}>{{ lang_title(t, target) }}</option>{% endfor %}
+    </select>
+  </div>
+  <button class="button" type="submit">{{ t('exercises.change') }}</button>
+</form>
+
+<section class="stack" aria-labelledby="topics-title">
+  <div class="page-head">
+    <h2 id="topics-title">{{ t('exercises.topics') }}</h2>
+    <p>{{ pair_flags(t, pair) }}</p>
+  </div>
+  <ul class="course-tiles">
+    {% for name, topic in topics.items() %}
+    {% set all = activities(topic) %}
+    {% set played = best.get(name, {}) %}
+    <li>
+      <a class="course-tile" href="/exercises/{{ name }}?from={{ pair.base }}&amp;to={{ pair.target }}">
+        <span class="topic-icon" aria-hidden="true">{{ topic.icon }}</span>
+        <span class="course-tile-name">{{ topic.title[locale] }}</span>
+        <span class="small muted">{% if played %}{{ t('exercises.played', done=played | length, total=all | length) }}{% else %}{{ count('exercises.words', topic.words | length) }}{% endif %}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ static_url('js/pair.js') }}" nonce="{{ nonce }}"></script>
+{% endblock %}

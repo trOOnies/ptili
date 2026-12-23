@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "partials/pictures.html" import pair_flags, picture, term %}
+{% block title %}{{ topic.title[locale] }} · {{ t('nav.exercises') }}{% endblock %}
+{% block content %}
+{% set pair_query = 'from=' ~ pair.base ~ '&to=' ~ pair.target %}
+<div class="page-head">
+  <nav aria-label="{{ t('nav.breadcrumb') }}" class="small"><a href="/exercises?{{ pair_query }}">{{ t('nav.exercises') }}</a></nav>
+  <h1><span aria-hidden="true">{{ topic.icon }}</span> {{ topic.title[locale] }}</h1>
+  <p>{{ pair_flags(t, pair) }}</p>
+</div>
+
+<section class="stack" aria-labelledby="activities-title">
+  <h2 id="activities-title">{{ t('exercises.choose') }}</h2>
+  <ul class="grid">
+    {% for activity in activities %}
+    <li class="panel activity">
+      <h3><a href="/exercises/{{ name }}/{{ activity }}?{{ pair_query }}">{{ t('exercises.' ~ activity) }}</a></h3>
+      <p class="muted">{{ t('exercises.' ~ activity ~ '_help') }}</p>
+      {% if activity in best %}<p class="small"><span class="done-mark" aria-hidden="true">✓</span> {{ t('exercises.best', percent=best[activity]) }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<details class="panel topic-words">
+  <summary>{{ t('exercises.see_words') }} ({{ words | length }})</summary>
+  <ul class="word-list">
+    {% for word in words %}
+    <li>{{ picture(word.pic) }} <span><strong>{{ term(word, pair.target) }}</strong><br><span class="muted" lang="{{ pair.base }}">{{ word.meaning }}</span></span></li>
+    {% endfor %}
+  </ul>
+</details>
+{% endblock %}

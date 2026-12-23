@@ -44,6 +44,10 @@ lists the courses taught in your interface language.
   Japanese and Korean you can type the romanization instead of the native script.
 - **Multiple choice** quizzes.
 - **Weak words**: practise only the words you keep forgetting.
+- **Exercises tab**: short games by topic (colours, fruits, vegetables, clothes, moods,
+  countries, sports, physical exercise, illnesses, animals, jobs and more), for any pair of
+  languages that has a course: find the picture, matching pairs, odd one out, emoji riddles,
+  mixing colours, sums and spelling. They don't affect your courses.
 - **Grammar lessons** for each unit, written in the course's teaching language.
 - **Dashboard** with your progress in each course and overall: activity calendar, words
   started, accuracy by week and how well you know your words.
@@ -78,13 +82,13 @@ Run `make seed` again whenever the content files change; your progress is kept.
 ```
 ptili/            the app
   models.py       database tables
-  services/       spaced repetition, grading, study queue, placement test, progress,
+  services/       spaced repetition, grading, study queue, placement test, exercises, progress,
                   content loader
   routes/         pages and study sessions
   templates/      Jinja2 templates
   static/         CSS and JS
   locales/        interface strings (en, es)
-content/          the courses and shared cards, as YAML and Markdown files
+content/          the courses, shared cards and exercises, as YAML and Markdown files
 migrations/       Alembic migrations
 tests/
 ```
@@ -171,10 +175,32 @@ summary: The two most important verbs.
 Markdown here. Tables are supported; raw HTML is not.
 ```
 
+### Exercises
+
+Each topic is a file in `content/exercises/`, ordered by its number, with its words in every
+language that has a course. All its exercises are made from them:
+
+```yaml
+icon: 🍓
+title: {en: Fruits, es: Frutas}       # in each interface language
+related: [vegetables, colors]         # not used as the "odd one out", as they could fit
+words:
+  # The picture is an emoji, a "#rrggbb" color, flag:<file> or drawing:<name>
+  # (ptili/services/drawings.py). After " / " goes how to read the word. A list has other
+  # accepted answers, and a regional code overrides its language.
+  - {key: apple, pic: 🍎, en: apple, es: la manzana, zh: 苹果 / píngguǒ, ...}
+  - {key: peach, pic: 🍑, en: peach, es: [el durazno, el melocotón], es-ES: el melocotón, ...}
+riddles:                              # clues; or "mixes" of two colors, or "sums: true"
+  apple: 📅 🚫 👩‍⚕️
+```
+
+The app reads these files when it starts: restart it to see your changes.
+
 Check your changes with `make check-content`, then load them with `make seed`.
 
 To add a language, add it to `content/languages.yaml`, add its interface name (`lang.<code>`)
-to `ptili/locales/*.json`, and add its flag as `ptili/static/flags/<code>.svg`. A regional
+to `ptili/locales/*.json`, add its flag as `ptili/static/flags/<code>.svg`, and add its words
+to `content/exercises/`. A regional
 variant takes a BCP 47 code such as `es-ES` or `es-419`, and shares its language's answer
 checking.
 

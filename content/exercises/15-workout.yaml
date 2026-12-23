@@ -1,0 +1,37 @@
+icon: 🏋️
+title: {en: Physical exercise, es: Ejercicio físico}
+related: [sports]
+words:
+  - {key: running, pic: 🏃, en: running, es: correr, it: [la corsa, correre], fr: [la course, la course à pied, courir], de: [das Laufen, laufen, joggen], pt: [a corrida, correr], zh: 跑步 / pǎobù, ja: ランニング / ranningu, ko: 달리기 / dalligi}
+  - {key: walking, pic: 🚶, en: walking, es: caminar, it: [la camminata, camminare], fr: [la marche, marcher], de: [das Gehen, gehen], pt: [a caminhada, caminhar], zh: 走路 / zǒulù, ja: ウォーキング / wōkingu, ko: 걷기 / geotgi}
+  - {key: swimming, pic: 🏊, en: swimming, es: [la natación, nadar], it: [il nuoto, nuotare], fr: [la natation, nager], de: [das Schwimmen, schwimmen], pt: [a natação, nadar], zh: 游泳 / yóuyǒng, ja: 水泳 / すいえい (suiei), ko: 수영 / suyeong}
+  - {key: cycling, pic: 🚴, en: cycling, es: [el ciclismo, andar en bicicleta], it: [il ciclismo, andare in bicicletta], fr: [le cyclisme, le vélo], de: [das Radfahren, Rad fahren], pt: [o ciclismo, andar de bicicleta], zh: 骑自行车 / qí zìxíngchē, ja: サイクリング / saikuringu, ko: 자전거 타기 / jajeongeo tagi}
+  - {key: weightlifting, pic: 🏋️, en: [weightlifting, weight lifting, weight training], es: [el levantamiento de pesas, las pesas], it: [il sollevamento pesi, i pesi], fr: [l'haltérophilie, la musculation], de: [das Gewichtheben, das Krafttraining], pt: [o levantamento de peso, a musculação], zh: 举重 / jǔzhòng, ja: 重量挙げ / じゅうりょうあげ (jūryōage), ko: 역도 / yeokdo}
+  - {key: yoga, pic: 🧘, en: yoga, es: el yoga, it: lo yoga, fr: le yoga, de: das Yoga, pt: a ioga, zh: 瑜伽 / yújiā, ja: ヨガ / yoga, ko: 요가 / yoga}
+  - {key: climbing, pic: 🧗, en: [climbing, rock climbing], es: [la escalada, escalar], it: [l'arrampicata, arrampicare], fr: [l'escalade, grimper], de: [das Klettern, klettern], pt: [a escalada, escalar], zh: 攀岩 / pānyán, ja: クライミング / kuraimingu, ko: 암벽 등반 / ambyeok deungban}
+  - {key: dancing, pic: 💃, en: [dancing, dance], es: [el baile, bailar], it: [il ballo, la danza, ballare], fr: [la danse, danser], de: [das Tanzen, tanzen], pt: [a dança, dançar], zh: 跳舞 / tiàowǔ, ja: ダンス / dansu, ko: 춤 / chum}
+  - {key: rowing, pic: 🚣, en: rowing, es: [el remo, remar], it: [il canottaggio, remare], fr: [l'aviron, ramer], de: [das Rudern, rudern], pt: [o remo, remar], zh: 划船 / huáchuán, ja: ボート漕ぎ / ボートこぎ (bōtokogi), ko: 조정 / jojeong}
+  - {key: skipping, pic: "drawing:skipping", en: [skipping, skipping rope, jump rope], es: [saltar la cuerda, saltar la soga], es-ES: [saltar a la comba, saltar la comba], it: saltare la corda, fr: [la corde à sauter, sauter à la corde], de: [das Seilspringen, Seil springen], pt: pular corda, zh: 跳绳 / tiàoshéng, ja: 縄跳び / なわとび (nawatobi), ko: 줄넘기 / julleomgi}
+  - {key: push-ups, pic: "drawing:push-ups", en: [push-ups, press-ups, push-up], es: [las flexiones de brazos, las flexiones, las lagartijas], es-ES: las flexiones, it: [le flessioni, i piegamenti], fr: les pompes, de: [die Liegestütze, der Liegestütz], pt: [as flexões, a flexão], zh: 俯卧撑 / fǔwòchēng, ja: 腕立て伏せ / うでたてふせ (udetatefuse), ko: 팔굽혀펴기 / palgupyeopyeogi}
+  - {key: sit-ups, pic: "drawing:sit-ups", en: [sit-ups, crunches, sit-up], es: [los abdominales, las abdominales], it: gli addominali, fr: les abdominaux, de: die Sit-ups, pt: [os abdominais, o abdominal], zh: 仰卧起坐 / yǎngwò qǐzuò, ja: 腹筋運動 / ふっきんうんどう (fukkin undō), ko: 윗몸 일으키기 / winmom ireukigi}
+  - {key: pull-ups, pic: "drawing:pull-ups", en: [pull-ups, chin-ups, pull-up], es: [las dominadas, las barras], es-ES: las dominadas, it: le trazioni, fr: les tractions, de: die Klimmzüge, pt: [a barra fixa, as barras], zh: 引体向上 / yǐntǐ xiàngshàng, ja: 懸垂 / けんすい (kensui), ko: 턱걸이 / teokgeori}
+  - {key: squats, pic: "drawing:squats", en: [squats, squat], es: [las sentadillas, la sentadilla], it: gli squat, fr: les squats, de: die Kniebeugen, pt: [os agachamentos, o agachamento], zh: 深蹲 / shēndūn, ja: スクワット / sukuwatto, ko: 스쿼트 / seukwoteu}
+  - {key: plank, pic: "drawing:plank", en: plank, es: [la plancha, la tabla], it: il plank, fr: [la planche, le gainage], de: [der Unterarmstütz, die Planke, der Plank], pt: a prancha, zh: 平板支撑 / píngbǎn zhīchēng, ja: プランク / puranku, ko: 플랭크 / peullaengkeu}
+  - {key: lunges, pic: "drawing:lunges", en: [lunges, lunge], es: [las estocadas, las zancadas], es-ES: las zancadas, it: gli affondi, fr: les fentes, de: die Ausfallschritte, pt: [os afundos, o afundo], zh: 弓步蹲 / gōngbùdūn, ja: ランジ / ranji, ko: 런지 / reonji}
+  - {key: jumping-jacks, pic: "drawing:jumping-jacks", en: [jumping jacks, star jumps], es: [los saltos de tijera, los saltos de estrella], it: i jumping jack, fr: [les jumping jacks, les sauts avec écart], de: [die Hampelmänner, der Hampelmann], pt: os polichinelos, zh: 开合跳 / kāihétiào, ja: ジャンピングジャック / janpingu jakku, ko: 팔 벌려 뛰기 / pal beollyeo ttwigi}
+  - {key: stretching, pic: "drawing:stretching", en: [stretching, stretches], es: [el estiramiento, los estiramientos, estirar], it: lo stretching, fr: [les étirements, le stretching], de: [das Dehnen, dehnen], pt: [o alongamento, alongar], zh: 拉伸 / lāshēn, ja: ストレッチ / sutoretchi, ko: 스트레칭 / seuteureching}
+riddles:
+  running: 👟 💨
+  walking: 🐕 🌳 🐢
+  swimming: 🥽 🌊
+  cycling: 🔔 ⛑️ 🛣️
+  weightlifting: 💪 🥇 😤
+  yoga: 😌 🌅 🕉️
+  climbing: ⛰️ 🖐️ ⬆️
+  dancing: 🎵 👠
+  rowing: 🌊 ↔️ 💪
+  skipping: 〰️ ⤴️ 👣
+  pull-ups: 🐒 💪 ⬆️
+  squats: 🚫 🪑 🦵
+  plank: ⏱️ 😐 ➖
+  stretching: 🐈 🌅 🙆

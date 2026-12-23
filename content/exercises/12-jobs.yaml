@@ -1,0 +1,36 @@
+icon: 🧑‍🔧
+title: {en: Jobs, es: Profesiones}
+words:
+  - {key: doctor, pic: 👨‍⚕️, en: doctor, es: [el médico, la médica, el doctor, la doctora], it: [il medico, il dottore, la dottoressa], fr: [le médecin, le docteur], de: [der Arzt, die Ärztin], pt: [o médico, a médica], zh: 医生 / yīshēng, ja: 医者 / いしゃ (isha), ko: 의사 / uisa}
+  - {key: teacher, pic: 👩‍🏫, en: teacher, es: [la maestra, el maestro, la profesora, el profesor], it: [l'insegnante, la maestra, il maestro, la professoressa, il professore], fr: [la professeure, le professeur, la prof], de: [die Lehrerin, der Lehrer], pt: [a professora, o professor], zh: 老师 / lǎoshī, ja: 先生 / せんせい (sensei), ko: 선생님 / seonsaengnim}
+  - {key: police-officer, pic: 👮, en: police officer, es: [el policía, la policía], it: [il poliziotto, la poliziotta], fr: [le policier, la policière], de: [der Polizist, die Polizistin], pt: [o policial, a policial], zh: 警察 / jǐngchá, ja: 警察官 / けいさつかん (keisatsukan), ko: 경찰관 / gyeongchalgwan}
+  - {key: firefighter, pic: 👨‍🚒, en: [firefighter, fireman], es: [el bombero, la bombera], it: [il pompiere, il vigile del fuoco], fr: [le pompier, la pompière], de: [der Feuerwehrmann, die Feuerwehrfrau], pt: [o bombeiro, a bombeira], zh: 消防员 / xiāofángyuán, ja: 消防士 / しょうぼうし (shōbōshi), ko: 소방관 / sobanggwan}
+  - {key: cook, pic: 👨‍🍳, en: [cook, chef], es: [el cocinero, la cocinera], it: [il cuoco, la cuoca], fr: [le cuisinier, la cuisinière], de: [der Koch, die Köchin], pt: [o cozinheiro, a cozinheira], zh: 厨师 / chúshī, ja: 料理人 / りょうりにん (ryōrinin), ko: 요리사 / yorisa}
+  - {key: farmer, pic: 👩‍🌾, en: farmer, es: [la agricultora, el agricultor, la granjera, el granjero], it: [la contadina, il contadino, l'agricoltore], fr: [l'agricultrice, l'agriculteur, la fermière, le fermier], de: [die Bäuerin, der Bauer, die Landwirtin, der Landwirt], pt: [a agricultora, o agricultor, a fazendeira, o fazendeiro], zh: 农民 / nóngmín, ja: 農家 / のうか (nōka), ko: 농부 / nongbu}
+  - {key: painter, pic: 👩‍🎨, en: [painter, artist], es: [la pintora, el pintor], it: [la pittrice, il pittore], fr: [la peintre, le peintre], de: [die Malerin, der Maler], pt: [a pintora, o pintor], zh: 画家 / huàjiā, ja: 画家 / がか (gaka), ko: 화가 / hwaga}
+  - {key: pilot, pic: 👨‍✈️, en: pilot, es: [el piloto, la piloto], it: [il pilota, la pilota], fr: [le pilote, la pilote], de: [der Pilot, die Pilotin], pt: [o piloto, a piloto], zh: 飞行员 / fēixíngyuán, ja: パイロット / pairotto, ko: 조종사 / jojongsa}
+  - {key: astronaut, pic: 👩‍🚀, en: astronaut, es: [la astronauta, el astronauta], it: [l'astronauta], fr: [l'astronaute], de: [die Astronautin, der Astronaut], pt: [a astronauta, o astronauta], zh: 宇航员 / yǔhángyuán, ja: 宇宙飛行士 / うちゅうひこうし (uchūhikōshi), ko: 우주비행사 / ujubihaengsa}
+  - {key: judge, pic: 👨‍⚖️, en: judge, es: [el juez, la jueza, la juez], it: [il giudice, la giudice], fr: [le juge, la juge], de: [der Richter, die Richterin], pt: [o juiz, a juíza], zh: 法官 / fǎguān, ja: 裁判官 / さいばんかん (saibankan), ko: 판사 / pansa}
+  - {key: scientist, pic: 👩‍🔬, en: scientist, es: [la científica, el científico], it: [la scienziata, lo scienziato], fr: [la scientifique, le scientifique], de: [die Wissenschaftlerin, der Wissenschaftler], pt: [a cientista, o cientista], zh: 科学家 / kēxuéjiā, ja: 科学者 / かがくしゃ (kagakusha), ko: 과학자 / gwahakja}
+  - {key: mechanic, pic: 👨‍🔧, en: mechanic, es: [el mecánico, la mecánica], it: [il meccanico, la meccanica], fr: [le mécanicien, la mécanicienne], de: [der Mechaniker, die Mechanikerin], pt: [o mecânico, a mecânica], zh: 机械师 / jīxièshī, ja: 整備士 / せいびし (seibishi), ko: 정비사 / jeongbisa}
+  - {key: singer, pic: 👩‍🎤, en: singer, es: [la cantante, el cantante], it: [la cantante, il cantante], fr: [la chanteuse, le chanteur], de: [die Sängerin, der Sänger], pt: [a cantora, o cantor], zh: 歌手 / gēshǒu, ja: 歌手 / かしゅ (kashu), ko: 가수 / gasu}
+  - {key: builder, pic: 👷, en: [builder, construction worker], es: [el albañil, la albañil], it: [il muratore, la muratrice], fr: [le maçon, la maçonne], de: [der Bauarbeiter, die Bauarbeiterin], pt: [o pedreiro, a pedreira], zh: 建筑工人 / jiànzhù gōngrén, ja: 大工 / だいく (daiku), ko: 건설 노동자 / geonseol nodongja}
+  - {key: detective, pic: 🕵️, en: detective, es: [el detective, la detective], it: [il detective, l'investigatore], fr: [le détective, la détective], de: [der Detektiv, die Detektivin], pt: [o detetive, a detetive], zh: 侦探 / zhēntàn, ja: 探偵 / たんてい (tantei), ko: 탐정 / tamjeong}
+  - {key: programmer, pic: 👩‍💻, en: [programmer, developer], es: [la programadora, el programador], it: [la programmatrice, il programmatore], fr: [la programmeuse, le programmeur, la développeuse, le développeur], de: [die Programmiererin, der Programmierer], pt: [a programadora, o programador], zh: 程序员 / chéngxùyuán, ja: プログラマー / puroguramā, ko: 프로그래머 / peurogeuraemeo}
+riddles:
+  doctor: 💊 💉 🏥
+  teacher: 📚 🍎 🏫
+  police-officer: 🚓 🚨
+  firefighter: 🔥 🧯
+  cook: 🍳 🔪 🧂
+  farmer: 🌽 🐄 🚜
+  painter: 🖌️ 🖼️
+  pilot: ✈️ ☁️
+  astronaut: 🌕 🚀
+  judge: ⚖️ 🔨
+  scientist: 🧪 🔬
+  mechanic: 🚗 🔧
+  singer: 🎤 🎶
+  builder: 🧱 🏗️
+  detective: 🔍 👣
+  programmer: 💻 🐛 ☕

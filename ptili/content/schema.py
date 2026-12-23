@@ -7,6 +7,7 @@ Layout::
     content/courses/<slug>/units/<unit-key>.yaml      # sorted by file name
     content/courses/<slug>/lessons/<lesson-key>.md    # YAML front matter + Markdown
     content/shared/<name>/<unit-key>.yaml             # cards used by several courses
+    content/exercises/<nn>-<topic>.yaml               # words and riddles, in every language
 """
 
 import re
@@ -16,6 +17,7 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from ptili.languages import CLUE_RE, base_language, keys_for, pick, pick_all
+from ptili.services.drawings import DRAWINGS
 
 KEY_RE = r"^[a-z0-9][a-z0-9-]*$"
 # A language, optionally with a region (BCP 47): "es", "es-ES", "es-419".
@@ -200,3 +202,78 @@ class LessonFrontMatter(_Strict):
     title: str
     unit: str = Field(pattern=KEY_RE, description="Key of the unit the lesson belongs to.")
     summary: str = ""
+
+
+def _split_reading(text: str) -> tuple[str, str]:
+    """'苹果 / píngguǒ' -> ('苹果', 'píngguǒ')."""
+    text, _, reading = text.partition(" / ")
+    return text.strip(), reading.strip()
+
+
+class ExerciseWord(_Strict):
+    """A word with its picture and its text in every language that has a course.
+
+    Each language is a field, like in shared cards. The main text may be followed by how to
+    read it: ``{key: apple, pic: 🍎, en: apple, zh: 苹果 / píngguǒ, ...}``.
+    """
+
+    key: str = Field(pattern=KEY_RE)
+    # An emoji or number, a "#rrggbb" color, "flag:<file>" or "drawing:<name>".
+    pic: str = Field(min_length=1)
+    texts: dict[str, list[str]]
+    readings: dict[str, str] = {}
+
+    @model_validator(mode="before")
+    @classmethod
+    def _collect_texts(cls, data: object) -> object:
+        if not isinstance(data, dict) or "texts" in data:
+            return data
+        rest, texts, readings = {}, {}, {}
+        for name, value in data.items():
+            if name in cls.model_fields or not re.match(LANG_RE, str(name)):
+                rest[name] = value
+                continue
+            values = value if isinstance(value, list) else [value]
+            pairs = [_split_reading(str(v)) for v in values]
+            texts[name] = [text for text, _ in pairs]
+            if pairs and pairs[0][1]:
+                readings[name] = pairs[0][1]
+        return {**rest, "texts": texts, "readings": readings}
+
+    @model_validator(mode="after")
+    def _check(self) -> "ExerciseWord":
+        if any(not values or not all(values) for values in self.texts.values()):
+            raise ValueError("texts must not be blank")
+        kind, _, name = self.pic.partition(":")
+        if kind == "drawing" and name not in DRAWINGS:
+            raise ValueError(f"unknown drawing {name!r}")
+        return self
+
+
+class ExerciseFile(_Strict):
+    icon: str
+    # In each interface language.
+    title: dict[str, str]
+    words: list[ExerciseWord] = Field(min_length=10)
+    # Topics whose words could also belong here: not used as the odd one out.
+    related: list[str] = []
+    # One of these. Clues in emojis, by the word they lead to.
+    riddles: dict[str, str] = {}
+    # The two colors that make another one.
+    mixes: dict[str, tuple[str, str]] = {}
+    # Sums with the topic's words, which are numbers.
+    sums: bool = False
+
+    @model_validator(mode="after")
+    def _check(self) -> "ExerciseFile":
+        keys = [word.key for word in self.words]
+        if len(set(keys)) != len(keys):
+            raise ValueError("two words have the same key")
+        used = {*self.riddles, *self.mixes, *(k for pair in self.mixes.values() for k in pair)}
+        if unknown := sorted(used - set(keys)):
+            raise ValueError(f"unknown words {unknown}")
+        if [bool(self.riddles), bool(self.mixes), self.sums].count(True) != 1:
+            raise ValueError("a topic needs riddles, mixes or sums")
+        if self.sums and not all(word.pic.isdecimal() for word in self.words):
+            raise ValueError("sums need a number as the picture of every word")
+        return self

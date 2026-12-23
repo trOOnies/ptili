@@ -1,0 +1,34 @@
+icon: 👕
+title: {en: Clothes, es: Ropa}
+words:
+  - {key: t-shirt, pic: 👕, en: T-shirt, es: [la camiseta, la remera, la playera], es-ES: la camiseta, it: la maglietta, fr: le tee-shirt, de: das T-Shirt, pt: a camiseta, zh: T恤 / T xù, ja: Tシャツ / tīshatsu, ko: 티셔츠 / tisyeocheu}
+  - {key: trousers, pic: 👖, en: [trousers, jeans, pants], es: [el pantalón, los pantalones], it: i pantaloni, fr: le pantalon, de: die Hose, pt: a calça, zh: 裤子 / kùzi, ja: ズボン / zubon, ko: 바지 / baji}
+  - {key: shorts, pic: 🩳, en: shorts, es: [los shorts, el pantalón corto], es-ES: [los pantalones cortos, el pantalón corto], it: i pantaloncini, fr: le short, de: die kurze Hose, pt: [o short, a bermuda], zh: 短裤 / duǎnkù, ja: 短パン / たんぱん (tanpan), ko: 반바지 / banbaji}
+  - {key: dress, pic: 👗, en: dress, es: el vestido, it: il vestito, fr: la robe, de: das Kleid, pt: o vestido, zh: 连衣裙 / liányīqún, ja: ワンピース / wanpīsu, ko: 원피스 / wonpiseu}
+  - {key: coat, pic: 🧥, en: [coat, jacket], es: [el abrigo, la chaqueta], it: [il cappotto, la giacca], fr: [le manteau, la veste], de: [der Mantel, die Jacke], pt: [o casaco, a jaqueta], zh: 外套 / wàitào, ja: コート / kōto, ko: 코트 / koteu}
+  - {key: socks, pic: 🧦, en: socks, es: [las medias, los calcetines], es-ES: los calcetines, it: i calzini, fr: les chaussettes, de: die Socken, pt: as meias, zh: 袜子 / wàzi, ja: 靴下 / くつした (kutsushita), ko: 양말 / yangmal}
+  - {key: shoes, pic: 👞, en: [shoes, shoe], es: [los zapatos, el zapato], it: [le scarpe, la scarpa], fr: [les chaussures, la chaussure], de: [die Schuhe, der Schuh], pt: [os sapatos, o sapato], zh: 皮鞋 / píxié, ja: 革靴 / かわぐつ (kawagutsu), ko: 구두 / gudu}
+  - {key: trainers, pic: 👟, en: [trainers, sneakers], es: [las zapatillas, los tenis], es-ES: las zapatillas, it: le scarpe da ginnastica, fr: les baskets, de: die Turnschuhe, pt: [o tênis, os tênis], zh: 运动鞋 / yùndòngxié, ja: スニーカー / sunīkā, ko: 운동화 / undonghwa}
+  - {key: boots, pic: 👢, en: [boots, boot], es: [las botas, la bota], it: [gli stivali, lo stivale], fr: [les bottes, la botte], de: [die Stiefel, der Stiefel], pt: [as botas, a bota], zh: 靴子 / xuēzi, ja: ブーツ / būtsu, ko: 부츠 / bucheu}
+  - {key: hat, pic: 👒, en: hat, es: el sombrero, it: il cappello, fr: le chapeau, de: der Hut, pt: o chapéu, zh: 帽子 / màozi, ja: 帽子 / ぼうし (bōshi), ko: 모자 / moja}
+  - {key: cap, pic: 🧢, en: cap, es: la gorra, it: il berretto, fr: la casquette, de: [die Kappe, die Mütze], pt: o boné, zh: 棒球帽 / bàngqiúmào, ja: キャップ / kyappu, ko: 야구모자 / yagumoja}
+  - {key: scarf, pic: 🧣, en: scarf, es: la bufanda, it: la sciarpa, fr: l'écharpe, de: der Schal, pt: o cachecol, zh: 围巾 / wéijīn, ja: マフラー / mafurā, ko: 목도리 / mokdori}
+  - {key: gloves, pic: 🧤, en: gloves, es: los guantes, it: i guanti, fr: les gants, de: die Handschuhe, pt: as luvas, zh: 手套 / shǒutào, ja: 手袋 / てぶくろ (tebukuro), ko: 장갑 / janggap}
+  - {key: glasses, pic: 👓, en: glasses, es: [los lentes, los anteojos], es-ES: las gafas, it: gli occhiali, fr: les lunettes, de: die Brille, pt: os óculos, zh: 眼镜 / yǎnjìng, ja: 眼鏡 / めがね (megane), ko: 안경 / angyeong}
+  - {key: sunglasses, pic: 🕶️, en: sunglasses, es: [los lentes de sol, los anteojos de sol], es-ES: las gafas de sol, it: gli occhiali da sole, fr: les lunettes de soleil, de: die Sonnenbrille, pt: os óculos de sol, zh: 太阳镜 / tàiyángjìng, ja: サングラス / sangurasu, ko: 선글라스 / seongeullaseu}
+  - {key: swimsuit, pic: 🩱, en: [swimsuit, swimming costume], es: [el traje de baño, la malla], es-ES: [el bañador, el traje de baño], it: il costume da bagno, fr: le maillot de bain, de: der Badeanzug, pt: o maiô, zh: 泳衣 / yǒngyī, ja: 水着 / みずぎ (mizugi), ko: 수영복 / suyeongbok}
+  - {key: ring, pic: 💍, en: ring, es: el anillo, it: l'anello, fr: la bague, de: der Ring, pt: o anel, zh: 戒指 / jièzhi, ja: 指輪 / ゆびわ (yubiwa), ko: 반지 / banji}
+riddles:
+  dress: 👸 💃
+  coat: 🌬️ 🐧 ❄️
+  socks: 🦶 👞 🎄
+  trainers: 🏃 🦶
+  boots: 🌧️ 🤠 🦶
+  hat: ☀️ 👩‍🌾 🔝
+  cap: ⚾ ☀️
+  scarf: ❄️ 🦒
+  gloves: ❄️ ✋
+  glasses: 📖 👀 🤓
+  sunglasses: ☀️ 👀 😎
+  swimsuit: 🏖️ 🏊‍♀️
+  ring: 💒 ☝️

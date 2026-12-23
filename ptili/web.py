@@ -18,6 +18,7 @@ from ptili.config import PACKAGE_DIR
 from ptili.db import get_session
 from ptili.i18n import LOCALES, negotiate, translate
 from ptili.models import Course, Enrollment, Language, Setting
+from ptili.services.drawings import DRAWINGS
 
 THEMES = ("system", "light", "dark")
 
@@ -39,6 +40,7 @@ def static_url(path: str) -> str:
 
 
 templates.env.globals["static_url"] = static_url
+templates.env.globals["drawings"] = DRAWINGS
 
 
 def get_setting(session: Session, key: str) -> str | None:

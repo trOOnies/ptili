@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import lang_flag, typed_field %}
+{% from "partials/pictures.html" import picture, term %}
+{% block title %}{{ t('exercises.' ~ activity) }} · {{ topic.title[locale] }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+{% include "partials/exercise_head.html" %}
+{% set q = question %}
+{% set answer_lang = pair.base if activity == 'read' else pair.target %}
+
+{# What the answer means, once it has been given. #}
+{% macro explain() %}
+<p class="explain">{{ picture(q.answer.pic) }} <span><strong>{{ term(q.answer, pair.target) }}</strong> = <span lang="{{ pair.base }}">{{ q.answer.meaning }}</span></span></p>
+{% endmacro %}
+
+<section class="panel study-card" aria-labelledby="prompt" data-mode="{{ 'choice' if q.options else 'typed' }}">
+  <p class="prompt-label" id="prompt">{{ t('exercises.' ~ activity ~ '_prompt', topic=topic.title[locale]) }}</p>
+  {% if activity == 'read' %}
+  <p class="prompt" lang="{{ pair.target }}">{{ q.answer.term }}</p>
+  {% if q.answer.reading %}<p class="reading" lang="{{ pair.target }}">{{ q.answer.reading }}</p>{% endif %}
+  {% elif activity == 'mix' %}
+  <p class="clue" role="img" aria-label="{{ q.clue_label }}" lang="{{ pair.base }}">{{ picture(q.clue[0]) }} <span aria-hidden="true">+</span> {{ picture(q.clue[1]) }}</p>
+  {% elif activity == 'sums' %}
+  <p class="prompt">{{ q.clue[0] }} = ?</p>
+  {% elif activity == 'riddles' %}
+  <p class="clue">{{ q.clue[0] }}</p>
+  {% elif activity == 'write' %}
+  <p class="clue">{{ picture(q.clue[0]) }}</p>
+  <p class="prompt" lang="{{ pair.base }}">{{ q.answer.meaning }}</p>
+  {% elif q.clue %}
+  <p class="clue">{{ picture(q.clue[0], q.clue_label, pair.base) }}</p>
+  {% endif %}
+
+  {% if feedback %}
+  <div class="feedback" data-verdict="{{ feedback.verdict }}">
+    <p class="verdict" role="status">{{ t('study.verdict.' ~ feedback.verdict) }}</p>
+    {% if feedback.given %}<p><span class="muted">{{ t('study.you_wrote') }}</span> <span lang="{{ answer_lang }}">{{ feedback.given }}</span></p>{% endif %}
+    <p><span class="muted">{{ t('study.answer') }}</span> {{ lang_flag(t, answer_lang) }} <strong lang="{{ answer_lang }}">{{ feedback.expected }}</strong></p>
+    {{ explain() }}
+    <a class="button" href="{{ feedback.next_url }}" autofocus>{{ t('study.next') }}</a>
+  </div>
+  {% else %}
+  <form method="post" action="/exercises/{{ name }}/{{ activity }}" class="stack answer-form" id="answer-form">
+    <input type="hidden" name="from" value="{{ pair.base }}">
+    <input type="hidden" name="to" value="{{ pair.target }}">
+    <input type="hidden" name="seed" value="{{ round.seed }}">
+    <input type="hidden" name="done" value="{{ round.done }}">
+    <input type="hidden" name="ok" value="{{ round.correct }}">
+    {% if q.options %}
+    <fieldset class="choices {{ 'picture-choices' if activity == 'read' }}">
+      <legend class="visually-hidden">{{ t('study.choose') }}</legend>
+      {% for option in q.options %}
+      <button class="button secondary" type="submit" name="choice" value="{{ option.key }}" data-key="{{ loop.index }}">
+        <span class="key-hint" aria-hidden="true">{{ loop.index }}</span>
+        {% if activity == 'read' %}{{ picture(option.pic, option.meaning, pair.base) }}{% else %}<span>{{ term(option, pair.target) }}</span>{% endif %}
+      </button>
+      {% endfor %}
+    </fieldset>
+    {% else %}
+    {{ typed_field(t, pair.target) }}
+    <button class="button" type="submit">{{ t('study.check') }}</button>
+    {% endif %}
+  </form>
+
+  <div class="feedback" id="feedback" hidden tabindex="-1">
+    <p class="verdict" data-field="verdict_label"></p>
+    <p data-field="given-row"><span class="muted">{{ t('study.you_wrote') }}</span> <span data-field="given" lang="{{ answer_lang }}"></span></p>
+    <p><span class="muted">{{ t('study.answer') }}</span> {{ lang_flag(t, answer_lang) }} <strong data-field="expected" lang="{{ answer_lang }}"></strong></p>
+    {{ explain() }}
+    <a class="button" data-field="next_url" href="#">{{ t('study.next') }} <span class="key-hint">(Enter)</span></a>
+  </div>
+  <p role="status" class="visually-hidden" id="study-status"></p>
+  {% endif %}
+</section>
+<p class="small muted">{{ t('study.shortcuts_choice' if q.options else 'study.shortcuts_typed') }}</p>
+{% endblock %}
+{% block scripts %}
+{% if not feedback %}<script type="module" src="{{ static_url('js/study.js') }}" nonce="{{ nonce }}"></script>{% endif %}
+{% endblock %}

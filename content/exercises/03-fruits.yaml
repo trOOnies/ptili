@@ -1,0 +1,31 @@
+icon: 🍓
+title: {en: Fruits, es: Frutas}
+related: [vegetables, colors]
+words:
+  - {key: apple, pic: 🍎, en: apple, es: la manzana, it: la mela, fr: la pomme, de: der Apfel, pt: a maçã, zh: 苹果 / píngguǒ, ja: りんご / ringo, ko: 사과 / sagwa}
+  - {key: banana, pic: 🍌, en: banana, es: [la banana, el plátano], es-ES: el plátano, it: la banana, fr: la banane, de: die Banane, pt: a banana, zh: 香蕉 / xiāngjiāo, ja: バナナ / banana, ko: 바나나 / banana}
+  - {key: orange-fruit, pic: 🍊, en: orange, es: la naranja, it: l'arancia, fr: l'orange, de: die Orange, pt: a laranja, zh: 橙子 / chéngzi, ja: オレンジ / orenji, ko: 오렌지 / orenji}
+  - {key: lemon, pic: 🍋, en: lemon, es: el limón, it: il limone, fr: le citron, de: die Zitrone, pt: o limão, zh: 柠檬 / níngméng, ja: レモン / remon, ko: 레몬 / remon}
+  - {key: strawberry, pic: 🍓, en: strawberry, es: [la fresa, la frutilla], es-ES: la fresa, it: la fragola, fr: la fraise, de: die Erdbeere, pt: o morango, zh: 草莓 / cǎoméi, ja: いちご / ichigo, ko: 딸기 / ttalgi}
+  - {key: grapes, pic: 🍇, en: grapes, es: las uvas, it: l'uva, fr: le raisin, de: die Weintrauben, pt: as uvas, zh: 葡萄 / pútao, ja: ぶどう / budō, ko: 포도 / podo}
+  - {key: watermelon, pic: 🍉, en: watermelon, es: la sandía, it: [l'anguria, il cocomero], fr: la pastèque, de: die Wassermelone, pt: a melancia, zh: 西瓜 / xīguā, ja: すいか / suika, ko: 수박 / subak}
+  - {key: pear, pic: 🍐, en: pear, es: la pera, it: la pera, fr: la poire, de: die Birne, pt: a pera, zh: 梨 / lí, ja: 梨 / なし (nashi), ko: 배 / bae}
+  - {key: peach, pic: 🍑, en: peach, es: [el durazno, el melocotón], es-ES: el melocotón, it: la pesca, fr: la pêche, de: der Pfirsich, pt: o pêssego, zh: 桃子 / táozi, ja: 桃 / もも (momo), ko: 복숭아 / boksunga}
+  - {key: cherry, pic: 🍒, en: [cherries, cherry], es: [las cerezas, la cereza], it: [le ciliegie, la ciliegia], fr: [les cerises, la cerise], de: [die Kirschen, die Kirsche], pt: [as cerejas, a cereja], zh: 樱桃 / yīngtáo, ja: さくらんぼ / sakuranbo, ko: 체리 / cheri}
+  - {key: pineapple, pic: 🍍, en: pineapple, es: [la piña, el ananá], es-ES: la piña, it: l'ananas, fr: l'ananas, de: die Ananas, pt: o abacaxi, zh: 菠萝 / bōluó, ja: パイナップル / painappuru, ko: 파인애플 / painaepeul}
+  - {key: mango, pic: 🥭, en: mango, es: el mango, it: il mango, fr: la mangue, de: die Mango, pt: a manga, zh: 芒果 / mángguǒ, ja: マンゴー / mangō, ko: 망고 / manggo}
+  - {key: coconut, pic: 🥥, en: coconut, es: el coco, it: la noce di cocco, fr: la noix de coco, de: die Kokosnuss, pt: o coco, zh: 椰子 / yēzi, ja: ココナッツ / kokonattsu, ko: 코코넛 / kokoneot}
+  - {key: kiwi, pic: 🥝, en: [kiwi, kiwi fruit], es: el kiwi, it: il kiwi, fr: le kiwi, de: die Kiwi, pt: o kiwi, zh: 猕猴桃 / míhóutáo, ja: キウイ / kiui, ko: 키위 / kiwi}
+  - {key: melon, pic: 🍈, en: melon, es: el melón, it: il melone, fr: le melon, de: die Melone, pt: o melão, zh: 甜瓜 / tiánguā, ja: メロン / meron, ko: 멜론 / mellon}
+riddles:
+  apple: 📅 🚫 👩‍⚕️
+  banana: 🐒 💛
+  orange-fruit: 🌅 🥤 🧡
+  lemon: 💛 😖 🍵
+  strawberry: ❤️ 🌱 🍨
+  grapes: 🍷 🟣
+  watermelon: 🟢 🔴 🏖️
+  cherry: 🌸 ❤️ ❤️
+  pineapple: 👑 🌵 🍕
+  coconut: 🏝️ 🥛 🟤
+  kiwi: 🐦 🟤 🟢

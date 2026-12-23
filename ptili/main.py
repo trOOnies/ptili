@@ -12,7 +12,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from ptili.config import PACKAGE_DIR
 from ptili.db import session_factory
-from ptili.routes import flashcards, pages, start, study
+from ptili.routes import exercises, flashcards, pages, start, study
 from ptili.web import SetupRequired, get_ctx, static_url
 
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
@@ -108,6 +108,7 @@ def create_app() -> FastAPI:
     app.include_router(pages.setup_router)
     app.include_router(pages.router)
     app.include_router(flashcards.router)
+    app.include_router(exercises.router)
     app.include_router(start.router)
     app.include_router(study.router)
     return app

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "partials/pictures.html" import picture, term %}
+{% block title %}{{ t('exercises.' ~ activity) }} · {{ topic.title[locale] }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+{% include "partials/exercise_head.html" %}
+{% set perfect = round.correct == questions | length %}
+<section class="panel study-card" aria-labelledby="done-title">
+  <h2 id="done-title">{{ t('exercises.perfect') if perfect else t('exercises.finished') }}</h2>
+  <p>{{ t('study.summary', done=round.done, correct=round.correct) }}</p>
+  {% if rows %}
+  <ul class="match-results">
+    {% for q, right in rows %}
+    <li>
+      {% if right %}<span class="done-mark" aria-hidden="true">✓</span><span class="visually-hidden">{{ t('study.verdict.correct') }}</span>
+      {% else %}<span class="miss-mark" aria-hidden="true">✗</span><span class="visually-hidden">{{ t('study.verdict.wrong') }}</span>{% endif %}
+      {{ picture(q.answer.pic) }}
+      <span><strong>{{ term(q.answer, pair.target) }}</strong> = <span lang="{{ pair.base }}">{{ q.answer.meaning }}</span></span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% set pair_query = 'from=' ~ pair.base ~ '&to=' ~ pair.target %}
+  <div class="row center">
+    {% if next_activity %}<a class="button" href="/exercises/{{ name }}/{{ next_activity }}?{{ pair_query }}">{{ t('exercises.next', name=t('exercises.' ~ next_activity)) }}</a>
+    {% else %}<a class="button" href="/exercises?{{ pair_query }}">{{ t('exercises.other_topic') }}</a>{% endif %}
+    <a class="button secondary" href="/exercises/{{ name }}/{{ activity }}?{{ pair_query }}">{{ t('exercises.again') }}</a>
+  </div>
+  <p><a href="/exercises/{{ name }}?{{ pair_query }}">{{ t('exercises.all_of', topic=topic.title[locale]) }}</a></p>
+</section>
+{% endblock %}

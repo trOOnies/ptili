@@ -1,0 +1,36 @@
+icon: ⚽
+title: {en: Sports, es: Deportes}
+related: [workout]
+words:
+  - {key: football, pic: ⚽, en: [football, soccer], es: el fútbol, it: il calcio, fr: [le football, le foot], de: der Fußball, pt: o futebol, zh: 足球 / zúqiú, ja: サッカー / sakkā, ko: 축구 / chukgu}
+  - {key: basketball, pic: 🏀, en: basketball, es: [el básquetbol, el básquet, el baloncesto], es-ES: el baloncesto, it: [la pallacanestro, il basket], fr: [le basket, le basket-ball], de: der Basketball, pt: o basquete, zh: 篮球 / lánqiú, ja: バスケットボール / basukettobōru, ko: 농구 / nonggu}
+  - {key: tennis, pic: 🎾, en: tennis, es: el tenis, it: il tennis, fr: le tennis, de: das Tennis, pt: o tênis, zh: 网球 / wǎngqiú, ja: テニス / tenisu, ko: 테니스 / teniseu}
+  - {key: volleyball, pic: 🏐, en: volleyball, es: [el vóley, el voleibol], es-ES: el voleibol, it: [la pallavolo, il volley], fr: [le volley, le volley-ball], de: der Volleyball, pt: [o vôlei, o voleibol], zh: 排球 / páiqiú, ja: バレーボール / barēbōru, ko: 배구 / baegu}
+  - {key: rugby, pic: 🏉, en: rugby, es: el rugby, it: il rugby, fr: le rugby, de: das Rugby, pt: o rúgbi, zh: 橄榄球 / gǎnlǎnqiú, ja: ラグビー / ragubī, ko: 럭비 / reokbi}
+  - {key: baseball, pic: ⚾, en: baseball, es: el béisbol, it: il baseball, fr: le baseball, de: der Baseball, pt: o beisebol, zh: 棒球 / bàngqiú, ja: 野球 / やきゅう (yakyū), ko: 야구 / yagu}
+  - {key: golf, pic: ⛳, en: golf, es: el golf, it: il golf, fr: le golf, de: das Golf, pt: o golfe, zh: 高尔夫球 / gāo'ěrfūqiú, ja: ゴルフ / gorufu, ko: 골프 / golpeu}
+  - {key: boxing, pic: 🥊, en: boxing, es: [el boxeo, el box], it: [il pugilato, la boxe], fr: la boxe, de: das Boxen, pt: o boxe, zh: 拳击 / quánjī, ja: ボクシング / bokushingu, ko: 권투 / gwontu}
+  - {key: table-tennis, pic: 🏓, en: [table tennis, ping-pong], es: [el tenis de mesa, el ping-pong], it: [il ping-pong, il tennistavolo], fr: [le ping-pong, le tennis de table], de: [das Tischtennis, das Pingpong], pt: [o tênis de mesa, o pingue-pongue], zh: 乒乓球 / pīngpāngqiú, ja: 卓球 / たっきゅう (takkyū), ko: 탁구 / takgu}
+  - {key: badminton, pic: 🏸, en: badminton, es: el bádminton, it: il badminton, fr: le badminton, de: das Badminton, pt: o badminton, zh: 羽毛球 / yǔmáoqiú, ja: バドミントン / badominton, ko: 배드민턴 / baedeuminteon}
+  - {key: ice-hockey, pic: 🏒, en: [ice hockey, hockey], es: [el hockey sobre hielo, el hockey], it: [l'hockey su ghiaccio, l'hockey], fr: [le hockey sur glace, le hockey], de: das Eishockey, pt: [o hóquei no gelo, o hóquei], zh: 冰球 / bīngqiú, ja: アイスホッケー / aisuhokkē, ko: 아이스하키 / aiseuhaki}
+  - {key: judo, pic: 🥋, en: judo, es: el judo, it: il judo, fr: le judo, de: das Judo, pt: o judô, zh: 柔道 / róudào, ja: 柔道 / じゅうどう (jūdō), ko: 유도 / yudo}
+  - {key: skiing, pic: ⛷️, en: [skiing, ski], es: el esquí, it: lo sci, fr: le ski, de: das Skifahren, pt: o esqui, zh: 滑雪 / huáxuě, ja: スキー / sukī, ko: 스키 / seuki}
+  - {key: ice-skating, pic: ⛸️, en: [ice skating, skating], es: [el patinaje sobre hielo, el patinaje], it: [il pattinaggio sul ghiaccio, il pattinaggio], fr: [le patinage, le patin à glace], de: [das Eislaufen, das Schlittschuhlaufen], pt: [a patinação no gelo, a patinação], zh: 滑冰 / huábīng, ja: スケート / sukēto, ko: 스케이트 / seukeiteu}
+  - {key: surfing, pic: 🏄, en: [surfing, surf], es: el surf, it: il surf, fr: le surf, de: das Surfen, pt: o surfe, zh: 冲浪 / chōnglàng, ja: サーフィン / sāfin, ko: 서핑 / seoping}
+  - {key: horse-riding, pic: 🏇, en: [horse riding, horseback riding], es: la equitación, it: l'equitazione, fr: l'équitation, de: das Reiten, pt: [o hipismo, a equitação], zh: 骑马 / qímǎ, ja: 乗馬 / じょうば (jōba), ko: 승마 / seungma}
+  - {key: archery, pic: 🏹, en: archery, es: el tiro con arco, it: il tiro con l'arco, fr: le tir à l'arc, de: das Bogenschießen, pt: o tiro com arco, zh: 射箭 / shèjiàn, ja: アーチェリー / ācherī, ko: 양궁 / yanggung}
+  - {key: fencing, pic: 🤺, en: fencing, es: la esgrima, it: la scherma, fr: l'escrime, de: das Fechten, pt: a esgrima, zh: 击剑 / jījiàn, ja: フェンシング / fenshingu, ko: 펜싱 / pensing}
+riddles:
+  football: 🥅 🦶 🏟️
+  basketball: 🗑️ ⬆️ 🧡
+  volleyball: 🏖️ 🙌 ⚪
+  baseball: 🧤 🧢 🏃
+  golf: 🌱 🕳️ 🤫
+  boxing: 👊 🔔 👊
+  ice-hockey: 🧊 🥅
+  skiing: ⛰️ ❄️ 🎿
+  ice-skating: 🧊 👢 💃
+  surfing: 🌊 🦈 🌴
+  horse-riding: 🐴 🏆
+  archery: 🎯 🍎
+  fencing: ⚔️ 😷

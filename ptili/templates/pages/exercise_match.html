@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% from "partials/pictures.html" import picture %}
+{% block title %}{{ t('exercises.match') }} · {{ topic.title[locale] }}{% endblock %}
+{% block main_class %}narrow{% endblock %}
+{% block content %}
+{% include "partials/exercise_head.html" %}
+<section class="panel" aria-labelledby="prompt">
+  <p id="prompt">{{ t('exercises.match_prompt') }}</p>
+  {# Without JS, a dropdown for each word. match.js shows two columns of tiles instead, and
+     fills the dropdowns with the first try at each word. #}
+  <form method="post" action="/exercises/{{ name }}/match" class="stack" id="match-form"
+    data-right="{{ t('study.verdict.correct') }}" data-wrong="{{ t('study.verdict.wrong') }}" data-finished="{{ t('exercises.match_finished') }}">
+    <input type="hidden" name="from" value="{{ pair.base }}">
+    <input type="hidden" name="to" value="{{ pair.target }}">
+    <input type="hidden" name="seed" value="{{ round.seed }}">
+    <div class="match-rows" id="match-rows">
+      {% for q in questions %}
+      <div class="match-row" data-key="{{ q.answer.key }}">
+        <label for="pair-{{ loop.index }}">{{ picture(q.answer.pic) }} <span lang="{{ pair.base }}">{{ q.answer.meaning }}</span></label>
+        <select id="pair-{{ loop.index }}" name="pairs" lang="{{ pair.target }}" required>
+          <option value="" lang="{{ locale }}">{{ t('exercises.match_choose') }}</option>
+          {% for word in terms %}<option value="{{ word.key }}">{{ word.term }}{% if word.reading %} · {{ word.reading }}{% endif %}</option>{% endfor %}
+        </select>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="match-tiles" id="match-tiles" hidden>
+      <div role="group" aria-label="{{ t('lang.' ~ pair.base) }}" data-side="meaning"></div>
+      <div role="group" aria-label="{{ t('lang.' ~ pair.target) }}" data-side="term"></div>
+    </div>
+    <p role="status" class="match-status" id="match-status"></p>
+    <p><button class="button" type="submit" id="match-submit">{{ t('study.check') }}</button></p>
+  </form>
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module" src="{{ static_url('js/match.js') }}" nonce="{{ nonce }}"></script>
+{% endblock %}

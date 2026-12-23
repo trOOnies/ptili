@@ -9,7 +9,7 @@ from alembic.config import Config
 
 from ptili.config import ROOT_DIR, get_settings
 from ptili.db import session_factory
-from ptili.services.loader import ContentError, load_content, parse_all
+from ptili.services.loader import ContentError, load_content, parse_all, parse_exercises
 
 
 def alembic_config(database_url: str | None = None) -> Config:
@@ -26,6 +26,8 @@ def migrate(database_url: str | None = None) -> None:
 def cmd_check(content_dir: Path) -> int:
     try:
         languages, courses = parse_all(content_dir)
+        pairs = {(c.course.target, c.course.base) for c in courses}
+        topics = parse_exercises(content_dir, pairs)
     except ContentError as exc:
         print(f"✗ {exc}", file=sys.stderr)
         return 1
@@ -34,6 +36,8 @@ def cmd_check(content_dir: Path) -> int:
             f"✓ {course.slug}: {len(course.units)} units, {len(course.items)} cards, "
             f"{len(course.lessons)} lessons"
         )
+    words = sum(len(topic.words) for topic in topics.values())
+    print(f"✓ exercises: {len(topics)} topics, {words} words")
     return 0
 
 

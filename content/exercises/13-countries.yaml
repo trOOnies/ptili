@@ -1,0 +1,37 @@
+icon: 🌍
+title: {en: Countries, es: Países}
+words:
+  - {key: italy, pic: "flag:it", en: Italy, es: Italia, it: l'Italia, fr: l'Italie, de: Italien, pt: a Itália, zh: 意大利 / Yìdàlì, ja: イタリア / Itaria, ko: 이탈리아 / Itallia}
+  - {key: france, pic: "flag:fr", en: France, es: Francia, it: la Francia, fr: la France, de: Frankreich, pt: a França, zh: 法国 / Fǎguó, ja: フランス / Furansu, ko: 프랑스 / Peurangseu}
+  - {key: germany, pic: "flag:de", en: Germany, es: Alemania, it: la Germania, fr: l'Allemagne, de: Deutschland, pt: a Alemanha, zh: 德国 / Déguó, ja: ドイツ / Doitsu, ko: 독일 / Dogil}
+  - {key: spain, pic: "flag:es-ES", en: Spain, es: España, it: la Spagna, fr: l'Espagne, de: Spanien, pt: a Espanha, zh: 西班牙 / Xībānyá, ja: スペイン / Supein, ko: 스페인 / Seupein}
+  - {key: united-kingdom, pic: "flag:en", en: [United Kingdom, UK, Great Britain], es: Reino Unido, it: [il Regno Unito, la Gran Bretagna], fr: [le Royaume-Uni, la Grande-Bretagne], de: [Großbritannien, das Vereinigte Königreich], pt: o Reino Unido, zh: 英国 / Yīngguó, ja: イギリス / Igirisu, ko: 영국 / Yeongguk}
+  - {key: ireland, pic: "flag:countries/ireland", en: Ireland, es: Irlanda, it: l'Irlanda, fr: l'Irlande, de: Irland, pt: a Irlanda, zh: 爱尔兰 / Ài'ěrlán, ja: アイルランド / Airurando, ko: 아일랜드 / Aillaendeu}
+  - {key: netherlands, pic: "flag:countries/netherlands", en: [Netherlands, Holland], es: [Países Bajos, Holanda], it: [i Paesi Bassi, l'Olanda], fr: [les Pays-Bas, la Hollande], de: [die Niederlande, Holland], pt: [os Países Baixos, a Holanda], zh: 荷兰 / Hélán, ja: オランダ / Oranda, ko: 네덜란드 / Nedeollandeu}
+  - {key: switzerland, pic: "flag:countries/switzerland", en: Switzerland, es: Suiza, it: la Svizzera, fr: la Suisse, de: die Schweiz, pt: a Suíça, zh: 瑞士 / Ruìshì, ja: スイス / Suisu, ko: 스위스 / Seuwiseu}
+  - {key: sweden, pic: "flag:countries/sweden", en: Sweden, es: Suecia, it: la Svezia, fr: la Suède, de: Schweden, pt: a Suécia, zh: 瑞典 / Ruìdiǎn, ja: スウェーデン / Suwēden, ko: 스웨덴 / Seuweden}
+  - {key: poland, pic: "flag:countries/poland", en: Poland, es: Polonia, it: la Polonia, fr: la Pologne, de: Polen, pt: a Polônia, zh: 波兰 / Bōlán, ja: ポーランド / Pōrando, ko: 폴란드 / Pollandeu}
+  - {key: greece, pic: "flag:countries/greece", en: Greece, es: Grecia, it: la Grecia, fr: la Grèce, de: Griechenland, pt: a Grécia, zh: 希腊 / Xīlà, ja: ギリシャ / Girisha, ko: 그리스 / Geuriseu}
+  - {key: brazil, pic: "flag:pt", en: Brazil, es: Brasil, it: il Brasile, fr: le Brésil, de: Brasilien, pt: o Brasil, zh: 巴西 / Bāxī, ja: ブラジル / Burajiru, ko: 브라질 / Beurajil}
+  - {key: argentina, pic: "flag:countries/argentina", en: Argentina, es: Argentina, it: l'Argentina, fr: l'Argentine, de: Argentinien, pt: a Argentina, zh: 阿根廷 / Āgēntíng, ja: アルゼンチン / Aruzenchin, ko: 아르헨티나 / Areuhentina}
+  - {key: peru, pic: "flag:countries/peru", en: Peru, es: Perú, it: il Perù, fr: le Pérou, de: Peru, pt: o Peru, zh: 秘鲁 / Bìlǔ, ja: ペルー / Perū, ko: 페루 / Peru}
+  - {key: colombia, pic: "flag:countries/colombia", en: Colombia, es: Colombia, it: la Colombia, fr: la Colombie, de: Kolumbien, pt: a Colômbia, zh: 哥伦比亚 / Gēlúnbǐyà, ja: コロンビア / Koronbia, ko: 콜롬비아 / Kollombia}
+  - {key: china, pic: "flag:zh", en: China, es: China, it: la Cina, fr: la Chine, de: China, pt: a China, zh: 中国 / Zhōngguó, ja: 中国 / ちゅうごく (Chūgoku), ko: 중국 / Jungguk}
+  - {key: japan, pic: "flag:ja", en: Japan, es: Japón, it: il Giappone, fr: le Japon, de: Japan, pt: o Japão, zh: 日本 / Rìběn, ja: 日本 / にほん (Nihon), ko: 일본 / Ilbon}
+  - {key: south-korea, pic: "flag:ko", en: [South Korea, Korea], es: [Corea del Sur, Corea], it: [la Corea del Sud, la Corea], fr: [la Corée du Sud, la Corée], de: [Südkorea, Korea], pt: [a Coreia do Sul, a Coreia], zh: 韩国 / Hánguó, ja: 韓国 / かんこく (Kankoku), ko: 한국 / Hanguk}
+riddles:
+  italy: 🍕 🛵 🍝
+  france: 🥐 🧀 🥖
+  germany: 🥨 🍺 🚗
+  spain: 💃 🥘 🐂
+  united-kingdom: 💂 ☕ 🎸
+  ireland: ☘️ 🍺 🌧️
+  netherlands: 🌷 🚲 🧀
+  switzerland: 🏔️ ⌚ 🍫
+  greece: 🏛️ 🐙 🏝️
+  brazil: ⚽ 🦜 🏖️
+  argentina: 🧉 🥩 ⚽
+  peru: 🦙 ⛰️ 🥔
+  colombia: ☕ 🌄 💃
+  china: 🐼 🐉 🥟
+  japan: 🍣 🗻 🌸

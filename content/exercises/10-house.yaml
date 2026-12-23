@@ -1,0 +1,36 @@
+icon: 🏠
+title: {en: Around the house, es: En la casa}
+words:
+  - {key: house, pic: 🏠, en: house, es: la casa, it: la casa, fr: la maison, de: das Haus, pt: a casa, zh: 房子 / fángzi, ja: 家 / いえ (ie), ko: 집 / jip}
+  - {key: door, pic: 🚪, en: door, es: la puerta, it: la porta, fr: la porte, de: die Tür, pt: a porta, zh: 门 / mén, ja: ドア / doa, ko: 문 / mun}
+  - {key: bed, pic: 🛏️, en: bed, es: la cama, it: il letto, fr: le lit, de: das Bett, pt: a cama, zh: 床 / chuáng, ja: ベッド / beddo, ko: 침대 / chimdae}
+  - {key: chair, pic: 🪑, en: chair, es: la silla, it: la sedia, fr: la chaise, de: der Stuhl, pt: a cadeira, zh: 椅子 / yǐzi, ja: 椅子 / いす (isu), ko: 의자 / uija}
+  - {key: sofa, pic: 🛋️, en: [sofa, couch], es: [el sofá, el sillón], es-ES: el sofá, it: il divano, fr: le canapé, de: das Sofa, pt: o sofá, zh: 沙发 / shāfā, ja: ソファー / sofā, ko: 소파 / sopa}
+  - {key: toilet, pic: 🚽, en: toilet, es: [el inodoro, el retrete], es-ES: [el váter, el inodoro, el retrete], it: [il water, il gabinetto], fr: les toilettes, de: die Toilette, pt: [o vaso sanitário, a privada], zh: 马桶 / mǎtǒng, ja: トイレ / toire, ko: 변기 / byeongi}
+  - {key: shower, pic: 🚿, en: shower, es: [la ducha, la regadera], es-ES: la ducha, it: la doccia, fr: la douche, de: die Dusche, pt: o chuveiro, zh: 淋浴 / línyù, ja: シャワー / shawā, ko: 샤워기 / syawogi}
+  - {key: bathtub, pic: 🛁, en: [bath, bathtub], es: [la bañera, la tina], es-ES: la bañera, it: la vasca, fr: la baignoire, de: die Badewanne, pt: a banheira, zh: 浴缸 / yùgāng, ja: お風呂 / おふろ (ofuro), ko: 욕조 / yokjo}
+  - {key: television, pic: 📺, en: [television, TV], es: [el televisor, la televisión, la tele], it: [il televisore, la televisione, la tv], fr: [la télévision, la télé], de: der Fernseher, pt: [a televisão, a tv], zh: 电视 / diànshì, ja: テレビ / terebi, ko: 텔레비전 / tellebijeon}
+  - {key: light-bulb, pic: 💡, en: light bulb, es: [el foco, la bombilla], es-ES: la bombilla, it: la lampadina, fr: l'ampoule, de: die Glühbirne, pt: a lâmpada, zh: 灯泡 / dēngpào, ja: 電球 / でんきゅう (denkyū), ko: 전구 / jeongu}
+  - {key: clock, pic: 🕰️, en: clock, es: el reloj, it: l'orologio, fr: l'horloge, de: die Uhr, pt: o relógio, zh: 钟 / zhōng, ja: 時計 / とけい (tokei), ko: 시계 / sigye}
+  - {key: key, pic: 🔑, en: key, es: la llave, it: la chiave, fr: [la clé, la clef], de: der Schlüssel, pt: a chave, zh: 钥匙 / yàoshi, ja: 鍵 / かぎ (kagi), ko: 열쇠 / yeolsoe}
+  - {key: knife, pic: 🔪, en: knife, es: el cuchillo, it: il coltello, fr: le couteau, de: das Messer, pt: a faca, zh: 刀 / dāo, ja: 包丁 / ほうちょう (hōchō), ko: 칼 / kal}
+  - {key: spoon, pic: 🥄, en: spoon, es: la cuchara, it: il cucchiaio, fr: la cuillère, de: der Löffel, pt: a colher, zh: 勺子 / sháozi, ja: スプーン / supūn, ko: 숟가락 / sutgarak}
+  - {key: cup, pic: ☕, en: cup, es: la taza, it: la tazza, fr: la tasse, de: die Tasse, pt: a xícara, zh: 杯子 / bēizi, ja: カップ / kappu, ko: 컵 / keop}
+  - {key: candle, pic: 🕯️, en: candle, es: la vela, it: la candela, fr: la bougie, de: die Kerze, pt: a vela, zh: 蜡烛 / làzhú, ja: ろうそく / rōsoku, ko: 양초 / yangcho}
+  - {key: broom, pic: 🧹, en: broom, es: la escoba, it: la scopa, fr: le balai, de: der Besen, pt: a vassoura, zh: 扫帚 / sàozhou, ja: ほうき / hōki, ko: 빗자루 / bitjaru}
+riddles:
+  bed: 😴 🌙
+  chair: 🧍 ➡️ 🍽️
+  sofa: 🍿 🎬 😌
+  toilet: 🧻 💩
+  shower: 🧼 🎤 💦
+  bathtub: 🧼 🦆
+  television: 📡 ⚽ 📰
+  light-bulb: 🌃 ➡️ 🔆
+  clock: ⌛ 🐦 🔔
+  key: 🚪 🔓
+  knife: 🥩 ✂️
+  spoon: 🥣 👄
+  cup: 🍵 🌅
+  candle: 🎂 🔥
+  broom: 🧙‍♀️ 🌕

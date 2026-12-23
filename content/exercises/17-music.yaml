@@ -1,0 +1,26 @@
+icon: 🎵
+title: {en: Music, es: Música}
+words:
+  - {key: guitar, pic: 🎸, en: guitar, es: la guitarra, it: la chitarra, fr: la guitare, de: die Gitarre, pt: a guitarra, zh: 吉他 / jítā, ja: ギター / gitā, ko: 기타 / gita}
+  - {key: piano, pic: 🎹, en: [piano, keyboard], es: [el piano, el teclado], it: [il pianoforte, il piano], fr: [le piano, le clavier], de: [das Klavier, das Keyboard], pt: [o piano, o teclado], zh: 钢琴 / gāngqín, ja: ピアノ / piano, ko: 피아노 / piano}
+  - {key: violin, pic: 🎻, en: violin, es: el violín, it: il violino, fr: le violon, de: [die Geige, die Violine], pt: o violino, zh: 小提琴 / xiǎotíqín, ja: バイオリン / baiorin, ko: 바이올린 / baiollin}
+  - {key: trumpet, pic: 🎺, en: trumpet, es: la trompeta, it: la tromba, fr: la trompette, de: die Trompete, pt: o trompete, zh: 小号 / xiǎohào, ja: トランペット / toranpetto, ko: 트럼펫 / teureompet}
+  - {key: drum, pic: 🥁, en: [drum, drums], es: [el tambor, la batería], it: [il tamburo, la batteria], fr: [le tambour, la batterie], de: [die Trommel, das Schlagzeug], pt: [o tambor, a bateria], zh: 鼓 / gǔ, ja: 太鼓 / たいこ (taiko), ko: 북 / buk}
+  - {key: saxophone, pic: 🎷, en: [saxophone, sax], es: [el saxofón, el saxo], it: il sassofono, fr: [le saxophone, le saxo], de: das Saxophon, pt: [o saxofone, o sax], zh: 萨克斯 / sàkèsī, ja: サックス / sakkusu, ko: 색소폰 / saeksopon}
+  - {key: microphone, pic: 🎤, en: microphone, es: el micrófono, it: il microfono, fr: [le micro, le microphone], de: das Mikrofon, pt: o microfone, zh: 麦克风 / màikèfēng, ja: マイク / maiku, ko: 마이크 / maikeu}
+  - {key: headphones, pic: 🎧, en: headphones, es: [los auriculares, los audífonos], it: le cuffie, fr: [le casque, les écouteurs], de: die Kopfhörer, pt: [os fones de ouvido, o fone de ouvido], zh: 耳机 / ěrjī, ja: ヘッドホン / heddohon, ko: 헤드폰 / hedeupon}
+  - {key: radio, pic: 📻, en: radio, es: [la radio, el radio], it: la radio, fr: la radio, de: das Radio, pt: o rádio, zh: 收音机 / shōuyīnjī, ja: ラジオ / rajio, ko: 라디오 / radio}
+  - {key: bell, pic: 🔔, en: bell, es: la campana, it: la campana, fr: la cloche, de: die Glocke, pt: o sino, zh: 铃 / líng, ja: 鐘 / かね (kane), ko: 종 / jong}
+  - {key: note, pic: 🎵, en: [note, musical note], es: [la nota, la nota musical], it: [la nota, la nota musicale], fr: [la note, la note de musique], de: [die Note, die Musiknote], pt: [a nota, a nota musical], zh: 音符 / yīnfú, ja: 音符 / おんぷ (onpu), ko: 음표 / eumpyo}
+  - {key: cd, pic: 💿, en: CD, es: [el CD, el disco], it: il CD, fr: le CD, de: die CD, pt: o CD, zh: 光盘 / guāngpán, ja: CD / shīdī, ko: 시디 / sidi}
+riddles:
+  guitar: 🔥 🏕️ 🎶
+  piano: ⬛ ⬜ 👐
+  violin: 🎼 🏹 🎩
+  trumpet: 👑 📯 🎉
+  drum: 🥢 💥
+  saxophone: 🌃 🎶 😎
+  microphone: 🗣️ 🔊 🎙️
+  headphones: 👂 🎶 👂
+  radio: 🚗 📡 📰
+  bell: ⛪ 🐄 🎄

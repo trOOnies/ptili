@@ -21,6 +21,7 @@ from ptili.content.schema import (
     CUSTOM_PREFIX,
     KEY_RE,
     CourseFile,
+    ExerciseFile,
     ItemFile,
     LanguagesFile,
     LessonFrontMatter,
@@ -28,7 +29,8 @@ from ptili.content.schema import (
     SharedFile,
     UnitFile,
 )
-from ptili.languages import base_language, keys_for
+from ptili.i18n import LOCALES
+from ptili.languages import base_language, keys_for, pick_all
 from ptili.models import Course, Item, Language, Lesson, Unit, Word
 from ptili.services.custom import place_custom_words
 
@@ -281,6 +283,38 @@ def parse_all(content_root: Path) -> tuple[LanguagesFile, list[ParsedCourse]]:
     return languages, courses
 
 
+def parse_exercises(content_root: Path, pairs: set[tuple[str, str]]) -> dict[str, ExerciseFile]:
+    """The exercise topics, in order. ``pairs`` are the (target, base) languages of the courses:
+    every word needs a text in all of them, and no two words of a topic may look the same."""
+    folder = content_root / "exercises"
+    topics: dict[str, ExerciseFile] = {}
+    paths = {}
+    for path in sorted(folder.glob("*.yaml")):
+        name = re.sub(r"^\d+-", "", path.stem)
+        if not re.match(KEY_RE, name) or name in topics:
+            raise ContentError(f"{path}: file name must be a number and a unique lowercase key")
+        topics[name] = _validate(ExerciseFile, _read_yaml(path), path)
+        paths[name] = path
+    for name, topic in topics.items():
+        path = paths[name]
+        if missing := set(LOCALES) - set(topic.title):
+            raise ContentError(f"{path}: no title in {sorted(missing)}")
+        if unknown := set(topic.related) - set(topics):
+            raise ContentError(f"{path}: unknown related topics {sorted(unknown)}")
+        for lang in sorted({code for pair in pairs for code in pair}):
+            seen: dict[str, str] = {}
+            for word in topic.words:
+                texts = pick_all(word.texts, lang)
+                if not texts:
+                    raise ContentError(f"{path}: {word.key!r} has no text in {lang!r}")
+                other = seen.setdefault(texts[0].casefold(), word.key)
+                if other != word.key:
+                    raise ContentError(
+                        f"{path}: {other!r} and {word.key!r} are both {texts[0]!r} in {lang!r}"
+                    )
+    return topics
+
+
 def _sync(session: Session, existing: dict, wanted_keys: list[str], make, update, report, label):  # noqa: ANN001
     """Upsert rows by key and delete the ones no longer wanted."""
     rows = {}
@@ -315,6 +349,8 @@ def _load_words(session: Session, courses: list[ParsedCourse]) -> dict[str, Word
 
 def load_content(session: Session, content_root: Path) -> LoadReport:
     languages, courses = parse_all(content_root)
+    # The app reads these from the files; checked here to find mistakes early.
+    parse_exercises(content_root, {(c.course.target, c.course.base) for c in courses})
     report = LoadReport()
 
     for lang in languages.languages:
