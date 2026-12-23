@@ -5,7 +5,16 @@ from collections import Counter
 import pytest
 from sqlalchemy import func, select
 
-from ptili.models import Card, Enrollment, Item, LessonProgress, Placement, utcnow
+from ptili.models import (
+    Card,
+    Course,
+    Enrollment,
+    Item,
+    LessonProgress,
+    Placement,
+    ReviewLog,
+    utcnow,
+)
 from ptili.services import placement, queue
 from ptili.services.study import Mode, build_options
 
@@ -213,3 +222,39 @@ def test_reenrolling_goes_to_the_course(client):
     client.post("/courses/fr-en/unenroll")
     response = client.post("/courses/fr-en/enroll", follow_redirects=False)
     assert response.headers["location"] == "/c/fr-en"
+
+
+def test_restart(client, session):
+    """Going back and restarting are only offered once there is something to lose."""
+    client.post("/courses/fr-en/enroll")
+    page = client.get("/c/fr-en/start").text
+    assert "Go to the course" in page
+    assert "Go back" not in page and "/c/fr-en/restart" not in page
+
+    # Another course, to check that it isn't touched.
+    client.post("/courses/de-en/enroll")
+    for slug in ("fr-en", "de-en"):
+        client.post(f"/c/{slug}/start", data={"unit": "a1-02-numbers"})
+        page = client.get(f"/c/{slug}/study?mode=flip").text
+        card = re.search(r'name="card_id" value="(\d+)"', page)[1]
+        data = {"card_id": card, "mode": "flip", "s": 1, "rating": 3}
+        assert client.post(f"/c/{slug}/study", data=data).status_code == 200
+        client.post(f"/c/{slug}/placement")
+
+    page = client.get("/c/fr-en/start").text
+    assert "Go back" in page and "Go to the course" not in page
+    assert 'action="/c/fr-en/restart"' in page and "undone" in page
+
+    page = client.post("/c/fr-en/restart").text
+    assert "you start from the beginning" in page
+    session.expire_all()
+    for model in (Card, ReviewLog, LessonProgress, Placement):
+        left = set(session.scalars(select(model.enrollment_id)))
+        kept = session.scalar(select(Enrollment.id).join(Course).where(Course.slug == "de-en"))
+        assert left == {kept}, model
+    # It's like a course that was never started.
+    assert "Go back" not in client.get("/c/fr-en/start").text
+
+
+def test_restart_needs_an_enrollment(client):
+    assert client.post("/c/fr-en/restart").status_code == 409

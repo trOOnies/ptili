@@ -30,7 +30,8 @@ lists the courses taught in your interface language.
 - **Start where you are**: when you enroll, begin with the first words, take an optional
   placement test, or choose a unit yourself. What comes before counts as done: its lessons are
   completed, and its words become familiar (not mastered), with their reviews spread over the
-  following days. You can change your starting point later, from the course page.
+  following days. You can change your starting point later, or restart the course from zero,
+  from the course page.
 - **Placement test** that adapts to your answers: about 25 to 45 questions, fewer if you're a
   beginner. You can stop and continue later, and adjust the result before accepting it.
 - **Either direction**: any exercise can go from the language you're learning to yours, the

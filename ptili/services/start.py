@@ -9,10 +9,10 @@ import random
 from collections.abc import Collection
 from datetime import datetime, timedelta
 
-from sqlalchemy import and_, delete, or_, select
+from sqlalchemy import and_, delete, exists, or_, select
 from sqlalchemy.orm import Session
 
-from ptili.models import Card, Enrollment, Item, Lesson, LessonProgress, Unit
+from ptili.models import Card, Enrollment, Item, Lesson, LessonProgress, Placement, Unit
 from ptili.services.queue import PRODUCE, RECOGNIZE, start_of_today
 from ptili.services.srs import State
 
@@ -23,6 +23,34 @@ MAX_DAYS = 45
 MIN_STABILITY, MAX_STABILITY = 3.0, 14.0
 MISSED_STABILITY = 1.0
 DIFFICULTY, MISSED_DIFFICULTY = 5.0, 7.0
+
+
+def is_started(session: Session, enrollment: Enrollment) -> bool:
+    """Whether there is any progress in the course that restarting it would erase."""
+    return bool(
+        session.scalar(
+            select(
+                or_(
+                    exists().where(Card.enrollment_id == enrollment.id),
+                    exists().where(LessonProgress.enrollment_id == enrollment.id),
+                )
+            )
+        )
+    )
+
+
+def restart(session: Session, enrollment: Enrollment) -> None:
+    """Erase all the progress in the course, as if the learner had just enrolled.
+
+    Deleting the cards also deletes their reviews. The learner's own cards are part of the
+    course, not progress: they stay, as new words.
+    """
+    for model in (Card, LessonProgress, Placement):
+        session.execute(
+            delete(model)
+            .where(model.enrollment_id == enrollment.id)
+            .execution_options(synchronize_session="fetch")
+        )
 
 
 def _forget_previous(session: Session, enrollment: Enrollment, done_units: list[int]) -> None:

@@ -28,13 +28,14 @@ def _open_test(ctx: Ctx, slug: str):  # noqa: ANN202
 
 @router.get("/c/{slug}/start")
 def start_page(ctx: CtxDep, slug: str):
-    course, _enrollment, placement = _open_test(ctx, slug)
+    course, enrollment, placement = _open_test(ctx, slug)
     return ctx.render(
         "pages/start.html",
         course=course,
         placement=placement,
         limits=test,
         level=0,
+        in_progress=start.is_started(ctx.session, enrollment),
     )
 
 
@@ -53,6 +54,14 @@ def save_start(ctx: CtxDep, slug: str, unit: Annotated[str, Form()]):
     start.start_at(ctx.session, enrollment, level, utcnow(), missed)
     ctx.session.commit()
     return clear_prefetched(redirect(f"/c/{slug}?started={level}"))
+
+
+@router.post("/c/{slug}/restart")
+def restart_course(ctx: CtxDep, slug: str):
+    _course, enrollment = get_active(ctx, slug)
+    start.restart(ctx.session, enrollment)
+    ctx.session.commit()
+    return clear_prefetched(redirect(f"/c/{slug}?started=0"))
 
 
 @router.post("/c/{slug}/placement")

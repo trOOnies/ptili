@@ -4,15 +4,30 @@
 {% block main_class %}narrow{% endblock %}
 {% block content %}
 <div class="page-head">
-  <nav aria-label="{{ t('nav.breadcrumb') }}" class="small"><a href="/c/{{ course.slug }}">{{ course.title }}</a></nav>
+  {% if in_progress %}<p><a class="button secondary" href="/c/{{ course.slug }}"><span aria-hidden="true">←</span> {{ t('start.back') }}</a></p>{% endif %}
   <h1 class="title-with-flag">{{ flag(course.target_lang) }} {{ t('start.title') }}</h1>
   <p class="muted">{{ t('start.subtitle', lang=t('lang.' ~ course.target_lang)) }}</p>
 </div>
 
 <section class="panel" aria-labelledby="beginning-title">
   <h2 id="beginning-title">🌱 {{ t('start.beginning') }}</h2>
+  {% if in_progress %}
+  <p>{{ t('start.restart_body') }}</p>
+  <p><button class="button danger" type="button" commandfor="restart-dialog" command="show-modal">{{ t('start.restart') }}</button></p>
+  <dialog id="restart-dialog" closedby="any" aria-labelledby="restart-title" aria-describedby="restart-warning">
+    <form method="post" action="/c/{{ course.slug }}/restart" class="stack">
+      <h2 id="restart-title">{{ t('start.restart_title', course=course.title) }}</h2>
+      <p id="restart-warning">{{ t('start.restart_warning') }}</p>
+      <div class="row">
+        <button class="button danger" type="submit">{{ t('start.restart_confirm') }}</button>
+        <button class="button secondary" type="button" commandfor="restart-dialog" command="close" autofocus>{{ t('settings.cancel') }}</button>
+      </div>
+    </form>
+  </dialog>
+  {% else %}
   <p>{{ t('start.beginning_body') }}</p>
   <p><a class="button" href="/c/{{ course.slug }}">{{ t('start.beginning_go') }}</a></p>
+  {% endif %}
 </section>
 
 <section class="panel" aria-labelledby="test-title">
