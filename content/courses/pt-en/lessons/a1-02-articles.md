@@ -1,5 +1,5 @@
 ---
-title: Nouns, gender and articles
+title: 🏷️ Nouns, gender and articles
 unit: a1-03-food
 summary: Every Portuguese noun is masculine or feminine, and articles join with prepositions.
 ---

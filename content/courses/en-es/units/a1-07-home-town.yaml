@@ -1,5 +1,5 @@
 cefr: A1
-title: La casa y la ciudad
+title: 🏠 La casa y la ciudad
 description: Habla de dónde vives y oriéntate por la ciudad.
 items:
   - {term: house, translations: [la casa], pos: noun, notes: "House es el edificio; home es tu hogar: I'm at home."}

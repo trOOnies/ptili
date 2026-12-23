@@ -1,5 +1,5 @@
 cefr: A1
-title: La familia y las personas
+title: 👪 La familia y las personas
 description: Habla de las personas de tu vida y de lo que hacen.
 items:
   - {term: family, translations: [la familia], pos: noun}

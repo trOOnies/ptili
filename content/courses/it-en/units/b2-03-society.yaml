@@ -1,5 +1,5 @@
 cefr: B2
-title: Politics and society
+title: 🗳️ Politics and society
 description: "Rights, elections and the issues of the day."
 items:
   - {term: il governo, translations: [government], pos: noun, gender: m}

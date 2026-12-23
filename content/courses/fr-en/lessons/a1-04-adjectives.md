@@ -1,5 +1,5 @@
 ---
-title: Adjectives that agree
+title: ✨ Adjectives that agree
 unit: a1-05-colors
 summary: French adjectives change to match the noun, and most of them come after it.
 ---

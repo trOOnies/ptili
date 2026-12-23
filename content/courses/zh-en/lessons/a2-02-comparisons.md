@@ -1,5 +1,5 @@
 ---
-title: "Comparing with 比"
+title: "📊 Comparing with 比"
 unit: a2-02-shopping
 summary: A 比 B + adjective, how to say "much more" and "the most", and the measure words for clothes.
 ---

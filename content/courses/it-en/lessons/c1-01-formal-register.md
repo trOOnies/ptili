@@ -1,5 +1,5 @@
 ---
-title: Writing formally
+title: 👔 Writing formally
 unit: c1-01-formal-writing
 summary: The formal Lei in letters, set phrases to open and close, and how to sound official but not stuffy.
 ---

@@ -1,5 +1,5 @@
 cefr: A1
-title: Colours and descriptions
+title: 🎨 Colours and descriptions
 description: Describe things and people with colours and everyday adjectives.
 items:
   - {term: 색깔, reading: saekkkal, alternatives: [saekkkal, saekkal, 색, saek], translations: [colour, color], pos: noun, example: "무슨 색깔을 좋아해요?", example_translation: "What colour do you like?"}

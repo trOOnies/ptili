@@ -1,5 +1,5 @@
 ---
-title: "Comparing with より and 一番"
+title: "📊 Comparing with より and 一番"
 unit: a2-02-shopping
 summary: Say which is more expensive with より, which is the most with 一番, and use the right words to point.
 ---

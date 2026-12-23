@@ -1,5 +1,5 @@
 ---
-title: Telling the time and talking about days
+title: 🕒 Telling the time and talking about days
 unit: a1-06-time
 summary: How to say the time, and why the weekdays are numbered.
 ---

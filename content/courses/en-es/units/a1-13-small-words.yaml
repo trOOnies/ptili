@@ -1,5 +1,5 @@
 cefr: A1
-title: Palabras pequeñas
+title: 🧩 Palabras pequeñas
 description: "Y, pero, con, sin, algo, nada: las palabras que unen las frases."
 items:
   - {term: and, translations: ["y", e], pos: conj}

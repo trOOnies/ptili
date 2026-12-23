@@ -1,5 +1,5 @@
 cefr: A2
-title: Body and health
+title: 🩺 Body and health
 description: Name parts of the body, say what hurts and visit the doctor.
 items:
   - {term: 몸, reading: mom, alternatives: [mom], translations: [body], pos: noun, example: "몸조심하세요.", example_translation: "Take care of yourself."}

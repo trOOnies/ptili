@@ -1,5 +1,5 @@
 cefr: A1
-title: Days and time
+title: ⏰ Days and time
 description: Name the days of the week, tell the time and make plans.
 items:
   - {term: 월요일, reading: woryoil, alternatives: [woryoil], translations: [Monday], pos: noun, notes: "Moon day."}

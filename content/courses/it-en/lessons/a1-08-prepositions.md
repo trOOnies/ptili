@@ -1,5 +1,5 @@
 ---
-title: "Al, nel, sul: prepositions and places"
+title: "🧭 Al, nel, sul: prepositions and places"
 unit: a1-07-home-town
 summary: The small words for where things are, and how they join the article.
 ---

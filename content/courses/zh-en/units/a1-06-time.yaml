@@ -1,5 +1,5 @@
 cefr: A1
-title: Days and time
+title: ⏰ Days and time
 description: Name the days of the week, tell the time and make plans.
 items:
   - {term: 星期一, reading: xīngqīyī, alternatives: [xīngqīyī], translations: [Monday], pos: noun, notes: "Literally \"week one\". The days are numbered from Monday."}

@@ -1,5 +1,5 @@
 cefr: A1
-title: When and where
+title: 📍 When and where
 description: "Say how often, how soon and in which place."
 items:
   - {term: aqui, alternatives: [cá], translations: [here], pos: adv}

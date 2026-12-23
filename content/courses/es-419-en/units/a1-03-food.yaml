@@ -1,5 +1,5 @@
 cefr: A1
-title: Food and drink
+title: 🍎 Food and drink
 description: Order at a café and talk about meals.
 items:
   - {term: el pan, translations: [bread], pos: noun, gender: m}

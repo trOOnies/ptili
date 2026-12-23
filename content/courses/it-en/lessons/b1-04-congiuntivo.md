@@ -1,5 +1,5 @@
 ---
-title: "The subjunctive: opinions, wishes and doubts"
+title: "💭 The subjunctive: opinions, wishes and doubts"
 unit: b1-06-opinions
 summary: Forms of the present and past subjunctive, and the phrases that trigger it.
 ---

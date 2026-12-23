@@ -1,5 +1,5 @@
 ---
-title: "Ir, fazer, querer, poder and gostar de"
+title: "🌀 Ir, fazer, querer, poder and gostar de"
 unit: a1-08-everyday-verbs
 summary: Everyday irregular verbs, verbs + infinitive, and how to say what you like.
 ---

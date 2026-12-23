@@ -4,14 +4,16 @@ import multiprocessing
 import os
 import signal
 from typing import Annotated
+from urllib.parse import urlsplit
 
 from fastapi import APIRouter, BackgroundTasks, Depends, Form, HTTPException
-from fastapi.responses import RedirectResponse
-from sqlalchemy import select
+from fastapi.responses import RedirectResponse, Response
+from sqlalchemy import func, select
 
 from ptili.i18n import DEFAULT_LOCALE, LOCALES
-from ptili.models import Course, Enrollment, Lesson, LessonProgress, utcnow
+from ptili.models import Course, Enrollment, Lesson, LessonProgress, Unit, utcnow
 from ptili.services import progress
+from ptili.services.overview import ACCURACY_DAYS, overview
 from ptili.web import (
     THEMES,
     USERNAME_KEY,
@@ -73,6 +75,31 @@ def save_welcome(ctx: CtxDep, username: Annotated[str, Form()] = ""):
     return redirect("/")
 
 
+def _back_url(ctx) -> str:  # noqa: ANN001
+    """The page a form was sent from, if it is one of ours."""
+    referrer = urlsplit(ctx.request.headers.get("referer", ""))
+    if referrer.netloc != ctx.request.headers.get("host"):
+        return "/"
+    path = "/" + referrer.path.lstrip("/")
+    return f"{path}?{referrer.query}" if referrer.query else path
+
+
+@setup_router.post("/theme")
+def save_theme(ctx: CtxDep, theme: Annotated[str, Form()]):
+    """The header's theme button: theme.js sends it in the background, without JS it's a form."""
+    if theme not in THEMES:
+        raise HTTPException(422, ctx.t("error.invalid_setting"))
+    set_setting(ctx.session, "theme", None if theme == "system" else theme)
+    ctx.session.commit()
+    if "text/html" in ctx.request.headers.get("accept", ""):
+        response: Response = redirect(_back_url(ctx))
+    else:
+        response = Response(status_code=204)
+    # Pages prefetched by the speculation rules still have the old theme.
+    response.headers["Clear-Site-Data"] = '"prefetchCache", "prerenderCache"'
+    return response
+
+
 @router.get("/")
 def dashboard(ctx: CtxDep):
     now = utcnow()
@@ -81,6 +108,8 @@ def dashboard(ctx: CtxDep):
     return ctx.render(
         "pages/dashboard.html",
         courses=courses,
+        accuracy_days=ACCURACY_DAYS,
+        overall=overview(ctx.session, courses, now) if courses else None,
         name=get_setting(ctx.session, USERNAME_KEY),
         streak=progress.streak(ctx.session, [e.id for e in enrollments], now),
     )
@@ -94,7 +123,12 @@ def catalog(ctx: CtxDep):
         key=lambda course: ctx.t(f"lang.{course.target_lang}").casefold(),
     )
     enrolled = {e.course_id for e in ctx.session.scalars(select(Enrollment)) if e.active}
-    return ctx.render("pages/catalog.html", courses=courses, enrolled=enrolled)
+    # CEFR levels sort alphabetically: A1 < A2 < B1...
+    levels = select(Unit.course_id, func.max(Unit.cefr)).group_by(Unit.course_id)
+    max_levels = {course_id: level for course_id, level in ctx.session.execute(levels)}
+    return ctx.render(
+        "pages/catalog.html", courses=courses, enrolled=enrolled, max_levels=max_levels
+    )
 
 
 @router.post("/courses/{slug}/enroll")
@@ -195,7 +229,6 @@ def _settings(ctx, *, saved: bool = False, username: str | None = None, status_c
         enrollments=_active_enrollments(ctx),
         other_locales=[code for code in LOCALES if code != DEFAULT_LOCALE],
         default_locale=DEFAULT_LOCALE,
-        themes=THEMES,
         stored_locale=get_setting(ctx.session, "ui_locale"),
         username=stored if username is None else username,
         saved_username=stored,
@@ -214,20 +247,18 @@ def settings_page(ctx: CtxDep, saved: bool = False):
 def save_settings(
     ctx: CtxDep,
     ui_locale: Annotated[str, Form()],
-    theme: Annotated[str, Form()],
     username: Annotated[str, Form()] = "",
     ui_locale_other: Annotated[str, Form()] = "",
 ):
     # "other" means the language picked in the dropdown.
     if ui_locale == "other":
         ui_locale = ui_locale_other
-    if ui_locale not in (*LOCALES, "auto") or theme not in THEMES:
+    if ui_locale not in (*LOCALES, "auto"):
         raise HTTPException(422, ctx.t("error.invalid_setting"))
     clean = clean_username(username)
     if clean is None:
         return _settings(ctx, username=username[:USERNAME_MAX_LENGTH], status_code=422)
     set_setting(ctx.session, "ui_locale", None if ui_locale == "auto" else ui_locale)
-    set_setting(ctx.session, "theme", None if theme == "system" else theme)
     set_setting(ctx.session, USERNAME_KEY, clean)
     ctx.session.commit()
     return redirect("/settings?saved=1")

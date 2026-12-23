@@ -1,5 +1,5 @@
 cefr: A1
-title: Verbos esenciales
+title: 🔑 Verbos esenciales
 description: "Los verbos que necesitas en casi todas las conversaciones."
 items:
   - {term: be, translations: [ser, estar], pos: verb, notes: "Vale para ser y estar: I am, you are, he is, we are, they are."}

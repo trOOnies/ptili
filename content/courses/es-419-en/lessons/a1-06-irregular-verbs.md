@@ -1,5 +1,5 @@
 ---
-title: "Ir, hacer, querer, poder and gustar"
+title: "🌀 Ir, hacer, querer, poder and gustar"
 unit: a1-08-everyday-verbs
 summary: Everyday irregular verbs, verbs that change their stem, and how to say what you like.
 ---

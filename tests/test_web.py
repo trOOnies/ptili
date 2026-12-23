@@ -146,12 +146,78 @@ def test_lesson_completion(client, session):
     assert session.scalar(select(LessonProgress)) is None
 
 
-def test_settings_change_interface_language_and_theme(client):
-    client.post("/settings", data={"username": "tester", "ui_locale": "es", "theme": "dark"})
+def test_settings_change_interface_language(client):
+    client.post("/settings", data={"username": "tester", "ui_locale": "es"})
     page = client.get("/").text
     assert '<html lang="es">' in page
-    assert '<meta name="color-scheme" content="dark">' in page
     assert "Los idiomas de tester" in page
+
+
+def test_theme_button(client):
+    page = client.get("/").text
+    # The browser's preference by default; the button is right before Exit, not in Settings.
+    assert '<meta name="color-scheme" content="light dark">' in page
+    assert re.search(r'<form[^>]*class="theme-toggle">.*?</form>\s*<div class="exit">', page, re.S)
+    assert 'name="theme"' not in client.get("/settings").text.split("<main")[1]
+
+    json = {"Accept": "application/json"}
+    response = client.post("/theme", data={"theme": "dark"}, headers=json)
+    assert response.status_code == 204
+    assert "prefetchCache" in response.headers["clear-site-data"]
+    assert '<meta name="color-scheme" content="dark">' in client.get("/courses").text
+    # Saving the settings keeps the theme.
+    client.post("/settings", data={"username": "tester", "ui_locale": "en"})
+    assert '<meta name="color-scheme" content="dark">' in client.get("/").text
+    client.post("/theme", data={"theme": "system"}, headers=json)
+    assert '<meta name="color-scheme" content="light dark">' in client.get("/").text
+    assert client.post("/theme", data={"theme": "pink"}, headers=json).status_code == 422
+
+
+@pytest.mark.parametrize(
+    ("referer", "location"),
+    [
+        ("http://testserver/c/it-en/study?mode=typed", "/c/it-en/study?mode=typed"),
+        ("http://testserver//evil.example/x", "/evil.example/x"),
+        ("https://evil.example/x", "/"),
+        (None, "/"),
+    ],
+)
+def test_theme_button_without_js_returns_to_the_same_page(client, referer, location):
+    headers = {"Referer": referer} if referer else {}
+    response = client.post(
+        "/theme", data={"theme": "light"}, headers=headers, follow_redirects=False
+    )
+    assert response.status_code == 303 and response.headers["location"] == location
+
+
+def test_theme_button_works_on_the_welcome_page(new_client):
+    assert 'action="/theme"' in new_client.get("/welcome").text
+    new_client.post("/theme", data={"theme": "dark"})
+    assert '<meta name="color-scheme" content="dark">' in new_client.get("/welcome").text
+
+
+def test_catalog_shows_the_highest_level(client):
+    page = client.get("/courses").text
+    for slug, level in (("it-en", "C2"), ("fr-en", "A2")):
+        tile = re.search(rf'<a class="course-tile" href="/c/{slug}">(.*?)</a>', page, re.S).group(1)
+        assert f"Up to {level}" in tile
+
+
+def test_dashboard_shows_overall_progress(client):
+    assert "Overall progress" not in client.get("/").text  # nothing to show without courses
+    client.post("/courses/it-en/enroll")
+    page = client.get("/").text
+    assert "Overall progress" in page and "after your first study session" in page
+    assert 'class="heatmap"' not in page
+    study = client.get("/c/it-en/study").text
+    client.post(
+        "/c/it-en/study",
+        data={"card_id": _card_id(study), "mode": "flip", "s": _session_start(study), "rating": 3},
+    )
+    page = client.get("/").text
+    for text in ("Activity", "Words started", "Accuracy by week", "How well you know your words"):
+        assert f"<h3>{text}</h3>" in page
+    assert 'data-value="1 answer"' in page and "after your first study session" not in page
 
 
 def test_browser_language_is_used_by_default(client):
@@ -191,7 +257,7 @@ def test_catalog_shows_courses_taught_in_interface_language(client):
     assert "Taught in English" in page and 'href="/settings"' in page
     order = re.findall(r'class="course-tile-name">([^<]+)<', page)
     assert order == sorted(order) and order[0] == "Chinese"
-    client.post("/settings", data={"username": "tester", "ui_locale": "es", "theme": "system"})
+    client.post("/settings", data={"username": "tester", "ui_locale": "es"})
     page = client.get("/courses").text
     assert 'href="/c/en-es"' in page and 'href="/c/it-en"' not in page
     assert "Enseñado en español" in page
@@ -292,16 +358,13 @@ def test_interface_language_from_dropdown(client):
             "username": "tester",
             "ui_locale": "other",
             "ui_locale_other": "es",
-            "theme": "system",
         },
     )
     assert '<html lang="es">' in client.get("/").text
     page = client.get("/settings").text
     assert re.search(r'value="other" checked', page)
     assert re.search(r'<option value="es" lang="es" selected', page)
-    response = client.post(
-        "/settings", data={"username": "tester", "ui_locale": "other", "theme": "system"}
-    )
+    response = client.post("/settings", data={"username": "tester", "ui_locale": "other"})
     assert response.status_code == 422
 
 
@@ -309,16 +372,14 @@ def test_username_setting(client):
     page = client.get("/settings").text
     assert 'name="username" value="tester"' in page
     assert "tester&#39;s languages" in client.get("/").text
-    client.post("/settings", data={"ui_locale": "en", "theme": "system", "username": " José_1 "})
+    client.post("/settings", data={"ui_locale": "en", "username": " José_1 "})
     assert 'value="José_1"' in client.get("/settings").text
     assert "José_1&#39;s languages" in client.get("/").text
 
 
 @pytest.mark.parametrize("username", ["", "a", "1abc", "_abc", "has space", "x" * 33, "a<b"])
 def test_invalid_username_is_not_saved(client, username):
-    response = client.post(
-        "/settings", data={"ui_locale": "es", "theme": "dark", "username": username}
-    )
+    response = client.post("/settings", data={"ui_locale": "es", "username": username})
     assert response.status_code == 422
     assert "doesn&#39;t follow the rules" in response.text
     assert 'data-saved="tester"' in response.text

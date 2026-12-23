@@ -1,5 +1,5 @@
 cefr: A1
-title: Months and dates
+title: 📅 Months and dates
 description: "Name the months, give the date and talk about birthdays."
 items:
   - {term: 일월, reading: irwol, alternatives: [irwol, "1월"], translations: [January], pos: noun, notes: "The months are Sino-Korean numbers + 월."}

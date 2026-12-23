@@ -20,7 +20,10 @@
     <a class="course-tile" href="/c/{{ course.slug }}">
       {{ flag(course.target_lang) }}
       <span class="course-tile-name">{{ lang_title(t, course.target_lang) }}</span>
-      {% if course.id in enrolled %}<span class="badge">✓ {{ t('catalog.enrolled') }}</span>{% endif %}
+      <span class="course-tile-badges">
+        {% if course.id in max_levels %}<span class="badge">{{ t('catalog.up_to', level=max_levels[course.id]) }}</span>{% endif %}
+        {% if course.id in enrolled %}<span class="badge">✓ {{ t('catalog.enrolled') }}</span>{% endif %}
+      </span>
     </a>
   </li>
   {% endfor %}

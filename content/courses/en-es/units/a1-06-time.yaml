@@ -1,5 +1,5 @@
 cefr: A1
-title: Los días y la hora
+title: ⏰ Los días y la hora
 description: Nombra los días de la semana, di la hora y haz planes.
 items:
   - {term: Monday, translations: [lunes], pos: noun, notes: "Los días de la semana siempre se escriben con mayúscula en inglés."}

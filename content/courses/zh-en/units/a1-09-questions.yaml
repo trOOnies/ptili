@@ -1,5 +1,5 @@
 cefr: A1
-title: Asking questions
+title: ❓ Asking questions
 description: "Ask who, what, where, when and why, and get to know people."
 items:
   - {term: 谁, reading: shéi, alternatives: [shéi, shuí], translations: [who], pos: pron, notes: "Question words stay where the answer would go: 他是谁？ (Who is he?)"}

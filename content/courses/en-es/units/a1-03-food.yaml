@@ -1,5 +1,5 @@
 cefr: A1
-title: Comidas y bebidas
+title: 🍎 Comidas y bebidas
 description: Pide en un café y habla de las comidas del día.
 items:
   - {term: bread, translations: [el pan], pos: noun}

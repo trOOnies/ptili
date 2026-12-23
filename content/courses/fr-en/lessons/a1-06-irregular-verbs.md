@@ -1,5 +1,5 @@
 ---
-title: "Aller, faire, vouloir, pouvoir"
+title: "🌀 Aller, faire, vouloir, pouvoir"
 unit: a1-08-everyday-verbs
 summary: Four irregular verbs you need every day, and how to put a second verb after them.
 ---

@@ -1,5 +1,5 @@
 ---
-title: Days and telling the time
+title: 🕒 Days and telling the time
 unit: a1-06-time
 summary: The days are named after the elements, hours end in 時, and に marks a point in time.
 ---

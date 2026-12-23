@@ -1,5 +1,5 @@
 cefr: C1
-title: History and literature
+title: 📜 History and literature
 description: "Kings, battles and poets, in the past tense of books."
 items:
   - {term: il secolo, translations: [century], pos: noun, gender: m, notes: "Il Novecento: the 20th century (the 1900s)."}

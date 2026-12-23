@@ -1,5 +1,5 @@
 ---
-title: "Comparing with 보다 and 제일"
+title: "📊 Comparing with 보다 and 제일"
 unit: a2-02-shopping
 summary: Say which is more expensive with 보다 and 더, which is the most with 제일, and point with 이, 그 and 저.
 ---

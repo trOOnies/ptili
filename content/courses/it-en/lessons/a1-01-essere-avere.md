@@ -1,5 +1,5 @@
 ---
-title: "Essere and avere: to be and to have"
+title: "🌱 Essere and avere: to be and to have"
 unit: a1-01-greetings
 summary: The two most important verbs in Italian, and how they differ from English.
 ---

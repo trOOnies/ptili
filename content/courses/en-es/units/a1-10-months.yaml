@@ -1,5 +1,5 @@
 cefr: A1
-title: Los meses y la fecha
+title: 📅 Los meses y la fecha
 description: "Di los meses, la fecha y cuándo es tu cumpleaños."
 items:
   - {term: January, translations: [enero], pos: noun, notes: "Los meses siempre van con mayúscula."}

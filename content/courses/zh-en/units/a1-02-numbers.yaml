@@ -1,5 +1,5 @@
 cefr: A1
-title: Numbers
+title: 🔢 Numbers
 description: Count from zero to a thousand and say your age.
 items:
   - {term: 零, reading: líng, alternatives: [líng], translations: [zero], pos: num}

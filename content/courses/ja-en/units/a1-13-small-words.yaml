@@ -1,5 +1,5 @@
 cefr: A1
-title: Small words
+title: 🧩 Small words
 description: "And, but, with, without, something, nothing: the words that hold sentences together."
 items:
   - {term: と, reading: to, alternatives: [to], translations: [and, with], pos: conj, notes: "Only joins nouns: パンと水. With a friend: 友達と."}

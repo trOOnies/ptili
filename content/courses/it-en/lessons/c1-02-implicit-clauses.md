@@ -1,5 +1,5 @@
 ---
-title: Gerunds, participles and infinitives
+title: 🗜️ Gerunds, participles and infinitives
 unit: c1-02-academic
 summary: Shorten your sentences with implicit clauses, as good written Italian does.
 ---

@@ -4,6 +4,7 @@ import hashlib
 import re
 import unicodedata
 from dataclasses import dataclass
+from datetime import date
 from functools import cache
 from typing import Annotated
 
@@ -81,6 +82,27 @@ class Ctx:
     def t(self, key: str, **params: object) -> str:
         return translate(self.locale, key, **params)
 
+    def num(self, value: int) -> str:
+        """1284 -> "1,284", with the locale's separator."""
+        return f"{value:,}".replace(",", self.t("format.thousands"))
+
+    def count(self, key: str, n: int, **params: object) -> str:
+        """A string with a number in it (``{n}``), in singular (``<key>_one``) or plural."""
+        return self.t(f"{key}_one" if n == 1 else key, n=self.num(n), **params)
+
+    def fdate(self, day: date) -> str:
+        return self.t("format.date", day=day.day, month=self.t(f"month.{day.month}"), year=day.year)
+
+    def duration(self, seconds: int) -> str:
+        """45 min, 3.5 h, 120 h."""
+        minutes = round(seconds / 60)
+        if minutes < 60:
+            return f"{minutes} min"
+        hours = minutes / 60
+        if hours >= 10:
+            return f"{self.num(round(hours))} h"
+        return f"{hours:.1f} h".replace(".", self.t("format.decimal"))
+
     def render(self, template: str, status_code: int = 200, **context: object) -> HTMLResponse:
         languages = {lang.code: lang for lang in self.session.scalars(select(Language))}
         return templates.TemplateResponse(
@@ -88,6 +110,10 @@ class Ctx:
             template,
             {
                 "t": self.t,
+                "num": self.num,
+                "count": self.count,
+                "fdate": self.fdate,
+                "duration": self.duration,
                 "locale": self.locale,
                 "theme": self.theme,
                 "nonce": getattr(self.request.state, "csp_nonce", ""),

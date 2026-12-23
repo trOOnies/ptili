@@ -1,5 +1,5 @@
 cefr: A1
-title: Home and town
+title: 🏠 Home and town
 description: Talk about where you live and find your way around town.
 items:
   - {term: das Haus, translations: [house], pos: noun, gender: n, notes: "Zu Hause: at home. Nach Hause: home (going there)."}

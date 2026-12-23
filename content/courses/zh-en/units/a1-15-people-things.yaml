@@ -1,5 +1,5 @@
 cefr: A1
-title: People and things
+title: 👥 People and things
 description: "Names, questions, keys, pets and other everyday nouns."
 items:
   - {term: 人, reading: rén, alternatives: [rén], translations: [person, people], pos: noun}

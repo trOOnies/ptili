@@ -1,5 +1,5 @@
 ---
-title: Days, dates and the time
+title: 🕒 Days, dates and the time
 unit: a1-06-time
 summary: Days and months are numbered, and time words always come before the verb.
 ---

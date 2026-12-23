@@ -1,5 +1,5 @@
 ---
-title: Comparing things
+title: 📊 Comparing things
 unit: a2-02-shopping
 summary: Add -er to compare, use als for "than", and am ...-sten for "the most".
 ---

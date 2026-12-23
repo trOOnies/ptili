@@ -1,5 +1,5 @@
 ---
-title: Los adjetivos en inglés
+title: ✨ Los adjetivos en inglés
 unit: a1-05-colors
 summary: Van antes del sustantivo y nunca cambian, ni por género ni por número.
 ---

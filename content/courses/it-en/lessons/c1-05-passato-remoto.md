@@ -1,5 +1,5 @@
 ---
-title: "The passato remoto"
+title: "🏰 The passato remoto"
 unit: c1-06-history-literature
 summary: The past tense of history books and novels, and where people still say it.
 ---

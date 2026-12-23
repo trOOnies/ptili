@@ -1,0 +1,139 @@
+{# Overall progress across every active course: figures and charts (services/overview.py).
+   The charts are plain HTML and SVG; charts.js adds the tooltips. #}
+{% macro tile(label, value, of=None) %}
+<div><dt>{{ label }}</dt><dd>{{ value }}{% if of is not none %} <span class="small muted">{{ t('overall.of', total=num(of)) }}</span>{% endif %}</dd></div>
+{% endmacro %}
+
+{% macro table(heads, rows) %}
+<details class="chart-table">
+  <summary>{{ t('chart.table') }}</summary>
+  <div class="table-wrap" tabindex="0" role="group" aria-label="{{ t('chart.table') }}">
+    <table>
+      <thead><tr>{% for head in heads %}<th scope="col">{{ head }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in rows %}
+        <tr>{% for cell in row %}{% if loop.first %}<th scope="row">{{ cell }}</th>{% else %}<td>{{ cell }}</td>{% endif %}{% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</details>
+{% endmacro %}
+
+{% macro percent(value) %}{{ value ~ '%' if value is not none else '–' }}{% endmacro %}
+
+<section class="stack" aria-labelledby="overall-title">
+  <div class="page-head">
+    <h2 id="overall-title">{{ t('overall.title') }}</h2>
+    <p class="muted">{{ t('overall.subtitle') }}</p>
+  </div>
+
+  <div class="panel overall-figures">
+    {{ progress_bar('overall-progress', t('overall.progress'), overall.known + overall.lessons_done, overall.items + overall.lessons, overall.percent ~ '%') }}
+    <dl class="stats">
+      {{ tile(t('overall.known'), num(overall.known), overall.items) }}
+      {{ tile(t('overall.lessons'), num(overall.lessons_done), overall.lessons) }}
+      {{ tile(t('overall.answers'), num(overall.answers)) }}
+      {{ tile(t('overall.answers_today'), num(overall.answers_today)) }}
+      {{ tile(t('overall.accuracy', days=accuracy_days), percent(overall.accuracy)) }}
+      {{ tile(t('overall.time'), duration(overall.study_seconds)) }}
+      {{ tile(t('overall.days'), num(overall.days_studied)) }}
+      {{ tile(t('overall.longest'), num(overall.longest_streak)) }}
+    </dl>
+    {% if not overall.answers %}<p class="muted">{{ t('overall.no_data') }}</p>{% endif %}
+  </div>
+
+  {% if overall.answers %}
+  <div class="charts">
+    <figure class="panel chart wide">
+      <figcaption>
+        <h3>{{ t('chart.activity') }}</h3>
+        <p class="small muted">{{ t('chart.activity_help') }}</p>
+      </figcaption>
+      <div class="heatmap" data-chart data-row="7" role="group" aria-label="{{ t('chart.activity') }}. {{ t('chart.keys') }}">
+        <div class="heatmap-weekdays" aria-hidden="true">
+          <span></span>{% for n in range(7) %}<span>{% if n in (0, 2, 4) %}{{ t('weekday.' ~ n) }}{% endif %}</span>{% endfor %}
+        </div>
+        {% for week in overall.heatmap %}
+        <div class="heatmap-week{% if loop.revindex > 26 %} older{% endif %}" aria-hidden="true">
+          <span class="heatmap-month">{% if week.month and loop.revindex > 1 %}{{ t('month.' ~ week.month) }}{% endif %}</span>
+          {% for d in week.days %}<i class="level-{{ d.level }}" data-value="{{ count('chart.n_answers', d.answers) if d.answers else t('chart.no_answers') }}" data-label="{{ fdate(d.day) }}"></i>{% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+      <p class="heatmap-scale small muted" aria-hidden="true">{{ t('chart.less') }} {% for n in range(5) %}<i class="level-{{ n }}"></i>{% endfor %} {{ t('chart.more') }}</p>
+      {% set ns = namespace(rows=[]) %}
+      {% for week in overall.heatmap | reverse %}{% for d in week.days | reverse if d.answers %}{% set ns.rows = ns.rows + [(fdate(d.day), num(d.answers), num(d.correct))] %}{% endfor %}{% endfor %}
+      {{ table([t('chart.day'), t('chart.answers'), t('chart.right')], ns.rows) }}
+    </figure>
+
+    {% if overall.words %}
+    {% set last = overall.words[-1] %}
+    {% set top = overall.words_axis_max %}
+    <figure class="panel chart">
+      <figcaption>
+        <h3>{{ t('chart.words') }}</h3>
+        <p class="small muted">{{ t('chart.words_help') }}</p>
+      </figcaption>
+      <div class="plot">
+        <div class="plot-axis" aria-hidden="true"><span>{{ num(top) }}</span><span>{{ num(top // 2) }}</span><span>0</span></div>
+        <div class="plot-area" data-chart role="group" aria-label="{{ t('chart.words') }}. {{ t('chart.keys') }}">
+          {% set size = overall.words | length %}
+          {% set ns = namespace(points=[]) %}
+          {% for p in overall.words %}{% set ns.points = ns.points + ['%.2f,%.2f' | format((loop.index0 + 0.5) / size * 100, 100 - p.total / top * 100)] %}{% endfor %}
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path class="area" d="M{{ '%.2f' | format(50 / size) }},100L{{ ns.points | join('L') }}L{{ '%.2f' | format(100 - 50 / size) }},100Z"/>
+            <path class="line" d="M{{ ns.points | join('L') }}"/>
+          </svg>
+          <div class="plot-marks" aria-hidden="true">
+            {% for p in overall.words %}<i class="slice" style="--y: {{ '%.2f' | format(p.total / top * 100) }}%" data-value="{{ count('chart.n_words', p.total) }}" data-label="{{ count('chart.n_new', p.new, date=fdate(p.day)) }}"></i>{% endfor %}
+          </div>
+          <span class="end-label" style="--y: {{ '%.2f' | format(last.total / top * 100) }}%" aria-hidden="true">{{ num(last.total) }}</span>
+        </div>
+        <div class="plot-dates" aria-hidden="true"><span>{{ fdate(overall.words[0].day) }}</span><span>{{ fdate(last.day) }}</span></div>
+      </div>
+      {% set ns = namespace(rows=[]) %}
+      {% for p in overall.words | reverse if p.new %}{% set ns.rows = ns.rows + [(fdate(p.day), num(p.new), num(p.total))] %}{% endfor %}
+      {{ table([t('chart.day'), t('chart.new_words'), t('chart.total_words')], ns.rows) }}
+    </figure>
+    {% endif %}
+
+    {% set weeks = overall.accuracy_weeks %}
+    <figure class="panel chart">
+      <figcaption>
+        <h3>{{ t('chart.accuracy_weeks') }}</h3>
+        <p class="small muted">{{ t('chart.accuracy_help', weeks=weeks | length) }}</p>
+      </figcaption>
+      <div class="plot">
+        <div class="plot-axis" aria-hidden="true"><span>100%</span><span>50%</span><span>0%</span></div>
+        <div class="plot-area" data-chart role="group" aria-label="{{ t('chart.accuracy_weeks') }}. {{ t('chart.keys') }}">
+          <div class="plot-marks" aria-hidden="true">
+            {% for w in weeks %}<i class="column" style="--y: {{ w.percent or 0 }}%" data-value="{{ percent(w.percent) if w.answers else t('chart.no_answers') }}" data-label="{{ t('chart.week_of', date=fdate(w.start)) }}{% if w.answers %} · {{ count('chart.n_answers', w.answers) }}{% endif %}">{% if w.answers %}<b></b>{% endif %}</i>{% endfor %}
+          </div>
+        </div>
+        <div class="plot-dates" aria-hidden="true"><span>{{ fdate(weeks[0].start) }}</span><span>{{ fdate(weeks[-1].start) }}</span></div>
+      </div>
+      {% set ns = namespace(rows=[]) %}
+      {% for w in weeks | reverse if w.answers %}{% set ns.rows = ns.rows + [(fdate(w.start), num(w.answers), num(w.correct), percent(w.percent))] %}{% endfor %}
+      {{ table([t('chart.week'), t('chart.answers'), t('chart.right'), t('chart.accuracy')], ns.rows) }}
+    </figure>
+
+    {% if overall.started %}
+    <figure class="panel chart wide">
+      <figcaption>
+        <h3>{{ t('overall.stages') }}</h3>
+        <p class="small muted">{{ t('overall.stages_help', started=num(overall.started), items=num(overall.items)) }}</p>
+      </figcaption>
+      <div class="stage-bar" aria-hidden="true">
+        {% for name, amount, share in overall.stages if amount %}<i class="stage-{{ name }}" style="flex-grow: {{ amount }}"></i>{% endfor %}
+      </div>
+      <ul class="stage-list">
+        {% for name, amount, share in overall.stages %}
+        <li><i class="stage-{{ name }}" aria-hidden="true"></i> {{ t('overall.stage.' ~ name) }} <strong>{{ num(amount) }}</strong> <span class="muted">{{ share }}%</span></li>
+        {% endfor %}
+      </ul>
+    </figure>
+    {% endif %}
+  </div>
+  {% endif %}
+</section>

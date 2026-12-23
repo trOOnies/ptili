@@ -1,5 +1,5 @@
 cefr: A1
-title: Small words
+title: 🧩 Small words
 description: "And, but, with, without, something, nothing: the words that hold sentences together."
 items:
   - {key: he-and, term: 和, reading: hé, alternatives: [hé, 跟, gēn], translations: [and, with], pos: conj, notes: "Only joins nouns, never whole sentences."}

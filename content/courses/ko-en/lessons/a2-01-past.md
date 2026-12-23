@@ -1,5 +1,5 @@
 ---
-title: "The past: -았어요 / -었어요"
+title: "⏪ The past: -았어요 / -었어요"
 unit: a2-01-travel
 summary: Make the polite past of any verb, and say how and where you travelled.
 ---

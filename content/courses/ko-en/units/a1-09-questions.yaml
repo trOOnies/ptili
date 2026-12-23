@@ -1,5 +1,5 @@
 cefr: A1
-title: Asking questions
+title: ❓ Asking questions
 description: "Ask who, what, where, when and why, and get to know people."
 items:
   - {term: 누구, reading: nugu, alternatives: [nugu, 누가, nuga], translations: [who], pos: pron, notes: "As the subject: 누가 (누가 와요? Who's coming?)."}

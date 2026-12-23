@@ -1,5 +1,5 @@
 cefr: A1
-title: Hacer preguntas
+title: ❓ Hacer preguntas
 description: "Pregunta quién, qué, dónde, cuándo y por qué, y conoce gente."
 items:
   - {term: who, translations: [quién, quiénes], pos: pron}

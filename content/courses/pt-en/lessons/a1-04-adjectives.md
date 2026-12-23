@@ -1,5 +1,5 @@
 ---
-title: Adjectives that agree
+title: ✨ Adjectives that agree
 unit: a1-05-colors
 summary: Portuguese adjectives change their ending to match the noun, and usually come after it.
 ---

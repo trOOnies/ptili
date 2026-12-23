@@ -1,5 +1,5 @@
 cefr: B1
-title: "Books, films and the news"
+title: "🎬 Books, films and the news"
 description: "Talk about what you read, watch and go to see."
 items:
   - {term: il giornale, translations: [newspaper], pos: noun, gender: m}

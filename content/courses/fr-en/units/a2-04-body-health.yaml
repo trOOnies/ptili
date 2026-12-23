@@ -1,5 +1,5 @@
 cefr: A2
-title: Body and health
+title: 🩺 Body and health
 description: Name parts of the body, say what hurts and visit the doctor.
 items:
   - {term: le corps, translations: [body], pos: noun, gender: m}

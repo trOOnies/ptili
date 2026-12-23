@@ -1,5 +1,5 @@
 ---
-title: Three ways to write
+title: ✍️ Three ways to write
 unit: a1-01-greetings
 summary: Hiragana, katakana and kanji, and how ptili helps you read them.
 ---

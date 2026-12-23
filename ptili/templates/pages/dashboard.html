@@ -42,5 +42,9 @@
   {% endfor %}
 </ul>
 <p><a href="/courses">{{ t('dashboard.add_course') }}</a></p>
+{% include "partials/overall.html" %}
 {% endif %}
+{% endblock %}
+{% block scripts %}
+{% if courses %}<script type="module" src="{{ static_url('js/charts.js') }}" nonce="{{ nonce }}"></script>{% endif %}
 {% endblock %}

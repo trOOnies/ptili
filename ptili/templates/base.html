@@ -34,6 +34,23 @@
         <li><a href="/docs" target="_blank" rel="noopener">{{ t('nav.api') }}<span class="visually-hidden"> {{ t('nav.new_tab') }}</span></a></li>
       </ul>
       {% endblock %}
+      {# The theme the button switches to depends on the one shown now (see .theme-toggle in
+         app.css). theme.js applies it without reloading; without JS the form does it. #}
+      <form method="post" action="/theme" class="theme-toggle">
+        <button class="button secondary to-dark" type="submit" name="theme" value="dark" title="{{ t('nav.theme_dark') }}">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <span class="visually-hidden">{{ t('nav.theme_dark') }}</span>
+        </button>
+        <button class="button secondary to-light" type="submit" name="theme" value="light" title="{{ t('nav.theme_light') }}">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/>
+          </svg>
+          <span class="visually-hidden">{{ t('nav.theme_light') }}</span>
+        </button>
+      </form>
       <div class="exit">
         <button class="button secondary" type="button" commandfor="exit-dialog" command="show-modal" title="{{ t('nav.exit') }}">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -64,6 +81,7 @@
     </form>
   </dialog>
   <script type="module" src="{{ static_url('js/commands.js') }}" nonce="{{ nonce }}"></script>
+  <script type="module" src="{{ static_url('js/theme.js') }}" nonce="{{ nonce }}"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

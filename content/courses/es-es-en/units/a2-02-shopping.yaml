@@ -1,5 +1,5 @@
 cefr: A2
-title: Shopping and clothes
+title: 👕 Shopping and clothes
 description: Buy clothes, ask about prices and sizes, and compare things.
 items:
   - {term: la ropa, translations: [clothes, clothing], pos: noun, gender: f, notes: "Singular in Spanish: la ropa es nueva (the clothes are new)."}

@@ -1,4 +1,4 @@
-"""Progress statistics, always computed for one enrollment (course) at a time."""
+"""Progress statistics for one enrollment (course) at a time; see overview.py for all of them."""
 
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
@@ -129,11 +129,11 @@ def course_progress(
         or 0
     )
     week = session.execute(
-        select(func.count(), func.sum(ReviewLog.correct)).where(
+        select(func.count(), func.count().filter(ReviewLog.correct)).where(
             ReviewLog.enrollment_id == eid, ReviewLog.reviewed_at >= now - timedelta(days=7)
         )
     ).one()
-    accuracy = round(100 * (week[1] or 0) / week[0]) if week[0] else None
+    accuracy = round(100 * week[1] / week[0]) if week[0] else None
 
     progress = CourseProgress(
         enrollment=enrollment,

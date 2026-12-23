@@ -1,5 +1,5 @@
 cefr: A1
-title: Small words
+title: 🧩 Small words
 description: "And, but, with, without, something, nothing: the words that hold sentences together."
 items:
   - {term: 하고, reading: hago, alternatives: [hago, 와, 과, 랑, 이랑], translations: ["and (between nouns)", with], pos: conj, notes: "Written style: 와 after a vowel, 과 after a consonant."}

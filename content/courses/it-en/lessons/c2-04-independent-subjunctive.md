@@ -1,5 +1,5 @@
 ---
-title: "The subjunctive on its own, and other touches of style"
+title: "🦋 The subjunctive on its own, and other touches of style"
 unit: c2-06-rhetoric-style
 summary: Wishes, reproaches and suppositions without a main clause, irony, and how register shifts.
 ---

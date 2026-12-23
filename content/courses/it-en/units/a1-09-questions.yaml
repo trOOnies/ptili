@@ -1,5 +1,5 @@
 cefr: A1
-title: Asking questions
+title: ❓ Asking questions
 description: Ask who, what, where, when and why, and get to know people.
 items:
   - {term: chi, translations: [who], pos: pron, example: "Chi è quella ragazza?", example_translation: "Who is that girl?"}

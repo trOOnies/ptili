@@ -1,5 +1,5 @@
 cefr: B1
-title: Technology and communication
+title: 📱 Technology and communication
 description: "Phones, computers and staying in touch."
 items:
   - {term: il telefono, translations: [phone, telephone], pos: noun, gender: m}

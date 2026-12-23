@@ -1,5 +1,5 @@
 cefr: A1
-title: Months and dates
+title: 📅 Months and dates
 description: "Name the months, give the date and talk about birthdays."
 items:
   - {term: 一月, reading: yīyuè, alternatives: [yīyuè, "1月"], translations: [January], pos: noun, notes: "The months are just numbers: one-month, two-month..."}

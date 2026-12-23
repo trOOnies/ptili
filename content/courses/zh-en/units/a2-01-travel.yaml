@@ -1,5 +1,5 @@
 cefr: A2
-title: Travel and transport
+title: 🚆 Travel and transport
 description: Get around by train, bus and plane, and talk about a trip you took.
 items:
   - {term: 旅行, reading: lǚxíng, alternatives: [lǚxíng, 旅游, lǚyóu], translations: [to travel, trip, travel], pos: verb, notes: "旅游 (lǚyóu) is travel for fun: tourism."}

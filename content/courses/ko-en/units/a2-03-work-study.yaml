@@ -1,5 +1,5 @@
 cefr: A2
-title: Work and study
+title: 💼 Work and study
 description: Talk about jobs, the workplace and your studies.
 items:
   - {term: 직업, reading: jigeop, alternatives: [jigeop], translations: [job, occupation, profession], pos: noun, example: "직업이 뭐예요?", example_translation: "What do you do for a living?"}

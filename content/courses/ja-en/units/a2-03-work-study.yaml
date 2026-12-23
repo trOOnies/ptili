@@ -1,5 +1,5 @@
 cefr: A2
-title: Work and study
+title: 💼 Work and study
 description: Talk about jobs, the workplace and your studies.
 items:
   - {term: 仕事, reading: しごと (shigoto), alternatives: [しごと, shigoto], translations: [work, job], pos: noun, example: "お仕事は何ですか。", example_translation: "What do you do for a living?"}

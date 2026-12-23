@@ -1,5 +1,5 @@
 cefr: A1
-title: Small words
+title: 🧩 Small words
 description: "And, but, with, without, something, nothing: the words that hold sentences together."
 items:
   - {term: e, alternatives: [ed], translations: [and], pos: conj, notes: "Often ed before another e: ed Elena."}

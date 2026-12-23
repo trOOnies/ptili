@@ -1,5 +1,5 @@
 ---
-title: "The past: ました and でした"
+title: "⏪ The past: ました and でした"
 unit: a2-01-travel
 summary: Put verbs, nouns and adjectives into the polite past, and say how you travelled.
 ---

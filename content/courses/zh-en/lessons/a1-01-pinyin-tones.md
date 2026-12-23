@@ -1,5 +1,5 @@
 ---
-title: Characters, pinyin and tones
+title: 🎵 Characters, pinyin and tones
 unit: a1-01-greetings
 summary: How Chinese is written, how pinyin spells the sounds, and why tones matter.
 ---

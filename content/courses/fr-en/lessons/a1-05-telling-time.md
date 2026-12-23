@@ -1,5 +1,5 @@
 ---
-title: Telling the time and talking about days
+title: 🕒 Telling the time and talking about days
 unit: a1-06-time
 summary: How to say the time with "il est … heures", and when to put an article before a day.
 ---

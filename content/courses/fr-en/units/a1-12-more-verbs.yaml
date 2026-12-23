@@ -1,5 +1,5 @@
 cefr: A1
-title: More useful verbs
+title: 🧰 More useful verbs
 description: "Help, look for, remember, forget and other everyday actions."
 items:
   - {term: utiliser, translations: [to use], pos: verb}

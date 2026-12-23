@@ -1,5 +1,5 @@
 cefr: A1
-title: Colours and descriptions
+title: 🎨 Colours and descriptions
 description: Describe things and people with colours and everyday adjectives.
 items:
   - {term: la couleur, translations: [colour, color], pos: noun, gender: f, example: "C'est de quelle couleur ?", example_translation: "What colour is it?"}

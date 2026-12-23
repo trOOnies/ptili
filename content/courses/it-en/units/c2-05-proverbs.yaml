@@ -1,5 +1,5 @@
 cefr: C2
-title: Proverbs
+title: 🦉 Proverbs
 description: "Folk wisdom, usually quoted by its first half alone."
 items:
   - {term: "chi va piano, va sano e va lontano", translations: [slow and steady wins the race], alternatives: [chi va piano va sano, chi va piano], pos: phrase}

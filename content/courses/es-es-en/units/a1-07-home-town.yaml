@@ -1,5 +1,5 @@
 cefr: A1
-title: Home and town
+title: 🏠 Home and town
 description: Talk about where you live and find your way around town.
 items:
   - {term: la casa, translations: [house, home], pos: noun, gender: f, notes: "En casa: at home. A casa: home (going there)."}

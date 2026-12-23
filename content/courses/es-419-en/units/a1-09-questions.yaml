@@ -1,5 +1,5 @@
 cefr: A1
-title: Asking questions
+title: ❓ Asking questions
 description: "Ask who, what, where, when and why, and get to know people."
 items:
   - {term: quién, alternatives: [quiénes], translations: [who], pos: pron, notes: "Plural: quiénes. Question words always carry an accent."}

@@ -1,5 +1,5 @@
 ---
-title: "The imperfect: how things used to be"
+title: "🕰️ The imperfect: how things used to be"
 unit: a2-07-memories
 summary: The imperfetto for habits, descriptions and background, and when to use the passato prossimo instead.
 ---

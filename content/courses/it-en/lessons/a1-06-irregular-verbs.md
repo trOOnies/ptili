@@ -1,5 +1,5 @@
 ---
-title: "Andare, fare, volere, potere and piacere"
+title: "🌀 Andare, fare, volere, potere and piacere"
 unit: a1-08-everyday-verbs
 summary: Everyday irregular verbs, verbs + infinitive, and how to say what you like.
 ---

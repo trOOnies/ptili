@@ -1,5 +1,5 @@
 ---
-title: "Wanting, liking and can: たい, 好き and できる"
+title: "💪 Wanting, liking and can: たい, 好き and できる"
 unit: a1-08-everyday-verbs
 summary: Say what you want to do, what you like and what you can do, with three patterns that all use が.
 ---

@@ -1,5 +1,5 @@
 cefr: A1
-title: Numbers
+title: 🔢 Numbers
 description: Count from zero to a thousand and say your age.
 items:
   - {term: 영, reading: yeong, alternatives: [yeong, 공, gong], translations: [zero], pos: num, notes: "In phone numbers, zero is 공 (gong)."}

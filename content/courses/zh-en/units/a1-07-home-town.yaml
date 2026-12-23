@@ -1,5 +1,5 @@
 cefr: A1
-title: Home and town
+title: 🏠 Home and town
 description: Talk about where you live and find your way around town.
 items:
   - {term: 房子, reading: fángzi, alternatives: [fángzi], translations: [house], pos: noun, notes: "Home, where you live, is 家 (jiā): 我在家 (I'm at home)."}

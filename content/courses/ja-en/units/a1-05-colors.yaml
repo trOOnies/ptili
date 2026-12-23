@@ -1,5 +1,5 @@
 cefr: A1
-title: Colours and descriptions
+title: 🎨 Colours and descriptions
 description: Describe things and people with colours and everyday adjectives.
 items:
   - {term: 色, reading: いろ (iro), alternatives: [いろ, iro], translations: [colour, color], pos: noun, example: "何色が好きですか。", example_translation: "What colour do you like?"}

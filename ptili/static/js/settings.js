@@ -6,7 +6,7 @@ select?.addEventListener("change", () => {
 });
 
 // Unsaved changes: while a form ([data-track-changes]) has changes, only its fields, Save
-// and Undo work. Anything else (links, other forms, Exit...) is cancelled and a toast at
+// and Undo work (and the theme button). Anything else (links, other forms, Exit...) is cancelled and a toast at
 // the bottom asks to save or undo first; trying again while it shows makes it buzz and
 // restarts its timer. Leaving the page another way (back button, reload) asks the browser.
 const forms = [...document.querySelectorAll("form[data-track-changes]")];
@@ -113,8 +113,10 @@ function nudge() {
 
 // ---- blocking everything but the form with changes
 
-// Inside that form: its fields, Save and Undo (not "Leave course").
+// Inside that form: its fields, Save and Undo (not "Leave course"). Outside, only the theme
+// button, which doesn't leave the page.
 function allowed(element) {
+  if (element.closest(".theme-toggle")) return true;
   if (!dirtyForm.contains(element)) return false;
   const action = element.closest("button, a[href]");
   return !action || action.matches("[type=submit], button:not([type]), [data-undo]");

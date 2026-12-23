@@ -1,5 +1,5 @@
 ---
-title: Numbers and measure words
+title: 📏 Numbers and measure words
 unit: a1-02-numbers
 summary: Chinese numbers are wonderfully regular, but counting things needs a measure word.
 ---

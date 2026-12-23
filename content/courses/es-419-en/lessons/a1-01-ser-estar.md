@@ -1,5 +1,5 @@
 ---
-title: "Ser and estar: two ways to say \"to be\""
+title: "🌱 Ser and estar: two ways to say \"to be\""
 unit: a1-01-greetings
 summary: Spanish has two verbs for "to be". Here's how to pick the right one.
 ---

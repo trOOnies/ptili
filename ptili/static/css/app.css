@@ -70,6 +70,14 @@
     }
     --on-brand: light-dark(white, oklch(20% 0.03 128));
 
+    /* Charts: one hue, from less to more. The steps are checked for contrast and even
+       spacing against each theme's surface. */
+    --ramp-0: color-mix(in oklch, var(--muted) 14%, var(--surface));
+    --ramp-1: light-dark(oklch(76% 0.13 128), oklch(44% 0.09 128));
+    --ramp-2: light-dark(oklch(65% 0.13 128), oklch(56% 0.11 128));
+    --ramp-3: light-dark(oklch(53% 0.12 128), oklch(68% 0.13 128));
+    --ramp-4: var(--brand);
+
     --radius: 0.75rem;
     --space: 1rem;
     --shadow: 0 1px 2px oklch(0% 0 0 / 0.06), 0 4px 16px oklch(0% 0 0 / 0.06);
@@ -128,7 +136,7 @@
       gap: 0.25rem 1rem;
     }
     ul { display: flex; flex-wrap: wrap; gap: 0.25rem; padding: 0; margin: 0; list-style: none; }
-    .exit { margin-inline-start: auto; }
+    .theme-toggle { margin-inline: auto -0.5rem; }
     a {
       display: inline-flex;
       align-items: center;
@@ -224,8 +232,8 @@
     &:disabled { opacity: 0.6; cursor: progress; }
   }
 
-  /* Icon-only Exit button in the header. In this layer so it overrides .button's sizing. */
-  .exit .button {
+  /* Icon-only theme and Exit buttons in the header. In this layer so it overrides .button's sizing. */
+  .exit .button, .theme-toggle .button {
     inline-size: 2.75rem;
     block-size: 2.75rem;
     min-block-size: 0;
@@ -563,6 +571,7 @@
     transition: transform 120ms ease, border-color 120ms ease;
   }
   .course-tile .flag { inline-size: 5rem; border-radius: 0.4rem; }
+  .course-tile-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem; }
   .course-tile-name { font-size: 1.15rem; font-weight: 700; }
   .course-tile:hover { border-color: var(--brand); transform: translateY(-2px); }
   @media (prefers-reduced-motion: reduce) {
@@ -570,4 +579,219 @@
   }
 
   .title-with-flag { display: flex; align-items: center; gap: 0.75rem; }
+}
+
+/* ------------------------------------------------------------- theme button (theme.js) */
+@layer components {
+  /* One of the two buttons shows: a sun in the light theme, a moon in the dark one. */
+  .theme-toggle .to-light { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle {
+      .to-light { display: inline-flex; }
+      .to-dark { display: none; }
+    }
+  }
+  :root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle {
+    .to-light { display: inline-flex; }
+    .to-dark { display: none; }
+  }
+}
+
+/* ------------------------------------------------------------- dashboard charts */
+@layer components {
+  .overall-figures {
+    container-type: inline-size;
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    dd { font-variant-numeric: normal; }
+    dd > span { display: inline-block; }
+    @container (inline-size >= 36rem) {
+      .stats { grid-template-columns: repeat(4, 1fr); }
+    }
+  }
+
+  .charts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, max(18rem, 40%)), 1fr)); /* at most two */
+    gap: var(--space);
+    > .wide { grid-column: 1 / -1; }
+  }
+  .chart { container-type: inline-size; min-inline-size: 0; }
+  .chart i { font-style: normal; }
+  [data-chart] { touch-action: manipulation; }
+
+  .heatmap {
+    display: flex;
+    .heatmap-weekdays, .heatmap-week {
+      display: grid;
+      grid-template-rows: 1.25rem repeat(7, minmax(0, 1fr));
+    }
+    .heatmap-weekdays {
+      flex: none;
+      padding-inline-end: 0.5rem;
+      font-size: 0.7rem;
+      line-height: 1;
+      color: var(--muted);
+      > span { align-self: center; }
+    }
+    .heatmap-week { flex: 1 1 0; min-inline-size: 0; }
+    .heatmap-month {
+      inline-size: 0;
+      font-size: 0.7rem;
+      line-height: 1;
+      white-space: nowrap;
+      color: var(--muted);
+    }
+    /* The whole slot reacts to the pointer; the painted cell leaves a gap around it. */
+    i { aspect-ratio: 1; padding: 1px; }
+    i::before { content: ""; display: block; block-size: 100%; border-radius: 2px; background: var(--cell); }
+    .active::before { outline: 2px solid var(--text); }
+    @container (inline-size < 36rem) {
+      .older { display: none; }
+    }
+  }
+  .level-0 { --cell: var(--ramp-0); }
+  .level-1 { --cell: var(--ramp-1); }
+  .level-2 { --cell: var(--ramp-2); }
+  .level-3 { --cell: var(--ramp-3); }
+  .level-4 { --cell: var(--ramp-4); }
+  .heatmap-scale {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.25rem;
+    i { inline-size: 0.75rem; block-size: 0.75rem; border-radius: 2px; background: var(--cell); }
+  }
+
+  .plot {
+    display: grid;
+    grid-template: 10rem auto / auto 1fr;
+    gap: 0.4rem 0.5rem;
+    margin-block-start: 1.25rem;
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+  }
+  /* Each label is centered on its gridline. */
+  .plot-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: end;
+    margin-block: -0.5em;
+    line-height: 1;
+  }
+  .plot-dates { grid-column: 2; display: flex; justify-content: space-between; gap: 1rem; }
+  .plot-area {
+    position: relative;
+    border-block: 1px solid var(--border);
+    background: linear-gradient(var(--border), var(--border)) center / 100% 1px no-repeat;
+    > svg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; overflow: visible; }
+    .area { fill: var(--brand); opacity: 0.1; }
+    .line {
+      fill: none;
+      stroke: var(--brand);
+      stroke-width: 2;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+      vector-effect: non-scaling-stroke;
+    }
+  }
+  .plot-marks { position: absolute; inset: 0; display: flex; }
+  .slice, .column { position: relative; flex: 1 1 0; }
+  /* The crosshair and its dot. */
+  .slice.active::before, .slice.active::after, .slice:last-child::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 50%;
+  }
+  .slice.active::before { inset-block: 0; inline-size: 1px; background: var(--muted); }
+  .slice.active::after, .slice:last-child::after {
+    inset-block-end: var(--y);
+    inline-size: 0.5rem;
+    block-size: 0.5rem;
+    translate: -50% 50%;
+    border-radius: 50%;
+    background: var(--brand);
+    box-shadow: 0 0 0 2px var(--surface);
+  }
+  .end-label {
+    position: absolute;
+    inset-inline-end: 0;
+    inset-block-end: calc(var(--y) + 0.5rem);
+    line-height: 1;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--text);
+    pointer-events: none;
+  }
+  .column > b {
+    position: absolute;
+    inset-block-end: 0;
+    inset-inline: 0;
+    margin-inline: auto;
+    inline-size: min(1.5rem, 100% - 2px);
+    block-size: max(var(--y), 2px);
+    border-radius: 4px 4px 0 0;
+    background: var(--brand);
+  }
+  .column.active > b { background: color-mix(in oklch, var(--brand) 75%, var(--text)); }
+
+  .stage-bar {
+    display: flex;
+    gap: 2px;
+    block-size: 0.5rem;
+    border-radius: 99rem;
+    overflow: clip;
+    > i { flex: 0 1 0; min-inline-size: 3px; background: var(--cell); }
+  }
+  .stage-learning { --cell: var(--ramp-1); }
+  .stage-familiar { --cell: var(--ramp-2); }
+  .stage-mastered { --cell: var(--ramp-4); }
+  .stage-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    padding: 0;
+    list-style: none;
+    i {
+      display: inline-block;
+      inline-size: 0.75rem;
+      block-size: 0.75rem;
+      border-radius: 2px;
+      background: var(--cell);
+    }
+  }
+
+  .chart-table {
+    font-size: 0.875rem;
+    > summary { inline-size: fit-content; cursor: pointer; padding-block: 0.25rem; color: var(--muted); }
+    .table-wrap { max-block-size: 16rem; overflow: auto; }
+    table { inline-size: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: 0.35rem 0.5rem; text-align: end; border-block-end: 1px solid var(--border); }
+    th:first-child { text-align: start; font-weight: 400; }
+    thead th { position: sticky; inset-block-start: 0; background: var(--surface); }
+  }
+
+  .chart-tooltip {
+    position: fixed;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    padding: 0.4rem 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow);
+    font-size: 0.8rem;
+    pointer-events: none;
+    > span { color: var(--muted); }
+  }
+
+  /* High-contrast modes replace backgrounds: keep the data colors. */
+  @media (forced-colors: active) {
+    .heatmap i::before, .heatmap-scale i, .stage-bar i, .stage-list i, .column > b, .slice {
+      forced-color-adjust: none;
+    }
+  }
 }

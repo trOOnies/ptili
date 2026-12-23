@@ -1,5 +1,5 @@
 cefr: A1
-title: Months and dates
+title: 📅 Months and dates
 description: "Name the months, give the date and talk about birthdays."
 items:
   - {term: janeiro, translations: [January], pos: noun, gender: m, notes: "Months are not capitalised in Brazil."}

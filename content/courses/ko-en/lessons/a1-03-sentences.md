@@ -1,5 +1,5 @@
 ---
-title: Particles and polite verbs
+title: 🧱 Particles and polite verbs
 unit: a1-04-family
 summary: Korean puts the verb last, marks roles with particles, and ends polite verbs in -요.
 ---

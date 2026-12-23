@@ -1,5 +1,5 @@
 cefr: A1
-title: Personas y cosas
+title: 👥 Personas y cosas
 description: "Nombres, preguntas, llaves, mascotas y otras palabras cotidianas."
 items:
   - {term: person, translations: [la persona], pos: noun, notes: "El plural es people."}

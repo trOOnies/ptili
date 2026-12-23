@@ -1,5 +1,5 @@
 cefr: A1
-title: Small words
+title: 🧩 Small words
 description: "And, but, with, without, something, nothing: the words that hold sentences together."
 items:
   - {term: e, translations: [and], pos: conj, notes: "Without an accent. É, with one, means \"is\"."}

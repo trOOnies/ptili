@@ -1,5 +1,5 @@
 cefr: A1
-title: Months and dates
+title: 📅 Months and dates
 description: "Name the months, give the date and talk about birthdays."
 items:
   - {term: 一月, reading: "いちがつ (ichigatsu)", alternatives: [いちがつ, ichigatsu, "1月"], translations: [January], pos: noun, notes: "The months are numbers + 月 (がつ)."}

@@ -1,5 +1,5 @@
 ---
-title: "Months, dates and birthdays"
+title: "🎂 Months, dates and birthdays"
 unit: a1-10-months
 summary: The months are regular, but the first ten days of the month have their own names.
 ---

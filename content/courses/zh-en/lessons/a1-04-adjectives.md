@@ -1,5 +1,5 @@
 ---
-title: Describing things with 很 and 的
+title: ✨ Describing things with 很 and 的
 unit: a1-05-colors
 summary: Chinese adjectives work like verbs, so they don't need 是; 很 and 的 do the linking.
 ---

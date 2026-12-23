@@ -1,5 +1,5 @@
 ---
-title: "Ser, estar and ter"
+title: "🌱 Ser, estar and ter"
 unit: a1-01-greetings
 summary: Portuguese has two verbs for "to be", and uses "to have" where English uses "be".
 ---

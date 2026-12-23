@@ -1,5 +1,5 @@
 cefr: A1
-title: Colours and descriptions
+title: 🎨 Colours and descriptions
 description: Describe things and people with colours and everyday adjectives.
 items:
   - {term: 颜色, reading: yánsè, alternatives: [yánsè], translations: [colour, color], pos: noun, example: "你喜欢什么颜色？", example_translation: "What colour do you like?"}

@@ -1,5 +1,5 @@
 cefr: A2
-title: Weather and free time
+title: ⛅ Weather and free time
 description: Talk about the weather and the seasons, and make plans for the weekend.
 items:
   - {term: 날씨, reading: nalssi, alternatives: [nalssi], translations: [weather], pos: noun, example: "날씨가 어때요?", example_translation: "What's the weather like?"}

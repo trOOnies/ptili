@@ -1,5 +1,5 @@
 ---
-title: "Farcela, andarsene, prendersela"
+title: "🧗 Farcela, andarsene, prendersela"
 unit: b2-06-pronominal-verbs
 summary: How to conjugate the verbs with two little pronouns that Italians use all the time.
 ---

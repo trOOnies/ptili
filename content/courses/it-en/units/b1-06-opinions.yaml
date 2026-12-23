@@ -1,5 +1,5 @@
 cefr: B1
-title: Opinions and advice
+title: 💬 Opinions and advice
 description: "Say what you think, agree, disagree and give advice."
 items:
   - {term: l'opinione, translations: [opinion], pos: noun, gender: f}

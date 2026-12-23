@@ -1,5 +1,5 @@
 cefr: A1
-title: Más verbos útiles
+title: 🧰 Más verbos útiles
 description: "Ayudar, buscar, recordar, olvidar y otras acciones cotidianas."
 items:
   - {term: use, translations: [usar, utilizar], pos: verb}

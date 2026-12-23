@@ -1,5 +1,5 @@
 cefr: B2
-title: "Verbs with -cela, -sene and -la"
+title: "🧲 Verbs with -cela, -sene and -la"
 description: "Short, very common verbs whose meaning you can't guess from the parts."
 items:
   - {term: farcela, translations: [to make it, to manage, to cope], pos: verb, notes: "Ce la faccio, ce la fai... Past: ce l'ho fatta.", example: "Non ce la faccio più!", example_translation: "I can't take it any more!"}

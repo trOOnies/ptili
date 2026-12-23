@@ -1,5 +1,5 @@
 ---
-title: "The past: passato prossimo"
+title: "⏪ The past: passato prossimo"
 unit: a2-01-travel
 summary: Talk about what you did, with avere or essere and a past participle.
 ---

@@ -1,5 +1,5 @@
 ---
-title: Comparing things
+title: 📊 Comparing things
 unit: a2-02-shopping
 summary: More and less with di and che; the most and the least; and migliore and peggiore.
 ---

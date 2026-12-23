@@ -1,5 +1,5 @@
 ---
-title: "想, 要, 会 and 能"
+title: "💪 想, 要, 会 and 能"
 unit: a1-08-everyday-verbs
 summary: Four helper verbs for wanting and being able to, and how to say what you like.
 ---

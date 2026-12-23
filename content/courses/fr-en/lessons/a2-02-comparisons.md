@@ -1,5 +1,5 @@
 ---
-title: Comparing things
+title: 📊 Comparing things
 unit: a2-02-shopping
 summary: More, less and as ... as; the most and the least; and the irregular meilleur.
 ---

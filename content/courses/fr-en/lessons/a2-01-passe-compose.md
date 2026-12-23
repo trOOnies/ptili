@@ -1,5 +1,5 @@
 ---
-title: "The past: passé composé"
+title: "⏪ The past: passé composé"
 unit: a2-01-travel
 summary: Talk about what you did, with avoir or être and a past participle.
 ---

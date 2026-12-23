@@ -1,5 +1,5 @@
 ---
-title: Der, die, das
+title: 🏷️ Der, die, das
 unit: a1-03-food
 summary: German nouns have three genders, and the article is your best friend.
 ---

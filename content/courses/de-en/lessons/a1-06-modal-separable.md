@@ -1,5 +1,5 @@
 ---
-title: Modal verbs and separable verbs
+title: ✂️ Modal verbs and separable verbs
 unit: a1-08-everyday-verbs
 summary: Können, wollen and möchten send the second verb to the end, and some verbs split in two.
 ---

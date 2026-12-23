@@ -1,5 +1,5 @@
 cefr: B2
-title: Crime and justice
+title: ⚖️ Crime and justice
 description: Follow a crime story and report what people said.
 items:
   - {term: il reato, translations: [crime, offence, offense], pos: noun, gender: m, notes: "Il crimine is usually a very serious crime."}

@@ -1,5 +1,5 @@
 cefr: A1
-title: Cuándo y dónde
+title: 📍 Cuándo y dónde
 description: "Di con qué frecuencia, cuándo y en qué lugar."
 items:
   - {term: here, translations: [aquí, acá], pos: adv}

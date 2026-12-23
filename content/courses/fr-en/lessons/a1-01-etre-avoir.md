@@ -1,5 +1,5 @@
 ---
-title: "Être and avoir: to be and to have"
+title: "🌱 Être and avoir: to be and to have"
 unit: a1-01-greetings
 summary: The two most important verbs in French, and where French uses "have" instead of "be".
 ---

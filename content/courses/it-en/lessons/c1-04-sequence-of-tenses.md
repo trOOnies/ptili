@@ -1,5 +1,5 @@
 ---
-title: "The sequence of tenses"
+title: "🎞️ The sequence of tenses"
 unit: c1-05-inner-life
 summary: One table that ties every subjunctive and indicative tense together.
 ---

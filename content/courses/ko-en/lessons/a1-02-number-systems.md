@@ -1,5 +1,5 @@
 ---
-title: Two sets of numbers
+title: 🧮 Two sets of numbers
 unit: a1-02-numbers
 summary: Korean has native numbers and Chinese-origin numbers, each with its own jobs.
 ---

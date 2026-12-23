@@ -1,5 +1,5 @@
 cefr: B2
-title: Science and medicine
+title: 🔬 Science and medicine
 description: "Discoveries, research and treatment."
 items:
   - {term: la ricerca, translations: [research, search], pos: noun, gender: f, notes: "Singular in Italian: la ricerca."}

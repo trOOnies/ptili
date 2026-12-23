@@ -1,5 +1,5 @@
 ---
-title: "Verbs in -ere and -ire, and reflexive verbs"
+title: "🔄 Verbs in -ere and -ire, and reflexive verbs"
 unit: a1-08-everyday-verbs
 summary: The other two regular patterns in the present, and how to say "I get up".
 ---

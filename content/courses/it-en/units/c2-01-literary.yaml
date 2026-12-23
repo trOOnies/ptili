@@ -1,5 +1,5 @@
 cefr: C2
-title: The language of literature
+title: 📖 The language of literature
 description: "Words for light, sound and longing that live mostly on the page."
 items:
   - {term: l'alba, translations: [dawn, sunrise], pos: noun, gender: f}

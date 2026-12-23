@@ -1,5 +1,5 @@
 ---
-title: "El verbo to be: ser y estar en uno"
+title: "🌱 El verbo to be: ser y estar en uno"
 unit: a1-01-greetings
 summary: En inglés, ser y estar son un solo verbo. Aprende sus tres formas.
 ---

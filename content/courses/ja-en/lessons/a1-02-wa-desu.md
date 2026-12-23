@@ -1,5 +1,5 @@
 ---
-title: "X は Y です: the basic sentence"
+title: "🧱 X は Y です: the basic sentence"
 unit: a1-01-greetings
 summary: The one sentence pattern you'll use most, and how to turn it into a question.
 ---

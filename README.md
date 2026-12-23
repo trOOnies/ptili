@@ -33,7 +33,11 @@ in your interface language.
 - **Multiple choice** quizzes.
 - **Weak words**: practise only the words you keep forgetting.
 - **Grammar lessons** for each unit, written in the course's teaching language.
-- Interface in English or Spanish, light and dark themes, works without JavaScript.
+- **Dashboard** with your progress in each course and overall: activity calendar, words
+  started, accuracy by week and how well you know your words.
+- Interface in English or Spanish, works without JavaScript.
+- Light and dark themes: your browser's by default, switched with the sun/moon button (top
+  right).
 - **Exit** (top right) stops the app after asking; your progress is saved.
 
 ## Getting started
@@ -87,7 +91,7 @@ A unit file:
 
 ```yaml
 cefr: A1
-title: Greetings and basics
+title: 👋 Greetings and basics   # starts with an emoji, not repeated in the course
 items:
   - term: ciao                  # in the language being learned
     translations: [hi, bye]     # in the teaching language; the first is the main one
@@ -115,7 +119,7 @@ A lesson file:
 
 ```markdown
 ---
-title: Essere and avere
+title: 🌱 Essere and avere       # starts with an emoji too
 unit: a1-01-greetings
 summary: The two most important verbs.
 ---

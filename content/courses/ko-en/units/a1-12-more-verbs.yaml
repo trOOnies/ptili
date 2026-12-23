@@ -1,5 +1,5 @@
 cefr: A1
-title: More useful verbs
+title: 🧰 More useful verbs
 description: "Help, look for, remember, forget and other everyday actions."
 items:
   - {term: 잃어버리다, reading: ireobeorida, alternatives: [ireobeorida, 잃다], translations: [to lose], pos: verb, notes: "To forget is 잊어버리다: look closely."}

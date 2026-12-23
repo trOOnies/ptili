@@ -1,5 +1,5 @@
 cefr: A2
-title: Work and study
+title: 💼 Work and study
 description: Talk about jobs, the workplace and your studies.
 items:
   - {term: il lavoro, translations: [work, job], pos: noun, gender: m, example: "Che lavoro fai?", example_translation: "What do you do for a living?"}

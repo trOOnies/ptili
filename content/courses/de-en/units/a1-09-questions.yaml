@@ -1,5 +1,5 @@
 cefr: A1
-title: Asking questions
+title: ❓ Asking questions
 description: "Ask who, what, where, when and why, and get to know people."
 items:
   - {term: wer, translations: [who], pos: pron, notes: "Who(m), as an object, is wen: Wen siehst du?"}

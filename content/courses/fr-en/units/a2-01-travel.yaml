@@ -1,5 +1,5 @@
 cefr: A2
-title: Travel and transport
+title: 🚆 Travel and transport
 description: Get around by train, bus and plane, and talk about a trip you took.
 items:
   - {term: le voyage, translations: [trip, journey, travel], pos: noun, gender: m, example: "Bon voyage !", example_translation: "Have a good trip!"}

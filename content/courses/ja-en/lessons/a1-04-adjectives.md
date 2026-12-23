@@ -1,5 +1,5 @@
 ---
-title: い-adjectives and な-adjectives
+title: ✨ い-adjectives and な-adjectives
 unit: a1-05-colors
 summary: Japanese has two kinds of adjectives, and they behave differently before a noun and in the negative.
 ---

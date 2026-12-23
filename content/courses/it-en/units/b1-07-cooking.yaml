@@ -1,5 +1,5 @@
 cefr: B1
-title: In the kitchen
+title: 🍳 In the kitchen
 description: Follow a recipe and give instructions.
 items:
   - {term: la ricetta, translations: [recipe, prescription], pos: noun, gender: f}

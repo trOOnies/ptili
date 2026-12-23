@@ -1,5 +1,5 @@
 cefr: A1
-title: Everyday actions
+title: 🏃 Everyday actions
 description: Say what you do every day, what you want and what you can do.
 items:
   - {term: gehen, translations: [to go, to walk], pos: verb, notes: "On foot. To go by car or train: fahren.", example: "Ich gehe zum Bahnhof.", example_translation: "I'm walking to the station."}

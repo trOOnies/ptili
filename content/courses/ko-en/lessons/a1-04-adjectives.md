@@ -1,5 +1,5 @@
 ---
-title: Adjectives are verbs
+title: ✨ Adjectives are verbs
 unit: a1-05-colors
 summary: Korean adjectives conjugate like verbs, and take a special ending before a noun.
 ---

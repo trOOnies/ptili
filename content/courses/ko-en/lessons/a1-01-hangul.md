@@ -1,5 +1,5 @@
 ---
-title: Reading Hangul
+title: 🔤 Reading Hangul
 unit: a1-01-greetings
 summary: Korean's alphabet was designed to be easy, and you can learn it in a few days.
 ---

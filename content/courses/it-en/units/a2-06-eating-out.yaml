@@ -1,5 +1,5 @@
 cefr: A2
-title: Eating out
+title: 🍝 Eating out
 description: "Book a table, order a meal and ask for the bill."
 items:
   - {term: il ristorante, translations: [restaurant], pos: noun, gender: m}

@@ -1,5 +1,5 @@
 cefr: B1
-title: Running a home
+title: 🔧 Running a home
 description: "Rent a flat, do the housework and get things repaired."
 items:
   - {term: l'affitto, translations: [rent], pos: noun, gender: m}

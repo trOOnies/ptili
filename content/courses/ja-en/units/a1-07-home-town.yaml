@@ -1,5 +1,5 @@
 cefr: A1
-title: Home and town
+title: 🏠 Home and town
 description: Talk about where you live and find your way around town.
 items:
   - {term: 家, reading: いえ (ie), alternatives: [いえ, ie, うち, uchi], translations: [house, home], pos: noun, notes: "うち (uchi) is also used, especially for your own home."}

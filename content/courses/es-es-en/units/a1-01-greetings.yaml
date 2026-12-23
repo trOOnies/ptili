@@ -1,5 +1,5 @@
 cefr: A1
-title: Greetings and basics
+title: 👋 Greetings and basics
 description: Say hello, introduce yourself, and be polite.
 items:
   - {term: hola, translations: [hello, hi], pos: interj, example: "Hola, ¿qué tal?", example_translation: "Hi, how's it going?"}

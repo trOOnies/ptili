@@ -31,15 +31,6 @@
       </select>
     </div>
   </fieldset>
-  <fieldset class="bare stack">
-    <legend>{{ t('settings.theme') }}</legend>
-    {% for value in themes %}
-    <div class="row">
-      <input type="radio" id="theme-{{ value }}" name="theme" value="{{ value }}" {% if theme == value %}checked{% endif %}>
-      <label for="theme-{{ value }}">{{ t('settings.theme.' ~ value) }}</label>
-    </div>
-    {% endfor %}
-  </fieldset>
   <div class="row">
     <button class="button" type="submit">{{ t('settings.save') }}</button>
     {{ unsaved_controls(t) }}

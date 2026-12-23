@@ -1,5 +1,5 @@
 cefr: C1
-title: Offices and formal letters
+title: 📨 Offices and formal letters
 description: "Deal with paperwork, complaints and official emails."
 items:
   - {term: la pratica, translations: [file, paperwork, practice], pos: noun, gender: f, notes: "In an office, one case and its papers: aprire una pratica."}

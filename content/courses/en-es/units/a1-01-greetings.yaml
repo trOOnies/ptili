@@ -1,5 +1,5 @@
 cefr: A1
-title: Saludos y lo básico
+title: 👋 Saludos y lo básico
 description: Saluda, preséntate y habla con cortesía.
 items:
   - {term: hello, alternatives: [hi], translations: [hola], pos: interj, example: "Hello, how are you?", example_translation: "Hola, ¿cómo estás?"}

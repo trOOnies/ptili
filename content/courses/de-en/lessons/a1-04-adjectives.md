@@ -1,5 +1,5 @@
 ---
-title: Adjectives with and without endings
+title: ✨ Adjectives with and without endings
 unit: a1-05-colors
 summary: After "sein" an adjective stays as it is; before a noun it takes an ending.
 ---

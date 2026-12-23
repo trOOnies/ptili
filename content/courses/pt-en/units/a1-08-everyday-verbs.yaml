@@ -1,5 +1,5 @@
 cefr: A1
-title: Everyday actions
+title: 🏃 Everyday actions
 description: Say what you do every day, what you want and what you can do.
 items:
   - {term: ir, translations: [to go], pos: verb, notes: "Irregular: eu vou, você vai, nós vamos, eles vão.", example: "Eu vou à estação.", example_translation: "I'm going to the station."}

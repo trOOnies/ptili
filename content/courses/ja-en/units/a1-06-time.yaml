@@ -1,5 +1,5 @@
 cefr: A1
-title: Days and time
+title: ⏰ Days and time
 description: Name the days of the week, tell the time and make plans.
 items:
   - {term: 月曜日, reading: げつようび (getsuyōbi), alternatives: [げつようび, getsuyoubi, getsuyōbi, getsuyobi], translations: [Monday], pos: noun, notes: "Moon day."}

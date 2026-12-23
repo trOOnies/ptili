@@ -1,5 +1,5 @@
 ---
-title: "The past: the preterite"
+title: "⏪ The past: the preterite"
 unit: a2-01-travel
 summary: Talk about finished actions in the past, with regular endings and a few key irregular verbs.
 ---

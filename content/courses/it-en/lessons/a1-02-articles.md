@@ -1,5 +1,5 @@
 ---
-title: Nouns, gender and articles
+title: 🏷️ Nouns, gender and articles
 unit: a1-03-food
 summary: Every Italian noun is masculine or feminine, and the article changes with it.
 ---

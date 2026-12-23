@@ -1,5 +1,5 @@
 ---
-title: "Sein and haben: to be and to have"
+title: "🌱 Sein and haben: to be and to have"
 unit: a1-01-greetings
 summary: The two most important verbs in German, plus du, ihr and Sie.
 ---

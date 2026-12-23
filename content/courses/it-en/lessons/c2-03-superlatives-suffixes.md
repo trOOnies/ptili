@@ -1,5 +1,5 @@
 ---
-title: "Learned superlatives and expressive suffixes"
+title: "🚀 Learned superlatives and expressive suffixes"
 unit: c2-03-learned-adjectives
 summary: "Integerrimo, celeberrimo, and what -ino, -one, -accio and -astro really add."
 ---
