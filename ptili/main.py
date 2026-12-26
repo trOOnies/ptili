@@ -13,10 +13,13 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from ptili.config import PACKAGE_DIR
 from ptili.db import session_factory
 from ptili.routes import exercises, flashcards, pages, start, study
+from ptili.server import fix_content_types
 from ptili.web import SetupRequired, get_ctx, static_url
 
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
 DOCS_URL = "/docs"
+
+fix_content_types()
 
 
 def _is_cross_site(request: Request) -> bool:

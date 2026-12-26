@@ -306,7 +306,8 @@ def shutdown_server() -> None:
     """Stop the uvicorn server this app runs in.
 
     With ``--reload`` the app runs in a child process of the reloader, so the reloader is
-    the one to stop; otherwise uvicorn handles SIGINT in this process.
+    the one to stop; otherwise uvicorn handles SIGINT in this process. ``ptili serve`` sets
+    ``app.state.stop`` to use instead of this signal.
     """
     parent = multiprocessing.parent_process()
     os.kill(parent.pid if parent is not None else os.getpid(), signal.SIGINT)
@@ -315,5 +316,5 @@ def shutdown_server() -> None:
 @setup_router.post("/exit")
 def exit_app(ctx: CtxDep, background: BackgroundTasks):
     # Runs after the goodbye page has been sent.
-    background.add_task(shutdown_server)
+    background.add_task(getattr(ctx.request.app.state, "stop", None) or shutdown_server)
     return ctx.render("pages/exit.html")

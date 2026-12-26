@@ -61,15 +61,68 @@ lists the courses taught in your interface language.
 
 ## Getting started
 
+### Windows
+
+No WSL, Docker, `uv` or `make` needed.
+
+1. **Install Git and Python**, once (skip this if you have them; Python 3.12 or newer). Open
+   **PowerShell** and run:
+
+   ```powershell
+   winget install Git.Git Python.Python.3.13
+   ```
+
+2. **Get ptili.** Close PowerShell and open it again. It starts in your user folder, a good
+   place for ptili (avoid *Documents* if OneDrive syncs it). Run:
+
+   ```powershell
+   git clone https://github.com/trOOnies/ptili.git
+   ```
+
+3. **Start it.** In the new `ptili` folder, double-click **`Start ptili.bat`**. The first time it
+   installs ptili and loads the courses (a minute or so). Then ptili opens in your browser.
+
+Leave the black window open while you use ptili: **Exit**, at the top right of the app, stops
+ptili and closes the window.
+
+- **Next time**, just double-click `Start ptili.bat`. For a shortcut on the desktop, right-click
+  it and pick *Send to* > *Desktop (create shortcut)*.
+- **To update**, close ptili and double-click **`Update ptili.bat`**. It also loads what's new in
+  the courses; your progress is kept.
+- **If another program uses its port**, `Start ptili.bat` says so: start it from PowerShell, in
+  the `ptili` folder, with `& '.\Start ptili.bat' --port 8007`.
+- **Your progress** is in the `data` folder inside `ptili`. Updates don't touch it, but **deleting
+  the `ptili` folder deletes your progress**: with ptili closed, copy `data\ptili.db` somewhere
+  safe now and then.
+
+### Linux (and WSL)
+
 You need [uv](https://docs.astral.sh/uv/). It installs the right Python (3.12+) for you.
 
 ```sh
 make install   # uv sync
 make seed      # create data/ptili.db and load the courses
-make dev       # http://127.0.0.1:8006
+make dev       # http://127.0.0.1:8006 (restarts when the code changes)
 ```
 
-Run `make seed` again whenever the content files change; your progress is kept.
+Run `make seed` again whenever the content files change; your progress is kept. `make serve` runs
+it without watching the code (`uv run ptili serve`, with `--open` to open it in the browser,
+`--host` and `--port`).
+
+### Both on the same computer
+
+A copy on Windows and one in WSL each have **their own progress**. To move it from one to the
+other, close both with *Exit*, then copy `data/ptili.db` across, replacing the one there. Don't
+make both use the same database file: SQLite can't share it safely between Windows and WSL.
+
+Windows also sees what runs in WSL: if the WSL copy is already running on the same port,
+`Start ptili.bat` opens that one. Use another port to run both at once.
+
+### Tests
+
+`make test` runs them, and `make lint` runs ruff. GitHub Actions runs both on Linux and Windows,
+with Python 3.12 and 3.13 (`.github/workflows/tests.yml`). The `.bat` files are checked out with
+Windows line endings, which `cmd` needs, whatever the system (`.gitattributes`).
 
 ## How it's built
 
@@ -86,6 +139,7 @@ ptili/            the app
   services/       spaced repetition, grading, study queue, placement test, exercises, progress,
                   content loader
   routes/         pages and study sessions
+  server.py       starting and stopping the app
   templates/      Jinja2 templates
   static/         CSS and JS
   locales/        interface strings (en, es)
