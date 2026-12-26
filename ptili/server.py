@@ -9,10 +9,14 @@ import time
 import urllib.request
 import webbrowser
 from collections.abc import Callable
+from http.client import HTTPException
 
 import uvicorn
 
+from ptili.config import get_settings
+
 WAIT_FOR_SERVER_S = 60  # how long --open waits for the server before giving up
+WILDCARD_BINDS = ("", "0.0.0.0", "::")  # "every address" when bound to: not a host's name
 
 
 def fix_content_types() -> None:
@@ -29,7 +33,7 @@ def fix_content_types() -> None:
 def local_host(host: str) -> str:
     """The host to reach ptili at from this computer: itself when bound to every address."""
     host = host.strip("[]")
-    return "127.0.0.1" if host in ("", "0.0.0.0", "::") else host
+    return "127.0.0.1" if host in WILDCARD_BINDS else host
 
 
 def browser_url(host: str, port: int) -> str:
@@ -55,7 +59,7 @@ def port_owner(host: str, port: int) -> str | None:
     try:
         with urllib.request.urlopen(f"{browser_url(host, port)}/openapi.json", timeout=5) as res:
             title = json.load(res).get("info", {}).get("title")
-    except (OSError, ValueError, AttributeError):  # urllib's errors are OSErrors
+    except (OSError, ValueError, AttributeError, HTTPException):  # not a web server, or not ours
         return "other"
     return "ptili" if title == "ptili" else "other"
 
@@ -84,7 +88,7 @@ def run(host: str, port: int) -> None:
     signal would end the process on the spot, open requests included."""
     from ptili.main import create_app
 
-    app = create_app()
+    app = create_app(host)
     server = uvicorn.Server(uvicorn.Config(app, host=host, port=port))
 
     def stop() -> None:
@@ -118,6 +122,12 @@ def serve(host: str, port: int, prepare: Callable[[], int], open_browser: bool =
         return 1
     if code := prepare():
         return code
+    if host in WILDCARD_BINDS and not get_settings().allowed_hosts:
+        print(
+            "Note: other devices can reach this address, but ptili only answers to this\n"
+            "computer's own names. To open it from them, list the names or addresses you'll use\n"
+            "in PTILI_ALLOWED_HOSTS, separated by commas."
+        )
     if open_browser:
         open_when_up(url, lambda: answers(host, port))
     print(f"ptili runs at {url} while this window is open.")

@@ -115,6 +115,21 @@ def test_who_has_the_port(running, client):
     assert server.port_owner("127.0.0.1", running(None)) == "other"
 
 
+def test_a_program_that_is_not_a_web_server_has_the_port():
+    with socket.create_server(("127.0.0.1", 0)) as listener:
+
+        def greet() -> None:
+            for _ in range(2):  # the first connection only checks that somebody answers
+                connection, _address = listener.accept()
+                with connection:
+                    connection.sendall(b"220 mail.example ready\r\n")
+
+        greeter = threading.Thread(target=greet, daemon=True)
+        greeter.start()
+        assert server.port_owner("127.0.0.1", listener.getsockname()[1]) == "other"
+        greeter.join(timeout=5)
+
+
 @pytest.mark.parametrize("flags", [[], ["--open"]])
 def test_already_running(no_run, monkeypatch, capsys, flags):
     opened = []
@@ -143,6 +158,14 @@ def test_open_waits_for_the_server(no_run, monkeypatch):
     assert (opened, no_run) == ([], [("127.0.0.1", 8006)])
     assert cli.main(["serve", "--open", "--port", "8009"]) == 0
     assert (opened, no_run[1:]) == (["http://127.0.0.1:8009"], [("127.0.0.1", 8009)])
+
+
+@pytest.mark.parametrize(("host", "noted"), [("0.0.0.0", True), ("192.168.1.20", False)])
+def test_other_addresses(no_run, monkeypatch, capsys, host, noted):
+    monkeypatch.setattr(cli, "prepare", lambda content: 0)
+    assert cli.main(["serve", "--host", host]) == 0
+    assert ("PTILI_ALLOWED_HOSTS" in capsys.readouterr().out) == noted
+    assert no_run == [(host, 8006)]
 
 
 def test_a_database_that_cannot_be_prepared_stops_the_start(no_run, monkeypatch):

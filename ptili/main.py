@@ -10,16 +10,36 @@ from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse,
 from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from ptili.config import PACKAGE_DIR
+from ptili.config import PACKAGE_DIR, get_settings
 from ptili.db import session_factory
 from ptili.routes import exercises, flashcards, pages, start, study
-from ptili.server import fix_content_types
+from ptili.server import WILDCARD_BINDS, fix_content_types
 from ptili.web import SetupRequired, get_ctx, static_url
 
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
 DOCS_URL = "/docs"
+LOCAL_HOSTS = ("localhost", "127.0.0.1", "::1")  # names that only ever mean this computer
 
 fix_content_types()
+
+
+def _allowed_hosts(bound: str) -> set[str]:
+    """The names ptili answers to: this computer's, the address it is served at and those of
+    the ``PTILI_ALLOWED_HOSTS`` setting."""
+    hosts = [*LOCAL_HOSTS, *get_settings().allowed_hosts.split(",")]
+    if bound not in WILDCARD_BINDS:
+        hosts.append(bound)
+    return {name for host in hosts if (name := host.strip().strip("[]").lower())}
+
+
+def _host_allowed(host_header: str, allowed: set[str]) -> bool:
+    """DNS rebinding points another site's own name at this computer, which makes its requests
+    look same-origin, so the ``Host`` header must be a name ptili answers to."""
+    try:
+        name = urlsplit(f"//{host_header}").hostname
+    except ValueError:  # e.g. an IPv6 address cut short
+        return False
+    return "*" in allowed or name in allowed
 
 
 def _is_cross_site(request: Request) -> bool:
@@ -57,12 +77,20 @@ class CachedStaticFiles(StaticFiles):
         return response
 
 
-def create_app() -> FastAPI:
+def create_app(host: str | None = None) -> FastAPI:
+    """``host`` is the address ptili is served at, by default the one of the settings."""
+    allowed_hosts = _allowed_hosts(get_settings().host if host is None else host)
     # The API page is served by api_docs below, so it can use the CSP nonce.
     app = FastAPI(title="ptili", docs_url=None, redoc_url=None)
 
     @app.middleware("http")
     async def security(request: Request, call_next) -> Response:  # noqa: ANN001
+        if not _host_allowed(request.headers.get("host", ""), allowed_hosts):
+            return PlainTextResponse(
+                "ptili only answers to this computer's own names (like localhost). "
+                "To reach it by another name, add it to PTILI_ALLOWED_HOSTS.",
+                status_code=400,
+            )
         if _is_cross_site(request):
             return PlainTextResponse("Cross-site request blocked", status_code=403)
         nonce = secrets.token_urlsafe(16)

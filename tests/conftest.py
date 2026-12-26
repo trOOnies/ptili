@@ -49,7 +49,9 @@ def session(db_url):
 def client(db_url):
     from ptili.main import create_app
 
-    with TestClient(create_app(), headers={"Accept": "text/html"}) as c:
+    # Not the test client's own host name, which isn't one ptili answers to.
+    local = "http://127.0.0.1"
+    with TestClient(create_app(), base_url=local, headers={"Accept": "text/html"}) as c:
         yield c
 
 

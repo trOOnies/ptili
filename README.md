@@ -149,7 +149,11 @@ tests/
 ```
 
 Settings can be changed with environment variables or a `.env` file:
-`PTILI_DATABASE_URL`, `PTILI_SESSION_SIZE` (questions per session, default 20).
+`PTILI_DATABASE_URL`, `PTILI_SESSION_SIZE` (questions per session, default 20) and
+`PTILI_ALLOWED_HOSTS`. ptili has no login, so it only answers to this computer's own names
+(`localhost`, `127.0.0.1`, `::1`) and its `--host`. To open it from another device, with
+`--host 0.0.0.0`, list the names or addresses you'll use in `PTILI_ALLOWED_HOSTS`
+(comma-separated, or `*` for any).
 
 ## Writing content
 

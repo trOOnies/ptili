@@ -1,8 +1,11 @@
 import re
 
 import pytest
+from fastapi.testclient import TestClient
 from sqlalchemy import select
 
+from ptili.config import get_settings
+from ptili.main import create_app
 from ptili.models import Card, Enrollment, LessonProgress
 
 
@@ -39,6 +42,33 @@ def test_cross_site_post_is_blocked(client):
         "/courses/it-en/enroll", headers={"Sec-Fetch-Site": "same-origin"}, follow_redirects=False
     )
     assert response.status_code == 303
+
+
+@pytest.mark.parametrize("host", ["localhost:8006", "127.0.0.1", "[::1]:8006"])
+def test_this_computers_names_are_answered(client, host):
+    assert client.get("/courses", headers={"Host": host}).status_code == 200
+
+
+@pytest.mark.parametrize("host", ["evil.example", "evil.example:8006", "testserver", "", "[::1"])
+def test_other_host_names_are_refused(client, host):
+    """DNS rebinding: a site's domain pointed at 127.0.0.1 looks same-origin to the browser."""
+    headers = {"Host": host, "Sec-Fetch-Site": "same-origin"}
+    assert client.get("/courses", headers=headers).status_code == 400
+    response = client.post("/courses/it-en/enroll", headers=headers)
+    assert response.status_code == 400 and "PTILI_ALLOWED_HOSTS" in response.text
+
+
+def test_allowed_hosts(client, monkeypatch):
+    def status(bound: str, host: str) -> int:
+        with TestClient(create_app(bound), base_url=f"http://{host}") as c:
+            return c.get("/static/favicon.svg").status_code
+
+    assert status("192.168.1.20", "192.168.1.20:8006") == 200
+    assert status("0.0.0.0", "192.168.1.20:8006") == 400
+    monkeypatch.setattr(get_settings(), "allowed_hosts", " ptili.lan , Kitchen-PC")
+    assert status("0.0.0.0", "kitchen-pc:8006") == 200
+    monkeypatch.setattr(get_settings(), "allowed_hosts", "*")
+    assert status("0.0.0.0", "anything") == 200
 
 
 def test_enroll_two_courses_and_study_one(client, session):
@@ -176,8 +206,8 @@ def test_theme_button(client):
 @pytest.mark.parametrize(
     ("referer", "location"),
     [
-        ("http://testserver/c/it-en/study?mode=typed", "/c/it-en/study?mode=typed"),
-        ("http://testserver//evil.example/x", "/evil.example/x"),
+        ("http://127.0.0.1/c/it-en/study?mode=typed", "/c/it-en/study?mode=typed"),
+        ("http://127.0.0.1//evil.example/x", "/evil.example/x"),
         ("https://evil.example/x", "/"),
         (None, "/"),
     ],

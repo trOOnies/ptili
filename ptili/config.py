@@ -16,6 +16,8 @@ class Settings(BaseSettings):
     content_dir: Path = ROOT_DIR / "content"
     host: str = "127.0.0.1"
     port: int = 8006
+    # More host names to answer to, separated by commas ("*" for any).
+    allowed_hosts: str = ""
     # Questions per study session.
     session_size: int = 20
 
