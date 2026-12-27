@@ -93,7 +93,7 @@ ptili and closes the window.
   the `ptili` folder, with `& '.\Start ptili.bat' --port 8106`.
 - **Your progress** is in the `data` folder inside `ptili`. Updates don't touch it, but **deleting
   the `ptili` folder deletes your progress**: with ptili closed, copy `data\ptili.db` somewhere
-  safe now and then.
+  safe now and then. ptili also keeps [daily copies](#daily-copies) in that folder.
 
 ### Linux (and WSL)
 
@@ -118,6 +118,14 @@ make both use the same database file: SQLite can't share it safely between Windo
 Windows also sees what runs in WSL: if the WSL copy is already running on the same port,
 `Start ptili.bat` opens that one. Use another port to run both at once.
 
+### Daily copies
+
+When it closes, ptili copies its database to `data/backups/ptili-YYYY-MM-DD.db`, and keeps the
+last 14 days you used it. Leave with *Exit* or Ctrl+C: closing the window instead may skip that
+day's copy. They are on the same disk, so they don't replace a copy kept somewhere else. To go
+back to one, close ptili, delete `ptili.db-wal` and `ptili.db-shm` if they are there, and put the
+copy in place of `data/ptili.db`.
+
 ### Tests
 
 `make test` runs them, and `make lint` runs ruff. GitHub Actions runs both on Linux and Windows,
@@ -140,6 +148,7 @@ ptili/            the app
                   content loader
   routes/         pages and study sessions
   server.py       starting and stopping the app
+  daily_backup.py the daily copies of the database
   templates/      Jinja2 templates
   static/         CSS and JS
   locales/        interface strings (en, es)

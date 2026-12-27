@@ -1,6 +1,9 @@
 """FastAPI application factory."""
 
 import secrets
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import HTTPException
@@ -10,7 +13,8 @@ from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from ptili.config import PACKAGE_DIR, get_settings
-from ptili.db import session_factory
+from ptili.daily_backup import back_up_on_closing
+from ptili.db import get_engine, session_factory
 from ptili.routes import exercises, flashcards, pages, start, study
 from ptili.security import allowed_hosts, keep_other_sites_out
 from ptili.server import fix_content_types
@@ -38,13 +42,22 @@ class CachedStaticFiles(StaticFiles):
         return response
 
 
+@asynccontextmanager
+async def lifespan(app: FastAPI) -> AsyncIterator[None]:
+    yield
+    engine = get_engine()
+    engine.dispose()  # close the database connections on the way out
+    if engine.url.database:
+        back_up_on_closing(Path(engine.url.database))
+
+
 def create_app(host: str | None = None) -> FastAPI:
     """``host`` is the address ptili is served at, by default the one of the settings."""
     settings = get_settings()
     bound = settings.host if host is None else host
     hosts = allowed_hosts(bound, settings.allowed_hosts.split(","))
     # The API page is served by api_docs below, so it can use the CSP nonce.
-    app = FastAPI(title="ptili", docs_url=None, redoc_url=None)
+    app = FastAPI(title="ptili", docs_url=None, redoc_url=None, lifespan=lifespan)
 
     @app.middleware("http")
     async def security(request: Request, call_next) -> Response:  # noqa: ANN001
