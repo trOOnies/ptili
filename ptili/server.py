@@ -14,9 +14,9 @@ from http.client import HTTPException
 import uvicorn
 
 from ptili.config import get_settings
+from ptili.security import WILDCARD_BINDS
 
 WAIT_FOR_SERVER_S = 60  # how long --open waits for the server before giving up
-WILDCARD_BINDS = ("", "0.0.0.0", "::")  # "every address" when bound to: not a host's name
 
 
 def fix_content_types() -> None:

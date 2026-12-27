@@ -1,7 +1,6 @@
 """FastAPI application factory."""
 
 import secrets
-from urllib.parse import urlsplit
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import HTTPException
@@ -13,51 +12,13 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from ptili.config import PACKAGE_DIR, get_settings
 from ptili.db import session_factory
 from ptili.routes import exercises, flashcards, pages, start, study
-from ptili.server import WILDCARD_BINDS, fix_content_types
+from ptili.security import allowed_hosts, keep_other_sites_out
+from ptili.server import fix_content_types
 from ptili.web import SetupRequired, get_ctx, static_url
 
-SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
 DOCS_URL = "/docs"
-LOCAL_HOSTS = ("localhost", "127.0.0.1", "::1")  # names that only ever mean this computer
 
 fix_content_types()
-
-
-def _allowed_hosts(bound: str) -> set[str]:
-    """The names ptili answers to: this computer's, the address it is served at and those of
-    the ``PTILI_ALLOWED_HOSTS`` setting."""
-    hosts = [*LOCAL_HOSTS, *get_settings().allowed_hosts.split(",")]
-    if bound not in WILDCARD_BINDS:
-        hosts.append(bound)
-    return {name for host in hosts if (name := host.strip().strip("[]").lower())}
-
-
-def _host_allowed(host_header: str, allowed: set[str]) -> bool:
-    """DNS rebinding points another site's own name at this computer, which makes its requests
-    look same-origin, so the ``Host`` header must be a name ptili answers to."""
-    try:
-        name = urlsplit(f"//{host_header}").hostname
-    except ValueError:  # e.g. an IPv6 address cut short
-        return False
-    return "*" in allowed or name in allowed
-
-
-def _is_cross_site(request: Request) -> bool:
-    """Fetch Metadata check, with an Origin fallback for browsers that don't send it."""
-    site = request.headers.get("sec-fetch-site")
-    if site is not None:
-        if site in ("same-origin", "none"):
-            return False
-        # Cross-site GET navigations (following a link to ptili) are fine; nothing else is.
-        return not (
-            request.method in SAFE_METHODS
-            and request.headers.get("sec-fetch-mode") == "navigate"
-            and request.headers.get("sec-fetch-dest") not in ("object", "embed")
-        )
-    origin = request.headers.get("origin")
-    if request.method not in SAFE_METHODS and origin:
-        return urlsplit(origin).netloc != request.headers.get("host")
-    return False
 
 
 class CachedStaticFiles(StaticFiles):
@@ -79,20 +40,14 @@ class CachedStaticFiles(StaticFiles):
 
 def create_app(host: str | None = None) -> FastAPI:
     """``host`` is the address ptili is served at, by default the one of the settings."""
-    allowed_hosts = _allowed_hosts(get_settings().host if host is None else host)
+    settings = get_settings()
+    bound = settings.host if host is None else host
+    hosts = allowed_hosts(bound, settings.allowed_hosts.split(","))
     # The API page is served by api_docs below, so it can use the CSP nonce.
     app = FastAPI(title="ptili", docs_url=None, redoc_url=None)
 
     @app.middleware("http")
     async def security(request: Request, call_next) -> Response:  # noqa: ANN001
-        if not _host_allowed(request.headers.get("host", ""), allowed_hosts):
-            return PlainTextResponse(
-                "ptili only answers to this computer's own names (like localhost). "
-                "To reach it by another name, add it to PTILI_ALLOWED_HOSTS.",
-                status_code=400,
-            )
-        if _is_cross_site(request):
-            return PlainTextResponse("Cross-site request blocked", status_code=403)
         nonce = secrets.token_urlsafe(16)
         request.state.csp_nonce = nonce
         response = await call_next(request)
@@ -111,6 +66,8 @@ def create_app(host: str | None = None) -> FastAPI:
         response.headers["Cross-Origin-Resource-Policy"] = "same-origin"
         response.headers["Vary"] = "Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site"
         return response
+
+    keep_other_sites_out(app, hosts)
 
     @app.exception_handler(StarletteHTTPException)
     async def http_error(request: Request, exc: HTTPException) -> Response:
