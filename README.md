@@ -90,7 +90,7 @@ ptili and closes the window.
 - **To update**, close ptili and double-click **`Update ptili.bat`**. It also loads what's new in
   the courses; your progress is kept.
 - **If another program uses its port**, `Start ptili.bat` says so: start it from PowerShell, in
-  the `ptili` folder, with `& '.\Start ptili.bat' --port 8007`.
+  the `ptili` folder, with `& '.\Start ptili.bat' --port 8106`.
 - **Your progress** is in the `data` folder inside `ptili`. Updates don't touch it, but **deleting
   the `ptili` folder deletes your progress**: with ptili closed, copy `data\ptili.db` somewhere
   safe now and then.

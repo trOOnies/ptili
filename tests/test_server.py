@@ -146,7 +146,7 @@ def test_another_program_on_the_port(no_run, monkeypatch, capsys):
     monkeypatch.setattr(server, "port_owner", lambda host, port: "other")
     monkeypatch.setattr(cli, "prepare", lambda content: pytest.fail("touched the database"))
     assert cli.main(["serve"]) == 1
-    assert "--port 8007" in capsys.readouterr().err
+    assert "--port 8106" in capsys.readouterr().err
     assert no_run == []
 
 

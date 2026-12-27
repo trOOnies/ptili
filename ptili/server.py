@@ -116,7 +116,7 @@ def serve(host: str, port: int, prepare: Callable[[], int], open_browser: bool =
     if owner == "other":
         print(
             f"ptili did not start: another program is using port {port}.\n"
-            f"Start ptili on another one, e.g. with --port {port + 1}.",
+            f"Start ptili on another one, e.g. with --port {port + 100}.",
             file=sys.stderr,
         )
         return 1
