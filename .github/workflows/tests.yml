@@ -31,5 +31,7 @@ jobs:
           python -m pip install -e . --group dev
       - name: Lint
         run: ruff check
-      - name: Test
-        run: python -m pytest -q
+      - name: Format
+        run: ruff format --check
+      - name: Test, with the minimum coverage of pyproject.toml
+        run: python -m pytest -q --cov
