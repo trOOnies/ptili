@@ -6,10 +6,11 @@ from pathlib import Path
 
 from alembic import command
 from alembic.config import Config
-from sqlalchemy import func, select
+from sqlalchemy import func, make_url, select
 
 from ptili import server
 from ptili.config import ROOT_DIR, get_settings
+from ptili.daily_backup import back_up_on_starting
 from ptili.db import session_factory
 from ptili.models import Course
 from ptili.services.loader import ContentError, load_content, parse_all, parse_exercises
@@ -23,7 +24,10 @@ def alembic_config(database_url: str | None = None) -> Config:
 
 
 def migrate(database_url: str | None = None) -> None:
-    command.upgrade(alembic_config(database_url), "head")
+    """Create or upgrade the database, after today's copy of it if there is none yet."""
+    url = database_url or get_settings().database_url
+    back_up_on_starting(Path(make_url(url).database or ""))
+    command.upgrade(alembic_config(url), "head")
 
 
 def cmd_check(content_dir: Path) -> int:

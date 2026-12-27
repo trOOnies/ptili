@@ -13,7 +13,7 @@ from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from ptili.config import PACKAGE_DIR, get_settings
-from ptili.daily_backup import back_up_on_closing
+from ptili.daily_backup import back_up_on_closing, back_up_on_starting
 from ptili.db import get_engine, session_factory
 from ptili.routes import exercises, flashcards, pages, start, study
 from ptili.security import allowed_hosts, keep_other_sites_out
@@ -44,11 +44,12 @@ class CachedStaticFiles(StaticFiles):
 
 @asynccontextmanager
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
-    yield
     engine = get_engine()
+    database = Path(engine.url.database or "")
+    back_up_on_starting(database)
+    yield
     engine.dispose()  # close the database connections on the way out
-    if engine.url.database:
-        back_up_on_closing(Path(engine.url.database))
+    back_up_on_closing(database)
 
 
 def create_app(host: str | None = None) -> FastAPI:

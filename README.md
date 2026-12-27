@@ -120,9 +120,10 @@ Windows also sees what runs in WSL: if the WSL copy is already running on the sa
 
 ### Daily copies
 
-When it closes, ptili copies its database to `data/backups/ptili-YYYY-MM-DD.db`, and keeps the
-last 14 days you used it. Leave with *Exit* or Ctrl+C: closing the window instead may skip that
-day's copy. They are on the same disk, so they don't replace a copy kept somewhere else. To go
+Each day you use it, ptili copies its database to `data/backups/ptili-YYYY-MM-DD.db` when it first
+starts (or is updated), and again when it closes, and keeps the last 14 days. Leave with *Exit* or
+Ctrl+C: closing the window instead may leave that day's copy without what you did since the start.
+They are on the same disk, so they don't replace a copy kept somewhere else. To go
 back to one, close ptili, delete `ptili.db-wal` and `ptili.db-shm` if they are there, and put the
 copy in place of `data/ptili.db`.
 
