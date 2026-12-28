@@ -2,7 +2,7 @@
 rem Start ptili: double-click this file. The first time, it also installs ptili
 rem (a minute or so). It then opens ptili in the browser. Leave this window open while
 rem you use ptili: Exit, at the top right, stops it and closes the window.
-rem Anything after the name is passed on, e.g. "Start ptili.bat" --port 8007
+rem Anything after the name is passed on, e.g. "Start ptili.bat" --port 8106
 setlocal
 title ptili
 cd /d "%~dp0" 2>nul
