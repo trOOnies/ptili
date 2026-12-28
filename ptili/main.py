@@ -77,7 +77,7 @@ class CachedStaticFiles(StaticFiles):
     revalidated, or browsers would keep a stale copy after an update.
     """
 
-    async def get_response(self, path: str, scope) -> Response:  # noqa: ANN001
+    async def get_response(self, path: str, scope) -> Response:
         response = await super().get_response(path, scope)
         if response.status_code == 200:
             versioned = b"v=" in scope.get("query_string", b"")
@@ -107,7 +107,7 @@ def create_app(host: str | None = None) -> FastAPI:
     app = FastAPI(title="ptili", docs_url=None, redoc_url=None, lifespan=lifespan)
 
     @app.middleware("http")
-    async def security(request: Request, call_next) -> Response:  # noqa: ANN001
+    async def security(request: Request, call_next) -> Response:
         if not _host_allowed(request.headers.get("host", ""), allowed_hosts):
             return PlainTextResponse(
                 "ptili only answers to this computer's own names (like localhost). "

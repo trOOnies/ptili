@@ -51,7 +51,7 @@ def clear_prefetched(response: Response) -> Response:
     return response
 
 
-def active_enrollments(ctx) -> list[Enrollment]:  # noqa: ANN001
+def active_enrollments(ctx) -> list[Enrollment]:
     return list(
         ctx.session.scalars(
             select(Enrollment)
@@ -87,7 +87,7 @@ def save_welcome(ctx: CtxDep, username: Annotated[str, Form()] = ""):
     return redirect("/")
 
 
-def _back_url(ctx) -> str:  # noqa: ANN001
+def _back_url(ctx) -> str:
     """The page a form was sent from, if it is one of ours."""
     referrer = urlsplit(ctx.request.headers.get("referer", ""))
     if referrer.netloc != ctx.request.headers.get("host"):
@@ -153,7 +153,7 @@ def catalog(ctx: CtxDep):
     enrolled = {e.course_id for e in ctx.session.scalars(select(Enrollment)) if e.active}
     # CEFR levels sort alphabetically: A1 < A2 < B1...
     levels = select(Unit.course_id, func.max(Unit.cefr)).group_by(Unit.course_id)
-    max_levels = {course_id: level for course_id, level in ctx.session.execute(levels)}
+    max_levels = dict(ctx.session.execute(levels).all())
     return ctx.render(
         "pages/catalog.html", courses=courses, enrolled=enrolled, max_levels=max_levels
     )
@@ -199,7 +199,7 @@ def course_page(ctx: CtxDep, slug: str, started: int | None = None):
     )
 
 
-def _lesson(ctx, course: Course, key: str) -> Lesson:  # noqa: ANN001
+def _lesson(ctx, course: Course, key: str) -> Lesson:
     lesson = ctx.session.scalar(
         select(Lesson).where(Lesson.course_id == course.id, Lesson.key == key)
     )
@@ -251,7 +251,7 @@ def complete_lesson(ctx: CtxDep, slug: str, key: str, done: Annotated[bool, Form
     return redirect(f"/c/{slug}/lessons/{key}")
 
 
-def _settings(ctx, *, saved: bool = False, username: str | None = None, status_code: int = 200):  # noqa: ANN001, ANN202
+def _settings(ctx, *, saved: bool = False, username: str | None = None, status_code: int = 200):
     """The settings page; ``username`` is a rejected value to show with an error."""
     stored = get_setting(ctx.session, USERNAME_KEY) or ""
     return ctx.render(

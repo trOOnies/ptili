@@ -2,6 +2,7 @@
 
 import json
 import mimetypes
+import os
 import socket
 import sys
 import threading
@@ -13,7 +14,7 @@ from http.client import HTTPException
 
 import uvicorn
 
-from ptili.config import get_settings
+from ptili.config import PACKAGE_DIR, get_settings
 
 WAIT_FOR_SERVER_S = 60  # how long --open waits for the server before giving up
 WILDCARD_BINDS = ("", "0.0.0.0", "::")  # "every address" when bound to: not a host's name
@@ -103,7 +104,20 @@ def run(host: str, port: int) -> None:
         sys.exit(3)  # as uvicorn.run does, e.g. when the port is taken
 
 
-def serve(host: str, port: int, prepare: Callable[[], int], open_browser: bool = False) -> int:
+def run_reloading(host: str, port: int) -> None:
+    """Serve ptili from a worker process that restarts when the code changes. Exit stops this
+    process, which then stops the worker (see ``ptili.routes.pages.shutdown_server``)."""
+    os.environ["PTILI_HOST"] = host  # the worker reads its settings again
+    uvicorn.run("ptili.main:app", host=host, port=port, reload=True, reload_dirs=[str(PACKAGE_DIR)])
+
+
+def serve(
+    host: str,
+    port: int,
+    prepare: Callable[[], int],
+    open_browser: bool = False,
+    reload: bool = False,
+) -> int:
     """Start ptili, unless it already runs or its port is taken. ``prepare`` gets the database
     ready first, and stops the start with an exit code other than 0."""
     url = browser_url(host, port)
@@ -132,5 +146,5 @@ def serve(host: str, port: int, prepare: Callable[[], int], open_browser: bool =
         open_when_up(url, lambda: answers(host, port))
     print(f"ptili runs at {url} while this window is open.")
     print("Exit, at the top right of the app, stops it.", flush=True)
-    run(host, port)
+    (run_reloading if reload else run)(host, port)
     return 0

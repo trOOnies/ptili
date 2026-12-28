@@ -28,7 +28,7 @@ def migrate(database_url: str | None = None) -> None:
 
 def cmd_check(content_dir: Path) -> int:
     try:
-        languages, courses = parse_all(content_dir)
+        _languages, courses = parse_all(content_dir)
         pairs = {(c.course.target, c.course.base) for c in courses}
         topics = parse_exercises(content_dir, pairs)
     except ContentError as exc:
@@ -102,6 +102,7 @@ def main(argv: list[str] | None = None) -> int:
     serve.add_argument("--host", default=settings.host)
     serve.add_argument("--port", type=int, default=settings.port)
     serve.add_argument("--open", action="store_true", help="open ptili in the browser")
+    serve.add_argument("--reload", action="store_true", help="restart when the code changes")
     sub.add_parser("migrate", help="create or upgrade the database schema")
     sub.add_parser("seed", help="migrate, then load the content files into the database")
     sub.add_parser("check-content", help="validate the content files without touching the DB")
@@ -111,7 +112,9 @@ def main(argv: list[str] | None = None) -> int:
 
     content_dir = settings.content_dir
     if args.command == "serve":
-        return server.serve(args.host, args.port, lambda: prepare(content_dir), args.open)
+        return server.serve(
+            args.host, args.port, lambda: prepare(content_dir), args.open, args.reload
+        )
     if args.command == "migrate":
         migrate()
         return 0

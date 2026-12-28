@@ -108,13 +108,12 @@ You need [uv](https://docs.astral.sh/uv/). It installs the right Python (3.12+) 
 
 ```sh
 make install   # uv sync
-make seed      # create data/ptili.db and load the courses
-make dev       # http://127.0.0.1:8006 (restarts when the code changes)
+make serve     # http://127.0.0.1:8006 (restarts when the code changes)
 ```
 
-Run `make seed` again whenever the content files change; your progress is kept. `make serve` runs
-it without watching the code (`uv run ptili serve`, with `--open` to open it in the browser,
-`--host` and `--port`).
+The first start creates `data/ptili.db` and loads the courses. Run `make seed` whenever the content
+files change; your progress is kept. `uv run ptili serve` runs it without watching the code, with
+`--open` to open it in the browser, `--host` and `--port`. `make help` lists the other commands.
 
 ### Both on the same computer
 
@@ -127,9 +126,10 @@ Windows also sees what runs in WSL: if the WSL copy is already running on the sa
 
 ### Tests
 
-`make test` runs them, and `make lint` runs ruff. GitHub Actions runs both on Linux and Windows,
-with Python 3.12 and 3.13 (`.github/workflows/tests.yml`). The `.bat` files are checked out with
-Windows line endings, which `cmd` needs, whatever the system (`.gitattributes`).
+`make test` runs them, `make lint` runs ruff and applies its fixes, `make format` formats the code,
+and `make check` does all three without changing files. GitHub Actions runs them on Linux and
+Windows, with Python 3.12 and 3.13 (`.github/workflows/tests.yml`). The `.bat` files are checked
+out with Windows line endings, which `cmd` needs, whatever the system (`.gitattributes`).
 
 ## How it's built
 
@@ -272,4 +272,4 @@ checking.
 
 ## License
 
-[GPL-3.0](LICENSE).
+[GPL-3.0 or later](LICENSE).

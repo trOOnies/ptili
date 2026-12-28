@@ -105,7 +105,7 @@ def _form_page(
     form: custom.CardForm,
     item: Item | None = None,
     checked: custom.Checked | None = None,
-):  # noqa: ANN202
+):
     return ctx.render(
         "pages/flashcard_form.html",
         status_code=422 if checked else 200,
@@ -120,7 +120,7 @@ def _form_page(
     )
 
 
-def _done(course: Course, what: str):  # noqa: ANN202
+def _done(course: Course, what: str):
     query = urlencode({"course": course.slug, "unit": CUSTOM_UNIT, "done": what})
     return clear_prefetched(redirect(f"/flashcards?{query}"))
 

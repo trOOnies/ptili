@@ -299,5 +299,5 @@ def test_the_same_card_in_two_directions_is_rejected(content_copy):
     _write(content_copy, "courses/en-it/course.yaml", "target: en\nbase: it\ntitle: T\n")
     unit = "cefr: A1\ntitle: T\nitems:\n  - {term: bread, translations: [il pane]}\n"
     _write(content_copy, "courses/en-it/units/a1-01-x.yaml", unit)
-    with pytest.raises(ContentError, match="duplicate card.*write it once"):
+    with pytest.raises(ContentError, match=r"duplicate card.*write it once"):
         parse_all(content_copy)

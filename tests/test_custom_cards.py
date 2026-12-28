@@ -22,7 +22,7 @@ def _placed(session) -> dict[str, Item]:
         .join(Word, Item.word_id == Word.id)
         .where(Word.source == "custom")
     )
-    return {slug: item for slug, item in rows}
+    return dict(rows.all())
 
 
 def test_custom_cards_are_marked_and_studied(client, session, enroll):

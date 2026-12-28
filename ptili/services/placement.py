@@ -209,7 +209,7 @@ def _next_question(
 
 def _advance(
     session: Session, enrollment: Enrollment, placement: Placement, now: datetime, rng=None
-) -> None:  # noqa: ANN001
+) -> None:
     placement.question = _next_question(session, enrollment, placement, rng or random.Random())
     if placement.question is None:
         placement.finished_at = now

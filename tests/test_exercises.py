@@ -307,4 +307,4 @@ def test_exercises_in_spanish(client):
     page = client.get("/exercises").text
     assert "De español a inglés" in page and "Frutas" in page
     page = client.get("/exercises/moods/match?from=es&to=en&seed=1").text
-    assert "Une las parejas" in page and "happy" in page or "sad" in page
+    assert ("Une las parejas" in page and "happy" in page) or "sad" in page

@@ -149,8 +149,8 @@ def unit_progress(session: Session, enrollment: Enrollment) -> list[UnitProgress
     eid, cid = enrollment.id, enrollment.course_id
     units = session.scalars(select(Unit).where(Unit.course_id == cid).order_by(Unit.position)).all()
 
-    def per_unit(query) -> dict[int, int]:  # noqa: ANN001
-        return {key: count for key, count in session.execute(query).all()}
+    def per_unit(query) -> dict[int, int]:
+        return dict(session.execute(query).all())
 
     items = per_unit(
         select(Item.unit_id, func.count()).where(Item.course_id == cid).group_by(Item.unit_id)

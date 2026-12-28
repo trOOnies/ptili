@@ -3,7 +3,8 @@ name = "ptili"
 version = "0.1.0"
 description = "A free, local language-learning web app."
 readme = "README.md"
-license = "GPL-3.0-only"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",
@@ -41,9 +42,18 @@ packages = ["ptili"]
 [tool.ruff]
 line-length = 100
 target-version = "py312"
+src = [".", "tests"]
 
+# The same rules in every project app.
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM"]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "C4", "RUF"]
+ignore = [
+    "B008",  # FastAPI's Depends(), Query()... belong in argument defaults
+    # Characters like × and … are meant, in strings, docstrings and comments
+    "RUF001",
+    "RUF002",
+    "RUF003",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
