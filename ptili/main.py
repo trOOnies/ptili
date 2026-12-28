@@ -25,6 +25,8 @@ from ptili.web import SetupRequired, get_ctx, static_url
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
 DOCS_URL = "/docs"
 LOCAL_HOSTS = ("localhost", "127.0.0.1", "::1")  # names that only ever mean this computer
+# For the refusals: the pages have a longer policy, which says the same.
+NO_FRAMES = {"X-Frame-Options": "DENY", "Content-Security-Policy": "frame-ancestors 'none'"}
 
 logger = logging.getLogger("uvicorn.error")  # shown in the window ptili runs in
 
@@ -60,7 +62,7 @@ def _is_cross_site(request: Request) -> bool:
         return not (
             request.method in SAFE_METHODS
             and request.headers.get("sec-fetch-mode") == "navigate"
-            and request.headers.get("sec-fetch-dest") not in ("object", "embed")
+            and request.headers.get("sec-fetch-dest") == "document"  # and not a frame
         )
     origin = request.headers.get("origin")
     if request.method not in SAFE_METHODS and origin:
@@ -111,9 +113,12 @@ def create_app(host: str | None = None) -> FastAPI:
                 "ptili only answers to this computer's own names (like localhost). "
                 "To reach it by another name, add it to PTILI_ALLOWED_HOSTS.",
                 status_code=400,
+                headers=NO_FRAMES,
             )
         if _is_cross_site(request):
-            return PlainTextResponse("Cross-site request blocked", status_code=403)
+            return PlainTextResponse(
+                "Cross-site request blocked", status_code=403, headers=NO_FRAMES
+            )
         nonce = secrets.token_urlsafe(16)
         request.state.csp_nonce = nonce
         response = await call_next(request)

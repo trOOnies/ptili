@@ -33,7 +33,7 @@ def fix_content_types() -> None:
 def local_host(host: str) -> str:
     """The host to reach ptili at from this computer: itself when bound to every address."""
     host = host.strip("[]")
-    return "127.0.0.1" if host in WILDCARD_BINDS else host
+    return {"0.0.0.0": "127.0.0.1", "": "127.0.0.1", "::": "::1"}.get(host, host)
 
 
 def browser_url(host: str, port: int) -> str:

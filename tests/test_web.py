@@ -33,6 +33,27 @@ def test_security_headers(client):
     assert f'nonce="{nonce}"' in response.text
 
 
+def test_no_other_site_can_frame_it(client):
+    link = {
+        "Sec-Fetch-Site": "cross-site",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Dest": "document",
+    }
+    for path, headers, status in (
+        ("/courses", {}, 200),
+        ("/courses", link, 200),  # following a link from another site
+        ("/courses", link | {"Sec-Fetch-Dest": "iframe"}, 403),
+        ("/courses", {"Host": "evil.example"}, 400),
+        ("/static/favicon.svg", {}, 200),
+        ("/docs", {}, 200),
+        ("/nope", {}, 404),
+    ):
+        response = client.get(path, headers=headers)
+        assert response.status_code == status, (path, headers)
+        assert response.headers["x-frame-options"] == "DENY"
+        assert "frame-ancestors 'none'" in response.headers["content-security-policy"]
+
+
 def test_cross_site_post_is_blocked(client):
     response = client.post("/courses/it-en/enroll", headers={"Sec-Fetch-Site": "cross-site"})
     assert response.status_code == 403
