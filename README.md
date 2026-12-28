@@ -57,6 +57,7 @@ lists the courses taught in your interface language.
 - Interface in English or Spanish, works without JavaScript.
 - Light and dark themes: your browser's by default, switched with the sun/moon button (top
   right).
+- **Backups**: a copy of your progress every day you use it, and one to download in *Settings*.
 - **Exit** (top right) stops the app after asking; your progress is saved.
 
 ## Getting started
@@ -92,8 +93,14 @@ ptili and closes the window.
 - **If another program uses its port**, `Start ptili.bat` says so: start it from PowerShell, in
   the `ptili` folder, with `& '.\Start ptili.bat' --port 8007`.
 - **Your progress** is in the `data` folder inside `ptili`. Updates don't touch it, but **deleting
-  the `ptili` folder deletes your progress**: with ptili closed, copy `data\ptili.db` somewhere
-  safe now and then.
+  the `ptili` folder deletes your progress**: download a backup from *Settings* now and then.
+
+### Backups
+
+When it closes, ptili copies its database to `data/backups/`, one file a day, and keeps the last 14
+(closing its window instead of using *Exit* skips the copy). *Settings* > *Backup* downloads one
+whenever you want. To go back to a backup, close ptili and put the file in place of `data/ptili.db`,
+with that name.
 
 ### Linux (and WSL)
 

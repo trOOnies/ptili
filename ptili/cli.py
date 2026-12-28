@@ -85,6 +85,8 @@ def cmd_reset(yes: bool) -> int:
     for suffix in ("", "-wal", "-shm"):
         Path(f"{path}{suffix}").unlink(missing_ok=True)
     print(f"Deleted {path}. Run 'seed' to start again.")
+    if (path.parent / "backups").is_dir():
+        print(f"Its backups are still in {path.parent / 'backups'}.")
     return 0
 
 

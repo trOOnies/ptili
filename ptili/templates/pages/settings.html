@@ -71,6 +71,13 @@
   {% endfor %}
 </section>
 
+<section class="panel" aria-labelledby="backup-title">
+  <h2 id="backup-title">{{ t('settings.backup') }}</h2>
+  <p>{{ t('settings.backup_body') }}</p>
+  <p><a class="button secondary" href="/settings/backup" download>{{ t('settings.backup_download') }}</a></p>
+  <p class="small muted">{{ t('settings.backup_help', n=backups_kept) }}</p>
+</section>
+
 <p class="toast" id="unsaved-toast" role="alert" hidden data-text="{{ t('settings.unsaved_toast') }}"></p>
 {% endblock %}
 {% block scripts %}

@@ -1,6 +1,11 @@
 """FastAPI application factory."""
 
+import logging
 import secrets
+import sqlite3
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+from datetime import date
 from urllib.parse import urlsplit
 
 from fastapi import FastAPI, Request
@@ -10,8 +15,9 @@ from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse,
 from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
+from ptili.backup import daily_backup, database_path
 from ptili.config import PACKAGE_DIR, get_settings
-from ptili.db import session_factory
+from ptili.db import get_engine, session_factory
 from ptili.routes import exercises, flashcards, pages, start, study
 from ptili.server import WILDCARD_BINDS, fix_content_types
 from ptili.web import SetupRequired, get_ctx, static_url
@@ -19,6 +25,8 @@ from ptili.web import SetupRequired, get_ctx, static_url
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
 DOCS_URL = "/docs"
 LOCAL_HOSTS = ("localhost", "127.0.0.1", "::1")  # names that only ever mean this computer
+
+logger = logging.getLogger("uvicorn.error")  # shown in the window ptili runs in
 
 fix_content_types()
 
@@ -77,11 +85,24 @@ class CachedStaticFiles(StaticFiles):
         return response
 
 
+@asynccontextmanager
+async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
+    """On closing, the copy of today goes to ``backups/``, next to the database."""
+    yield
+    try:
+        # With no connection left, SQLite folds the -wal file into the database.
+        get_engine().dispose()
+        if path := database_path():
+            daily_backup(path, date.today())
+    except (OSError, sqlite3.Error):  # e.g. a full disk: not a reason to fail to close
+        logger.exception("ptili couldn't write today's backup")
+
+
 def create_app(host: str | None = None) -> FastAPI:
     """``host`` is the address ptili is served at, by default the one of the settings."""
     allowed_hosts = _allowed_hosts(get_settings().host if host is None else host)
     # The API page is served by api_docs below, so it can use the CSP nonce.
-    app = FastAPI(title="ptili", docs_url=None, redoc_url=None)
+    app = FastAPI(title="ptili", docs_url=None, redoc_url=None, lifespan=lifespan)
 
     @app.middleware("http")
     async def security(request: Request, call_next) -> Response:  # noqa: ANN001

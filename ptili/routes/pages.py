@@ -3,13 +3,17 @@
 import multiprocessing
 import os
 import signal
+import tempfile
+from datetime import date
+from pathlib import Path
 from typing import Annotated
 from urllib.parse import urlsplit
 
 from fastapi import APIRouter, BackgroundTasks, Depends, Form, HTTPException
-from fastapi.responses import RedirectResponse, Response
+from fastapi.responses import FileResponse, RedirectResponse, Response
 from sqlalchemy import func, select
 
+from ptili.backup import BACKUPS_KEPT, backup, database_path
 from ptili.i18n import DEFAULT_LOCALE, LOCALES
 from ptili.models import Course, Enrollment, Lesson, LessonProgress, Unit, utcnow
 from ptili.services import progress
@@ -262,6 +266,7 @@ def _settings(ctx, *, saved: bool = False, username: str | None = None, status_c
         username_field=USERNAME_FIELD,
         username_error=username is not None,
         saved=saved,
+        backups_kept=BACKUPS_KEPT,
     )
 
 
@@ -300,6 +305,29 @@ def save_course_settings(ctx: CtxDep, slug: str, new_per_day: Annotated[int, For
     enrollment.new_per_day = new_per_day
     ctx.session.commit()
     return redirect("/settings?saved=1")
+
+
+@router.get("/settings/backup")
+def download_backup(background: BackgroundTasks) -> FileResponse:
+    """The whole database in one file, a consistent copy taken right now. To go back to it:
+    close ptili and put it in place of data/ptili.db."""
+    path = database_path()
+    if path is None:
+        raise HTTPException(404, "There is no database file to back up")
+    fd, name = tempfile.mkstemp(prefix="ptili-backup-", suffix=".db")
+    os.close(fd)
+    try:
+        backup(path, Path(name))
+    except BaseException:
+        os.unlink(name)
+        raise
+    background.add_task(os.unlink, name)  # once it has been sent
+    return FileResponse(
+        name,
+        media_type="application/vnd.sqlite3",
+        filename=f"ptili-{date.today().isoformat()}.db",
+        headers={"Cache-Control": "no-store"},
+    )
 
 
 def shutdown_server() -> None:
