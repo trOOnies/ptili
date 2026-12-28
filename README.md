@@ -126,8 +126,9 @@ Windows also sees what runs in WSL: if the WSL copy is already running on the sa
 
 ### Tests
 
-`make test` runs them, `make lint` runs ruff and applies its fixes, `make format` formats the code,
-and `make check` does all three without changing files. GitHub Actions runs them on Linux and
+`make test` runs them with coverage (it fails under 95%), `make lint` runs ruff and applies its
+fixes, `make format` formats the code, and `make check` does all three without changing files. GitHub
+Actions runs them on Linux and
 Windows, with Python 3.12 and 3.13 (`.github/workflows/tests.yml`). The `.bat` files are checked
 out with Windows line endings, which `cmd` needs, whatever the system (`.gitattributes`).
 

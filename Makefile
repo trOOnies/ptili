@@ -16,8 +16,8 @@ migrate: ## Upgrade the database schema
 reset: ## Delete the database and all progress (asks first)
 	uv run ptili reset
 test: ## Run the test suite
-	uv run pytest
-coverage: ## Run the tests and report coverage (HTML report in htmlcov/)
+	uv run pytest --cov
+coverage: ## The same, with an HTML report in htmlcov/ too
 	uv run pytest --cov --cov-report=term --cov-report=html
 lint: ## Apply the linter
 	uv run ruff check --fix
