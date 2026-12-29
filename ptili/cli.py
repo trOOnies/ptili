@@ -6,11 +6,10 @@ from pathlib import Path
 
 from alembic import command
 from alembic.config import Config
-from sqlalchemy import func, make_url, select
+from sqlalchemy import func, select
 
 from ptili import server
 from ptili.config import ROOT_DIR, get_settings
-from ptili.daily_backup import back_up_on_starting
 from ptili.db import session_factory
 from ptili.models import Course
 from ptili.services.loader import ContentError, load_content, parse_all, parse_exercises
@@ -24,15 +23,12 @@ def alembic_config(database_url: str | None = None) -> Config:
 
 
 def migrate(database_url: str | None = None) -> None:
-    """Create or upgrade the database, after today's copy of it if there is none yet."""
-    url = database_url or get_settings().database_url
-    back_up_on_starting(Path(make_url(url).database or ""))
-    command.upgrade(alembic_config(url), "head")
+    command.upgrade(alembic_config(database_url), "head")
 
 
 def cmd_check(content_dir: Path) -> int:
     try:
-        languages, courses = parse_all(content_dir)
+        _languages, courses = parse_all(content_dir)
         pairs = {(c.course.target, c.course.base) for c in courses}
         topics = parse_exercises(content_dir, pairs)
     except ContentError as exc:
@@ -89,6 +85,8 @@ def cmd_reset(yes: bool) -> int:
     for suffix in ("", "-wal", "-shm"):
         Path(f"{path}{suffix}").unlink(missing_ok=True)
     print(f"Deleted {path}. Run 'seed' to start again.")
+    if (path.parent / "backups").is_dir():
+        print(f"Its backups are still in {path.parent / 'backups'}.")
     return 0
 
 
@@ -104,6 +102,7 @@ def main(argv: list[str] | None = None) -> int:
     serve.add_argument("--host", default=settings.host)
     serve.add_argument("--port", type=int, default=settings.port)
     serve.add_argument("--open", action="store_true", help="open ptili in the browser")
+    serve.add_argument("--reload", action="store_true", help="restart when the code changes")
     sub.add_parser("migrate", help="create or upgrade the database schema")
     sub.add_parser("seed", help="migrate, then load the content files into the database")
     sub.add_parser("check-content", help="validate the content files without touching the DB")
@@ -113,7 +112,9 @@ def main(argv: list[str] | None = None) -> int:
 
     content_dir = settings.content_dir
     if args.command == "serve":
-        return server.serve(args.host, args.port, lambda: prepare(content_dir), args.open)
+        return server.serve(
+            args.host, args.port, lambda: prepare(content_dir), args.open, args.reload
+        )
     if args.command == "migrate":
         migrate()
         return 0

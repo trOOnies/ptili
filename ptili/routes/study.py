@@ -102,7 +102,7 @@ def _scope(ctx: Ctx, course: Course, params: SessionParams) -> tuple[queue.Scope
     return scope, unit
 
 
-def get_active(ctx: Ctx, slug: str):  # noqa: ANN202
+def get_active(ctx: Ctx, slug: str):
     """The course and the learner's enrollment in it."""
     course = get_course(ctx, slug)
     enrollment = get_enrollment(ctx, course)
@@ -180,7 +180,7 @@ def answer(
     choice: Annotated[int | None, Form()] = None,
     duration_ms: Annotated[int | None, Form(ge=0)] = None,
 ):
-    course, enrollment = get_active(ctx, slug)
+    _course, enrollment = get_active(ctx, slug)
     params = _params(mode, unit, focus, side, s, done, ok)
     try:
         card = get_card(ctx.session, enrollment, card_id)

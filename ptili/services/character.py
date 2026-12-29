@@ -82,8 +82,19 @@ PARTS = {
         _color("eyes", EYES, "dark"),
         Part(
             "hair",
-            ("none", "short", "parted", "spiky", "curly", "afro", "bob", "long", "ponytail", "bun")
-            + ("mohawk",),
+            (
+                "none",
+                "short",
+                "parted",
+                "spiky",
+                "curly",
+                "afro",
+                "bob",
+                "long",
+                "ponytail",
+                "bun",
+                "mohawk",
+            ),
             "short",
         ),
         _color("hair_color", HAIR, "dark-brown"),

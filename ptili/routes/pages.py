@@ -3,13 +3,17 @@
 import multiprocessing
 import os
 import signal
+import tempfile
+from datetime import date
+from pathlib import Path
 from typing import Annotated
 from urllib.parse import urlsplit
 
 from fastapi import APIRouter, BackgroundTasks, Depends, Form, HTTPException
-from fastapi.responses import RedirectResponse, Response
+from fastapi.responses import FileResponse, RedirectResponse, Response
 from sqlalchemy import func, select
 
+from ptili.backup import BACKUPS_KEPT, backup, database_path
 from ptili.i18n import DEFAULT_LOCALE, LOCALES
 from ptili.models import Course, Enrollment, Lesson, LessonProgress, Unit, utcnow
 from ptili.services import progress
@@ -47,7 +51,7 @@ def clear_prefetched(response: Response) -> Response:
     return response
 
 
-def active_enrollments(ctx) -> list[Enrollment]:  # noqa: ANN001
+def active_enrollments(ctx) -> list[Enrollment]:
     return list(
         ctx.session.scalars(
             select(Enrollment)
@@ -83,7 +87,7 @@ def save_welcome(ctx: CtxDep, username: Annotated[str, Form()] = ""):
     return redirect("/")
 
 
-def _back_url(ctx) -> str:  # noqa: ANN001
+def _back_url(ctx) -> str:
     """The page a form was sent from, if it is one of ours."""
     referrer = urlsplit(ctx.request.headers.get("referer", ""))
     if referrer.netloc != ctx.request.headers.get("host"):
@@ -149,7 +153,7 @@ def catalog(ctx: CtxDep):
     enrolled = {e.course_id for e in ctx.session.scalars(select(Enrollment)) if e.active}
     # CEFR levels sort alphabetically: A1 < A2 < B1...
     levels = select(Unit.course_id, func.max(Unit.cefr)).group_by(Unit.course_id)
-    max_levels = {course_id: level for course_id, level in ctx.session.execute(levels)}
+    max_levels = dict(ctx.session.execute(levels).all())
     return ctx.render(
         "pages/catalog.html", courses=courses, enrolled=enrolled, max_levels=max_levels
     )
@@ -195,7 +199,7 @@ def course_page(ctx: CtxDep, slug: str, started: int | None = None):
     )
 
 
-def _lesson(ctx, course: Course, key: str) -> Lesson:  # noqa: ANN001
+def _lesson(ctx, course: Course, key: str) -> Lesson:
     lesson = ctx.session.scalar(
         select(Lesson).where(Lesson.course_id == course.id, Lesson.key == key)
     )
@@ -247,7 +251,7 @@ def complete_lesson(ctx: CtxDep, slug: str, key: str, done: Annotated[bool, Form
     return redirect(f"/c/{slug}/lessons/{key}")
 
 
-def _settings(ctx, *, saved: bool = False, username: str | None = None, status_code: int = 200):  # noqa: ANN001, ANN202
+def _settings(ctx, *, saved: bool = False, username: str | None = None, status_code: int = 200):
     """The settings page; ``username`` is a rejected value to show with an error."""
     stored = get_setting(ctx.session, USERNAME_KEY) or ""
     return ctx.render(
@@ -262,6 +266,7 @@ def _settings(ctx, *, saved: bool = False, username: str | None = None, status_c
         username_field=USERNAME_FIELD,
         username_error=username is not None,
         saved=saved,
+        backups_kept=BACKUPS_KEPT,
     )
 
 
@@ -300,6 +305,29 @@ def save_course_settings(ctx: CtxDep, slug: str, new_per_day: Annotated[int, For
     enrollment.new_per_day = new_per_day
     ctx.session.commit()
     return redirect("/settings?saved=1")
+
+
+@router.get("/settings/backup")
+def download_backup(background: BackgroundTasks) -> FileResponse:
+    """The whole database in one file, a consistent copy taken right now. To go back to it:
+    close ptili and put it in place of data/ptili.db."""
+    path = database_path()
+    if path is None:
+        raise HTTPException(404, "There is no database file to back up")
+    fd, name = tempfile.mkstemp(prefix="ptili-backup-", suffix=".db")
+    os.close(fd)
+    try:
+        backup(path, Path(name))
+    except BaseException:
+        os.unlink(name)
+        raise
+    background.add_task(os.unlink, name)  # once it has been sent
+    return FileResponse(
+        name,
+        media_type="application/vnd.sqlite3",
+        filename=f"ptili-{date.today().isoformat()}.db",
+        headers={"Cache-Control": "no-store"},
+    )
 
 
 def shutdown_server() -> None:

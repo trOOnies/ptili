@@ -94,7 +94,7 @@ def _read_yaml(path: Path) -> object:
         raise ContentError(f"{path}: invalid YAML: {exc}") from exc
 
 
-def _validate(model, data: object, path: Path):  # noqa: ANN001, ANN202
+def _validate(model, data: object, path: Path):
     try:
         return model.model_validate(data)
     except Exception as exc:  # pydantic.ValidationError
@@ -315,7 +315,7 @@ def parse_exercises(content_root: Path, pairs: set[tuple[str, str]]) -> dict[str
     return topics
 
 
-def _sync(session: Session, existing: dict, wanted_keys: list[str], make, update, report, label):  # noqa: ANN001
+def _sync(session: Session, existing: dict, wanted_keys: list[str], make, update, report, label):
     """Upsert rows by key and delete the ones no longer wanted."""
     rows = {}
     for key in wanted_keys:

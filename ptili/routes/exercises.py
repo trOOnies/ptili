@@ -45,7 +45,7 @@ def _default_course(ctx: Ctx, courses: list[Course]) -> Course:
     return next((c for c in courses if c.base_lang == ctx.locale), courses[0])
 
 
-def _choose_pair(ctx: Ctx, courses: list[Course], base: str | None, target: str | None):  # noqa: ANN202
+def _choose_pair(ctx: Ctx, courses: list[Course], base: str | None, target: str | None):
     """The pair to use, and whether it's the one asked for: only courses' pairs exist."""
     if not base and not target:
         return Pair(_default_course(ctx, courses)), True
@@ -134,7 +134,7 @@ def topic_page(ctx: CtxDep, name: str, from_: From = None, to: str | None = None
     )
 
 
-def _match_page(ctx: Ctx, round_: Round, common: dict, given: str | None):  # noqa: ANN202
+def _match_page(ctx: Ctx, round_: Round, common: dict, given: str | None):
     """All the pairs at once. ``given``: the words chosen, in the order of the questions."""
     questions = common["questions"]
     chosen = given.split(",") if given is not None else []

@@ -31,15 +31,34 @@ def test_security_headers(client):
     assert "script-src 'nonce-" in csp and "frame-ancestors 'none'" in csp
     nonce = re.search(r"'nonce-([^']+)'", csp).group(1)
     assert f'nonce="{nonce}"' in response.text
-    for headers in ({}, {"Host": "evil.example"}):
-        assert client.get("/", headers=headers).headers["x-frame-options"] == "DENY"
+
+
+def test_no_other_site_can_frame_it(client):
+    link = {
+        "Sec-Fetch-Site": "cross-site",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Dest": "document",
+    }
+    for path, headers, status in (
+        ("/courses", {}, 200),
+        ("/courses", link, 200),  # following a link from another site
+        ("/courses", link | {"Sec-Fetch-Dest": "iframe"}, 403),
+        ("/courses", {"Host": "evil.example"}, 400),
+        ("/static/favicon.svg", {}, 200),
+        ("/docs", {}, 200),
+        ("/nope", {}, 404),
+    ):
+        response = client.get(path, headers=headers)
+        assert response.status_code == status, (path, headers)
+        assert response.headers["x-frame-options"] == "DENY"
+        assert "frame-ancestors 'none'" in response.headers["content-security-policy"]
 
 
 def test_cross_site_post_is_blocked(client):
     response = client.post("/courses/it-en/enroll", headers={"Sec-Fetch-Site": "cross-site"})
     assert response.status_code == 403
-    for source in ({"Origin": "https://evil.example"}, {"Referer": "https://evil.example/x"}):
-        assert client.post("/courses/it-en/enroll", headers=source).status_code == 403
+    response = client.post("/courses/it-en/enroll", headers={"Origin": "https://evil.example"})
+    assert response.status_code == 403
     response = client.post(
         "/courses/it-en/enroll", headers={"Sec-Fetch-Site": "same-origin"}, follow_redirects=False
     )
@@ -215,7 +234,7 @@ def test_theme_button(client):
     ],
 )
 def test_theme_button_without_js_returns_to_the_same_page(client, referer, location):
-    headers = {"Sec-Fetch-Site": "same-origin"} | ({"Referer": referer} if referer else {})
+    headers = {"Referer": referer} if referer else {}
     response = client.post(
         "/theme", data={"theme": "light"}, headers=headers, follow_redirects=False
     )

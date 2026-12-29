@@ -57,6 +57,7 @@ lists the courses taught in your interface language.
 - Interface in English or Spanish, works without JavaScript.
 - Light and dark themes: your browser's by default, switched with the sun/moon button (top
   right).
+- **Backups**: a copy of your progress every day you use it, and one to download in *Settings*.
 - **Exit** (top right) stops the app after asking; your progress is saved.
 
 ## Getting started
@@ -92,8 +93,14 @@ ptili and closes the window.
 - **If another program uses its port**, `Start ptili.bat` says so: start it from PowerShell, in
   the `ptili` folder, with `& '.\Start ptili.bat' --port 8106`.
 - **Your progress** is in the `data` folder inside `ptili`. Updates don't touch it, but **deleting
-  the `ptili` folder deletes your progress**: with ptili closed, copy `data\ptili.db` somewhere
-  safe now and then. ptili also keeps [daily copies](#daily-copies) in that folder.
+  the `ptili` folder deletes your progress**: download a backup from *Settings* now and then.
+
+### Backups
+
+When it closes, ptili copies its database to `data/backups/`, one file a day, and keeps the last 14
+(closing its window instead of using *Exit* skips the copy). *Settings* > *Backup* downloads one
+whenever you want. To go back to a backup, close ptili and put the file in place of `data/ptili.db`,
+with that name.
 
 ### Linux (and WSL)
 
@@ -101,13 +108,12 @@ You need [uv](https://docs.astral.sh/uv/). It installs the right Python (3.12+) 
 
 ```sh
 make install   # uv sync
-make seed      # create data/ptili.db and load the courses
-make dev       # http://127.0.0.1:8006 (restarts when the code changes)
+make serve     # http://127.0.0.1:8006 (restarts when the code changes)
 ```
 
-Run `make seed` again whenever the content files change; your progress is kept. `make serve` runs
-it without watching the code (`uv run ptili serve`, with `--open` to open it in the browser,
-`--host` and `--port`).
+The first start creates `data/ptili.db` and loads the courses. Run `make seed` whenever the content
+files change; your progress is kept. `uv run ptili serve` runs it without watching the code, with
+`--open` to open it in the browser, `--host` and `--port`. `make help` lists the other commands.
 
 ### Both on the same computer
 
@@ -118,20 +124,13 @@ make both use the same database file: SQLite can't share it safely between Windo
 Windows also sees what runs in WSL: if the WSL copy is already running on the same port,
 `Start ptili.bat` opens that one. Use another port to run both at once.
 
-### Daily copies
-
-Each day you use it, ptili copies its database to `data/backups/ptili-YYYY-MM-DD.db` when it first
-starts (or is updated), and again when it closes, and keeps the last 14 days. Leave with *Exit* or
-Ctrl+C: closing the window instead may leave that day's copy without what you did since the start.
-They are on the same disk, so they don't replace a copy kept somewhere else. To go
-back to one, close ptili, delete `ptili.db-wal` and `ptili.db-shm` if they are there, and put the
-copy in place of `data/ptili.db`.
-
 ### Tests
 
-`make test` runs them, and `make lint` runs ruff. GitHub Actions runs both on Linux and Windows,
-with Python 3.12 and 3.13 (`.github/workflows/tests.yml`). The `.bat` files are checked out with
-Windows line endings, which `cmd` needs, whatever the system (`.gitattributes`).
+`make test` runs them with coverage (it fails under 95%), `make lint` runs ruff and applies its
+fixes, `make format` formats the code, and `make check` does all three without changing files. GitHub
+Actions runs them on Linux and
+Windows, with Python 3.12 and 3.13 (`.github/workflows/tests.yml`). The `.bat` files are checked
+out with Windows line endings, which `cmd` needs, whatever the system (`.gitattributes`).
 
 ## How it's built
 
@@ -149,7 +148,6 @@ ptili/            the app
                   content loader
   routes/         pages and study sessions
   server.py       starting and stopping the app
-  daily_backup.py the daily copies of the database
   templates/      Jinja2 templates
   static/         CSS and JS
   locales/        interface strings (en, es)
@@ -275,4 +273,4 @@ checking.
 
 ## License
 
-[GPL-3.0](LICENSE).
+[GPL-3.0 or later](LICENSE).

@@ -1,6 +1,7 @@
 """Starting ptili and stopping it: Exit, the port, the browser, the database, content types."""
 
 import json
+import os
 import socket
 import threading
 import time
@@ -206,6 +207,7 @@ def test_opens_the_browser_once_up(monkeypatch):
     [
         ("127.0.0.1", "http://127.0.0.1:80"),
         ("0.0.0.0", "http://127.0.0.1:80"),
+        ("::", "http://[::1]:80"),
         ("[::1]", "http://[::1]:80"),
         ("localhost", "http://localhost:80"),
     ],
@@ -224,3 +226,17 @@ def test_browser_url(host, url):
 )
 def test_static_files_have_their_content_type(client, name, content_type):
     assert client.get(f"/static/{name}").headers["content-type"].startswith(content_type)
+
+
+def test_reload_restarts_a_worker_with_the_same_host(no_run, monkeypatch):
+    """``make serve``: the worker process reads its settings again, so the host goes there."""
+    ran = []
+    monkeypatch.setattr(server.uvicorn, "run", lambda app, **options: ran.append((app, options)))
+    monkeypatch.setenv("PTILI_HOST", "")  # so that it is put back
+    monkeypatch.setattr(cli, "prepare", lambda content_dir: 0)
+    assert cli.main(["serve", "--reload", "--host", "127.0.0.2", "--port", "8123"]) == 0
+    assert no_run == []
+    [(app, options)] = ran
+    assert app == "ptili.main:app" and options["reload"] is True
+    assert (options["host"], options["port"]) == ("127.0.0.2", 8123)
+    assert os.environ["PTILI_HOST"] == "127.0.0.2"

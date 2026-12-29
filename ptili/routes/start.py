@@ -21,7 +21,7 @@ router = APIRouter(dependencies=[Depends(require_username)])
 WHOLE_COURSE = "all"
 
 
-def _open_test(ctx: Ctx, slug: str):  # noqa: ANN202
+def _open_test(ctx: Ctx, slug: str):
     course, enrollment = get_active(ctx, slug)
     return course, enrollment, ctx.session.get(Placement, enrollment.id)
 

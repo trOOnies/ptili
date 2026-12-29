@@ -80,7 +80,18 @@ def test_reset_with_yes(db_path, capsys):
     assert main(["reset", "--yes"]) == 0
     assert not db_path.exists()
     assert not db_path.with_name("cli.db-wal").exists()
-    assert "Deleted" in capsys.readouterr().out
+    out = capsys.readouterr().out
+    assert "Deleted" in out and "backups" not in out
+
+
+def test_reset_keeps_the_backups(db_path, capsys):
+    main(["migrate"])
+    copy = db_path.parent / "backups" / "ptili-2026-01-01.db"
+    copy.parent.mkdir()
+    copy.touch()
+    assert main(["reset", "--yes"]) == 0
+    assert copy.exists()
+    assert str(copy.parent) in capsys.readouterr().out
 
 
 @pytest.mark.parametrize(("answer", "deleted"), [("yes", True), (" YES ", True), ("no", False)])
